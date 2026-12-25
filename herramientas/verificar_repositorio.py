@@ -2,13 +2,13 @@
 """Comprueba la coherencia del repositorio (GOV-08: una fuente canónica, derivados contrastados).
 
 Verifica, sin dependencias externas:
-  1. catalogo.csv, MALLA-CURRICULAR.md y curriculo/bloques/Bxx.md coinciden con catalogo.json.
-  2. Las cifras del README (bloques, clases, áreas, rutas) y su tabla de bloques salen del catálogo.
+  1. catalogo.csv, MALLA-CURRICULAR.md, curriculo/bloques/Bxx.md y las zonas marcadas del README
+     coinciden con lo que genera construir_derivados.py desde catalogo.json.
+  2. Los documentos principales no anuncian cifras de clases desactualizadas.
   3. Todos los enlaces e imágenes locales de los Markdown apuntan a archivos existentes.
   4. Cada SVG de assets/ es XML válido y accesible (role='img', <title> y <desc>).
 Sale con código 1 y lista los problemas si encuentra alguno.
 """
-import csv
 import json
 import re
 import sys
@@ -31,38 +31,22 @@ def main():
     total = sum(len(b['clases']) for b in bloques)
     areas = {b['area'] for b in bloques}
 
-    # 1. CSV: una fila por clase, con los mismos campos que el JSON.
-    with (ROOT / 'curriculo' / 'catalogo.csv').open(encoding='utf-8-sig', newline='') as f:
-        filas = list(csv.DictReader(f))
-    esperado = [(b['id'], c['id'], str(c['orden']), c['titulo'], c['estado'], c['archivo'])
-                for b in bloques for c in b['clases']]
-    obtenido = [(r['bloque_id'], r['clase_id'], r['orden_local'], r['titulo'], r['estado'], r['archivo_objetivo']) for r in filas]
-    if esperado != obtenido:
-        errores.append('catalogo.csv no coincide con catalogo.json')
-
-    # 1b. Malla e índices por bloque.
-    malla = (ROOT / 'curriculo' / 'MALLA-CURRICULAR.md').read_text(encoding='utf-8')
-    for b in bloques:
-        if f"| {b['id']} | [{b['titulo']}](bloques/{b['id']}.md) | {len(b['clases'])} |" not in malla:
-            errores.append(f"MALLA-CURRICULAR.md: fila de {b['id']} desalineada")
-        f = ROOT / 'curriculo' / 'bloques' / f"{b['id']}.md"
-        texto = f.read_text(encoding='utf-8') if f.is_file() else ''
-        for c in b['clases']:
-            if f"| {c['orden']} | {c['id']} | {c['titulo']} |" not in texto:
-                errores.append(f"bloques/{b['id']}.md: falta o difiere {c['id']}")
-    if f'**Total: {len(bloques)} bloques · {miles(total)} clases planificadas.**' not in malla:
-        errores.append('MALLA-CURRICULAR.md: total desalineado')
-
-    # 2. README: cifras y tabla de bloques.
-    readme = (ROOT / 'README.md').read_text(encoding='utf-8')
+    # 1-2. Derivados del catálogo: CSV, malla, índices de bloque y zonas marcadas del README.
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from construir_derivados import derivados  # noqa: E402
+    for f, contenido in derivados().items():
+        with f.open(encoding='utf-8', newline='') as h:
+            if h.read() != contenido:
+                errores.append(f'{f.relative_to(ROOT)}: desalineado con catalogo.json (ejecuta construir_derivados.py)')
     rutas_md = (ROOT / 'documentacion' / 'RUTAS-FORMATIVAS.md').read_text(encoding='utf-8')
     n_rutas = len([m for m in re.finditer(r'(?m)^\| ([^|]+?) \|', rutas_md) if m.group(1).strip() != 'Ruta'])
-    cifras = f'## **{len(bloques)} bloques · {miles(total)} clases previstas · {len(areas)} áreas · {n_rutas} rutas**'
-    if cifras not in readme:
-        errores.append(f'README: cifras desalineadas; se esperaba «{cifras}»')
-    for b in bloques:
-        if f"| {b['id']} | [{b['titulo']}](curriculo/bloques/{b['id']}.md) | {len(b['clases'])} |" not in readme:
-            errores.append(f"README: fila de {b['id']} desalineada")
+    # 2b. Ningún documento debe seguir anunciando cifras de la malla que ya no corresponden.
+    vigentes = {miles(total), str(len(bloques))}
+    for doc in ['README.md', 'CITATION.cff', 'documentacion/EMPIEZA-AQUI.md', 'documentacion/PREGUNTAS-FRECUENTES.md']:
+        texto = (ROOT / doc).read_text(encoding='utf-8')
+        for m in re.finditer(r'([\d.]+) clases (previstas|planificadas)', texto):
+            if m.group(1) not in vigentes:
+                errores.append(f'{doc}: cifra desactualizada «{m.group(0)}»')
 
     # 3. Enlaces locales en todos los Markdown.
     for md in ROOT.rglob('*.md'):

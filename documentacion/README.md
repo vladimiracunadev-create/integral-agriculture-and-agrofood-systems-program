@@ -5,14 +5,16 @@
 | Documento | Público | Contenido |
 |---|---|---|
 | [Empieza aquí](EMPIEZA-AQUI.md) | Todas las personas | Cómo elegir por dónde empezar |
-| [Rutas formativas](RUTAS-FORMATIVAS.md) | Estudiantes, docentes, familias | 25 itinerarios por bloques y evidencias de logro |
+| [Rutas formativas](RUTAS-FORMATIVAS.md) | Estudiantes, docentes, familias | 30 itinerarios por bloques y evidencias de logro |
+| [Guía del formador](GUIA-DEL-FORMADOR.md) | Docentes, monitores, extensionistas | Sesiones, secuencias, seguridad y evaluación |
+| [Ampliaciones](../curriculo/ampliaciones/README.md) | Mantenedores y revisores | Clases añadidas, posición y justificación |
 | [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) | Todas las personas | Riesgos, infancia, normativa, cuándo acudir a profesionales |
 | [Preguntas frecuentes](PREGUNTAS-FRECUENTES.md) | Todas las personas | Dudas habituales sobre el programa |
 | [Estándar pedagógico](ESTANDAR-PEDAGOGICO.md) | Autores y revisores | Extensión, componentes, visuales, cálculos, evaluación |
 | [Plantilla de unidad](PLANTILLA-UNIDAD.md) | Autores | Estructura obligatoria de clases e introducciones |
 | [Plan de ejecución](PLAN-DE-EJECUCION.md) | Mantenedores | Orden de desarrollo y controles de cambio |
-| [Validación inicial](VALIDACION-INICIAL.json) | Mantenedores | Resultado de los validadores en v0.1.0 |
-| [Control de publicación](CONTROL-PUBLICACION.json) | Mantenedores | Evidencia de que la publicación total aún falla |
+| [Validación inicial](VALIDACION-INICIAL.json) | Mantenedores | Registro histórico: resultado de los validadores sobre la malla inicial (64/1.500) |
+| [Control de publicación](CONTROL-PUBLICACION.json) | Mantenedores | Registro histórico: la publicación total fallaba con 1.564 unidades pendientes |
 | [Fuentes](../fuentes/FUENTES.md) | Autores y revisores | Fuentes iniciales y ficha de fuente por clase |
 | [Reglas de colaboración](../AGENTS.md) | Personas y agentes | 12 reglas de trabajo |
 | [Prompt maestro](../PROMPT-MAESTRO.md) | Personas y agentes | Encargo integral del programa |

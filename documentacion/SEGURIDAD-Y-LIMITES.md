@@ -23,6 +23,7 @@
 |---|---|
 | Plaguicidas e insumos | Solo productos autorizados vigentes según el [SAG](https://www.sag.gob.cl/ambitos-de-accion/listado-de-plaguicidas-autorizados-prohibidos-restringidos-y-cancelados-etiquetas-y-hds); se enseña a leer etiqueta y hoja de seguridad, no se prescriben aplicaciones |
 | Agua para riego o consumo | No se recomienda usar agua posiblemente contaminada; se siguen avisos oficiales y evaluación competente |
+| Nutrición y salud (B70) | Se enseña con guías alimentarias oficiales y evidencia; no se prescriben dietas, suplementos ni tratamientos, y se deriva a profesionales de nutrición y salud |
 | Inocuidad alimentaria | Normas sanitarias vigentes y autoridad competente; principios, no improvisaciones |
 | Maquinaria, electricidad, drones | Principios, riesgos, supervisión y requisitos de habilitación; nada de instrucciones peligrosas |
 | Leyes y trámites | Texto consolidado, jurisdicción, organismo y fecha de consulta; obligación distinguida de recomendación |

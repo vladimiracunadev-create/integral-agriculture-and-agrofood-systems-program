@@ -1,0 +1,111 @@
+# Ampliaciones curriculares
+
+[🏠 Inicio](../../README.md) · [🗺️ Malla](../MALLA-CURRICULAR.md)
+
+La malla inicial (64 bloques, 1.500 clases, `temario-base.txt`) es una referencia de partida. Cada ampliación se registra en un archivo `Axx-*.json` con la justificación curricular de cada bloque, se aplica con `herramientas/aplicar_ampliacion.py` y nunca cambia IDs existentes: las clases nuevas toman el siguiente ID libre de su bloque y solo se ajusta el orden local.
+
+## A01 · 2026-12-25
+
+**Estado:** en revisión: pendiente de aprobación del contenido por el titular.
+
+Auditoría de brechas de la malla inicial. Las 1.500 clases eran una referencia de partida: se añaden clases por brechas temáticas reales, se crean cinco bloques para dominios ausentes o comprimidos y se reordenan clases de seguridad para que precedan a la práctica. Ningún ID existente cambia; las clases nuevas reciben el siguiente ID libre de su bloque y solo se ajusta el orden local.
+
+Resultado: **+469 clases**, de ellas 114 en 5 bloques nuevos. Archivo fuente: [A01-auditoria-2026-12-25.json](A01-auditoria-2026-12-25.json).
+
+### Bloques nuevos
+
+| Bloque | Área | Clases | Justificación |
+|---|---|:-:|---|
+| [B65 Producción animal: anatomía, nutrición, reproducción y sanidad](../bloques/B65.md) | Sistemas productivos y gestión agronómica | 26 | B29 resumía toda la ganadería en 24 clases sin fisiología, reproducción, sanidad por especie ni uso responsable de medicamentos. La ganadería es central en la agricultura familiar del centro sur y la Patagonia. |
+| [B66 Agricultura patrimonial, indígena y campesina](../bloques/B66.md) | Resiliencia, sociedad, investigación y ejercicio profesional | 22 | Los saberes agrícolas de pueblos originarios y campesinos aparecían en una o dos clases. Se requiere tratarlos con profundidad, territorio por territorio, con respeto, consentimiento y protección del conocimiento tradicional. |
+| [B67 Del huerto a la cocina: alimentación, conservación doméstica y cultura alimentaria](../bloques/B67.md) | Acceso universal, infancia y autocultivo | 22 | Las rutas de autocultivo terminaban en la cosecha. Faltaba qué hacer con ella en casa: higiene, almacenamiento, conservación doméstica segura, cocina sin desperdicio y cultura alimentaria, sin prescripciones clínicas. |
+| [B68 Jardinería, paisajismo y arboricultura urbana](../bloques/B68.md) | Acceso universal, infancia y autocultivo | 22 | La jardinería ornamental y el arbolado urbano no tenían bloque, aunque son la primera puerta de entrada al cultivo para muchas personas y un oficio con demanda municipal, con desafíos de sequía en Chile central. |
+| [B69 Bosque nativo, silvicultura y plantaciones](../bloques/B69.md) | Sistemas productivos y gestión agronómica | 22 | La silvicultura tenía dos clases dentro de B28. Muchos predios rurales chilenos incluyen bosque nativo o plantaciones, con obligaciones legales, riesgo de incendio y servicios ecosistémicos que requieren formación propia. |
+
+### Bloques existentes
+
+| Bloque | Nuevas | Reordenadas | Justificación |
+|---|:-:|---|---|
+| [B01](../bloques/B01.md) Agricultura y naturaleza para niños | 10 | B01-C021 «Hábitos de seguridad y herramientas a escala infantil» tras B01-C009 | Faltaban dispersión de semillas, fauna del suelo y del patio, flora nativa, registro del tiempo, experiencia sensorial y saberes locales. La seguridad se adelanta antes de las actividades prácticas. |
+| [B02](../bloques/B02.md) Huertos familiares y autocultivo para principiantes | 13 | B02-C028 «Asociación, rotación y sucesión de cultivos en espacios pequeños» tras B02-C003 | Faltaban tiempo disponible, clima y heladas, lectura de semillas, riego casero, especies clave (legumbres, cucurbitáceas, aliáceas), diagnóstico de problemas, lombricultura, semillas propias, polinizadores y ausencias. Asociación y rotación se adelanta a la planificación. |
+| [B03](../bloques/B03.md) Huertos urbanos, comunitarios, escolares e inclusivos | 11 | — | Faltaban azoteas, cultivo interior con luz artificial, acuerdos de convivencia, integración curricular, inclusión de discapacidad sensorial y cognitiva, huertos institucionales, acceso a terrenos, riego urbano, bancos de herramientas, voluntariado y barrios vulnerables. |
+| [B04](../bloques/B04.md) Sistemas agroalimentarios y fundamentos de la agricultura | 9 | — | La historia chilena saltaba de la modernización colonial al presente sin reforma agraria ni modelo agroexportador. Faltaban pensamiento sistémico, derecho a la alimentación, límites planetarios, cifras del agro chileno, pérdida y desperdicio, Una Salud y evaluación crítica de escuelas alternativas. |
+| [B05](../bloques/B05.md) Botánica general y diversidad vegetal | 8 | — | Faltaban familias botánicas aplicadas a hortalizas y frutales, biología floral, especies invasoras, flora amenazada, plantas tóxicas, etnobotánica y registro fotográfico. |
+| [B06](../bloques/B06.md) Biología celular, genética y mejoramiento | 7 | — | Faltaban división celular, androesterilidad para híbridos, tratados de recursos fitogenéticos, regulación de transgénicos, fenotipado, calidad nutricional y mejoramiento participativo. |
+| [B07](../bloques/B07.md) Fisiología, ecofisiología y nutrición de plantas | 8 | — | Faltaban pigmentos y eficiencia fotosintética, contraste suelo-hidroponía, germinación, dormancia de yemas, anegamiento, frío, maduración de frutos y fenotipado con sensores. |
+| [B08](../bloques/B08.md) Semillas, reproducción, propagación y viveros | 7 | — | Faltaban tipos de semillas según conservación, legislación de semillas, híbridos frente a polinización abierta, injerto hortícola, plantines comerciales, sanidad de vivero y viveros nativos. |
+| [B09](../bloques/B09.md) Matemática, estadística y mediciones agronómicas | 9 | — | El bloque comenzaba sin nivelación aritmética y sin herramientas de cálculo. Faltaban trigonometría de pendientes, optimización lineal, probabilidad condicional, modelos mixtos, multivariado, Python, hojas de cálculo y comunicación de resultados. |
+| [B10](../bloques/B10.md) Química, microbiología y ciencia aplicada | 7 | — | Faltaban gases relevantes, compuestos bioactivos, seguridad química, microfauna, microbiología de alimentos frescos, PCR y buenas prácticas de laboratorio. |
+| [B11](../bloques/B11.md) Geografía agrícola de Chile y planificación territorial | 8 | — | Faltaban el altiplano, Chiloé, el desplazamiento de zonas de cultivo, la pérdida de suelo por parcelaciones, la coexistencia con minería y energía, los paisajes patrimoniales y el uso del censo agropecuario. |
+| [B12](../bloques/B12.md) Pedología y formación de suelos | 6 | — | Faltaban técnica de muestreo en terreno, mineralogía de arcillas, suelos graníticos y patagónicos, degradación y desertificación, y mapeo digital. |
+| [B13](../bloques/B13.md) Física y conservación hídrica del suelo | 5 | — | Faltaban modelos físicos de flujo, encostramiento, estimación cuantitativa de erosión, salinización secundaria y obras de conservación. |
+| [B14](../bloques/B14.md) Química de suelos, fertilidad y fertilizantes | 6 | — | Faltaban elementos benéficos, metales pesados, fertilizantes de eficiencia mejorada, biosólidos, cálculo de dosis paso a paso y recomendaciones para pequeños productores. |
+| [B15](../bloques/B15.md) Biología del suelo, manejo orgánico y restauración | 6 | — | Faltaban microfauna, biocarbón, fermentados sólidos, extractos de compost, conservación en secano y fitorremediación, todos con evaluación de evidencia. |
+| [B16](../bloques/B16.md) Hidrología, recursos hídricos y administración de cuencas | 6 | — | Faltaban la megasequía, la gestión colectiva de acuíferos, modelación, recarga artificial, el rol de bosques y humedales y los conflictos por el agua. |
+| [B17](../bloques/B17.md) Ingeniería de riego y drenaje agrícola | 7 | — | Faltaban pivote central, microrriego familiar, gravedad tecnificada, tratamiento de agua para goteo, telemetría, manejo de sales y postulación a concursos. |
+| [B18](../bloques/B18.md) Calidad del agua, contaminación y emergencia sanitaria | 6 | — | Faltaban nitratos y contaminación difusa, arsénico y boro del norte, contaminantes emergentes, límites de kits de terreno, agua potable rural y tratamiento autorizado de agua de riego. |
+| [B19](../bloques/B19.md) Meteorología agrícola y cambio climático | 5 | — | Faltaban viento extremo, índices de sequía, datos climáticos abiertos, modelos de plagas según clima y captura de carbono. |
+| [B20](../bloques/B20.md) Agroecología, biodiversidad y agricultura sustentable | 7 | — | Faltaban abejas nativas, policultivos tradicionales, franjas florales, humedales, sistemas sucesionales, garantía participativa e indicadores de sustentabilidad. |
+| [B21](../bloques/B21.md) Cereales, granos y pseudocereales | 5 | — | Faltaban granos andinos, cereales de secano, conservación, plagas de campo y márgenes. |
+| [B22](../bloques/B22.md) Leguminosas, oleaginosas y cultivos de rotación | 5 | — | Faltaban poroto verde y granado, oleaginosas alternativas, plagas y malezas de leguminosas y mercado de legumbres. |
+| [B23](../bloques/B23.md) Horticultura intensiva y especies de huerta | 6 | — | Faltaban leguminosas de consumo fresco, papa semilla, aromáticas frescas, producción orgánica, primores y márgenes por especie. |
+| [B24](../bloques/B24.md) Fruticultura de hoja caduca y manejo de huertos | 5 | — | Faltaban mejoramiento frutal nacional, frutales menores, alta densidad, cubiertas y mallas, y plagas clave. |
+| [B25](../bloques/B25.md) Frutos subtropicales, berries y frutos secos | 5 | — | Faltaban frutales subtropicales andinos y tropicales del norte, berries en sustrato, frutos nativos patagónicos y procesamiento de frutos secos. |
+| [B26](../bloques/B26.md) Viticultura, enología y uva de mesa | 5 | — | Faltaban cepas patrimoniales de secano, enfermedades de la madera, pasas, pisco y adaptación climática. |
+| [B27](../bloques/B27.md) Cultivos industriales, aromáticos, florales y no tradicionales | 6 | — | Faltaban endulzantes vegetales, lúpulo, especias de alto valor, viveros ornamentales, plantas medicinales con regulación y hongos micorrícicos. |
+| [B28](../bloques/B28.md) Praderas, forrajes, sistemas silvopastoriles y agroforestales | 5 | — | Faltaban praderas naturales, secano mediterráneo, riego de praderas, plantas tóxicas para el ganado y carbono del suelo. La silvicultura se profundiza en el nuevo bloque B69. |
+| [B29](../bloques/B29.md) Ganadería, apicultura y producción animal vinculada al agro | 6 | — | La apicultura tenía cuatro clases sin biología ni sanidad de la abeja; faltaban traspatio, producciones alternativas y emisiones. La producción animal por especie se profundiza en el nuevo bloque B65. |
+| [B30](../bloques/B30.md) Entomología agrícola y manejo integrado de plagas | 6 | — | Faltaban hemípteros, plagas no insectiles, programas oficiales de mosca de la fruta y polilla del racimo, crianza de enemigos naturales y plagas de almacenaje. |
+| [B31](../bloques/B31.md) Fitopatología, enfermedades y diagnóstico vegetal | 6 | — | Faltaban fitoplasmas, royas y carbones, poscosecha, fisiopatías, inducción de resistencia y manejo seguro en huertos familiares. |
+| [B32](../bloques/B32.md) Malezas, vegetación espontánea y manejo integrado | 5 | — | Faltaban malezas acuáticas, tóxicas, alelopatía, lectura de etiquetas y leñosas invasoras. |
+| [B33](../bloques/B33.md) Diseño predial, operaciones y gestión agronómica | 5 | — | Faltaban contratistas, gestión digital, prevención de riesgos en labores y diseños integrales hortícola y frutícola, además del mixto. |
+| [B34](../bloques/B34.md) Cosecha, madurez y manejo de operaciones agrícolas | 3 | — | Faltaban capacitación y seguridad de cosecheros, cosecha de forrajes y trazabilidad desde el cuartel. |
+| [B35](../bloques/B35.md) Maquinaria agrícola, vehículos e implementos | 6 | B35-C026 «Seguridad de operación y resguardos» tras B35-C006<br>B35-C030 «Protocolo de inspección antes de operar» tras B35-C026 | La seguridad de operación y la inspección previa aparecían al final: se adelantan antes de los implementos. Faltaban motor diésel, calibración, pulverizadores frutícolas, cosechadoras de fruta, mantenimiento diario y uso compartido. |
+| [B36](../bloques/B36.md) Ingeniería mecánica, hidráulica y mantenimiento industrial | 5 | — | Faltaban diagnóstico de motores, sistemas eléctricos, soldadura segura, fabricación digital y gestión de residuos de taller. |
+| [B37](../bloques/B37.md) Infraestructura rural, energía y electrificación | 5 | — | Faltaban habitabilidad de trabajadores, cercos y corrales, agua potable y saneamiento predial, combustibles alternativos y conectividad. |
+| [B38](../bloques/B38.md) Agricultura de precisión, geomática y sistemas geográficos | 5 | — | Faltaban topografía con GNSS, datos espaciales abiertos, fuentes satelitales abiertas, guiado automático y teledetección radar y térmica. |
+| [B39](../bloques/B39.md) Sensores, electrónica e internet de las cosas agrícola | 5 | — | Faltaban sensores de planta y de ganado, programación de microcontroladores, computación en el borde y redes comunitarias. |
+| [B40](../bloques/B40.md) Drones, observación remota y fotogrametría | 4 | — | Faltaban formación de pilotos, LiDAR, biomasa y detección de fugas de riego. |
+| [B41](../bloques/B41.md) Robótica agrícola, automatización y sistemas autónomos | 4 | — | Faltaban controladores de riego, robótica pecuaria, ética y empleo, y robótica abierta de bajo costo. |
+| [B42](../bloques/B42.md) Inteligencia artificial, modelos predictivos y agentes en agricultura | 4 | — | El bloque empezaba sin fundamentos de aprendizaje automático. Faltaban modelos de lenguaje en extensión, privacidad de datos y gobernanza de la IA. |
+| [B43](../bloques/B43.md) Ingeniería de software, datos y ciberseguridad agroalimentaria | 4 | — | Faltaban diseño participativo, estándares abiertos de identificación, datos abiertos chilenos y software libre. |
+| [B44](../bloques/B44.md) Invernaderos, hidroponía, agricultura vertical y acuaponía | 5 | — | Faltaban protección de bajo costo, control biológico en invernadero, cultivos de alto valor, microvegetales comerciales y balance de la acuaponía. |
+| [B45](../bloques/B45.md) Biotecnología vegetal, bioeconomía e innovación biológica | 3 | — | Faltaban acceso y distribución de beneficios, proteínas alternativas y comunicación pública de la biotecnología. |
+| [B46](../bloques/B46.md) Poscosecha, conservación y cadena de frío | 4 | — | Faltaban tratamientos cuarentenarios, flores de corte, poscosecha de pequeña escala y productos mínimamente procesados. |
+| [B47](../bloques/B47.md) Tecnología de alimentos, agroindustria y transformaciones | 4 | — | Faltaban vinagres y bebidas fermentadas, mermeladas artesanales autorizadas, miel y salas de proceso rurales. |
+| [B48](../bloques/B48.md) Inocuidad, certificaciones y trazabilidad de alimentos | 4 | — | Faltaban patógenos clave de productos frescos, micotoxinas y metales, inocuidad en venta directa y cultura de inocuidad. |
+| [B49](../bloques/B49.md) Red de distribución, abastecimiento y logística alimentaria | 4 | — | Faltaban bancos de alimentos, logística de insumos, corredores y puertos, y abastecimiento de localidades aisladas. |
+| [B50](../bloques/B50.md) Mercados agrícolas, ventas, ferias y comercialización digital | 5 | — | Faltaban comportamiento del consumidor, canastas por suscripción, sellos de origen, redes sociales y fijación de precios en venta directa. |
+| [B51](../bloques/B51.md) Economía agrícola, contabilidad y dirección empresarial | 5 | — | Faltaban contabilidad simplificada, economías de escala, empresa familiar y sucesión, costos laborales y planificación estratégica. |
+| [B52](../bloques/B52.md) Cooperativismo, asociatividad y emprendimiento rural | 5 | — | Faltaban historia cooperativa chilena, servicios agrícolas, economía social, agroturismo y formación de dirigentes. |
+| [B53](../bloques/B53.md) Financiamiento agrícola, seguros y gestión del riesgo económico | 3 | — | Faltaban educación financiera, coberturas de precio y salida de crisis de endeudamiento. |
+| [B54](../bloques/B54.md) Derecho agrario, aguas, ordenamiento territorial y ambiente | 6 | — | Faltaban sucesiones, medierías, normativa forestal, uso del fuego, ley indígena y acceso a la justicia. |
+| [B55](../bloques/B55.md) Legislación laboral, tributaria, sanitaria y seguridad agrícola | 4 | — | Faltaban condiciones sanitarias de faenas, regímenes tributarios agrícolas, resolución sanitaria de salas de proceso y bienestar animal. |
+| [B56](../bloques/B56.md) Comercio internacional y exportación agroalimentaria | 3 | — | Faltaban importaciones y dependencia, promoción de exportaciones e inteligencia de mercados. |
+| [B57](../bloques/B57.md) Emergencias agroalimentarias, continuidad operativa y resiliencia | 6 | — | Faltaban interfaz rural-urbana, emergencias zoosanitarias, sismos y aluviones, pandemias, planes familiares y reactivación de afectados. |
+| [B58](../bloques/B58.md) Gestión ambiental, economía circular y recursos naturales | 4 | — | Faltaban plásticos agrícolas, calidad del aire y quemas, convivencia con vecinos y reportes de sostenibilidad. |
+| [B59](../bloques/B59.md) Desarrollo rural, inclusión y seguridad alimentaria | 3 | — | Faltaban migración, bienestar de comunidades rurales y liderazgo comunitario. Los saberes indígenas y patrimoniales se profundizan en el nuevo bloque B66. |
+| [B60](../bloques/B60.md) Institucionalidad, políticas públicas y servicios del agro chileno | 4 | — | Faltaban investigación forestal, incentivos agroambientales de suelos, estadísticas oficiales y cooperación internacional. |
+| [B61](../bloques/B61.md) Investigación agronómica, metodología y experimentación | 4 | — | Faltaban búsqueda en bases científicas, análisis espacial, publicación y revisión por pares, y ciencia abierta. |
+| [B62](../bloques/B62.md) Profesiones agrarias, ingeniería agronómica y extensión técnica | 4 | — | Faltaban comunicación técnica, docencia técnico-profesional, ética profesional y certificación de competencias laborales. |
+| [B63](../bloques/B63.md) Innovación, transferencia tecnológica y transformación digital rural | 4 | — | Faltaban alfabetización digital, financiamiento de la innovación, vigilancia tecnológica y laboratorios vivos. |
+| [B64](../bloques/B64.md) Laboratorios, proyectos integradores y portafolios finales | 5 | — | Faltaban proyectos integradores para huerto comunitario, viñedo, ganadería, agroindustria rural e incendios. |
+
+## A02 · 2026-12-25
+
+**Estado:** en revisión: pendiente de aprobación del contenido por el titular.
+
+Solicitud del titular: el programa recorría la cadena hasta la mesa, pero no explicaba qué aporta cada alimento a la salud humana. Se crea un bloque de nutrición humana con base en evidencia y guías alimentarias oficiales: nutrientes, alimentos de alto valor nutritivo (y el mito de los «superalimentos»), formas de cocinar y su efecto, y enfermedades asociadas a la alimentación como factores de riesgo poblacionales. El bloque educa; no prescribe dietas, dosis ni tratamientos, y cada unidad indica cuándo acudir a profesionales de nutrición y salud. La nutrición de los animales de granja se trata en B29 y B65.
+
+Resultado: **+32 clases**, de ellas 32 en 1 bloques nuevos. Archivo fuente: [A02-nutricion-humana-2026-12-25.json](A02-nutricion-humana-2026-12-25.json).
+
+### Bloques nuevos
+
+| Bloque | Área | Clases | Justificación |
+|---|---|:-:|---|
+| [B70 Nutrición humana, alimentos y salud](../bloques/B70.md) | Alimentos, abastecimiento y comercialización | 32 | La cadena agroalimentaria termina en la salud de las personas. Faltaba explicar nutrientes, calidad de la dieta, efecto de la cocción y la relación entre alimentación y enfermedades crónicas, con evidencia, guías oficiales y límites explícitos frente a la atención clínica. |
+
+### Bloques existentes
+
+| Bloque | Nuevas | Reordenadas | Justificación |
+|---|:-:|---|---|

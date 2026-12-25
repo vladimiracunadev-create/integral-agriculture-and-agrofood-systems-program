@@ -47,17 +47,19 @@ AREA_CORTA = {
 # Familias de rutas: cada nombre debe existir en RUTAS-FORMATIVAS.md (se comprueba).
 FAMILIAS = [
     ('Infancia y educación', '#4d7c0f', ['Niños 5–7 años', 'Niños 8–11 años', 'Adolescentes 12–17 años', 'Educadores y familias']),
-    ('Autocultivo y comunidad', '#15803d', ['Autocultivo desde cero', 'Huerto en departamento', 'Huerto comunitario']),
+    ('Autocultivo, hogar y comunidad', '#15803d', ['Autocultivo desde cero', 'Huerto en departamento', 'Huerto comunitario', 'Jardinería y paisajismo', 'Cocina y alimentación del huerto', 'Alimentación y salud']),
     ('Producción y oficio', '#92400e', ['Micro productor independiente', 'Agricultor familiar campesino', 'Técnico agrícola', 'Ingeniería agronómica (autoestudio complementario)']),
-    ('Especialidades agronómicas', '#0f766e', ['Especialista suelo y nutrición', 'Especialista agua y riego', 'Especialista hortícola', 'Especialista frutícola', 'Fitosanidad', 'Ganadería y sistemas mixtos']),
+    ('Especialidades agronómicas', '#0f766e', ['Especialista suelo y nutrición', 'Especialista agua y riego', 'Especialista hortícola', 'Especialista frutícola', 'Fitosanidad', 'Ganadería y sistemas mixtos', 'Bosque nativo y silvicultura']),
     ('Tecnología e industria', '#1d4ed8', ['Mecanización y mantenimiento', 'AgTech, datos e IA', 'Agroindustria e inocuidad', 'Logística alimentaria']),
-    ('Mercado, gestión y sociedad', '#6d28d9', ['Ventas y ferias libres', 'Empresario y cooperativa', 'Gestión pública y crisis', 'Investigador y extensionista']),
+    ('Mercado, gestión y sociedad', '#6d28d9', ['Ventas y ferias libres', 'Empresario y cooperativa', 'Gestión pública y crisis', 'Investigador y extensionista', 'Saberes patrimoniales y campesinos']),
 ]
-# Recorrido del alimento: etapa → rango de bloques del catálogo.
+# Recorrido del alimento: etapa → bloques del catálogo (los bloques nuevos se ubican en su etapa).
 CADENA = [
-    ('Aprender', 'y acceder', 1, 3), ('Comprender', 'la ciencia', 4, 11), ('Cuidar suelo,', 'agua y clima', 12, 20),
-    ('Producir', 'y manejar', 21, 34), ('Tecnificar', 'e innovar', 35, 45), ('Conservar y', 'transformar', 46, 48),
-    ('Distribuir', 'y vender', 49, 50), ('Gestionar', 'y regular', 51, 56), ('Proteger', 'y proyectar', 57, 64),
+    ('Aprender', 'y acceder', [1, 2, 3, 67, 68]), ('Comprender', 'la ciencia', list(range(4, 12))),
+    ('Cuidar suelo,', 'agua y clima', list(range(12, 21))), ('Producir', 'y manejar', list(range(21, 35)) + [65, 69]),
+    ('Tecnificar', 'e innovar', list(range(35, 46))), ('Transformar', 'y nutrir', [46, 47, 48, 70]),
+    ('Distribuir', 'y vender', [49, 50]), ('Gestionar', 'y regular', list(range(51, 57))),
+    ('Proteger', 'y proyectar', list(range(57, 65)) + [66]),
 ]
 
 
@@ -107,9 +109,10 @@ def datos():
 
 
 def portada(d):
-    w, h = 960, 500
+    filas = -(-len(d['bloques']) // 18)
+    w, h = 960, 290 + filas * 42 + 70
     c = [f"<rect width='{w}' height='{h}' rx='16' fill='#14281d'/>",
-         "<path d='M0 430 C 240 400 420 460 960 410 L960 500 L0 500 Z' fill='#1f3d2b'/>",
+         f"<path d='M0 {h - 70} C 240 {h - 100} 420 {h - 40} 960 {h - 90} L960 {h} L0 {h} Z' fill='#1f3d2b'/>",
          txt(480, 58, 'Programa Integral de Agricultura', 34, weight=700, anchor='middle'),
          txt(480, 94, 'Ingeniería agronómica y sistemas agroalimentarios', 21, '#bef264', anchor='middle'),
          txt(480, 124, 'Desde la infancia y el autocultivo hasta la especialización profesional · Chile e internacional', 15, '#d1d5db', anchor='middle')]
@@ -119,17 +122,17 @@ def portada(d):
         c.append(f"<rect x='{x}' y='146' width='206' height='88' rx='12' fill='#fff' fill-opacity='.07' stroke='#bef264' stroke-opacity='.45'/>")
         c.append(txt(x + 103, 192, miles(n), 38, weight=700, anchor='middle'))
         c.append(txt(x + 103, 220, lab, 16, '#d1d5db', anchor='middle'))
-    # Mosaico de los 64 bloques: 4 filas × 16, color por área; el <title> de cada tesela da nombre y tamaño.
+    # Mosaico de todos los bloques: 18 por fila, color por área; el <title> de cada tesela da nombre y tamaño.
     for i, b in enumerate(d['bloques']):
-        x, y = 40 + (i % 16) * 55, 254 + (i // 16) * 42
+        x, y = 40 + (i % 18) * 49, 254 + (i // 18) * 42
         col = AREA_COLOR[b['area']]
         c.append(f"<g><title>{escape(b['id'])} · {escape(b['titulo'])} · {len(b['clases'])} clases</title>"
-                 f"<rect x='{x}' y='{y}' width='50' height='36' rx='7' fill='{col}'/>"
-                 + txt(x + 25, y + 23, b['id'], 13, weight=700, anchor='middle') + '</g>')
-    c.append(txt(480, 450, 'Cada tesela es un bloque, coloreado por su área temática', 13, '#bef264', anchor='middle'))
-    c.append(txt(480, 474, f"Versión {d['version']} · diseño curricular · clases por redactar y verificar", 13, '#d1d5db', anchor='middle'))
+                 f"<rect x='{x}' y='{y}' width='45' height='36' rx='7' fill='{col}'/>"
+                 + txt(x + 22.5, y + 23, b['id'], 13, weight=700, anchor='middle') + '</g>')
+    c.append(txt(480, h - 44, 'Cada tesela es un bloque, coloreado por su área temática', 13, '#bef264', anchor='middle'))
+    c.append(txt(480, h - 20, f"Versión {d['version']} en revisión · diseño curricular · clases por redactar y verificar", 13, '#d1d5db', anchor='middle'))
     desc = (f"Portada: {len(d['bloques'])} bloques, {miles(d['clases'])} clases previstas, {len(d['areas'])} áreas y "
-            f"{len(d['rutas'])} rutas formativas. Mosaico de bloques B01 a B64 coloreado por área.")
+            f"{len(d['rutas'])} rutas formativas. Mosaico de los bloques coloreado por área.")
     return svg(w, h, 'Programa Integral de Agricultura y Sistemas Agroalimentarios', desc, ''.join(c))
 
 
@@ -139,22 +142,21 @@ def mapa_areas(d):
     h = 110 + len(filas) * 56 + 30
     maxc = max(a['clases'] for _, a in filas)
     c = [f"<rect width='{w}' height='{h}' rx='16' fill='#f7f7f2'/>",
-         txt(40, 50, 'Ocho áreas, 64 bloques de tamaño variable', 26, '#14281d', 700),
+         txt(40, 50, f"{len(filas)} áreas, {len(d['bloques'])} bloques de tamaño variable", 26, '#14281d', 700),
          txt(40, 78, 'Longitud de la barra = clases previstas del área. Cada segmento es un bloque.', 15, '#44403c')]
-    x0, ancho = 330, 520
+    x0, ancho = 300, 530
     for i, (area, a) in enumerate(filas):
         y = 104 + i * 56
         col = AREA_COLOR[area]
-        rango = f"{a['bloques'][0]['id']}–{a['bloques'][-1]['id']}"
         c.append(txt(40, y + 18, AREA_CORTA[area], 17, '#1c1917', 700))
-        c.append(txt(40, y + 38, f"{rango} · {len(a['bloques'])} bloques", 14, '#57534e'))
+        c.append(txt(40, y + 38, f"{len(a['bloques'])} bloques", 14, '#57534e'))
         x = x0
         for b in a['bloques']:
             bw = ancho * len(b['clases']) / maxc
             c.append(f"<g><title>{escape(b['id'])} · {escape(b['titulo'])} · {len(b['clases'])} clases</title>"
                      f"<rect x='{x:.1f}' y='{y + 6}' width='{bw - 2:.1f}' height='30' rx='4' fill='{col}'/></g>")
             x += bw
-        c.append(txt(x + 10, y + 27, f"{a['clases']} clases", 15, '#1c1917', 700))
+        c.append(txt(x + 10, y + 27, f"{miles(a['clases'])} clases", 15, '#1c1917', 700))
     c.append(txt(40, h - 18, f"Total: {len(d['bloques'])} bloques · {miles(d['clases'])} clases · ningún bloque igualado artificialmente", 14, '#44403c'))
     desc = 'Barras por área: ' + '; '.join(f"{AREA_CORTA[k]}, {len(v['bloques'])} bloques y {v['clases']} clases" for k, v in filas) + '.'
     return svg(w, h, 'Mapa de áreas del programa', desc, ''.join(c))
@@ -167,21 +169,21 @@ def cadena(d):
          txt(40, 48, 'El recorrido completo del alimento', 26, weight=700),
          txt(40, 76, 'El programa no se reduce a la agronomía: cubre desde aprender hasta proteger el sistema alimentario.', 15, '#d1d5db')]
     paso = (w - 80) / len(CADENA)
-    for i, (l1, l2, a, b) in enumerate(CADENA):
+    for i, (l1, l2, nums) in enumerate(CADENA):
         x = 40 + i * paso
-        col = AREA_COLOR[por_id[a]['area']]
-        clases = sum(len(por_id[n]['clases']) for n in range(a, b + 1))
+        col = AREA_COLOR[por_id[nums[0]]['area']]
+        clases = sum(len(por_id[n]['clases']) for n in nums)
         pw = paso - 6
         punta = '' if i == len(CADENA) - 1 else f" L{x + pw + 12:.1f} 170"
         c.append(f"<path d='M{x:.1f} 110 L{x + pw:.1f} 110{punta} L{x + pw:.1f} 230 L{x:.1f} 230 Z' fill='{col}'/>")
         cx = x + pw / 2
         c.append(txt(round(cx, 1), 150, l1, 14, weight=700, anchor='middle'))
         c.append(txt(round(cx, 1), 170, l2, 14, weight=700, anchor='middle'))
-        c.append(txt(round(cx, 1), 198, f'B{a:02}–B{b:02}' if a != b else f'B{a:02}', 12, '#f5f5f4', anchor='middle'))
+        c.append(txt(round(cx, 1), 198, f'{len(nums)} bloques', 12, '#f5f5f4', anchor='middle'))
         c.append(txt(round(cx, 1), 216, f'{clases} clases', 12, '#f5f5f4', anchor='middle'))
     c.append(txt(40, 272, 'Semilla → suelo y agua → cultivo y ganado → maquinaria y datos → poscosecha → feria, mercado y mesa', 15, '#bef264'))
     c.append(txt(40, 300, 'Transversal: leyes chilenas, seguridad, inclusión, emergencias y fuentes oficiales verificadas.', 14, '#d1d5db'))
-    desc = 'Cadena de nueve etapas: ' + '; '.join(f'{l1} {l2}, bloques B{a:02} a B{b:02}' for l1, l2, a, b in CADENA) + '.'
+    desc = 'Cadena de nueve etapas: ' + '; '.join(f"{l1} {l2}: {', '.join(f'B{n:02}' for n in nums)}" for l1, l2, nums in CADENA) + '.'
     return svg(w, h, 'Recorrido del alimento cubierto por el programa', desc, ''.join(c))
 
 
@@ -200,7 +202,7 @@ def rutas(d):
     h = y + 30
     c = [f"<rect width='{w}' height='{h}' rx='16' fill='#f7f7f2'/>",
          txt(40, 50, f"{len(d['rutas'])} rutas formativas: estudia solo lo que necesitas", 26, '#14281d', 700),
-         txt(40, 78, 'Cada ruta selecciona bloques por edad, interés u oficio; ninguna exige las 1.500 clases.', 15, '#44403c')]
+         txt(40, 78, f"Cada ruta selecciona bloques por edad, interés u oficio; ninguna exige las {miles(d['clases'])} clases.", 15, '#44403c')]
     for i, (nombre, colr, rs) in enumerate(FAMILIAS):
         x = 40 + (i % 2) * (col_w + 40)
         y = filas_y[i // 2]
@@ -237,7 +239,7 @@ def ciclo(d):
         if i < 3:
             c.append(f"<line x1='{x + 194}' y1='158' x2='{x + 226}' y2='158' stroke='#44403c' stroke-width='3' marker-end='url(#f)'/>")
     c.append(txt(40, 244, 'Validador estructural: python herramientas/validar_curriculo.py', 15, '#1c1917', 700))
-    c.append(txt(40, 270, 'Publicación total: --publicacion falla a propósito hasta que las 1.564 unidades estén verificadas.', 14, '#44403c'))
+    c.append(txt(40, 270, f"Publicación total: --publicacion falla a propósito hasta que las {miles(d['unidades'])} unidades estén verificadas.", 14, '#44403c'))
     return svg(w, h, 'Ciclo de vida de una unidad', 'Estados: ' + '; '.join(f"{e}: {' '.join(ls)}" for e, ls, _ in estados) + '.', ''.join(c))
 
 
@@ -267,7 +269,7 @@ def estado(d):
 def arquitectura(d):
     w, h = 960, 330
     # (x, y, ancho, título, subtítulo, color)
-    cajas = [(40, 120, 190, 'temario-base.txt', 'fotografía inicial', '#78716c'),
+    cajas = [(40, 120, 190, 'temario-base + Axx', 'origen y ampliaciones', '#78716c'),
              (262, 120, 190, 'catalogo.json', 'fuente de verdad', '#15803d'),
              (500, 70, 240, 'MALLA y bloques/Bxx.md', 'índices navegables', '#0f766e'),
              (500, 170, 240, 'catalogo.csv · assets/*.svg', 'derivados', '#1d4ed8'),
@@ -282,8 +284,8 @@ def arquitectura(d):
         c.append(txt(x + cw // 2, y + 52, s, 13, '#f5f5f4', anchor='middle'))
     for x1, y1, x2, y2 in [(232, 155, 260, 155), (454, 145, 498, 108), (454, 165, 498, 202), (742, 108, 770, 145), (742, 202, 770, 165)]:
         c.append(f"<line x1='{x1}' y1='{y1}' x2='{x2}' y2='{y2}' stroke='#44403c' stroke-width='2.5' marker-end='url(#a)'/>")
-    c.append(txt(40, 270, 'generar_catalogo.py creó el catálogo una sola vez; desde v0.1.0 los IDs Bxx-Cnnn no se regeneran.', 14, '#1c1917'))
-    c.append(txt(40, 296, 'generar_visuales.py y verificar_repositorio.py comprueban que cifras, figuras y enlaces coincidan.', 14, '#1c1917'))
+    c.append(txt(40, 270, 'aplicar_ampliacion.py añade clases con el siguiente ID libre; ningún ID Bxx-Cnnn se regenera.', 14, '#1c1917'))
+    c.append(txt(40, 296, 'construir_derivados.py, generar_visuales.py y la CI mantienen cifras, figuras e índices coincidentes.', 14, '#1c1917'))
     return svg(w, h, 'Arquitectura de datos del repositorio', 'Flujo: temario base, catálogo como fuente de verdad, índices y derivados, validación continua.', ''.join(c))
 
 

@@ -2,17 +2,23 @@
 
 [🏠 Inicio](../README.md) · [👋 Empieza aquí](EMPIEZA-AQUI.md) · [🧭 Rutas](RUTAS-FORMATIVAS.md)
 
-**¿Las 1.500 clases ya están escritas?**
-No. En la versión 0.1.0 están diseñados los 64 bloques y los 1.500 títulos con su ID. Las clases se publicarán por bloques completos, empezando por B01, B02, B03, B18 y B57. El estado real se ve en el [README](../README.md#-estado-honesto).
+**¿Las clases ya están escritas?**
+No. En la versión 0.1.0 (en revisión) están diseñados 70 bloques y 2.001 títulos con su ID. Las clases se publicarán por bloques completos, empezando por B01, B02, B03, B18 y B57. El estado real se ve en el [README](../README.md#-estado-honesto).
 
 **¿Tengo que cursar todo?**
-No. Las [25 rutas](RUTAS-FORMATIVAS.md) seleccionan solo los bloques necesarios para tu edad u objetivo.
+No. Las [30 rutas](RUTAS-FORMATIVAS.md) seleccionan solo los bloques necesarios para tu edad u objetivo.
 
 **¿Me sirve para obtener un título o licencia?**
 No. Es aprendizaje y evidencia de competencias; no certifica ni reemplaza títulos, licencias ni habilitaciones. Ver [seguridad y límites](SEGURIDAD-Y-LIMITES.md).
 
+**¿Por qué eran 1.500 clases y ahora son más?**
+Las 1.500 fueron la referencia inicial. Una auditoría de brechas (ampliación A01) añadió 469 clases y cinco bloques —producción animal, agricultura patrimonial, cocina del huerto, jardinería y bosque nativo— sin cambiar ningún ID. Cada adición está justificada en [ampliaciones](../curriculo/ampliaciones/README.md). La malla puede seguir creciendo con la misma regla.
+
+**¿Incluye nutrición y salud?**
+Sí, en [B70](../curriculo/bloques/B70.md): nutrientes, alimentos de alto valor nutritivo, cocción y enfermedades asociadas a la alimentación, con guías oficiales y evidencia. No prescribe dietas, suplementos ni tratamientos; para eso acude a profesionales de nutrición y salud. La nutrición del ganado está en [B29](../curriculo/bloques/B29.md) y [B65](../curriculo/bloques/B65.md).
+
 **¿Por qué los bloques tienen distinta cantidad de clases?**
-Porque cada tema necesita la profundidad que necesita (de 19 a 30 clases). Igualar bloques artificialmente generaría relleno o cortes.
+Porque cada tema necesita la profundidad que necesita (de 22 a 41 clases). Igualar bloques artificialmente generaría relleno o cortes.
 
 **¿Por qué cada clase tiene un ID como `B17-C004`?**
 Para que rutas, glosarios y evaluaciones no se rompan si se inserta una clase. El orden visible puede cambiar; el ID nunca.

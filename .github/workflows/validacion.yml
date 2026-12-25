@@ -25,8 +25,11 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Catálogo (64 bloques · 1.500 clases · IDs y mínimos)
+      - name: Catálogo (fotografía inicial intacta · IDs · orden · mínimos)
         run: python herramientas/validar_curriculo.py
+
+      - name: Derivados al día (CSV, malla, bloques, README)
+        run: python herramientas/construir_derivados.py --verificar
 
       - name: Figuras SVG al día con el catálogo
         run: python herramientas/generar_visuales.py --verificar
@@ -38,7 +41,7 @@ jobs:
         run: python -m py_compile herramientas/*.py
 
       - name: Publicación total sigue bloqueada mientras falten unidades
-        # El modo --publicacion DEBE fallar hasta que las 1.564 unidades estén verificadas.
+        # El modo --publicacion DEBE fallar hasta que todas las unidades del catálogo estén verificadas.
         # Si pasa sin que el catálogo marque todas como verificadas, algo se desactivó.
         run: |
           if python herramientas/validar_curriculo.py --publicacion > publicacion.json; then

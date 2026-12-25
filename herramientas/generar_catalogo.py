@@ -17,6 +17,12 @@ def slug(s):
     s=''.join(c for c in unicodedata.normalize('NFKD',s.lower()) if not unicodedata.combining(c))
     return re.sub(r'[^a-z0-9]+','-',s).strip('-')
 def main():
+    # Protección: desde la publicación el catálogo es la fuente de verdad y puede contener ampliaciones.
+    # Regenerarlo desde la fotografía inicial borraría clases nuevas y su orden local.
+    actual=ROOT/'curriculo'/'catalogo.json'
+    if actual.exists() and '--forzar-reconstruccion-inicial' not in __import__('sys').argv:
+        raise SystemExit('catalogo.json ya existe: usa herramientas/aplicar_ampliacion.py y construir_derivados.py. '
+                         'Esta herramienta solo documenta cómo se creó la edición inicial.')
     lines=BASE.read_text(encoding='utf-8').splitlines()
     blocks=[]; seen=set()
     for i in range(0,len(lines),2):

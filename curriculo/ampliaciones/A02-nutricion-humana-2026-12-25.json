@@ -1,0 +1,18 @@
+{
+  "id": "A02",
+  "fecha": "2026-12-25",
+  "version_catalogo": "0.1.0",
+  "estado": "en revisión: pendiente de aprobación del contenido por el titular",
+  "motivo": "Solicitud del titular: el programa recorría la cadena hasta la mesa, pero no explicaba qué aporta cada alimento a la salud humana. Se crea un bloque de nutrición humana con base en evidencia y guías alimentarias oficiales: nutrientes, alimentos de alto valor nutritivo (y el mito de los «superalimentos»), formas de cocinar y su efecto, y enfermedades asociadas a la alimentación como factores de riesgo poblacionales. El bloque educa; no prescribe dietas, dosis ni tratamientos, y cada unidad indica cuándo acudir a profesionales de nutrición y salud. La nutrición de los animales de granja se trata en B29 y B65.",
+  "reglas": [
+    "No diagnosticar, prescribir dietas individuales, dosis de suplementos ni tratamientos.",
+    "Basarse en guías alimentarias oficiales vigentes (MINSAL), organismos de salud y evidencia revisada por pares, con fecha de consulta.",
+    "Tratar las enfermedades como determinantes y factores de riesgo, con derivación a profesionales de salud."
+  ],
+  "bloques": {},
+  "bloques_nuevos": [
+    {"id": "B70", "titulo": "Nutrición humana, alimentos y salud", "area": "Alimentos, abastecimiento y comercialización",
+      "justificacion": "La cadena agroalimentaria termina en la salud de las personas. Faltaba explicar nutrientes, calidad de la dieta, efecto de la cocción y la relación entre alimentación y enfermedades crónicas, con evidencia, guías oficiales y límites explícitos frente a la atención clínica.",
+      "clases": ["Qué es la nutrición y cómo se estudia", "Energía, calorías y balance energético", "Carbohidratos, fibra y azúcares", "Proteínas de origen vegetal y animal", "Grasas y calidad de los lípidos", "Vitaminas y sus funciones", "Minerales y oligoelementos", "Agua e hidratación", "Compuestos bioactivos y fitoquímicos de los alimentos", "Densidad nutricional y alimentos de alto valor nutritivo", "El mito de los superalimentos y la publicidad alimentaria", "Guías alimentarias oficiales para la población chilena", "Patrones alimentarios: dieta mediterránea y tradiciones locales", "Alimentación a lo largo de la vida", "Alimentos ultraprocesados y su clasificación", "Sal, azúcar y grasas en la dieta cotidiana", "Métodos de cocción y conservación de nutrientes", "Cocción segura y temperaturas internas", "Compuestos que se forman al cocinar a altas temperaturas", "Granos integrales y legumbres: valor nutritivo y digestibilidad", "Sobrepeso y obesidad: determinantes y prevención poblacional", "Diabetes tipo 2 y alimentación: factores de riesgo", "Hipertensión y enfermedad cardiovascular ligadas a la dieta", "Anemia, deficiencias y malnutrición por carencia", "Alergias e intolerancias alimentarias: reconocer y derivar", "Alcohol, bebidas azucaradas y salud", "Suplementos alimentarios: evidencia y riesgos", "Desinformación nutricional y cómo evaluar afirmaciones", "Ambientes alimentarios y políticas públicas de nutrición", "Dietas sostenibles: salud humana y planeta", "Cuándo consultar a profesionales de nutrición y salud", "Proyecto de diagnóstico alimentario familiar sin prescripción"]}
+  ]
+}

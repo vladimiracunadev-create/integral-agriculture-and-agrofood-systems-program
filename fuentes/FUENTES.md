@@ -1,6 +1,6 @@
 # Registro inicial de fuentes y política de evidencia
 
-Consultas web iniciales: 25 de diciembre de 2026. Los enlaces siguientes son puntos de partida verificados para el diseño, no una bibliografía exhaustiva de las 1.500 clases. Antes de redactar, verificar otra vez la fecha, edición y vigencia; ampliar fuentes primarias y literatura científica pertinente.
+Consultas web iniciales: 25 de diciembre de 2026. Los enlaces siguientes son puntos de partida verificados para el diseño, no una bibliografía exhaustiva de las clases del catálogo. Antes de redactar, verificar otra vez la fecha, edición y vigencia; ampliar fuentes primarias y literatura científica pertinente.
 
 | Fuente | Aplicación |
 |---|---|

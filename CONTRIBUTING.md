@@ -14,7 +14,7 @@ Gracias por querer mejorar este programa. Antes de proponer cambios lee [AGENTS.
 ## Reglas clave
 
 1. **No cambies IDs publicados.** Una clase nueva recibe el siguiente ID libre de su bloque; solo se ajusta `orden`.
-2. **Un cambio curricular se refleja en todo:** catálogo JSON y CSV, índice del bloque, malla, rutas, README y figuras (`python herramientas/generar_visuales.py`).
+2. **Las clases nuevas entran por una ampliación registrada** (`curriculo/ampliaciones/Axx-*.json`, con justificación por bloque) que se aplica con `python herramientas/aplicar_ampliacion.py`. Luego `python herramientas/construir_derivados.py` y `python herramientas/generar_visuales.py` actualizan CSV, malla, índices, README y figuras; revisa a mano rutas y documentos.
 3. **Nada inventado:** fuentes primarias con fecha de consulta; datos sintéticos rotulados como tales.
 4. **Seguridad:** sin dosis, tratamientos ni instrucciones peligrosas improvisadas; infancia siempre con supervisión y sin tareas riesgosas.
 5. **No marques una unidad como `verificada`** sin revisión registrada; la extensión no basta.
@@ -24,11 +24,12 @@ Gracias por querer mejorar este programa. Antes de proponer cambios lee [AGENTS.
 
 ```bash
 python herramientas/validar_curriculo.py
+python herramientas/construir_derivados.py --verificar
 python herramientas/generar_visuales.py --verificar
 python herramientas/verificar_repositorio.py
 ```
 
-Los tres deben terminar sin errores. La CI repetirá estas comprobaciones.
+Los cuatro deben terminar sin errores. La CI repetirá estas comprobaciones.
 
 ## Estilo
 

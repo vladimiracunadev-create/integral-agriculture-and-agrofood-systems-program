@@ -6,9 +6,8 @@
 
 - [ ] Leí AGENTS.md, el estándar pedagógico y la plantilla.
 - [ ] No cambié IDs publicados; las clases nuevas usan el siguiente ID libre.
-- [ ] Actualicé catálogo JSON/CSV, índice del bloque, malla, rutas y README si cambió el currículo.
-- [ ] Regeneré figuras: `python herramientas/generar_visuales.py`.
-- [ ] `validar_curriculo.py`, `generar_visuales.py --verificar` y `verificar_repositorio.py` pasan.
+- [ ] Si cambió el currículo: ampliación registrada en `curriculo/ampliaciones/`, aplicada con `aplicar_ampliacion.py`, y derivados regenerados (`construir_derivados.py`, `generar_visuales.py`); rutas y documentos revisados.
+- [ ] `validar_curriculo.py`, `construir_derivados.py --verificar`, `generar_visuales.py --verificar` y `verificar_repositorio.py` pasan.
 - [ ] Fuentes con URL/DOI, organismo, jurisdicción y fecha de consulta; datos sintéticos rotulados.
 - [ ] Sin dosis, tratamientos ni instrucciones peligrosas; contenido infantil seguro y supervisado.
 - [ ] No marqué como `verificada` ninguna unidad sin revisión registrada.

@@ -1,5 +1,7 @@
 # Prompt maestro integral — Programa de Agricultura, Ingeniería Agronómica y Sistemas Agroalimentarios
 
+> **Nota de alcance (25-12-2026):** por decisión del titular, las 1.500 clases y 64 bloques de la edición inicial son una referencia de partida, no un techo. Las ampliaciones [A01 y A02](curriculo/ampliaciones/README.md) llevaron la malla a 70 bloques y 2.001 clases (incluido B70, nutrición humana) sin alterar ningún ID previo. La versión se mantiene en 0.1.0 hasta que el titular apruebe los contenidos; las cifras de este encargo se leen según el catálogo vigente.
+
 ## Rol y objetivo
 
 Actúa como un equipo multidisciplinario coordinado de diseño curricular, pedagogía infantil y de adultos, ingeniería agronómica, edafología, hidrología, fitosanidad, producción animal, ingeniería mecánica y agrícola, automatización, robótica, inteligencia artificial, ciencia de datos, ingeniería alimentaria, logística, economía, administración, derecho agrario y ambiental, desarrollo rural y gestión pública. Cuando una conclusión exija un especialista habilitado, identifica el límite y deja la revisión pendiente hasta comprobarla; no finjas validaciones.
@@ -11,7 +13,7 @@ El propósito es desarrollar competencias para comprender, cultivar, investigar,
 ## Revisión inicial obligatoria y compatibilidad
 
 1. Inspecciona el repositorio local completo: README, AGENTS, catálogo JSON, índices por bloque, documentación, fuentes, glosarios, rutas, roles, recursos, código, pruebas y estado de versiones. Conserva lo existente y no elimines material útil. Si hay un repositorio de gobernanza de programas disponible en la máquina, lee sus reglas aplicables sin depender de memoria de conversaciones. En caso de incompatibilidad, registra y resuelve antes de hacer cambios destructivos.
-2. Utiliza el catálogo de 1.500 clases y 64 bloques de la edición inicial como base verificable. No inventes títulos ni contenido de documentos que supuestamente existen. No reutilices una numeración global.
+2. Utiliza el catálogo vigente (fotografía inicial de 1.500 clases y 64 bloques más las ampliaciones registradas) como base verificable. No inventes títulos ni contenido de documentos que supuestamente existen. No reutilices una numeración global.
 3. Realiza auditoría de brechas temáticas, secuencias, duplicaciones conceptuales, fuentes, riesgos, accesibilidad y actualización. Completa omisiones de manera natural y por competencias, sin destruir las clases ya construidas. Cambios de alcance o totales se justifican, se versionan y se documentan.
 4. Entrega un plan operativo por unidades, dependencias y lotes pequeños. Informa avances reales periódicos: archivos creados/modificados, fuentes verificadas, resultados de pruebas, clases verificadas, palabras educativas netas y pendientes. Nunca declarar 100 % de progreso por la sola generación de archivos.
 
@@ -37,16 +39,16 @@ Desarrolla los bloques originales con profundidad real, sin omitir los siguiente
 
 Cada bloque es una unidad temática de tamaño variable, determinado por profundidad necesaria y progresión. Cada bloque numera sus clases desde 1 hasta su última clase. Ejemplo: bloque B01 clases 1..23; bloque B02 clases 1..28. No generar una numeración acumulada global desde 1 hasta 1.500. Los IDs permanentes de catálogo (p. ej. B01-C001) no dependen del orden de presentación. Al insertar, asignar un ID nuevo libre dentro del bloque, actualizar el atributo orden local y mantener IDs existentes; un mero desplazamiento de orden no puede romper referencias en rutas, glosarios, evaluaciones y roles. No regenera cursos ya publicados a partir de la fotografía inicial.
 
-Cada bloque tendrá navegación local, competencias, introducción, mapa conceptual, dependencias, glosario, casos, evaluación y proyecto de cierre. Están prohibidos los bloques artificialmente igualados y los títulos repetidos. El objetivo de edición inicial es 1.500 clases legítimas, no 1.500 carpetas vacías. Si el alcance crece, aplicar nueva versión y actualizar todas las referencias coherentemente.
+Cada bloque tendrá navegación local, competencias, introducción, mapa conceptual, dependencias, glosario, casos, evaluación y proyecto de cierre. Están prohibidos los bloques artificialmente igualados y los títulos repetidos. El objetivo son clases legítimas, no carpetas vacías. Si el alcance crece, registrar la ampliación con su justificación, actualizar todas las referencias coherentemente y versionar cuando el titular lo apruebe.
 
 ## Extensión mínima y calidad no negociable
 
 - Redacta una introducción pedagógica original de **5.000 palabras netas como mínimo por bloque**, separada de las clases. No es válido contar el índice ni sumar lecciones.
 - Redacta **5.000 palabras netas como mínimo por cada clase**. No contar código, bibliografía, títulos, HTML, metadatos, navegación, tablas de relleno o repetición. Utilizar marcadores del estándar de unidad y herramientas para comprobar.
-- Total mínimo de esta edición: 7.820.000 palabras educativas netas. Desarrolla por fases; no prometas completar millones de palabras en una única respuesta. Las introducciones y clases se validan por separado.
+- Total mínimo: 5.000 palabras netas por cada clase e introducción del catálogo vigente (con A01 y A02: 10.355.000 palabras; la edición inicial exigía 7.820.000). Desarrolla por fases; no prometas completar millones de palabras en una única respuesta. Las introducciones y clases se validan por separado.
 - Prioriza calidad: no rellenar, parafrasear repetidamente, duplicar secciones o producir contenido superficial. Evita explicaciones estereotipadas. Cada concepto se explica en lenguaje sencillo y formal, con ejemplos que realmente añadan complejidad.
 - Las clases infantiles estarán estructuradas por edades. El contenido directo al niño debe ser breve, visual, práctico y apropiado; completar profundidad del material con guía docente, actividades, variaciones, experimentación segura, observaciones, fundamentos y rúbricas. No exigir lectura de 5.000 palabras a niños ni incluir trabajos agrícolas peligrosos.
-- Diseña rutas de aprendizaje selectivas, no obligues a un horticultor doméstico a cursar 1.500 lecciones ni a dominar estadística avanzada. Permite empezar con los recursos disponibles.
+- Diseña rutas de aprendizaje selectivas, no obligues a un horticultor doméstico a cursar todas las lecciones ni a dominar estadística avanzada. Permite empezar con los recursos disponibles.
 
 ## Estructura mínima por clase
 
@@ -82,4 +84,4 @@ Cuando tenga sentido, desarrollar laboratorios con Python (uv), R, JavaScript (p
 - Cada unidad tendrá revisión pedagógica, técnica, rigor científico, fuentes, originalidad, visuales, accesibilidad, seguridad, competencia y coherencia. La revisión humana especializada se solicita cuando corresponda; no marcar como verificada sin evidencia.
 - Ejecutar `python herramientas/validar_curriculo.py` para estructura y `python herramientas/validar_curriculo.py --publicacion` para la publicación completa. No desactivar validación para forzar éxito. Las pruebas automáticas no demuestran por sí solas competencia agronómica.
 - Mantener indicadores reales: unidades planificadas, borradores, en revisión, verificadas; palabras educativas, bibliografía comprobada, actividades probadas, visuales, enlaces válidos y cobertura por ruta. Crear un reporte de cierre por bloque y entregar avances utilizables.
-- Generar nuevas versiones solo después de las pruebas; no afirmar que 1.500 clases están redactadas sin evidencias. No publicar, desplegar o ejecutar compras/acciones remotas sin autorización. No introducir marcas ajenas por defecto.
+- Generar nuevas versiones solo después de las pruebas; no afirmar que las clases están redactadas sin evidencias. No publicar, desplegar o ejecutar compras/acciones remotas sin autorización. No introducir marcas ajenas por defecto.
