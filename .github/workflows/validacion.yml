@@ -1,0 +1,50 @@
+name: Validación
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validacion-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validar:
+    name: Estructura y coherencia
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Catálogo (64 bloques · 1.500 clases · IDs y mínimos)
+        run: python herramientas/validar_curriculo.py
+
+      - name: Figuras SVG al día con el catálogo
+        run: python herramientas/generar_visuales.py --verificar
+
+      - name: Coherencia de derivados, README, enlaces y SVG
+        run: python herramientas/verificar_repositorio.py
+
+      - name: Compilación de herramientas
+        run: python -m py_compile herramientas/*.py
+
+      - name: Publicación total sigue bloqueada mientras falten unidades
+        # El modo --publicacion DEBE fallar hasta que las 1.564 unidades estén verificadas.
+        # Si pasa sin que el catálogo marque todas como verificadas, algo se desactivó.
+        run: |
+          if python herramientas/validar_curriculo.py --publicacion > publicacion.json; then
+            pendientes=$(python -c "import json;print(json.load(open('publicacion.json'))['unidades_pendientes'])")
+            test "$pendientes" = "0" || { echo "::error::--publicacion pasó con unidades pendientes"; exit 1; }
+            echo "Publicación total habilitada: 0 unidades pendientes."
+          else
+            python -c "import json;d=json.load(open('publicacion.json'));print(f\"Bloqueo esperado: {d['unidades_pendientes']} unidades pendientes, {d['unidades_verificadas']} verificadas.\")"
+          fi

@@ -1,0 +1,39 @@
+# Cómo contribuir
+
+Gracias por querer mejorar este programa. Antes de proponer cambios lee [AGENTS.md](AGENTS.md), el [estándar pedagógico](documentacion/ESTANDAR-PEDAGOGICO.md), la [plantilla](documentacion/PLANTILLA-UNIDAD.md) y la [política de fuentes](fuentes/FUENTES.md).
+
+## Tipos de aporte
+
+| Aporte | Cómo |
+|---|---|
+| Error en un título, ruta o documento | Issue con la plantilla *Corrección* |
+| Fuente oficial nueva o desactualizada | Issue con la plantilla *Fuente* (URL, organismo, fecha, jurisdicción) |
+| Propuesta curricular (nueva clase, cambio de alcance) | Issue con la plantilla *Propuesta curricular* y justificación pedagógica |
+| Redacción de una unidad | Pull request de **una unidad o lote pequeño** siguiendo la plantilla |
+
+## Reglas clave
+
+1. **No cambies IDs publicados.** Una clase nueva recibe el siguiente ID libre de su bloque; solo se ajusta `orden`.
+2. **Un cambio curricular se refleja en todo:** catálogo JSON y CSV, índice del bloque, malla, rutas, README y figuras (`python herramientas/generar_visuales.py`).
+3. **Nada inventado:** fuentes primarias con fecha de consulta; datos sintéticos rotulados como tales.
+4. **Seguridad:** sin dosis, tratamientos ni instrucciones peligrosas improvisadas; infancia siempre con supervisión y sin tareas riesgosas.
+5. **No marques una unidad como `verificada`** sin revisión registrada; la extensión no basta.
+6. **No uses `generar_catalogo.py`** para rehacer el catálogo: renumeraría IDs.
+
+## Antes de abrir el pull request
+
+```bash
+python herramientas/validar_curriculo.py
+python herramientas/generar_visuales.py --verificar
+python herramientas/verificar_repositorio.py
+```
+
+Los tres deben terminar sin errores. La CI repetirá estas comprobaciones.
+
+## Estilo
+
+- Español de Chile, claro y formal; definiciones simples y técnicas.
+- Unidades del SI y agrícolas habituales (ha, kg/ha, m³, L/s, CLP) con conversión explícita.
+- Figuras con texto alternativo, leyenda, unidades y fuente.
+
+Al contribuir aceptas que tu aporte se publique bajo las licencias del repositorio ([contenido](LICENSE-CONTENT.md), [código](LICENSE)) y te comprometes con el [código de conducta](CODE_OF_CONDUCT.md).

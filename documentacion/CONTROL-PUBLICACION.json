@@ -1,0 +1,26 @@
+{
+  "bloques": 64,
+  "clases": 1500,
+  "longitudes_distintas": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "unidades_verificadas": 0,
+  "unidades_pendientes": 1564,
+  "borradores_con_extension_no_verificados": 0,
+  "palabras_educativas_detectadas": 0,
+  "errores": [
+    "No publicable: 1564 unidades pendientes de desarrollo o revisión"
+  ],
+  "modo": "publicacion"
+}

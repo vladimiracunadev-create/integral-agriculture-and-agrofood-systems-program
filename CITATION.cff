@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Si usas este programa, cítalo con estos metadatos."
+title: "Programa Integral de Agricultura, Ingeniería Agronómica y Sistemas Agroalimentarios"
+abstract: "Currículo abierto en español de Chile: 64 bloques y 1.500 clases previstas que recorren el sistema agroalimentario completo, con 25 rutas formativas desde la infancia hasta la especialización profesional."
+type: dataset
+authors:
+  - family-names: "Acuña"
+    given-names: "Vladimir"
+version: "0.1.0"
+date-released: "2026-12-25"
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/vladimiracunadev-create/integral-agriculture-and-agrofood-systems-program"
+keywords:
+  - agricultura
+  - ingeniería agronómica
+  - sistemas agroalimentarios
+  - currículo
+  - Chile
+  - educación abierta

@@ -1,0 +1,33 @@
+name: Propuesta curricular
+description: Nueva clase, cambio de alcance o reorganización de un bloque.
+labels: [currículo]
+body:
+  - type: input
+    id: bloque
+    attributes:
+      label: Bloque afectado
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Propuesta
+      description: Título, posición (orden local) y relación con clases existentes por ID.
+    validations:
+      required: true
+  - type: textarea
+    id: justificacion
+    attributes:
+      label: Justificación curricular
+      description: Brecha que cubre, público, dependencias y por qué no cabe en una clase existente.
+    validations:
+      required: true
+  - type: checkboxes
+    id: reglas
+    attributes:
+      label: Compromisos
+      options:
+        - label: No cambia IDs ya publicados (la clase nueva usa el siguiente ID libre del bloque).
+          required: true
+        - label: No es relleno para alcanzar una cifra.
+          required: true

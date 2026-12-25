@@ -1,0 +1,28 @@
+name: Corrección
+description: Error en un título, ruta, documento, enlace o figura.
+labels: [corrección]
+body:
+  - type: input
+    id: ubicacion
+    attributes:
+      label: Ubicación
+      description: Archivo e ID estable si aplica (p. ej. curriculo/bloques/B17.md, B17-C004).
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qué está mal y cómo debería quedar
+    validations:
+      required: true
+  - type: textarea
+    id: fuente
+    attributes:
+      label: Fuente que respalda la corrección
+      description: URL o DOI, organismo y fecha de consulta.
+  - type: checkboxes
+    id: riesgo
+    attributes:
+      label: Riesgo
+      options:
+        - label: El error podría causar daño físico, sanitario o legal.
