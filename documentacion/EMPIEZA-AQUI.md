@@ -26,6 +26,7 @@ Este programa es un **universo de aprendizaje**, no una carrera de 2.044 clases 
 | Estudio o ejerzo agronomía | Ingeniería agronómica / Técnico | [B04](../curriculo/bloques/B04.md) → [B34](../curriculo/bloques/B34.md) |
 | Trabajo con datos, sensores o IA | AgTech, datos e IA | [B38](../curriculo/bloques/B38.md) → [B43](../curriculo/bloques/B43.md) |
 | Trabajo en logística, ventas o cooperativas | Logística / Ventas / Empresario | [B49](../curriculo/bloques/B49.md), [B52](../curriculo/bloques/B52.md) |
+| Necesito saber qué leyes aplican a lo que hago | Cumplimiento legal agroalimentario | [B71 Marco jurídico por etapas](../curriculo/bloques/B71.md) |
 | Trabajo en el sector público | Gestión pública y crisis | [B57 Emergencias](../curriculo/bloques/B57.md), [B60](../curriculo/bloques/B60.md) |
 
 Las 31 rutas completas, con secuencia y evidencia de logro, están en [RUTAS-FORMATIVAS.md](RUTAS-FORMATIVAS.md).
