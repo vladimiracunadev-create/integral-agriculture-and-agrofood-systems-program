@@ -10,6 +10,7 @@ El avance se mide en **unidades verificadas** sobre el total del catálogo vigen
 | 0d · Ampliación A03 | Marco legal por etapas: 21 clases en sus bloques y B59 (+22); caso río Mapocho 2026 | Aprobación del titular | 🔎 En revisión |
 | 0e · Ampliación A04 | Química de la planta, ciclos C-N-P-S, tratamiento y depuración de agua, control automático, toxicología y ética agrícola (+27) | Aprobación del titular | 🔎 En revisión |
 | 0f · Ampliación A05 | Contraste con la malla de Ingeniería Agronómica: física, ecología, bioquímica metabólica, cervecería, modelación de sistemas e inglés científico (+13) | Aprobación del titular | 🔎 En revisión |
+| 0g · Glosarios | 1.198 términos simple/técnico, vocabulario del campo, pares, inglés y siglas, generados y validados | Revisión experta por área | 🔎 En revisión |
 | 1 · Primera entrega prioritaria | B01 infancia, B02 autocultivo, B03 huertos, B20 calidad hídrica, B63 emergencias | Introducción y clases verificadas por bloque completo | ⏳ |
 | 2 · Fundamentos | B04–B22 y glosarios de base | Prerrequisitos disponibles para bloques técnicos | ⏳ |
 | 3 · Sistemas productivos | B23–B38 | Bloques completos con casos chilenos | ⏳ |

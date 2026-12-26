@@ -14,7 +14,7 @@ Suelo, agua, cultivos, ganadería, maquinaria, AgTech, alimentos, mercados, leye
 [![Validación](https://github.com/vladimiracunadev-create/integral-agriculture-and-agrofood-systems-program/actions/workflows/validacion.yml/badge.svg)](https://github.com/vladimiracunadev-create/integral-agriculture-and-agrofood-systems-program/actions/workflows/validacion.yml)
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=for-the-badge)](CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-2.084%20·%2069%20bloques-15803d?style=for-the-badge)](curriculo/MALLA-CURRICULAR.md)
+[![Clases](https://img.shields.io/badge/clases-2.084%20·%2071%20bloques-15803d?style=for-the-badge)](curriculo/MALLA-CURRICULAR.md)
 [![Estado](https://img.shields.io/badge/estado-diseño%20curricular%20en%20revisión-a16207?style=for-the-badge)](#-estado-honesto)
 [![Idioma](https://img.shields.io/badge/idioma-español%20de%20Chile-7c3aed?style=for-the-badge)](documentacion/EMPIEZA-AQUI.md)
 [![Python](https://img.shields.io/badge/python-3.10%2B%20sin%20dependencias-3776ab?style=for-the-badge)](herramientas/)
@@ -24,6 +24,7 @@ Suelo, agua, cultivos, ganadería, maquinaria, AgTech, alimentos, mercados, leye
 [👋 Empieza aquí](documentacion/EMPIEZA-AQUI.md) ·
 [🗺️ Malla](curriculo/MALLA-CURRICULAR.md) ·
 [🧭 Rutas](documentacion/RUTAS-FORMATIVAS.md) ·
+[📖 Glosarios](documentacion/GLOSARIO.md) ·
 [📐 Estándar](documentacion/ESTANDAR-PEDAGOGICO.md) ·
 [📋 Plantilla](documentacion/PLANTILLA-UNIDAD.md) ·
 [🏛️ Fuentes](fuentes/FUENTES.md) ·
@@ -191,6 +192,23 @@ Cada ruta indica su secuencia de bloques y la evidencia de logro esperada (diari
 | 💻 AgTech, datos e IA | [B42–B47](curriculo/bloques/B42.md) con fundamentos de [B11](curriculo/bloques/B11.md) |
 | 🏛️ Gestión pública | [B59 marco jurídico](curriculo/bloques/B59.md) → [B60–B65](curriculo/bloques/B60.md) · [B67 institucionalidad](curriculo/bloques/B67.md) |
 | ⚖️ Cumplir la ley en cada etapa | [B59 marco jurídico por etapas](curriculo/bloques/B59.md) → [B60](curriculo/bloques/B60.md) · [B61](curriculo/bloques/B61.md) |
+
+## 📖 Glosarios
+
+![Los glosarios del programa](assets/glosarios.svg)
+
+<!-- glosarios:inicio -->
+**1.198 términos** con versión simple y técnica, más vocabulario del campo, siglas, pares y equivalencias en inglés. Todo se consulta también [por letra y por área](documentacion/GLOSARIO.md).
+
+| Glosario | Qué contiene | Entradas |
+|---|---|:-:|
+| 📘 [Glosario simple](documentacion/GLOSARIO_SIMPLE.md) | Definiciones en lenguaje cotidiano | 1.198 |
+| 📕 [Glosario técnico](documentacion/GLOSARIO_TECNICO.md) | Definición técnica, confusiones, inglés y bloques | 1.198 |
+| 🧑‍🌾 [Vocabulario del campo](documentacion/VOCABULARIO_DEL_CAMPO.md) | Chilenismos rurales, labores, herramientas y medidas | 158 |
+| 🔀 [Conceptos frente a frente](documentacion/glosarios/pares.md) | Pares que se confunden y su diferencia | 125 |
+| 🌐 [Inglés – español](documentacion/glosarios/ingles.md) | Equivalencias y falsos amigos | 185 |
+| 🔤 [Siglas](documentacion/glosarios/siglas.md) | Instituciones, normas, unidades e índices | 126 |
+<!-- glosarios:fin -->
 
 ## 🧱 Cómo será cada unidad
 

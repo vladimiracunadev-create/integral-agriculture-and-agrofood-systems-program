@@ -19,6 +19,7 @@ Gracias por querer mejorar este programa. Antes de proponer cambios lee [AGENTS.
 4. **Seguridad:** sin dosis, tratamientos ni instrucciones peligrosas improvisadas; infancia siempre con supervisión y sin tareas riesgosas.
 5. **No marques una unidad como `verificada`** sin revisión registrada; la extensión no basta.
 6. **No uses `generar_catalogo.py`** para rehacer el catálogo: renumeraría IDs.
+7. **Glosarios:** se edita solo `data/glosario/` y `data/glosario-extra/` (un término por objeto, con versión simple, técnica y bloques reales); las páginas de `documentacion/GLOSARIO*.md` y `documentacion/glosarios/` se generan. `python herramientas/glosarios.py --validar` rechaza repetidos, campos vacíos, bloques inexistentes, dosis y números de ley.
 
 ## Antes de abrir el pull request
 

@@ -1,0 +1,1753 @@
+[
+ {
+  "ingles": "actual",
+  "espanol": "real, efectivo",
+  "nota": "«Actual yield» es el rendimiento real obtenido, no el «actual» en el sentido de presente (que es «current»).",
+  "falso_amigo": true,
+  "bloques": [
+   "B11",
+   "B68"
+  ]
+ },
+ {
+  "ingles": "sensible",
+  "espanol": "sensato, razonable",
+  "nota": "«Sensible» significa sensato; «sensible» en español se dice «sensitive», como en «frost-sensitive crop».",
+  "falso_amigo": true,
+  "bloques": [
+   "B09",
+   "B21"
+  ]
+ },
+ {
+  "ingles": "sensitive",
+  "espanol": "sensible, susceptible",
+  "nota": "Se usa para cultivos o sensores que reaccionan fácilmente a un factor, por ejemplo «salt-sensitive».",
+  "falso_amigo": false,
+  "bloques": [
+   "B16",
+   "B43"
+  ]
+ },
+ {
+  "ingles": "fabric",
+  "espanol": "tela, tejido",
+  "nota": "«Landscape fabric» es malla o tela antimaleza; no tiene relación con «fábrica» (factory, plant).",
+  "falso_amigo": true,
+  "bloques": [
+   "B05",
+   "B36"
+  ]
+ },
+ {
+  "ingles": "plague",
+  "espanol": "peste, plaga en sentido catastrófico",
+  "nota": "Se reserva para epidemias o invasiones masivas, como «locust plague»; el término técnico para plaga agrícola es «pest».",
+  "falso_amigo": true,
+  "bloques": [
+   "B34"
+  ]
+ },
+ {
+  "ingles": "pest",
+  "espanol": "plaga",
+  "nota": "Organismo que causa daño a cultivos o productos; «pest management» es manejo de plagas.",
+  "falso_amigo": false,
+  "bloques": [
+   "B34"
+  ]
+ },
+ {
+  "ingles": "record",
+  "espanol": "registro",
+  "nota": "«Field records» son los registros de campo; «recuerdo» se dice «memory» o «souvenir».",
+  "falso_amigo": true,
+  "bloques": [
+   "B37",
+   "B52"
+  ]
+ },
+ {
+  "ingles": "eventually",
+  "espanol": "finalmente, a la larga",
+  "nota": "No significa «eventualmente» (posiblemente); indica algo que ocurrirá al final.",
+  "falso_amigo": true,
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "ingles": "realize",
+  "espanol": "darse cuenta",
+  "nota": "Su sentido habitual es darse cuenta; «realizar» un trabajo se dice «carry out» o «perform».",
+  "falso_amigo": true,
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "ingles": "lime",
+  "espanol": "cal (en suelos); lima (fruta)",
+  "nota": "En textos de suelos, «lime» es la cal agrícola para corregir acidez, no la fruta.",
+  "falso_amigo": true,
+  "bloques": [
+   "B16"
+  ]
+ },
+ {
+  "ingles": "vegetable",
+  "espanol": "hortaliza, verdura",
+  "nota": "No equivale a «vegetal» en general (plant); «vegetable crops» son cultivos hortícolas.",
+  "falso_amigo": true,
+  "bloques": [
+   "B25",
+   "B55"
+  ]
+ },
+ {
+  "ingles": "grass",
+  "espanol": "pasto, gramínea",
+  "nota": "No tiene relación con «grasa» (fat, grease); «grassland» es pradera.",
+  "falso_amigo": true,
+  "bloques": [
+   "B30",
+   "B07"
+  ]
+ },
+ {
+  "ingles": "carbon",
+  "espanol": "carbono",
+  "nota": "El elemento químico; el combustible «carbón» se dice «coal» o «charcoal».",
+  "falso_amigo": true,
+  "bloques": [
+   "B12",
+   "B17"
+  ]
+ },
+ {
+  "ingles": "parcel",
+  "espanol": "paquete; lote",
+  "nota": "En inglés corriente es un paquete postal; para predio o parcela de ensayo se usa «plot» o «parcel of land».",
+  "falso_amigo": true,
+  "bloques": [
+   "B68",
+   "B53"
+  ]
+ },
+ {
+  "ingles": "large",
+  "espanol": "grande",
+  "nota": "No significa «largo» (long); «large-scale farming» es agricultura a gran escala.",
+  "falso_amigo": true,
+  "bloques": [
+   "B56"
+  ]
+ },
+ {
+  "ingles": "carton",
+  "espanol": "caja, envase de cartón",
+  "nota": "Es la caja o envase terminado; el material «cartón» se dice «cardboard» o «paperboard».",
+  "falso_amigo": true,
+  "bloques": [
+   "B50",
+   "B53"
+  ]
+ },
+ {
+  "ingles": "advice",
+  "espanol": "consejo, asesoría",
+  "nota": "No es «aviso» (notice, warning); «technical advice» es asesoría técnica.",
+  "falso_amigo": true,
+  "bloques": [
+   "B69"
+  ]
+ },
+ {
+  "ingles": "sanity",
+  "espanol": "cordura",
+  "nota": "No es «sanidad»; sanidad vegetal es «plant health» y saneamiento es «sanitation».",
+  "falso_amigo": true,
+  "bloques": [
+   "B35",
+   "B52"
+  ]
+ },
+ {
+  "ingles": "sanitation",
+  "espanol": "saneamiento, higienización",
+  "nota": "Conjunto de prácticas de limpieza e higiene en plantas de alimentos o en el manejo de aguas servidas.",
+  "falso_amigo": false,
+  "bloques": [
+   "B52",
+   "B20"
+  ]
+ },
+ {
+  "ingles": "facility",
+  "espanol": "instalación, planta",
+  "nota": "«Packing facility» es una central de embalaje; no significa «facilidad».",
+  "falso_amigo": true,
+  "bloques": [
+   "B50",
+   "B51"
+  ]
+ },
+ {
+  "ingles": "commodity",
+  "espanol": "producto básico, materia prima transable",
+  "nota": "Granos, café o cobre que se transan como bienes estandarizados; no significa «comodidad».",
+  "falso_amigo": true,
+  "bloques": [
+   "B54",
+   "B62"
+  ]
+ },
+ {
+  "ingles": "policy",
+  "espanol": "política (pública o de una empresa)",
+  "nota": "«Agricultural policy» es política agrícola; «policía» se dice «police».",
+  "falso_amigo": true,
+  "bloques": [
+   "B67"
+  ]
+ },
+ {
+  "ingles": "remove",
+  "espanol": "quitar, eliminar",
+  "nota": "No es «remover» en el sentido de revolver, que se dice «stir» o «turn».",
+  "falso_amigo": true,
+  "bloques": [
+   "B17",
+   "B36"
+  ]
+ },
+ {
+  "ingles": "library",
+  "espanol": "biblioteca",
+  "nota": "En software, «library» es una biblioteca de código; «librería» es «bookstore».",
+  "falso_amigo": true,
+  "bloques": [
+   "B47"
+  ]
+ },
+ {
+  "ingles": "silicon",
+  "espanol": "silicio",
+  "nota": "El elemento químico, presente en suelos y usado en electrónica; «silicona» es «silicone».",
+  "falso_amigo": true,
+  "bloques": [
+   "B12",
+   "B43"
+  ]
+ },
+ {
+  "ingles": "crop",
+  "espanol": "cultivo; cosecha",
+  "nota": "Designa la planta cultivada o lo cosechado; «cash crop» es un cultivo comercial.",
+  "falso_amigo": false,
+  "bloques": [
+   "B06",
+   "B23"
+  ]
+ },
+ {
+  "ingles": "yield",
+  "espanol": "rendimiento",
+  "nota": "Cantidad cosechada por unidad de superficie; «yield gap» es la brecha de rendimiento.",
+  "falso_amigo": false,
+  "bloques": [
+   "B11",
+   "B23"
+  ]
+ },
+ {
+  "ingles": "harvest",
+  "espanol": "cosecha",
+  "nota": "Acción y momento de recoger el producto.",
+  "falso_amigo": false,
+  "bloques": [
+   "B38"
+  ]
+ },
+ {
+  "ingles": "postharvest",
+  "espanol": "poscosecha",
+  "nota": "Manejo desde la cosecha hasta el consumo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B50"
+  ]
+ },
+ {
+  "ingles": "cold chain",
+  "espanol": "cadena de frío",
+  "nota": "Mantención continua de temperatura baja desde cosecha hasta venta.",
+  "falso_amigo": false,
+  "bloques": [
+   "B50",
+   "B53"
+  ]
+ },
+ {
+  "ingles": "shelf life",
+  "espanol": "vida útil (de anaquel)",
+  "nota": "Tiempo en que un producto mantiene calidad e inocuidad aceptables.",
+  "falso_amigo": false,
+  "bloques": [
+   "B50",
+   "B52"
+  ]
+ },
+ {
+  "ingles": "soil",
+  "espanol": "suelo",
+  "nota": "Capa superficial de la tierra donde crecen las plantas; no confundir con «floor», que es el piso.",
+  "falso_amigo": false,
+  "bloques": [
+   "B14"
+  ]
+ },
+ {
+  "ingles": "topsoil",
+  "espanol": "suelo superficial, capa arable",
+  "nota": "Horizonte superior, más rico en materia orgánica.",
+  "falso_amigo": false,
+  "bloques": [
+   "B14",
+   "B15"
+  ]
+ },
+ {
+  "ingles": "subsoil",
+  "espanol": "subsuelo",
+  "nota": "Capas bajo el horizonte superficial.",
+  "falso_amigo": false,
+  "bloques": [
+   "B14"
+  ]
+ },
+ {
+  "ingles": "soil texture",
+  "espanol": "textura del suelo",
+  "nota": "Proporción de arena, limo y arcilla.",
+  "falso_amigo": false,
+  "bloques": [
+   "B14"
+  ]
+ },
+ {
+  "ingles": "soil structure",
+  "espanol": "estructura del suelo",
+  "nota": "Forma en que las partículas se agrupan en agregados.",
+  "falso_amigo": false,
+  "bloques": [
+   "B14",
+   "B15"
+  ]
+ },
+ {
+  "ingles": "clay",
+  "espanol": "arcilla",
+  "nota": "Fracción más fina del suelo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B14",
+   "B16"
+  ]
+ },
+ {
+  "ingles": "silt",
+  "espanol": "limo",
+  "nota": "Fracción intermedia entre arena y arcilla.",
+  "falso_amigo": false,
+  "bloques": [
+   "B14"
+  ]
+ },
+ {
+  "ingles": "sand",
+  "espanol": "arena",
+  "nota": "Fracción gruesa del suelo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B14"
+  ]
+ },
+ {
+  "ingles": "loam",
+  "espanol": "franco (suelo)",
+  "nota": "Clase textural con proporciones equilibradas de arena, limo y arcilla.",
+  "falso_amigo": false,
+  "bloques": [
+   "B14"
+  ]
+ },
+ {
+  "ingles": "organic matter",
+  "espanol": "materia orgánica",
+  "nota": "Fracción orgánica del suelo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B16",
+   "B17"
+  ]
+ },
+ {
+  "ingles": "cation exchange capacity",
+  "espanol": "capacidad de intercambio catiónico",
+  "nota": "Capacidad del suelo de retener cationes intercambiables; abreviada CEC en inglés y CIC en español.",
+  "falso_amigo": false,
+  "bloques": [
+   "B16"
+  ]
+ },
+ {
+  "ingles": "bulk density",
+  "espanol": "densidad aparente",
+  "nota": "Masa de suelo seco por volumen total, incluidos los poros.",
+  "falso_amigo": false,
+  "bloques": [
+   "B15"
+  ]
+ },
+ {
+  "ingles": "field capacity",
+  "espanol": "capacidad de campo",
+  "nota": "Agua retenida tras el drenaje libre.",
+  "falso_amigo": false,
+  "bloques": [
+   "B15",
+   "B19"
+  ]
+ },
+ {
+  "ingles": "wilting point",
+  "espanol": "punto de marchitez",
+  "nota": "Contenido de agua en que la planta ya no puede extraerla.",
+  "falso_amigo": false,
+  "bloques": [
+   "B15",
+   "B09"
+  ]
+ },
+ {
+  "ingles": "waterlogging",
+  "espanol": "anegamiento",
+  "nota": "Saturación prolongada del suelo con agua.",
+  "falso_amigo": false,
+  "bloques": [
+   "B15",
+   "B19"
+  ]
+ },
+ {
+  "ingles": "runoff",
+  "espanol": "escorrentía",
+  "nota": "Agua que corre por la superficie sin infiltrarse.",
+  "falso_amigo": false,
+  "bloques": [
+   "B18",
+   "B15"
+  ]
+ },
+ {
+  "ingles": "watershed",
+  "espanol": "cuenca hidrográfica",
+  "nota": "En inglés estadounidense; en británico se usa «catchment».",
+  "falso_amigo": false,
+  "bloques": [
+   "B18"
+  ]
+ },
+ {
+  "ingles": "aquifer",
+  "espanol": "acuífero",
+  "nota": "Formación que almacena y transmite agua subterránea.",
+  "falso_amigo": false,
+  "bloques": [
+   "B18"
+  ]
+ },
+ {
+  "ingles": "groundwater",
+  "espanol": "agua subterránea",
+  "nota": "Agua bajo la superficie, en acuíferos.",
+  "falso_amigo": false,
+  "bloques": [
+   "B18"
+  ]
+ },
+ {
+  "ingles": "water table",
+  "espanol": "napa freática, nivel freático",
+  "nota": "Nivel superior del agua subterránea.",
+  "falso_amigo": false,
+  "bloques": [
+   "B18"
+  ]
+ },
+ {
+  "ingles": "water right",
+  "espanol": "derecho de agua",
+  "nota": "Título que autoriza el uso del agua.",
+  "falso_amigo": false,
+  "bloques": [
+   "B60",
+   "B18"
+  ]
+ },
+ {
+  "ingles": "irrigation",
+  "espanol": "riego",
+  "nota": "Aplicación artificial de agua a los cultivos.",
+  "falso_amigo": false,
+  "bloques": [
+   "B19"
+  ]
+ },
+ {
+  "ingles": "drip irrigation",
+  "espanol": "riego por goteo",
+  "nota": "También «trickle irrigation».",
+  "falso_amigo": false,
+  "bloques": [
+   "B19"
+  ]
+ },
+ {
+  "ingles": "sprinkler",
+  "espanol": "aspersor",
+  "nota": "Emisor que distribuye agua en forma de lluvia.",
+  "falso_amigo": false,
+  "bloques": [
+   "B19"
+  ]
+ },
+ {
+  "ingles": "center pivot",
+  "espanol": "pivote central",
+  "nota": "Sistema de riego mecanizado que gira alrededor de un punto fijo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B19",
+   "B39"
+  ]
+ },
+ {
+  "ingles": "emitter",
+  "espanol": "emisor, gotero",
+  "nota": "Dispositivo que entrega el agua en riego localizado.",
+  "falso_amigo": false,
+  "bloques": [
+   "B19"
+  ]
+ },
+ {
+  "ingles": "drainage",
+  "espanol": "drenaje",
+  "nota": "Evacuación del exceso de agua del suelo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B19"
+  ]
+ },
+ {
+  "ingles": "evapotranspiration",
+  "espanol": "evapotranspiración",
+  "nota": "Suma de evaporación del suelo y transpiración de las plantas.",
+  "falso_amigo": false,
+  "bloques": [
+   "B19",
+   "B21"
+  ]
+ },
+ {
+  "ingles": "crop coefficient",
+  "espanol": "coeficiente de cultivo (Kc)",
+  "nota": "Factor que relaciona la evapotranspiración del cultivo con la de referencia.",
+  "falso_amigo": false,
+  "bloques": [
+   "B19"
+  ]
+ },
+ {
+  "ingles": "wastewater",
+  "espanol": "aguas residuales, aguas servidas",
+  "nota": "Agua usada que requiere tratamiento antes de su reúso o descarga.",
+  "falso_amigo": false,
+  "bloques": [
+   "B20",
+   "B64"
+  ]
+ },
+ {
+  "ingles": "water treatment",
+  "espanol": "tratamiento de agua",
+  "nota": "Procesos para hacer el agua apta para un uso.",
+  "falso_amigo": false,
+  "bloques": [
+   "B20"
+  ]
+ },
+ {
+  "ingles": "drinking water",
+  "espanol": "agua potable",
+  "nota": "También «potable water».",
+  "falso_amigo": false,
+  "bloques": [
+   "B20"
+  ]
+ },
+ {
+  "ingles": "fertilizer",
+  "espanol": "fertilizante",
+  "nota": "En británico se escribe «fertiliser».",
+  "falso_amigo": false,
+  "bloques": [
+   "B16"
+  ]
+ },
+ {
+  "ingles": "manure",
+  "espanol": "estiércol",
+  "nota": "Excremento animal usado como abono; «farmyard manure» es estiércol de corral.",
+  "falso_amigo": false,
+  "bloques": [
+   "B17",
+   "B32"
+  ]
+ },
+ {
+  "ingles": "slurry",
+  "espanol": "purín",
+  "nota": "Mezcla líquida de estiércol, orina y agua.",
+  "falso_amigo": false,
+  "bloques": [
+   "B32",
+   "B64"
+  ]
+ },
+ {
+  "ingles": "compost",
+  "espanol": "compost",
+  "nota": "Producto estabilizado de la descomposición controlada de residuos orgánicos.",
+  "falso_amigo": false,
+  "bloques": [
+   "B17",
+   "B02"
+  ]
+ },
+ {
+  "ingles": "compost tea",
+  "espanol": "té de compost",
+  "nota": "Extracto líquido de compost; su efecto e inocuidad dependen de cómo se elabora.",
+  "falso_amigo": false,
+  "bloques": [
+   "B17"
+  ]
+ },
+ {
+  "ingles": "vermicompost",
+  "espanol": "vermicompost, humus de lombriz",
+  "nota": "Producto de la digestión de residuos por lombrices.",
+  "falso_amigo": false,
+  "bloques": [
+   "B17",
+   "B02"
+  ]
+ },
+ {
+  "ingles": "mulch",
+  "espanol": "mulch, acolchado, cubierta",
+  "nota": "Capa de material orgánico o plástico sobre el suelo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B15",
+   "B02"
+  ]
+ },
+ {
+  "ingles": "cover crop",
+  "espanol": "cultivo de cobertura",
+  "nota": "Cultivo sembrado para proteger y mejorar el suelo, no para cosecha.",
+  "falso_amigo": false,
+  "bloques": [
+   "B22",
+   "B17"
+  ]
+ },
+ {
+  "ingles": "green manure",
+  "espanol": "abono verde",
+  "nota": "Cultivo que se incorpora al suelo para aportar materia orgánica y nutrientes.",
+  "falso_amigo": false,
+  "bloques": [
+   "B17",
+   "B24"
+  ]
+ },
+ {
+  "ingles": "crop rotation",
+  "espanol": "rotación de cultivos",
+  "nota": "Sucesión planificada de cultivos distintos en un mismo terreno.",
+  "falso_amigo": false,
+  "bloques": [
+   "B22",
+   "B24"
+  ]
+ },
+ {
+  "ingles": "intercropping",
+  "espanol": "cultivo intercalado, policultivo",
+  "nota": "Dos o más cultivos creciendo juntos en el mismo terreno.",
+  "falso_amigo": false,
+  "bloques": [
+   "B22"
+  ]
+ },
+ {
+  "ingles": "tillage",
+  "espanol": "labranza",
+  "nota": "Preparación mecánica del suelo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B39",
+   "B15"
+  ]
+ },
+ {
+  "ingles": "no-till",
+  "espanol": "cero labranza",
+  "nota": "Siembra directa sin remover el suelo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B15",
+   "B23"
+  ]
+ },
+ {
+  "ingles": "seedbed",
+  "espanol": "cama de semillas",
+  "nota": "Suelo preparado para recibir la semilla.",
+  "falso_amigo": false,
+  "bloques": [
+   "B10",
+   "B39"
+  ]
+ },
+ {
+  "ingles": "seed",
+  "espanol": "semilla",
+  "nota": "Unidad de reproducción de la planta.",
+  "falso_amigo": false,
+  "bloques": [
+   "B10"
+  ]
+ },
+ {
+  "ingles": "seedling",
+  "espanol": "plántula",
+  "nota": "Planta joven tras la germinación.",
+  "falso_amigo": false,
+  "bloques": [
+   "B10"
+  ]
+ },
+ {
+  "ingles": "germination",
+  "espanol": "germinación",
+  "nota": "Inicio del crecimiento del embrión.",
+  "falso_amigo": false,
+  "bloques": [
+   "B10"
+  ]
+ },
+ {
+  "ingles": "nursery",
+  "espanol": "vivero",
+  "nota": "Lugar donde se producen plantas para trasplante; también significa guardería infantil.",
+  "falso_amigo": false,
+  "bloques": [
+   "B10"
+  ]
+ },
+ {
+  "ingles": "cutting",
+  "espanol": "esqueje, estaca",
+  "nota": "Porción de planta que se enraíza.",
+  "falso_amigo": false,
+  "bloques": [
+   "B10"
+  ]
+ },
+ {
+  "ingles": "grafting",
+  "espanol": "injerto",
+  "nota": "Unión de dos plantas para que crezcan como una.",
+  "falso_amigo": false,
+  "bloques": [
+   "B10",
+   "B26"
+  ]
+ },
+ {
+  "ingles": "rootstock",
+  "espanol": "portainjerto, patrón",
+  "nota": "Parte que aporta las raíces en una planta injertada.",
+  "falso_amigo": false,
+  "bloques": [
+   "B10",
+   "B26"
+  ]
+ },
+ {
+  "ingles": "scion",
+  "espanol": "púa, variedad injertada",
+  "nota": "Parte superior injertada que forma la copa.",
+  "falso_amigo": false,
+  "bloques": [
+   "B10",
+   "B26"
+  ]
+ },
+ {
+  "ingles": "bud",
+  "espanol": "yema; botón floral",
+  "nota": "En poda, «bud» es la yema; «flower bud» es botón floral.",
+  "falso_amigo": false,
+  "bloques": [
+   "B26",
+   "B09"
+  ]
+ },
+ {
+  "ingles": "pruning",
+  "espanol": "poda",
+  "nota": "Corte selectivo de ramas o brotes.",
+  "falso_amigo": false,
+  "bloques": [
+   "B26",
+   "B28"
+  ]
+ },
+ {
+  "ingles": "thinning",
+  "espanol": "raleo",
+  "nota": "Eliminación de frutos o plantas para mejorar el resto.",
+  "falso_amigo": false,
+  "bloques": [
+   "B26"
+  ]
+ },
+ {
+  "ingles": "fruit set",
+  "espanol": "cuaja",
+  "nota": "Paso de flor a fruto en desarrollo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B26",
+   "B09"
+  ]
+ },
+ {
+  "ingles": "ripening",
+  "espanol": "maduración",
+  "nota": "Cambios que vuelven comestible y atractivo al fruto.",
+  "falso_amigo": false,
+  "bloques": [
+   "B50",
+   "B38"
+  ]
+ },
+ {
+  "ingles": "maturity",
+  "espanol": "madurez",
+  "nota": "Estado de desarrollo del fruto o la semilla.",
+  "falso_amigo": false,
+  "bloques": [
+   "B38"
+  ]
+ },
+ {
+  "ingles": "chilling requirement",
+  "espanol": "requerimiento de frío",
+  "nota": "Acumulación invernal de frío que necesitan muchos frutales.",
+  "falso_amigo": false,
+  "bloques": [
+   "B26",
+   "B21"
+  ]
+ },
+ {
+  "ingles": "dormancy",
+  "espanol": "dormancia, receso",
+  "nota": "Reposo de yemas o semillas.",
+  "falso_amigo": false,
+  "bloques": [
+   "B09",
+   "B26"
+  ]
+ },
+ {
+  "ingles": "frost",
+  "espanol": "helada",
+  "nota": "Descenso de temperatura que daña tejidos vegetales.",
+  "falso_amigo": false,
+  "bloques": [
+   "B21"
+  ]
+ },
+ {
+  "ingles": "drought",
+  "espanol": "sequía",
+  "nota": "Período prolongado de déficit hídrico.",
+  "falso_amigo": false,
+  "bloques": [
+   "B21",
+   "B63"
+  ]
+ },
+ {
+  "ingles": "weather",
+  "espanol": "tiempo atmosférico",
+  "nota": "Estado de la atmósfera en un momento dado.",
+  "falso_amigo": false,
+  "bloques": [
+   "B21"
+  ]
+ },
+ {
+  "ingles": "climate",
+  "espanol": "clima",
+  "nota": "Comportamiento típico del tiempo a largo plazo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B21"
+  ]
+ },
+ {
+  "ingles": "growing degree days",
+  "espanol": "grados día",
+  "nota": "Acumulación térmica que predice el desarrollo de cultivos o insectos.",
+  "falso_amigo": false,
+  "bloques": [
+   "B21",
+   "B34"
+  ]
+ },
+ {
+  "ingles": "photosynthesis",
+  "espanol": "fotosíntesis",
+  "nota": "Proceso de fijación de carbono con energía lumínica.",
+  "falso_amigo": false,
+  "bloques": [
+   "B09"
+  ]
+ },
+ {
+  "ingles": "stomata",
+  "espanol": "estomas",
+  "nota": "Poros de la hoja que regulan intercambio de gases.",
+  "falso_amigo": false,
+  "bloques": [
+   "B09"
+  ]
+ },
+ {
+  "ingles": "nutrient uptake",
+  "espanol": "absorción de nutrientes",
+  "nota": "Entrada de nutrientes por la raíz.",
+  "falso_amigo": false,
+  "bloques": [
+   "B09",
+   "B16"
+  ]
+ },
+ {
+  "ingles": "deficiency",
+  "espanol": "deficiencia, carencia",
+  "nota": "Falta de un nutriente esencial.",
+  "falso_amigo": false,
+  "bloques": [
+   "B09",
+   "B16"
+  ]
+ },
+ {
+  "ingles": "nitrogen fixation",
+  "espanol": "fijación de nitrógeno",
+  "nota": "Conversión del nitrógeno atmosférico en formas aprovechables.",
+  "falso_amigo": false,
+  "bloques": [
+   "B17",
+   "B24"
+  ]
+ },
+ {
+  "ingles": "leaching",
+  "espanol": "lixiviación",
+  "nota": "Arrastre de solutos hacia abajo por el agua del suelo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B16",
+   "B20"
+  ]
+ },
+ {
+  "ingles": "weed",
+  "espanol": "maleza",
+  "nota": "Planta que interfiere con el objetivo de manejo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B36"
+  ]
+ },
+ {
+  "ingles": "herbicide",
+  "espanol": "herbicida",
+  "nota": "Producto para controlar malezas.",
+  "falso_amigo": false,
+  "bloques": [
+   "B36"
+  ]
+ },
+ {
+  "ingles": "pesticide",
+  "espanol": "plaguicida",
+  "nota": "Término general para productos que controlan plagas, enfermedades o malezas.",
+  "falso_amigo": false,
+  "bloques": [
+   "B34",
+   "B52"
+  ]
+ },
+ {
+  "ingles": "integrated pest management",
+  "espanol": "manejo integrado de plagas",
+  "nota": "Combinación de métodos para mantener plagas bajo umbrales con menor riesgo; IPM en inglés, MIP en español.",
+  "falso_amigo": false,
+  "bloques": [
+   "B34"
+  ]
+ },
+ {
+  "ingles": "natural enemy",
+  "espanol": "enemigo natural",
+  "nota": "Depredador, parasitoide o patógeno que regula una plaga.",
+  "falso_amigo": false,
+  "bloques": [
+   "B34",
+   "B22"
+  ]
+ },
+ {
+  "ingles": "biological control",
+  "espanol": "control biológico",
+  "nota": "Uso de enemigos naturales para regular plagas.",
+  "falso_amigo": false,
+  "bloques": [
+   "B34"
+  ]
+ },
+ {
+  "ingles": "disease",
+  "espanol": "enfermedad",
+  "nota": "Alteración de la planta causada por patógenos o factores ambientales.",
+  "falso_amigo": false,
+  "bloques": [
+   "B35"
+  ]
+ },
+ {
+  "ingles": "blight",
+  "espanol": "tizón",
+  "nota": "Enfermedad que causa muerte rápida de tejidos, como «late blight» de la papa.",
+  "falso_amigo": false,
+  "bloques": [
+   "B35",
+   "B25"
+  ]
+ },
+ {
+  "ingles": "mildew",
+  "espanol": "mildiú, oídio",
+  "nota": "«Downy mildew» es mildiú; «powdery mildew» es oídio.",
+  "falso_amigo": false,
+  "bloques": [
+   "B35",
+   "B28"
+  ]
+ },
+ {
+  "ingles": "rust",
+  "espanol": "roya",
+  "nota": "Enfermedad causada por hongos con pústulas color óxido.",
+  "falso_amigo": false,
+  "bloques": [
+   "B35",
+   "B23"
+  ]
+ },
+ {
+  "ingles": "rot",
+  "espanol": "pudrición",
+  "nota": "Descomposición de tejidos por patógenos.",
+  "falso_amigo": false,
+  "bloques": [
+   "B35",
+   "B50"
+  ]
+ },
+ {
+  "ingles": "withdrawal period",
+  "espanol": "período de carencia (en animales)",
+  "nota": "Tiempo entre un tratamiento veterinario y el uso del producto animal.",
+  "falso_amigo": false,
+  "bloques": [
+   "B33",
+   "B52"
+  ]
+ },
+ {
+  "ingles": "pre-harvest interval",
+  "espanol": "período de carencia",
+  "nota": "Tiempo mínimo entre la última aplicación de un plaguicida y la cosecha, según su etiqueta.",
+  "falso_amigo": false,
+  "bloques": [
+   "B34",
+   "B52"
+  ]
+ },
+ {
+  "ingles": "re-entry interval",
+  "espanol": "período de reingreso",
+  "nota": "Tiempo que debe pasar antes de entrar a un sector tratado, según la etiqueta.",
+  "falso_amigo": false,
+  "bloques": [
+   "B34",
+   "B61"
+  ]
+ },
+ {
+  "ingles": "label",
+  "espanol": "etiqueta",
+  "nota": "En plaguicidas, la etiqueta es el documento legal de uso del producto.",
+  "falso_amigo": false,
+  "bloques": [
+   "B34",
+   "B52"
+  ]
+ },
+ {
+  "ingles": "personal protective equipment",
+  "espanol": "equipo de protección personal",
+  "nota": "Elementos que protegen a quien trabaja; abreviado PPE en inglés y EPP en español.",
+  "falso_amigo": false,
+  "bloques": [
+   "B61",
+   "B34"
+  ]
+ },
+ {
+  "ingles": "drift",
+  "espanol": "deriva",
+  "nota": "Desplazamiento de gotas o vapores fuera del objetivo durante una aplicación.",
+  "falso_amigo": false,
+  "bloques": [
+   "B34",
+   "B39"
+  ]
+ },
+ {
+  "ingles": "nozzle",
+  "espanol": "boquilla",
+  "nota": "Pieza que forma las gotas en un pulverizador.",
+  "falso_amigo": false,
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "ingles": "sprayer",
+  "espanol": "pulverizador",
+  "nota": "Equipo para aplicar líquidos.",
+  "falso_amigo": false,
+  "bloques": [
+   "B39",
+   "B34"
+  ]
+ },
+ {
+  "ingles": "food safety",
+  "espanol": "inocuidad alimentaria",
+  "nota": "No confundir con «food security», que es seguridad alimentaria.",
+  "falso_amigo": false,
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "ingles": "food security",
+  "espanol": "seguridad alimentaria",
+  "nota": "Acceso a alimentos suficientes, inocuos y nutritivos.",
+  "falso_amigo": false,
+  "bloques": [
+   "B65"
+  ]
+ },
+ {
+  "ingles": "traceability",
+  "espanol": "trazabilidad",
+  "nota": "Capacidad de seguir un producto a lo largo de la cadena.",
+  "falso_amigo": false,
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "ingles": "hazard",
+  "espanol": "peligro",
+  "nota": "Agente que puede causar daño.",
+  "falso_amigo": false,
+  "bloques": [
+   "B52",
+   "B61"
+  ]
+ },
+ {
+  "ingles": "risk",
+  "espanol": "riesgo",
+  "nota": "Probabilidad y gravedad de un daño.",
+  "falso_amigo": false,
+  "bloques": [
+   "B52",
+   "B58"
+  ]
+ },
+ {
+  "ingles": "hygiene",
+  "espanol": "higiene",
+  "nota": "Prácticas para prevenir contaminación.",
+  "falso_amigo": false,
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "ingles": "tractor",
+  "espanol": "tractor",
+  "nota": "Vehículo que tira o acciona implementos.",
+  "falso_amigo": false,
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "ingles": "implement",
+  "espanol": "implemento, apero",
+  "nota": "Herramienta acoplada al tractor.",
+  "falso_amigo": false,
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "ingles": "power take-off",
+  "espanol": "toma de fuerza",
+  "nota": "Eje que transmite potencia del tractor al implemento; PTO en inglés.",
+  "falso_amigo": false,
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "ingles": "plough",
+  "espanol": "arado",
+  "nota": "«Plow» en estadounidense.",
+  "falso_amigo": false,
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "ingles": "harrow",
+  "espanol": "rastra",
+  "nota": "Implemento para mullir el suelo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "ingles": "seeder",
+  "espanol": "sembradora",
+  "nota": "Máquina que siembra.",
+  "falso_amigo": false,
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "ingles": "baler",
+  "espanol": "enfardadora",
+  "nota": "Máquina que hace fardos.",
+  "falso_amigo": false,
+  "bloques": [
+   "B39",
+   "B30"
+  ]
+ },
+ {
+  "ingles": "combine harvester",
+  "espanol": "cosechadora automotriz",
+  "nota": "Máquina que corta, trilla y limpia el grano.",
+  "falso_amigo": false,
+  "bloques": [
+   "B39",
+   "B23"
+  ]
+ },
+ {
+  "ingles": "precision agriculture",
+  "espanol": "agricultura de precisión",
+  "nota": "Manejo según la variabilidad dentro del predio.",
+  "falso_amigo": false,
+  "bloques": [
+   "B42"
+  ]
+ },
+ {
+  "ingles": "variable rate",
+  "espanol": "dosis variable",
+  "nota": "Aplicación diferenciada según zonas de manejo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B42"
+  ]
+ },
+ {
+  "ingles": "yield map",
+  "espanol": "mapa de rendimiento",
+  "nota": "Mapa generado con datos de la cosechadora.",
+  "falso_amigo": false,
+  "bloques": [
+   "B42"
+  ]
+ },
+ {
+  "ingles": "remote sensing",
+  "espanol": "teledetección",
+  "nota": "Obtención de información a distancia, por satélites o drones.",
+  "falso_amigo": false,
+  "bloques": [
+   "B44"
+  ]
+ },
+ {
+  "ingles": "ground truth",
+  "espanol": "verdad de terreno",
+  "nota": "Datos medidos en campo para validar imágenes o modelos.",
+  "falso_amigo": false,
+  "bloques": [
+   "B44",
+   "B46"
+  ]
+ },
+ {
+  "ingles": "sensor",
+  "espanol": "sensor",
+  "nota": "Dispositivo que mide una variable.",
+  "falso_amigo": false,
+  "bloques": [
+   "B43"
+  ]
+ },
+ {
+  "ingles": "data logger",
+  "espanol": "registrador de datos",
+  "nota": "Equipo que almacena mediciones en el tiempo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B43"
+  ]
+ },
+ {
+  "ingles": "machine learning",
+  "espanol": "aprendizaje automático",
+  "nota": "Técnica de IA que aprende patrones a partir de datos.",
+  "falso_amigo": false,
+  "bloques": [
+   "B46"
+  ]
+ },
+ {
+  "ingles": "dataset",
+  "espanol": "conjunto de datos",
+  "nota": "Colección organizada de datos.",
+  "falso_amigo": false,
+  "bloques": [
+   "B46",
+   "B47"
+  ]
+ },
+ {
+  "ingles": "training set",
+  "espanol": "conjunto de entrenamiento",
+  "nota": "Datos usados para ajustar un modelo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B46"
+  ]
+ },
+ {
+  "ingles": "overfitting",
+  "espanol": "sobreajuste",
+  "nota": "Modelo que se ajusta demasiado a los datos de entrenamiento y generaliza mal.",
+  "falso_amigo": false,
+  "bloques": [
+   "B46"
+  ]
+ },
+ {
+  "ingles": "greenhouse",
+  "espanol": "invernadero",
+  "nota": "Estructura cubierta para cultivo protegido.",
+  "falso_amigo": false,
+  "bloques": [
+   "B48"
+  ]
+ },
+ {
+  "ingles": "hydroponics",
+  "espanol": "hidroponía",
+  "nota": "Cultivo sin suelo con solución nutritiva.",
+  "falso_amigo": false,
+  "bloques": [
+   "B48"
+  ]
+ },
+ {
+  "ingles": "vertical farming",
+  "espanol": "agricultura vertical",
+  "nota": "Cultivo en capas apiladas, generalmente en interior.",
+  "falso_amigo": false,
+  "bloques": [
+   "B48"
+  ]
+ },
+ {
+  "ingles": "aquaponics",
+  "espanol": "acuaponía",
+  "nota": "Integración de peces y plantas.",
+  "falso_amigo": false,
+  "bloques": [
+   "B48"
+  ]
+ },
+ {
+  "ingles": "gene editing",
+  "espanol": "edición génica",
+  "nota": "Modificación dirigida de secuencias de ADN.",
+  "falso_amigo": false,
+  "bloques": [
+   "B49"
+  ]
+ },
+ {
+  "ingles": "breeding",
+  "espanol": "mejoramiento genético",
+  "nota": "Selección y cruzamiento para obtener variedades mejores; en animales, también crianza.",
+  "falso_amigo": false,
+  "bloques": [
+   "B08",
+   "B33"
+  ]
+ },
+ {
+  "ingles": "livestock",
+  "espanol": "ganado",
+  "nota": "Animales de producción.",
+  "falso_amigo": false,
+  "bloques": [
+   "B32"
+  ]
+ },
+ {
+  "ingles": "cattle",
+  "espanol": "ganado bovino",
+  "nota": "Vacunos.",
+  "falso_amigo": false,
+  "bloques": [
+   "B32"
+  ]
+ },
+ {
+  "ingles": "dairy",
+  "espanol": "lechería, productos lácteos",
+  "nota": "«Dairy farm» es una lechería.",
+  "falso_amigo": false,
+  "bloques": [
+   "B32",
+   "B51"
+  ]
+ },
+ {
+  "ingles": "feedlot",
+  "espanol": "engorda a corral",
+  "nota": "Sistema intensivo de engorde en corrales.",
+  "falso_amigo": false,
+  "bloques": [
+   "B32",
+   "B33"
+  ]
+ },
+ {
+  "ingles": "grazing",
+  "espanol": "pastoreo",
+  "nota": "Consumo de forraje directo por los animales.",
+  "falso_amigo": false,
+  "bloques": [
+   "B30"
+  ]
+ },
+ {
+  "ingles": "stocking rate",
+  "espanol": "carga animal",
+  "nota": "Número de animales por superficie.",
+  "falso_amigo": false,
+  "bloques": [
+   "B30"
+  ]
+ },
+ {
+  "ingles": "forage",
+  "espanol": "forraje",
+  "nota": "Alimento vegetal para animales.",
+  "falso_amigo": false,
+  "bloques": [
+   "B30"
+  ]
+ },
+ {
+  "ingles": "silage",
+  "espanol": "ensilaje",
+  "nota": "Forraje conservado por fermentación.",
+  "falso_amigo": false,
+  "bloques": [
+   "B30"
+  ]
+ },
+ {
+  "ingles": "hay",
+  "espanol": "heno",
+  "nota": "Forraje secado.",
+  "falso_amigo": false,
+  "bloques": [
+   "B30"
+  ]
+ },
+ {
+  "ingles": "beekeeping",
+  "espanol": "apicultura",
+  "nota": "Crianza de abejas.",
+  "falso_amigo": false,
+  "bloques": [
+   "B32"
+  ]
+ },
+ {
+  "ingles": "animal welfare",
+  "espanol": "bienestar animal",
+  "nota": "Estado físico y mental del animal.",
+  "falso_amigo": false,
+  "bloques": [
+   "B33"
+  ]
+ },
+ {
+  "ingles": "forestry",
+  "espanol": "silvicultura, sector forestal",
+  "nota": "Manejo de bosques y plantaciones.",
+  "falso_amigo": false,
+  "bloques": [
+   "B31"
+  ]
+ },
+ {
+  "ingles": "agroforestry",
+  "espanol": "agroforestería",
+  "nota": "Integración de árboles con cultivos o ganado.",
+  "falso_amigo": false,
+  "bloques": [
+   "B30",
+   "B22"
+  ]
+ },
+ {
+  "ingles": "smallholder",
+  "espanol": "pequeño productor",
+  "nota": "Agricultor de pequeña escala.",
+  "falso_amigo": false,
+  "bloques": [
+   "B65"
+  ]
+ },
+ {
+  "ingles": "extension",
+  "espanol": "extensión agrícola",
+  "nota": "Servicio de asesoría y transferencia a productores.",
+  "falso_amigo": false,
+  "bloques": [
+   "B69"
+  ]
+ },
+ {
+  "ingles": "stakeholder",
+  "espanol": "actor interesado, parte interesada",
+  "nota": "Persona u organización con interés en un proceso.",
+  "falso_amigo": false,
+  "bloques": [
+   "B70",
+   "B67"
+  ]
+ },
+ {
+  "ingles": "supply chain",
+  "espanol": "cadena de suministro",
+  "nota": "Red desde la producción hasta el consumo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B53"
+  ]
+ },
+ {
+  "ingles": "wholesale",
+  "espanol": "venta mayorista",
+  "nota": "Comercio en grandes volúmenes.",
+  "falso_amigo": false,
+  "bloques": [
+   "B54"
+  ]
+ },
+ {
+  "ingles": "retail",
+  "espanol": "venta minorista",
+  "nota": "Comercio al consumidor final.",
+  "falso_amigo": false,
+  "bloques": [
+   "B54"
+  ]
+ },
+ {
+  "ingles": "farmers market",
+  "espanol": "feria de productores",
+  "nota": "Mercado de venta directa.",
+  "falso_amigo": false,
+  "bloques": [
+   "B54"
+  ]
+ },
+ {
+  "ingles": "cash flow",
+  "espanol": "flujo de caja",
+  "nota": "Entradas y salidas de dinero en el tiempo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B56",
+   "B58"
+  ]
+ },
+ {
+  "ingles": "crop insurance",
+  "espanol": "seguro agrícola",
+  "nota": "Cobertura frente a pérdidas de cultivos.",
+  "falso_amigo": false,
+  "bloques": [
+   "B58"
+  ]
+ },
+ {
+  "ingles": "tariff",
+  "espanol": "arancel",
+  "nota": "Impuesto a la importación.",
+  "falso_amigo": false,
+  "bloques": [
+   "B62"
+  ]
+ },
+ {
+  "ingles": "trial",
+  "espanol": "ensayo",
+  "nota": "«Field trial» es un ensayo de campo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "ingles": "replicate",
+  "espanol": "repetición",
+  "nota": "Unidad experimental que recibe el mismo tratamiento.",
+  "falso_amigo": false,
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "ingles": "treatment",
+  "espanol": "tratamiento",
+  "nota": "Condición que se compara en un experimento.",
+  "falso_amigo": false,
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "ingles": "randomized block design",
+  "espanol": "diseño en bloques al azar",
+  "nota": "Diseño que agrupa unidades similares en bloques.",
+  "falso_amigo": false,
+  "bloques": [
+   "B68",
+   "B11"
+  ]
+ },
+ {
+  "ingles": "peer review",
+  "espanol": "revisión por pares",
+  "nota": "Evaluación de un trabajo por especialistas antes de publicarlo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "ingles": "watering can",
+  "espanol": "regadera",
+  "nota": "Recipiente con flor para regar a mano.",
+  "falso_amigo": false,
+  "bloques": [
+   "B02",
+   "B01"
+  ]
+ },
+ {
+  "ingles": "raised bed",
+  "espanol": "bancal elevado, cama alta",
+  "nota": "Cama de cultivo sobre el nivel del suelo.",
+  "falso_amigo": false,
+  "bloques": [
+   "B02",
+   "B03"
+  ]
+ },
+ {
+  "ingles": "community garden",
+  "espanol": "huerto comunitario",
+  "nota": "Huerto gestionado colectivamente.",
+  "falso_amigo": false,
+  "bloques": [
+   "B03"
+  ]
+ }
+]

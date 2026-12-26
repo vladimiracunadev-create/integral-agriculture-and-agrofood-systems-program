@@ -1,0 +1,950 @@
+[
+ {
+  "expresion": "chacra",
+  "tipo": "palabra del campo chileno",
+  "significado": "Terreno pequeño o mediano cultivado con hortalizas, papas, porotos o maíz, a menudo cerca de la casa.",
+  "uso": "«Este año la chacra va con porotos y zapallo.»"
+ },
+ {
+  "expresion": "potrero",
+  "tipo": "palabra del campo chileno",
+  "significado": "Terreno cercado destinado a pastoreo o a un cultivo, que forma parte de un predio mayor.",
+  "uso": "«Las vacas están en el potrero de abajo.»"
+ },
+ {
+  "expresion": "tranque",
+  "tipo": "construcción rural",
+  "significado": "Pequeño embalse de tierra que acumula agua de lluvia, de vertientes o de canales para regar.",
+  "uso": "«El tranque se llenó con las lluvias de junio.»"
+ },
+ {
+  "expresion": "acequia",
+  "tipo": "construcción rural",
+  "significado": "Canal pequeño, generalmente de tierra, que conduce el agua de riego desde un canal mayor hasta los potreros.",
+  "uso": "«Hay que limpiar la acequia antes de la temporada.»"
+ },
+ {
+  "expresion": "regar por tendido",
+  "tipo": "labor o faena",
+  "significado": "Riego que deja correr el agua libremente sobre el potrero para que se extienda por la superficie.",
+  "uso": "Se oye en praderas de la zona central y sur."
+ },
+ {
+  "expresion": "surco",
+  "tipo": "palabra del campo chileno",
+  "significado": "Zanja estrecha abierta en el suelo para sembrar o para conducir el agua de riego entre hileras.",
+  "uso": "«Riega por surco, que el agua llegue hasta el final.»"
+ },
+ {
+  "expresion": "melga",
+  "tipo": "palabra del campo chileno",
+  "significado": "Franja de terreno delimitada por bordos que se riega o siembra como unidad.",
+  "uso": "«Sembramos trigo melga por melga.»"
+ },
+ {
+  "expresion": "regador",
+  "tipo": "oficio o persona",
+  "significado": "Persona encargada de distribuir el agua de riego en el predio según turnos y compuertas.",
+  "uso": "«El regador entra de noche cuando le toca el turno.»"
+ },
+ {
+  "expresion": "turno de agua",
+  "tipo": "palabra del campo chileno",
+  "significado": "Período asignado a cada usuario para recibir el agua de un canal compartido.",
+  "uso": "«Mi turno de agua es el martes en la madrugada.»"
+ },
+ {
+  "expresion": "compuerta",
+  "tipo": "herramienta o implemento",
+  "significado": "Tabla o portezuela que abre, cierra o reparte el paso del agua en un canal o acequia.",
+  "uso": "«Baja la compuerta para que el agua siga al otro potrero.»"
+ },
+ {
+  "expresion": "marco partidor",
+  "tipo": "construcción rural",
+  "significado": "Estructura que divide el caudal de un canal en partes proporcionales a los derechos de cada usuario.",
+  "uso": "Se menciona en las juntas de vigilancia y asociaciones de canalistas."
+ },
+ {
+  "expresion": "bocatoma",
+  "tipo": "construcción rural",
+  "significado": "Obra en un río o estero desde donde se capta el agua que entra a un canal.",
+  "uso": "«Después de la crecida hubo que reparar la bocatoma.»"
+ },
+ {
+  "expresion": "canalista",
+  "tipo": "oficio o persona",
+  "significado": "Persona que tiene derechos de agua en un canal y participa en su organización.",
+  "uso": "«Los canalistas se reúnen antes de la temporada de riego.»"
+ },
+ {
+  "expresion": "celador",
+  "tipo": "oficio o persona",
+  "significado": "Persona contratada por la organización de usuarios para vigilar el canal y el reparto del agua.",
+  "uso": "«El celador revisó las compuertas de todo el canal.»"
+ },
+ {
+  "expresion": "noria",
+  "tipo": "construcción rural",
+  "significado": "Pozo excavado del que se extrae agua, antiguamente con rueda y baldes movidos por animales.",
+  "uso": "«En la casa vieja todavía queda la noria.»"
+ },
+ {
+  "expresion": "vertiente",
+  "tipo": "palabra del campo chileno",
+  "significado": "Lugar donde brota agua naturalmente desde el suelo o la roca.",
+  "uso": "«Tomamos el agua de la vertiente del cerro.»"
+ },
+ {
+  "expresion": "estero",
+  "tipo": "palabra del campo chileno",
+  "significado": "Curso de agua natural de caudal menor que un río.",
+  "uso": "«El estero se seca en verano.»"
+ },
+ {
+  "expresion": "majada",
+  "tipo": "palabra del campo chileno",
+  "significado": "Rebaño de ovejas o cabras; también el lugar donde se recogen de noche.",
+  "uso": "«La majada baja de la cordillera en otoño.»"
+ },
+ {
+  "expresion": "piño",
+  "tipo": "palabra del campo chileno",
+  "significado": "Grupo de animales que se mueve junto, especialmente vacunos u ovinos.",
+  "uso": "«Arreamos el piño hasta el corral.»"
+ },
+ {
+  "expresion": "trilla a yegua",
+  "tipo": "labor o faena",
+  "significado": "Trilla tradicional en que yeguas corren en círculo sobre las espigas en una era para separar el grano.",
+  "uso": "Hoy se practica sobre todo como fiesta costumbrista en verano."
+ },
+ {
+  "expresion": "era",
+  "tipo": "construcción rural",
+  "significado": "Espacio circular de suelo apisonado o cercado donde se trilla el grano.",
+  "uso": "«Armaron la era para la trilla del domingo.»"
+ },
+ {
+  "expresion": "aventar",
+  "tipo": "labor o faena",
+  "significado": "Lanzar al aire el grano trillado para que el viento separe la paja y el polvo.",
+  "uso": "«Esperamos la tarde con viento para aventar.»"
+ },
+ {
+  "expresion": "gavilla",
+  "tipo": "palabra del campo chileno",
+  "significado": "Manojo de mieses cortadas y atadas.",
+  "uso": "«Juntaban las gavillas antes de llevarlas a la era.»"
+ },
+ {
+  "expresion": "rodeo",
+  "tipo": "labor o faena",
+  "significado": "Reunión del ganado en un lugar para contarlo, marcarlo o apartarlo; también el deporte tradicional derivado de esa faena.",
+  "uso": "«En el rodeo de primavera se marcan los terneros.»"
+ },
+ {
+  "expresion": "aparta",
+  "tipo": "labor o faena",
+  "significado": "Faena de separar animales de un rodeo según dueño, edad o destino.",
+  "uso": "«Mañana hacemos la aparta de los novillos.»"
+ },
+ {
+  "expresion": "marcación",
+  "tipo": "labor o faena",
+  "significado": "Faena de marcar o identificar al ganado, tradicionalmente con fierro y hoy también con crotales.",
+  "uso": "«La marcación es en noviembre y viene toda la familia.»"
+ },
+ {
+  "expresion": "veranada",
+  "tipo": "palabra del campo chileno",
+  "significado": "Campo de altura donde se lleva el ganado a pastar durante el verano.",
+  "uso": "«Las cabras suben a la veranada en diciembre.»"
+ },
+ {
+  "expresion": "invernada",
+  "tipo": "palabra del campo chileno",
+  "significado": "Campo bajo donde permanece el ganado en invierno; también el ganado que se engorda allí.",
+  "uso": "«Volvimos a la invernada antes de las primeras nevadas.»"
+ },
+ {
+  "expresion": "trashumancia",
+  "tipo": "labor o faena",
+  "significado": "Movimiento estacional del ganado y sus cuidadores entre invernadas y veranadas.",
+  "uso": "Se conserva entre crianceros del norte chico y la cordillera."
+ },
+ {
+  "expresion": "crianceros",
+  "tipo": "oficio o persona",
+  "significado": "Personas que se dedican a la crianza de ganado menor, sobre todo cabras, en sistemas extensivos.",
+  "uso": "«Los crianceros de Coquimbo hacen queso de cabra.»"
+ },
+ {
+  "expresion": "arriero",
+  "tipo": "oficio o persona",
+  "significado": "Persona que conduce animales de carga o ganado por caminos y cordillera.",
+  "uso": "«El arriero conoce todos los pasos de la cordillera.»"
+ },
+ {
+  "expresion": "baqueano",
+  "tipo": "oficio o persona",
+  "significado": "Persona que conoce a fondo un territorio y sus caminos y sirve de guía.",
+  "uso": "«Sin un baqueano no cruces ese paso.»"
+ },
+ {
+  "expresion": "huaso",
+  "tipo": "oficio o persona",
+  "significado": "Hombre de campo de la zona central, asociado a la equitación y las tradiciones rurales.",
+  "uso": "«Los huasos desfilaron con manta y chupalla.»"
+ },
+ {
+  "expresion": "capataz",
+  "tipo": "oficio o persona",
+  "significado": "Persona que dirige y supervisa a un grupo de trabajadores en las faenas del predio.",
+  "uso": "«El capataz reparte las tareas a primera hora.»"
+ },
+ {
+  "expresion": "mayordomo",
+  "tipo": "oficio o persona",
+  "significado": "Encargado general de un fundo que administra las labores por cuenta del dueño.",
+  "uso": "«El mayordomo lleva las cuentas de la cosecha.»"
+ },
+ {
+  "expresion": "temporero",
+  "tipo": "oficio o persona",
+  "significado": "Trabajador o trabajadora contratada por temporada, sobre todo en cosecha y packing de fruta.",
+  "uso": "«En febrero llegan los temporeros para la uva.»"
+ },
+ {
+  "expresion": "mediero",
+  "tipo": "oficio o persona",
+  "significado": "Persona que trabaja la tierra de otro y reparte con el dueño la cosecha o las ganancias.",
+  "uso": "«Siembra a medias con el vecino: es mediero.»"
+ },
+ {
+  "expresion": "inquilino",
+  "tipo": "oficio o persona",
+  "significado": "Histórico: trabajador que vivía en el fundo con una casa y un pedazo de tierra a cambio de trabajo, figura del antiguo sistema de hacienda.",
+  "uso": "Aparece en relatos e historia rural anteriores a la reforma agraria."
+ },
+ {
+  "expresion": "afuerino",
+  "tipo": "oficio o persona",
+  "significado": "Histórico: trabajador agrícola que no residía en el fundo y llegaba por temporadas.",
+  "uso": "Se usa en textos de historia agraria chilena."
+ },
+ {
+  "expresion": "peón",
+  "tipo": "oficio o persona",
+  "significado": "Trabajador que realiza labores manuales en el campo, en general por jornal.",
+  "uso": "«Contrataron dos peones para la limpia.»"
+ },
+ {
+  "expresion": "tractorista",
+  "tipo": "oficio o persona",
+  "significado": "Persona que opera el tractor y sus implementos en las labores del predio.",
+  "uso": "«El tractorista empieza a rastrear temprano.»"
+ },
+ {
+  "expresion": "parcelero",
+  "tipo": "oficio o persona",
+  "significado": "Persona que trabaja una parcela, en especial las surgidas de la reforma agraria.",
+  "uso": "«Los parceleros se organizaron en cooperativa.»"
+ },
+ {
+  "expresion": "pequeño agricultor",
+  "tipo": "oficio o persona",
+  "significado": "Productor con superficie y recursos reducidos, generalmente con trabajo familiar.",
+  "uso": "Término frecuente en programas de fomento rural."
+ },
+ {
+  "expresion": "hacienda",
+  "tipo": "palabra del campo chileno",
+  "significado": "Histórico: gran propiedad rural del sistema agrario colonial y republicano.",
+  "uso": "Aparece en relatos sobre el Chile rural antes de la reforma agraria."
+ },
+ {
+  "expresion": "fundo",
+  "tipo": "palabra del campo chileno",
+  "significado": "Propiedad rural de tamaño mediano o grande.",
+  "uso": "«Trabajó treinta años en el mismo fundo.»"
+ },
+ {
+  "expresion": "parcela",
+  "tipo": "palabra del campo chileno",
+  "significado": "Predio rural de menor tamaño, hoy también usado para residencia en el campo.",
+  "uso": "«Compramos una parcela con un poco de agua.»"
+ },
+ {
+  "expresion": "hijuela",
+  "tipo": "palabra del campo chileno",
+  "significado": "Porción de terreno resultante de la división de un predio mayor.",
+  "uso": "«La hijuela de mi abuelo da al estero.»"
+ },
+ {
+  "expresion": "rulo",
+  "tipo": "palabra del campo chileno",
+  "significado": "Terreno de secano que depende solo de la lluvia, sin acceso a riego.",
+  "uso": "«En el rulo solo se siembra trigo y garbanzo.»"
+ },
+ {
+  "expresion": "secano",
+  "tipo": "palabra del campo chileno",
+  "significado": "Zona o terreno agrícola sin riego que depende de las precipitaciones.",
+  "uso": "«El secano costero sufrió la sequía.»"
+ },
+ {
+  "expresion": "vega",
+  "tipo": "palabra del campo chileno",
+  "significado": "Terreno bajo y húmedo con pasto verde casi todo el año.",
+  "uso": "«En la vega siempre hay pasto para los animales.»"
+ },
+ {
+  "expresion": "bajo",
+  "tipo": "palabra del campo chileno",
+  "significado": "Parte más baja de un terreno donde se acumula humedad o agua.",
+  "uso": "«El bajo se anega cuando llueve mucho.»"
+ },
+ {
+  "expresion": "loma",
+  "tipo": "palabra del campo chileno",
+  "significado": "Elevación suave del terreno.",
+  "uso": "«Las viñas están en la loma que mira al norte.»"
+ },
+ {
+  "expresion": "quebrada",
+  "tipo": "palabra del campo chileno",
+  "significado": "Hendidura estrecha entre cerros por donde a veces corre agua.",
+  "uso": "«Las cabras se meten en la quebrada.»"
+ },
+ {
+  "expresion": "rastrojo",
+  "tipo": "palabra del campo chileno",
+  "significado": "Restos de tallos y hojas que quedan en el suelo tras la cosecha.",
+  "uso": "«Los animales comen el rastrojo del maíz.»"
+ },
+ {
+  "expresion": "barbecho",
+  "tipo": "palabra del campo chileno",
+  "significado": "Terreno que se deja sin sembrar durante un período, a veces labrado, para que recupere humedad y fertilidad.",
+  "uso": "«Ese potrero quedó en barbecho este año.»"
+ },
+ {
+  "expresion": "talaje",
+  "tipo": "palabra del campo chileno",
+  "significado": "Pastoreo de animales en campo ajeno a cambio de un pago; también el pago mismo.",
+  "uso": "«Le pago talaje al vecino por las vacas.»"
+ },
+ {
+  "expresion": "arado de palo",
+  "tipo": "herramienta o implemento",
+  "significado": "Arado tradicional de madera, tirado por bueyes, que abre el suelo sin voltearlo.",
+  "uso": "Aún se ve en pequeños predios de la precordillera y el sur."
+ },
+ {
+  "expresion": "yunta",
+  "tipo": "palabra del campo chileno",
+  "significado": "Par de bueyes u otros animales uncidos para trabajar juntos.",
+  "uso": "«Aró la ladera con la yunta.»"
+ },
+ {
+  "expresion": "yugo",
+  "tipo": "herramienta o implemento",
+  "significado": "Pieza de madera que une a dos bueyes por la cabeza o el cuello para tirar del arado o la carreta.",
+  "uso": "«El yugo lo talló mi abuelo.»"
+ },
+ {
+  "expresion": "picana",
+  "tipo": "herramienta o implemento",
+  "significado": "Vara larga con punta usada tradicionalmente para guiar a los bueyes.",
+  "uso": "«El boyero camina con la picana al lado de la yunta.»"
+ },
+ {
+  "expresion": "boyero",
+  "tipo": "oficio o persona",
+  "significado": "Persona que guía y cuida los bueyes.",
+  "uso": "«El boyero adelanta a la yunta en el camino.»"
+ },
+ {
+  "expresion": "carreta",
+  "tipo": "herramienta o implemento",
+  "significado": "Vehículo de dos ruedas tirado por bueyes o caballos para transportar carga.",
+  "uso": "«Llevaban el trigo en carreta al molino.»"
+ },
+ {
+  "expresion": "azadón",
+  "tipo": "herramienta o implemento",
+  "significado": "Herramienta de hoja ancha y mango largo usada para cavar, desmalezar y mover tierra.",
+  "uso": "«Con el azadón se limpia la chacra.»"
+ },
+ {
+  "expresion": "chuzo",
+  "tipo": "herramienta o implemento",
+  "significado": "Barra de fierro pesada con punta, usada para hacer hoyos en suelo duro o remover piedras.",
+  "uso": "«Para el hoyo del poste se necesita el chuzo.»"
+ },
+ {
+  "expresion": "horqueta",
+  "tipo": "herramienta o implemento",
+  "significado": "Horquilla de varios dientes para mover paja, pasto o estiércol; también rama en forma de Y.",
+  "uso": "«Con la horqueta se da vuelta el compost.»"
+ },
+ {
+  "expresion": "pala",
+  "tipo": "herramienta o implemento",
+  "significado": "Herramienta de hoja ancha para cavar, levantar y trasladar tierra u otros materiales.",
+  "uso": "«Pásame la pala de punta.»"
+ },
+ {
+  "expresion": "rastrillo",
+  "tipo": "herramienta o implemento",
+  "significado": "Herramienta con dientes para nivelar la tierra o juntar hojas y restos.",
+  "uso": "«Pasa el rastrillo antes de sembrar.»"
+ },
+ {
+  "expresion": "echona",
+  "tipo": "herramienta o implemento",
+  "significado": "Hoz de hoja curva para segar mieses o pasto a mano.",
+  "uso": "«Segaban el trigo con echona.»"
+ },
+ {
+  "expresion": "guadaña",
+  "tipo": "herramienta o implemento",
+  "significado": "Herramienta de hoja larga y curva con mango largo para cortar pasto a ras de suelo.",
+  "uso": "«Cortó el pasto del cerco con guadaña.»"
+ },
+ {
+  "expresion": "tijera de podar",
+  "tipo": "herramienta o implemento",
+  "significado": "Tijera de mano para cortar ramas y brotes en la poda.",
+  "uso": "«Desinfecta la tijera de podar entre planta y planta.»"
+ },
+ {
+  "expresion": "serrucho de poda",
+  "tipo": "herramienta o implemento",
+  "significado": "Sierra de mano con dientes especiales para cortar ramas más gruesas.",
+  "uso": "Se usa en poda de frutales y viñas."
+ },
+ {
+  "expresion": "hachuela",
+  "tipo": "herramienta o implemento",
+  "significado": "Hacha pequeña de una mano.",
+  "uso": "«Con la hachuela se parte la leña menuda.»"
+ },
+ {
+  "expresion": "carretilla",
+  "tipo": "herramienta o implemento",
+  "significado": "Vehículo de mano de una rueda para trasladar tierra, abono o herramientas.",
+  "uso": "«Llena la carretilla con compost.»"
+ },
+ {
+  "expresion": "rastra",
+  "tipo": "herramienta o implemento",
+  "significado": "Implemento que se pasa sobre el suelo arado para mullirlo y nivelarlo.",
+  "uso": "«Hay que pasar la rastra dos veces.»"
+ },
+ {
+  "expresion": "rastrear",
+  "tipo": "labor o faena",
+  "significado": "Pasar la rastra para desmenuzar terrones y preparar la cama de semillas.",
+  "uso": "«Mañana rastreamos el potrero del trigo.»"
+ },
+ {
+  "expresion": "sembradora",
+  "tipo": "herramienta o implemento",
+  "significado": "Máquina que deposita la semilla en el suelo a una distancia y profundidad determinadas.",
+  "uso": "«Arrendamos la sembradora a la cooperativa.»"
+ },
+ {
+  "expresion": "enfardadora",
+  "tipo": "herramienta o implemento",
+  "significado": "Máquina que compacta y amarra el pasto o la paja en fardos.",
+  "uso": "«La enfardadora pasa cuando el pasto está seco.»"
+ },
+ {
+  "expresion": "fardo",
+  "tipo": "producto o preparación",
+  "significado": "Bloque compacto de pasto o paja amarrado para almacenarlo y transportarlo.",
+  "uso": "«Compramos fardos de alfalfa para el invierno.»"
+ },
+ {
+  "expresion": "parva",
+  "tipo": "producto o preparación",
+  "significado": "Montón de mieses o pasto amontonado en el campo.",
+  "uso": "«Hicieron la parva al lado de la era.»"
+ },
+ {
+  "expresion": "ensilaje",
+  "tipo": "producto o preparación",
+  "significado": "Forraje picado y conservado por fermentación en ausencia de aire.",
+  "uso": "«El ensilaje de maíz se abre en invierno.»"
+ },
+ {
+  "expresion": "cuadra",
+  "tipo": "medida tradicional",
+  "significado": "Medida tradicional de superficie equivalente a una cuadra cuadrada; su valor varió según época y lugar.",
+  "uso": "«Tiene diez cuadras de riego.»"
+ },
+ {
+  "expresion": "fanega",
+  "tipo": "medida tradicional",
+  "significado": "Antigua medida de capacidad para granos y, por extensión, de superficie sembrable; su equivalencia variaba por zona.",
+  "uso": "«Cosechó tantas fanegas de trigo.»"
+ },
+ {
+  "expresion": "almud",
+  "tipo": "medida tradicional",
+  "significado": "Antigua medida de capacidad para granos, fracción de la fanega, con valor variable según la zona.",
+  "uso": "«Vendía porotos por almud en la feria.»"
+ },
+ {
+  "expresion": "vara",
+  "tipo": "medida tradicional",
+  "significado": "Antigua medida de longitud de origen castellano, usada para medir terrenos y telas.",
+  "uso": "Aparece en escrituras antiguas de predios."
+ },
+ {
+  "expresion": "legua",
+  "tipo": "medida tradicional",
+  "significado": "Antigua medida de distancia que se recorría a pie o a caballo en alrededor de una hora.",
+  "uso": "«El pueblo queda a dos leguas.»"
+ },
+ {
+  "expresion": "quintal",
+  "tipo": "medida tradicional",
+  "significado": "Medida tradicional de peso; en el uso actual suele significar quintal métrico.",
+  "uso": "«El trigo se paga por quintal.»"
+ },
+ {
+  "expresion": "arroba",
+  "tipo": "medida tradicional",
+  "significado": "Antigua medida de peso y de volumen para vino y aceite, de valor variable.",
+  "uso": "Aparece en documentos coloniales de comercio de vino."
+ },
+ {
+  "expresion": "regadores (medida)",
+  "tipo": "medida tradicional",
+  "significado": "Unidad tradicional de caudal de agua usada para expresar derechos de riego en un canal; su valor depende del canal.",
+  "uso": "«El predio tiene dos regadores del canal.»"
+ },
+ {
+  "expresion": "acción de agua",
+  "tipo": "palabra del campo chileno",
+  "significado": "Parte proporcional del caudal de un canal que corresponde a un usuario dentro de su organización.",
+  "uso": "«Compró la parcela con tres acciones de agua.»"
+ },
+ {
+  "expresion": "pirca",
+  "tipo": "construcción rural",
+  "significado": "Muro bajo de piedras superpuestas sin mortero para cercar terrenos o contener tierra.",
+  "uso": "«Las pircas del cerro son de los abuelos.»"
+ },
+ {
+  "expresion": "galpón",
+  "tipo": "construcción rural",
+  "significado": "Construcción amplia, techada, para guardar maquinaria, cosecha, forraje o animales.",
+  "uso": "«Guarda el tractor en el galpón.»"
+ },
+ {
+  "expresion": "bodega",
+  "tipo": "construcción rural",
+  "significado": "Recinto cerrado para almacenar productos, insumos o vino.",
+  "uso": "«La bodega de vino es de adobe.»"
+ },
+ {
+  "expresion": "corral",
+  "tipo": "construcción rural",
+  "significado": "Espacio cercado para encerrar animales.",
+  "uso": "«Junta las ovejas en el corral.»"
+ },
+ {
+  "expresion": "manga",
+  "tipo": "construcción rural",
+  "significado": "Pasillo estrecho de palos o tablas por donde pasan los animales uno a uno para manejarlos.",
+  "uso": "«Pasamos los vacunos por la manga para vacunarlos.»"
+ },
+ {
+  "expresion": "bañadero",
+  "tipo": "construcción rural",
+  "significado": "Pileta o pasillo con líquido por donde se hace pasar al ganado para tratamientos sanitarios externos.",
+  "uso": "Se ve en estancias ovejeras del sur."
+ },
+ {
+  "expresion": "ramada",
+  "tipo": "construcción rural",
+  "significado": "Cobertizo hecho de palos y ramas para dar sombra; también el local de fiesta en las celebraciones patrias.",
+  "uso": "«Bajo la ramada se secan los ajos.»"
+ },
+ {
+  "expresion": "enramada",
+  "tipo": "construcción rural",
+  "significado": "Techo de ramas sobre postes que da sombra a personas, animales o productos.",
+  "uso": "«Pusimos una enramada para las gallinas.»"
+ },
+ {
+  "expresion": "quincho",
+  "tipo": "construcción rural",
+  "significado": "Construcción techada y abierta para reuniones y asados.",
+  "uso": "«Celebramos la cosecha en el quincho.»"
+ },
+ {
+  "expresion": "tranquera",
+  "tipo": "construcción rural",
+  "significado": "Puerta rústica de palos en un cerco, que se abre para el paso de animales o vehículos.",
+  "uso": "«Cierra la tranquera para que no salgan las vacas.»"
+ },
+ {
+  "expresion": "cerco",
+  "tipo": "construcción rural",
+  "significado": "Cerca de alambre, palos o vegetación que delimita un terreno.",
+  "uso": "«Hay que arreglar el cerco del potrero.»"
+ },
+ {
+  "expresion": "alambrada",
+  "tipo": "construcción rural",
+  "significado": "Cerco hecho con hilos de alambre tensados sobre postes.",
+  "uso": "«Cambiaron la alambrada por una de púas.»"
+ },
+ {
+  "expresion": "rancho",
+  "tipo": "construcción rural",
+  "significado": "Vivienda rural sencilla, a veces con techo de paja o totora.",
+  "uso": "«El rancho de la veranada tiene fogón.»"
+ },
+ {
+  "expresion": "fogón",
+  "tipo": "construcción rural",
+  "significado": "Lugar para hacer fuego y cocinar, dentro o fuera de la casa.",
+  "uso": "«Conversamos alrededor del fogón.»"
+ },
+ {
+  "expresion": "horno de barro",
+  "tipo": "construcción rural",
+  "significado": "Horno tradicional hecho de barro y paja, calentado con leña, para pan y otros alimentos.",
+  "uso": "«El pan amasado sale del horno de barro.»"
+ },
+ {
+  "expresion": "gallinero",
+  "tipo": "construcción rural",
+  "significado": "Recinto para criar y resguardar gallinas.",
+  "uso": "«Cierra el gallinero por los zorros.»"
+ },
+ {
+  "expresion": "chiquero",
+  "tipo": "construcción rural",
+  "significado": "Corral o recinto donde se crían cerdos.",
+  "uso": "«El chiquero queda lejos de la casa.»"
+ },
+ {
+  "expresion": "adobe",
+  "tipo": "producto o preparación",
+  "significado": "Ladrillo de barro y paja secado al sol, usado en construcciones rurales tradicionales.",
+  "uso": "«Las casas del fundo son de adobe.»"
+ },
+ {
+  "expresion": "quincha",
+  "tipo": "construcción rural",
+  "significado": "Técnica constructiva de entramado de madera o caña relleno de barro.",
+  "uso": "Se encuentra en casas patrimoniales del valle central."
+ },
+ {
+  "expresion": "chicha",
+  "tipo": "producto o preparación",
+  "significado": "Bebida fermentada de uva o manzana, típica de la zona central y sur.",
+  "uso": "«La chicha de manzana es del sur.»"
+ },
+ {
+  "expresion": "chicha de maíz",
+  "tipo": "producto o preparación",
+  "significado": "Bebida tradicional fermentada a base de maíz, de origen andino.",
+  "uso": "Se elabora en comunidades del norte."
+ },
+ {
+  "expresion": "mote",
+  "tipo": "producto o preparación",
+  "significado": "Trigo cocido y pelado; también se dice del maíz preparado de forma similar.",
+  "uso": "«Mote con huesillo para el calor.»"
+ },
+ {
+  "expresion": "huesillo",
+  "tipo": "producto o preparación",
+  "significado": "Durazno deshidratado entero que se rehidrata para preparar bebidas y postres.",
+  "uso": "«Los huesillos se remojan desde la noche.»"
+ },
+ {
+  "expresion": "charqui",
+  "tipo": "producto o preparación",
+  "significado": "Carne salada y secada al sol o al aire para conservarla.",
+  "uso": "«El charqui se usa en la charquicán.»"
+ },
+ {
+  "expresion": "harina tostada",
+  "tipo": "producto o preparación",
+  "significado": "Harina de trigo tostado, tradicional en la alimentación campesina.",
+  "uso": "«Ulpo con harina tostada para el desayuno.»"
+ },
+ {
+  "expresion": "pan amasado",
+  "tipo": "producto o preparación",
+  "significado": "Pan casero hecho a mano y cocido en horno, típico del campo.",
+  "uso": "«El pan amasado se vende en la orilla del camino.»"
+ },
+ {
+  "expresion": "queso de cabra",
+  "tipo": "producto o preparación",
+  "significado": "Queso elaborado con leche de cabra, tradicional entre crianceros.",
+  "uso": "«El queso de cabra se vende en la carretera.»"
+ },
+ {
+  "expresion": "merkén",
+  "tipo": "producto o preparación",
+  "significado": "Condimento mapuche de ají ahumado y molido, a veces con semillas tostadas.",
+  "uso": "«Le echa merkén a la cazuela.»"
+ },
+ {
+  "expresion": "chuchoca",
+  "tipo": "producto o preparación",
+  "significado": "Maíz cocido, secado y molido grueso, usado en sopas y guisos.",
+  "uso": "«La chuchoca va en la cazuela.»"
+ },
+ {
+  "expresion": "descarozado",
+  "tipo": "producto o preparación",
+  "significado": "Fruta, sobre todo durazno, seca a la que se le ha quitado el carozo.",
+  "uso": "«Los descarozados se venden en el mercado.»"
+ },
+ {
+  "expresion": "orejones",
+  "tipo": "producto o preparación",
+  "significado": "Fruta cortada y secada, en especial damascos y duraznos.",
+  "uso": "«Hizo orejones con los damascos que sobraron.»"
+ },
+ {
+  "expresion": "arrope",
+  "tipo": "producto o preparación",
+  "significado": "Jarabe espeso obtenido por cocción prolongada del jugo de uva o de otras frutas.",
+  "uso": "Se prepara en zonas del norte chico."
+ },
+ {
+  "expresion": "mermelada casera",
+  "tipo": "producto o preparación",
+  "significado": "Conserva de fruta cocida con azúcar, hecha en casa.",
+  "uso": "«Con las moras hicimos mermelada.»"
+ },
+ {
+  "expresion": "guano",
+  "tipo": "producto o preparación",
+  "significado": "Estiércol de animales usado como abono; en origen, depósitos de aves marinas.",
+  "uso": "«Échale guano de cabra a la huerta.»"
+ },
+ {
+  "expresion": "purín",
+  "tipo": "producto o preparación",
+  "significado": "Mezcla líquida de orina, estiércol y agua de lavado de establos.",
+  "uso": "Se maneja en lecherías del sur."
+ },
+ {
+  "expresion": "chancho",
+  "tipo": "palabra del campo chileno",
+  "significado": "Cerdo.",
+  "uso": "«Engordamos un chancho para el invierno.»"
+ },
+ {
+  "expresion": "ternero",
+  "tipo": "palabra del campo chileno",
+  "significado": "Cría de vaca hasta el destete.",
+  "uso": "«El ternero ya está mamando bien.»"
+ },
+ {
+  "expresion": "vaquilla",
+  "tipo": "palabra del campo chileno",
+  "significado": "Hembra bovina joven que aún no ha parido.",
+  "uso": "«Las vaquillas se cubren en primavera.»"
+ },
+ {
+  "expresion": "novillo",
+  "tipo": "palabra del campo chileno",
+  "significado": "Macho bovino joven castrado, destinado generalmente a carne.",
+  "uso": "«Vendimos los novillos en la feria.»"
+ },
+ {
+  "expresion": "cordero",
+  "tipo": "palabra del campo chileno",
+  "significado": "Cría de oveja de menos de un año.",
+  "uso": "«El cordero magallánico es famoso.»"
+ },
+ {
+  "expresion": "chivato",
+  "tipo": "palabra del campo chileno",
+  "significado": "Cría de cabra; en algunas zonas, macho cabrío joven.",
+  "uso": "«El chivato se crió en la majada.»"
+ },
+ {
+  "expresion": "feria ganadera",
+  "tipo": "palabra del campo chileno",
+  "significado": "Recinto donde se remata ganado vivo.",
+  "uso": "«El martes hay feria ganadera en el pueblo.»"
+ },
+ {
+  "expresion": "remate",
+  "tipo": "labor o faena",
+  "significado": "Venta pública de animales o bienes al mejor postor.",
+  "uso": "«En el remate se pagó bien el novillo.»"
+ },
+ {
+  "expresion": "esquila",
+  "tipo": "labor o faena",
+  "significado": "Faena de cortar la lana a las ovejas.",
+  "uso": "«La esquila se hace en primavera.»"
+ },
+ {
+  "expresion": "ordeña",
+  "tipo": "labor o faena",
+  "significado": "Faena de extraer la leche de vacas, cabras u ovejas.",
+  "uso": "«La ordeña es a las cinco de la mañana.»"
+ },
+ {
+  "expresion": "vendimia",
+  "tipo": "labor o faena",
+  "significado": "Cosecha de la uva para vino.",
+  "uso": "«En la vendimia se contrata mucha gente.»"
+ },
+ {
+  "expresion": "pisa de uva",
+  "tipo": "labor o faena",
+  "significado": "Práctica tradicional de aplastar la uva con los pies para extraer el mosto.",
+  "uso": "Hoy se recrea en fiestas de la vendimia."
+ },
+ {
+  "expresion": "raleo",
+  "tipo": "labor o faena",
+  "significado": "Eliminación de parte de los frutos o plantas para que los restantes crezcan mejor.",
+  "uso": "«El raleo del durazno se hace en primavera.»"
+ },
+ {
+  "expresion": "desbrote",
+  "tipo": "labor o faena",
+  "significado": "Eliminación de brotes no deseados en vides, frutales u hortalizas.",
+  "uso": "«Toca desbrotar las parras.»"
+ },
+ {
+  "expresion": "amarra",
+  "tipo": "labor o faena",
+  "significado": "Labor de atar las ramas o sarmientos a los alambres o tutores.",
+  "uso": "«Después de la poda viene la amarra.»"
+ },
+ {
+  "expresion": "aporca",
+  "tipo": "labor o faena",
+  "significado": "Acción de arrimar tierra al pie de las plantas para afirmarlas y cubrir raíces o tubérculos.",
+  "uso": "«Hay que aporcar las papas.»"
+ },
+ {
+  "expresion": "limpia",
+  "tipo": "labor o faena",
+  "significado": "Eliminación manual de malezas en un cultivo.",
+  "uso": "«La limpia de la chacra se hace con azadón.»"
+ },
+ {
+  "expresion": "almácigo",
+  "tipo": "palabra del campo chileno",
+  "significado": "Lugar o bandeja donde se siembran semillas para obtener plantas que luego se trasplantan.",
+  "uso": "«Ya están listos los almácigos de tomate.»"
+ },
+ {
+  "expresion": "trasplante",
+  "tipo": "labor o faena",
+  "significado": "Paso de una planta desde el almácigo al lugar definitivo de cultivo.",
+  "uso": "«El trasplante se hace al atardecer.»"
+ },
+ {
+  "expresion": "minga",
+  "tipo": "labor o faena",
+  "significado": "Trabajo colectivo y solidario entre vecinos, devuelto con comida y ayuda recíproca; muy arraigado en Chiloé.",
+  "uso": "«Hicieron una minga para tirar la casa.»"
+ },
+ {
+  "expresion": "mingaco",
+  "tipo": "labor o faena",
+  "significado": "Trabajo comunitario de ayuda mutua en faenas agrícolas, retribuido con comida y fiesta.",
+  "uso": "Se usa en el centro-sur y sur de Chile."
+ },
+ {
+  "expresion": "vuelta de mano",
+  "tipo": "labor o faena",
+  "significado": "Ayuda recíproca entre vecinos: hoy uno ayuda y mañana recibe ayuda.",
+  "uso": "«Le debo una vuelta de mano por la cosecha.»"
+ },
+ {
+  "expresion": "curanto",
+  "tipo": "producto o preparación",
+  "significado": "Preparación tradicional de Chiloé de mariscos, carnes y papas cocidas en un hoyo con piedras calientes.",
+  "uso": "Se asocia a la minga y a celebraciones comunitarias."
+ },
+ {
+  "expresion": "palafito",
+  "tipo": "construcción rural",
+  "significado": "Vivienda sobre pilotes a orillas del agua, característica de Chiloé.",
+  "uso": "Forma parte del patrimonio rural y costero del sur."
+ },
+ {
+  "expresion": "chupalla",
+  "tipo": "palabra del campo chileno",
+  "significado": "Sombrero de paja tradicional del campesino de la zona central.",
+  "uso": "«Trabaja al sol con chupalla.»"
+ },
+ {
+  "expresion": "manta",
+  "tipo": "palabra del campo chileno",
+  "significado": "Prenda tradicional de lana que se usa sobre los hombros.",
+  "uso": "«Para el frío de la mañana, la manta.»"
+ },
+ {
+  "expresion": "aperos",
+  "tipo": "herramienta o implemento",
+  "significado": "Conjunto de arreos y utensilios para montar o para el trabajo agrícola con animales.",
+  "uso": "«Guarda los aperos en la bodega.»"
+ },
+ {
+  "expresion": "lazo",
+  "tipo": "herramienta o implemento",
+  "significado": "Cuerda trenzada con una lazada en un extremo para atrapar animales.",
+  "uso": "«Lanzó el lazo y atrapó al ternero.»"
+ },
+ {
+  "expresion": "chiporro",
+  "tipo": "palabra del campo chileno",
+  "significado": "Lana corta y crespa de un cordero joven; también el cordero mismo.",
+  "uso": "«El chiporro se esquila por primera vez.»"
+ },
+ {
+  "expresion": "helada negra",
+  "tipo": "palabra del campo chileno",
+  "significado": "Helada que daña los cultivos sin formar escarcha visible, por aire muy seco.",
+  "uso": "«Fue helada negra: no se vio blanco, pero se quemó todo.»"
+ },
+ {
+  "expresion": "escarcha",
+  "tipo": "palabra del campo chileno",
+  "significado": "Capa de hielo fino que se forma sobre plantas y suelo en noches frías y despejadas.",
+  "uso": "«Amaneció con escarcha en el potrero.»"
+ },
+ {
+  "expresion": "puelche",
+  "tipo": "palabra del campo chileno",
+  "significado": "Viento seco y cálido que baja desde la cordillera hacia los valles.",
+  "uso": "«Con el puelche se secan los pastos.»"
+ },
+ {
+  "expresion": "temporal",
+  "tipo": "palabra del campo chileno",
+  "significado": "Período de lluvias intensas y viento fuerte.",
+  "uso": "«El temporal tumbó los árboles del camino.»"
+ },
+ {
+  "expresion": "camanchaca",
+  "tipo": "palabra del campo chileno",
+  "significado": "Neblina costera espesa del norte de Chile.",
+  "uso": "«Con atrapanieblas se capta el agua de la camanchaca.»"
+ }
+]

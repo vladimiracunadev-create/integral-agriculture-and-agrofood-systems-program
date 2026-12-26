@@ -1,0 +1,872 @@
+[
+ {
+  "termino": "huerto",
+  "simple": "Lugar pequeño donde se cultivan verduras, hierbas y a veces frutas para comer en casa, la escuela o el barrio.",
+  "tecnica": "Superficie de cultivo de pequeña escala destinada principalmente a hortalizas, aromáticas y frutales menores, manejada a mano para autoconsumo, educación o intercambio, con alta diversidad de especies y rotación frecuente.",
+  "confundir": "Huerta suele usarse como sinónimo en Chile; un predio agrícola comercial, en cambio, produce a mayor escala para vender.",
+  "ingles": "vegetable garden",
+  "bloques": [
+   "B01",
+   "B02",
+   "B03"
+  ]
+ },
+ {
+  "termino": "semilla",
+  "simple": "Parte de la planta que guarda un bebé vegetal y su alimento; si tiene agua, aire y temperatura adecuada, puede germinar.",
+  "tecnica": "Óvulo fecundado y maduro de las plantas con semilla, formado por embrión, tejido de reserva (endospermo o cotiledones) y cubierta seminal o testa, capaz de mantenerse en reposo y originar una nueva planta.",
+  "confundir": "No es lo mismo que el fruto: el fruto es el órgano que contiene y protege a las semillas.",
+  "ingles": "seed",
+  "bloques": [
+   "B01",
+   "B02"
+  ]
+ },
+ {
+  "termino": "germinación",
+  "simple": "Momento en que la semilla despierta, se hincha con agua y saca su primera raíz.",
+  "tecnica": "Proceso fisiológico que comienza con la imbibición de la semilla, reactiva su metabolismo y culmina con la emergencia de la radícula a través de la cubierta seminal; depende de agua, oxígeno, temperatura y, en algunas especies, de luz.",
+  "confundir": "Germinar no es lo mismo que emerger: la emergencia es cuando la plántula asoma sobre el suelo, días después.",
+  "ingles": "germination",
+  "bloques": [
+   "B01"
+  ]
+ },
+ {
+  "termino": "plántula",
+  "simple": "Planta muy joven que acaba de nacer de una semilla y todavía es frágil.",
+  "tecnica": "Estado inicial del desarrollo vegetal posterior a la germinación, en que la planta depende parcialmente de las reservas de la semilla y forma sus primeras hojas verdaderas y su sistema radical inicial.",
+  "confundir": "Se diferencia del plantín: el plantín es la plántula criada en almácigo o vivero lista para trasplantar.",
+  "ingles": "seedling",
+  "bloques": [
+   "B01",
+   "B02"
+  ]
+ },
+ {
+  "termino": "almácigo",
+  "simple": "Lugar o bandeja donde se siembran semillas juntas para que crezcan protegidas antes de pasarlas al huerto.",
+  "tecnica": "Siembra concentrada en bandejas, cajones o platabandas con sustrato fino, en condiciones controladas de humedad y temperatura, para obtener plantines que luego se trasplantan a su lugar definitivo.",
+  "confundir": "No es lo mismo que siembra directa, donde la semilla se pone de inmediato en el lugar donde crecerá la planta.",
+  "ingles": "seedbed",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "semillero",
+  "simple": "Recipiente o bandeja con celdas donde se ponen semillas para que germinen y crezcan sus primeras hojas.",
+  "tecnica": "Contenedor o instalación para germinar semillas y criar plántulas en sus primeras etapas, frecuentemente bandejas alveoladas con sustrato liviano que facilitan el trasplante con cepellón intacto.",
+  "confundir": "También se llama semillero a quien produce semillas o al banco que las guarda; aquí designa el recipiente de germinación.",
+  "ingles": "seed tray",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "repique",
+  "simple": "Pasar una plantita muy pequeña desde un semillero lleno a un envase propio, con más espacio.",
+  "tecnica": "Trasplante temprano de plántulas desde un almácigo denso a contenedores individuales o más espaciados, para favorecer el desarrollo radical y reducir la competencia antes del trasplante definitivo.",
+  "confundir": "No es el trasplante definitivo al huerto: es un paso intermedio dentro del vivero o semillero.",
+  "ingles": "pricking out",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "trasplante",
+  "simple": "Cambiar una planta de lugar, por ejemplo de la bandeja al huerto, cuidando sus raíces.",
+  "tecnica": "Traslado de una planta desde el almácigo, contenedor o vivero hasta su lugar definitivo, procurando conservar el cepellón, reducir el estrés hídrico y regar inmediatamente para restablecer el contacto entre raíz y suelo.",
+  "ingles": "transplanting",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "aclimatación",
+  "simple": "Acostumbrar de a poco a una planta criada adentro al sol, el viento y el frío de afuera.",
+  "tecnica": "Exposición gradual de plantines producidos en ambiente protegido a las condiciones exteriores de radiación, viento y temperatura, para endurecer tejidos y disminuir el estrés y la mortalidad posteriores al trasplante.",
+  "confundir": "Se confunde con adaptación, que es un cambio heredado a lo largo de muchas generaciones.",
+  "ingles": "hardening off",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "sustrato para macetas",
+  "simple": "Material donde crecen las raíces en una maceta o bandeja; puede ser tierra de hojas, fibra de coco o mezclas.",
+  "tecnica": "Medio sólido, natural o artificial, que sostiene las raíces y aporta retención de agua, aireación y, según su composición, nutrientes; se caracteriza por su porosidad, densidad, pH, conductividad eléctrica y estabilidad física.",
+  "confundir": "No es lo mismo que suelo: el suelo es un cuerpo natural formado en el lugar, el sustrato se prepara o compra.",
+  "ingles": "potting mix",
+  "bloques": [
+   "B02",
+   "B03"
+  ]
+ },
+ {
+  "termino": "maceta",
+  "simple": "Recipiente con agujeros abajo donde se cultiva una planta.",
+  "tecnica": "Contenedor de volumen limitado para el cultivo de plantas, de arcilla, plástico, madera u otros materiales, que debe disponer de drenaje y un tamaño acorde con el sistema radical de la especie.",
+  "ingles": "pot",
+  "bloques": [
+   "B02",
+   "B03"
+  ]
+ },
+ {
+  "termino": "drenaje de maceta",
+  "simple": "Salida del agua que sobra por los agujeros de una maceta para que las raíces no se ahoguen.",
+  "tecnica": "Capacidad de un contenedor y su sustrato para evacuar el exceso de agua por gravedad a través de orificios basales, evitando la saturación que reduce el oxígeno disponible para las raíces y favorece pudriciones.",
+  "confundir": "Poner piedras al fondo no mejora el drenaje: puede elevar la zona saturada del sustrato.",
+  "ingles": "container drainage",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "bancal",
+  "simple": "Cama de tierra, a veces elevada y con bordes, donde se cultivan hortalizas.",
+  "tecnica": "Superficie de cultivo delimitada y a menudo elevada sobre el nivel del terreno, con suelo o mezcla mejorada, que concentra el manejo, mejora el drenaje y facilita el acceso sin pisar la zona de raíces.",
+  "confundir": "Se parece a la platabanda; el bancal elevado tiene bordes construidos y puede llegar a altura de mesa.",
+  "ingles": "raised bed",
+  "bloques": [
+   "B02",
+   "B03"
+  ]
+ },
+ {
+  "termino": "bancal elevado accesible",
+  "simple": "Cama de cultivo alta, a la altura de la cintura o de una silla de ruedas, para cultivar sin agacharse.",
+  "tecnica": "Estructura de cultivo de altura y ancho dimensionados para permitir el alcance cómodo desde posición sentada o de pie, con pasillos amplios y superficies firmes, como medida de accesibilidad universal en huertos.",
+  "ingles": "accessible raised bed",
+  "bloques": [
+   "B03"
+  ]
+ },
+ {
+  "termino": "compost",
+  "simple": "Abono oscuro que se forma cuando restos de comida vegetal y hojas se descomponen con ayuda de microbios.",
+  "tecnica": "Producto estabilizado de la descomposición aeróbica controlada de residuos orgánicos por microorganismos y fauna del suelo, rico en materia orgánica humificada, que mejora la estructura y la actividad biológica del suelo.",
+  "confundir": "No es lo mismo que el humus del suelo, que se forma naturalmente durante años; el compost inmaduro puede dañar plantas.",
+  "ingles": "compost",
+  "bloques": [
+   "B01",
+   "B02"
+  ]
+ },
+ {
+  "termino": "compostera",
+  "simple": "Recipiente o lugar donde se juntan restos vegetales para que se transformen en compost.",
+  "tecnica": "Contenedor o pila delimitada donde se gestionan residuos orgánicos mediante capas de materiales ricos en carbono y en nitrógeno, con aireación y humedad controladas para sostener la descomposición aeróbica.",
+  "ingles": "compost bin",
+  "bloques": [
+   "B02",
+   "B03"
+  ]
+ },
+ {
+  "termino": "relación carbono nitrógeno",
+  "simple": "Equilibrio entre materiales secos y cafés (hojas, cartón) y húmedos y verdes (restos de cocina) en el compost.",
+  "tecnica": "Cociente entre el contenido de carbono y de nitrógeno de un material orgánico; condiciona la velocidad de descomposición y la pérdida de nitrógeno en compostaje y la inmovilización temporal de nitrógeno al incorporar residuos al suelo.",
+  "confundir": "No indica cuánto abona un material, sino cómo y con qué rapidez se descompone.",
+  "ingles": "carbon to nitrogen ratio",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "lombricultura",
+  "simple": "Criar lombrices para que coman restos vegetales y produzcan un abono llamado humus de lombriz.",
+  "tecnica": "Crianza controlada de lombrices epigeas, habitualmente lombriz roja californiana, para transformar residuos orgánicos en vermicompost, manejando humedad, temperatura, alimentación y aireación del lecho. Su producto es el vermicompost o humus de lombriz.",
+  "ingles": "vermiculture",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "lombriz roja californiana",
+  "simple": "Lombriz pequeña y rojiza que vive en restos orgánicos y se usa para hacer abono en casa.",
+  "tecnica": "Nombre común de Eisenia fetida y especies afines, lombrices epigeas que viven en materia orgánica en descomposición, toleran alta densidad y se emplean en lombricultura; no son la lombriz de tierra que cava galerías profundas.",
+  "confundir": "No es la lombriz de tierra común de los campos, que vive en el suelo mineral y no prospera en una compostera.",
+  "ingles": "red wiggler",
+  "bloques": [
+   "B01",
+   "B02"
+  ]
+ },
+ {
+  "termino": "terrario de observación",
+  "simple": "Frasco o caja transparente donde se miran por un tiempo lombrices o raíces y luego se devuelven a su lugar.",
+  "tecnica": "Recipiente transparente que reproduce condiciones de humedad, oscuridad y sustrato para observar temporalmente organismos del suelo o el crecimiento radical con fines educativos, respetando el bienestar animal y la liberación posterior.",
+  "ingles": "observation terrarium",
+  "bloques": [
+   "B01"
+  ]
+ },
+ {
+  "termino": "acolchado",
+  "simple": "Capa de hojas, paja o corteza que se pone sobre la tierra para guardar humedad y frenar malezas.",
+  "tecnica": "Cobertura del suelo con materiales orgánicos o sintéticos que reduce la evaporación, modera la temperatura del suelo, limita la germinación de malezas y protege contra la erosión y el impacto de la lluvia.",
+  "confundir": "No es lo mismo que incorporar materia orgánica: el acolchado queda sobre la superficie.",
+  "ingles": "mulch",
+  "bloques": [
+   "B02",
+   "B05"
+  ]
+ },
+ {
+  "termino": "cepellón",
+  "simple": "Bloque de raíces con tierra que sale entero cuando se saca una planta de su envase.",
+  "tecnica": "Masa de sustrato o suelo cohesionada por las raíces que acompaña a una planta en el trasplante; su integridad reduce el daño radical y el estrés posterior.",
+  "ingles": "root ball",
+  "bloques": [
+   "B02",
+   "B05"
+  ]
+ },
+ {
+  "termino": "siembra directa en el huerto",
+  "simple": "Poner la semilla de inmediato en el lugar del huerto donde crecerá la planta.",
+  "tecnica": "Establecimiento de un cultivo depositando la semilla en su ubicación definitiva sin pasar por almácigo, propio de especies con raíz pivotante o sensibles al trasplante, como zanahoria, rabanito y arveja.",
+  "ingles": "direct sowing (garden)",
+  "bloques": [
+   "B01",
+   "B02"
+  ],
+  "confundir": "En agricultura extensiva, siembra directa nombra además la siembra sin labranza del suelo, que es otro concepto."
+ },
+ {
+  "termino": "sobre de semillas",
+  "simple": "Paquete de semillas que trae instrucciones: cuándo sembrar, a qué distancia y cuánto tarda en crecer.",
+  "tecnica": "Envase comercial rotulado que informa especie, variedad, temporada y profundidad de siembra, distanciamiento, días a cosecha, germinación esperada, lote y, cuando corresponde, tratamientos aplicados a la semilla.",
+  "confundir": "Una semilla tratada (a veces coloreada) no debe manipularse por niños ni usarse para comer o alimentar animales.",
+  "ingles": "seed packet",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "variedad",
+  "simple": "Tipo particular de una planta con características propias, como un tomate cherry frente a un tomate grande.",
+  "tecnica": "Agrupación de plantas dentro de una especie con caracteres distintivos, uniformes y estables; en lenguaje comercial se usa como sinónimo de cultivar, mientras la variedad botánica es un rango taxonómico natural.",
+  "confundir": "Cultivar es la variedad obtenida o mantenida por selección humana.",
+  "ingles": "variety",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "semilla de polinización abierta",
+  "simple": "Semilla de una planta cuyas hijas salen parecidas a la madre, por lo que se puede guardar para otro año.",
+  "tecnica": "Semilla de cultivares que se reproducen por polinización natural no controlada y mantienen sus caracteres de generación en generación si se evita el cruzamiento con otras variedades.",
+  "confundir": "Una semilla híbrida F1 no conserva sus caracteres en la descendencia, por eso no conviene guardarla.",
+  "ingles": "open-pollinated seed",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "guarda de semillas",
+  "simple": "Juntar, secar y guardar semillas de las propias plantas para sembrarlas después.",
+  "tecnica": "Práctica de selección, cosecha, limpieza, secado y almacenamiento en seco y fresco de semillas de plantas propias, que conserva variedades locales y requiere aislar variedades y elegir plantas sanas.",
+  "ingles": "seed saving",
+  "bloques": [
+   "B02",
+   "B03"
+  ]
+ },
+ {
+  "termino": "asociación de cultivos",
+  "simple": "Sembrar juntas plantas que se ayudan o se llevan bien, como maíz, poroto y zapallo.",
+  "tecnica": "Cultivo simultáneo de dos o más especies en la misma superficie para aprovechar complementariedades en uso de luz, agua y nutrientes, atraer enemigos naturales o reducir plagas; sus efectos deben comprobarse caso a caso.",
+  "confundir": "Las listas de plantas compañeras populares a menudo carecen de evidencia experimental.",
+  "ingles": "intercropping",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "rotación de cultivos",
+  "simple": "Cambiar cada temporada lo que se planta en cada lugar para cuidar la tierra y evitar plagas.",
+  "tecnica": "Secuencia planificada de cultivos de distintas familias botánicas y exigencias en una misma superficie a lo largo del tiempo, para interrumpir ciclos de plagas y enfermedades, equilibrar nutrientes y mejorar el suelo.",
+  "confundir": "No es lo mismo que sucesión de cultivos, que encadena siembras en una misma temporada.",
+  "ingles": "crop rotation",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "siembra escalonada",
+  "simple": "Sembrar poco a poco cada cierto tiempo para cosechar de a poco y no todo de una vez.",
+  "tecnica": "Programación de siembras parciales a intervalos regulares de la misma especie para distribuir la cosecha en el tiempo, ajustada al consumo familiar y a la duración del ciclo del cultivo.",
+  "ingles": "succession sowing",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "helada",
+  "simple": "Noche muy fría en que el aire cerca del suelo baja de cero grados y puede quemar las plantas.",
+  "tecnica": "Descenso de la temperatura del aire o de las superficies a 0 °C o menos que puede congelar el agua de los tejidos vegetales; en Chile central y sur son frecuentes las heladas radiativas de noches despejadas.",
+  "confundir": "No es lo mismo que escarcha: la escarcha es el hielo visible; puede haber helada sin escarcha si el aire es seco.",
+  "ingles": "frost",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "mapa de luz",
+  "simple": "Dibujo del patio o balcón que marca dónde da sol y por cuántas horas.",
+  "tecnica": "Registro espacial de las horas de radiación directa y sombra a lo largo del día y de las estaciones en un espacio de cultivo, usado para ubicar especies según su exigencia de luz.",
+  "ingles": "sun map",
+  "bloques": [
+   "B02",
+   "B03"
+  ]
+ },
+ {
+  "termino": "pleno sol",
+  "simple": "Lugar donde llega luz directa del sol buena parte del día.",
+  "tecnica": "Condición de exposición en que una planta recibe radiación solar directa durante varias horas diarias, habitualmente seis o más; requisito de la mayoría de las hortalizas de fruto.",
+  "confundir": "Una planta de sombra parcial puede quemarse a pleno sol en verano.",
+  "ingles": "full sun",
+  "bloques": [
+   "B02",
+   "B03"
+  ]
+ },
+ {
+  "termino": "riego por goteo casero",
+  "simple": "Sistema de mangueras finas que deja caer el agua gota a gota junto a cada planta.",
+  "tecnica": "Sistema de riego localizado de baja presión que entrega agua en forma lenta y frecuente cerca de la zona radical mediante goteros o cintas, reduciendo evaporación y escurrimiento en huertos domésticos.",
+  "ingles": "home drip irrigation",
+  "bloques": [
+   "B02",
+   "B03"
+  ]
+ },
+ {
+  "termino": "prueba del dedo",
+  "simple": "Meter un dedo en la tierra para saber si está seca y necesita agua.",
+  "tecnica": "Método empírico de estimación de humedad del sustrato introduciendo el dedo algunos centímetros, útil para decidir riegos en macetas y bancales pequeños como complemento a la observación de la planta.",
+  "confundir": "Que la superficie esté seca no significa que el fondo lo esté.",
+  "ingles": "finger test",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "hortaliza",
+  "simple": "Planta que se cultiva en huertos para comer sus hojas, raíces, frutos o flores, como lechuga o zanahoria.",
+  "tecnica": "Planta herbácea, generalmente anual o bianual, cultivada intensivamente para consumo humano de alguno de sus órganos, en fresco o procesado; incluye especies de hoja, raíz, bulbo, tubérculo, fruto e inflorescencia.",
+  "confundir": "En botánica, el tomate y el zapallo son frutos, aunque en cocina se traten como verduras.",
+  "ingles": "vegetable crop",
+  "bloques": [
+   "B02",
+   "B04"
+  ]
+ },
+ {
+  "termino": "aromática",
+  "simple": "Planta de olor agradable, como la albahaca o el romero, que se usa para cocinar o perfumar.",
+  "tecnica": "Planta cuyos tejidos acumulan aceites esenciales y otros compuestos volátiles responsables de su aroma, cultivada con fines culinarios, ornamentales, melíferos o de extracción.",
+  "confundir": "Que una planta sea aromática no garantiza que sea comestible ni medicinal segura.",
+  "ingles": "aromatic herb",
+  "bloques": [
+   "B01",
+   "B02"
+  ]
+ },
+ {
+  "termino": "brotes germinados",
+  "simple": "Semillas recién germinadas, con su raicita, que se comen enteras; se hacen en frascos con agua y requieren mucha higiene.",
+  "tecnica": "Semillas germinadas en agua o ambiente húmedo y consumidas con radícula y cotiledones a los pocos días; las condiciones tibias y húmedas favorecen bacterias patógenas, por lo que exigen semilla apta para consumo e higiene estricta.",
+  "confundir": "Los microvegetales crecen en sustrato con luz y se cortan sobre la base, sin raíz.",
+  "ingles": "sprouts",
+  "bloques": [
+   "B03"
+  ]
+ },
+ {
+  "termino": "huerto vertical",
+  "simple": "Huerto que crece hacia arriba en paredes, estantes o bolsillos colgantes.",
+  "tecnica": "Sistema de cultivo en contenedores dispuestos en altura sobre muros, estructuras o torres para aprovechar superficie limitada, que exige considerar carga estructural, riego uniforme y exposición a la luz.",
+  "ingles": "vertical garden",
+  "bloques": [
+   "B03"
+  ]
+ },
+ {
+  "termino": "huerto escolar",
+  "simple": "Huerto en una escuela donde estudiantes aprenden cultivando junto a docentes.",
+  "tecnica": "Espacio de cultivo integrado al proyecto educativo de un establecimiento, usado como recurso didáctico interdisciplinario, con normas de seguridad, supervisión adulta y turnos de cuidado.",
+  "ingles": "school garden",
+  "bloques": [
+   "B01",
+   "B03"
+  ]
+ },
+ {
+  "termino": "huerto comunitario",
+  "simple": "Huerto que cultivan juntos vecinos o una organización en un terreno compartido.",
+  "tecnica": "Espacio de cultivo gestionado colectivamente por una comunidad, con reglas de uso, distribución de parcelas o tareas, mecanismos de toma de decisiones y acuerdos sobre el terreno con su propietario.",
+  "ingles": "community garden",
+  "bloques": [
+   "B03"
+  ]
+ },
+ {
+  "termino": "comodato",
+  "simple": "Préstamo gratis de un terreno o bien por un tiempo, con el deber de devolverlo.",
+  "tecnica": "Contrato en que una parte entrega gratuitamente a otra un bien para su uso, con cargo de restituirlo; es una figura usada por municipios para ceder terrenos a organizaciones de huertos.",
+  "confundir": "No es un arriendo: en el arriendo se paga una renta.",
+  "ingles": "loan for use",
+  "bloques": [
+   "B03"
+  ]
+ },
+ {
+  "termino": "huerto terapéutico",
+  "simple": "Huerto pensado para que las personas se sientan mejor y se relacionen mientras cultivan.",
+  "tecnica": "Espacio de cultivo diseñado y acompañado por profesionales para promover bienestar, actividad física, socialización y estimulación; complementa, pero no reemplaza, la atención de salud.",
+  "confundir": "La horticultura terapéutica formal requiere objetivos y profesionales; un huerto agradable no es por sí solo una terapia.",
+  "ingles": "therapeutic garden",
+  "bloques": [
+   "B03"
+  ]
+ },
+ {
+  "termino": "huerto sensorial",
+  "simple": "Huerto con plantas para oler, tocar y mirar, pensado para aprender con los sentidos.",
+  "tecnica": "Diseño de huerto que selecciona especies por su aroma, textura, color y sonido para estimular los sentidos con fines educativos o inclusivos, excluyendo plantas tóxicas, espinosas o alergénicas.",
+  "ingles": "sensory garden",
+  "bloques": [
+   "B01"
+  ]
+ },
+ {
+  "termino": "polinizador",
+  "simple": "Animal, como una abeja, que lleva polen de una flor a otra y ayuda a que haya frutos.",
+  "tecnica": "Animal que transporta polen entre anteras y estigmas al visitar flores, posibilitando la fecundación; incluye abejas nativas y melíferas, abejorros, moscas, mariposas, aves como el picaflor y murciélagos.",
+  "ingles": "pollinator",
+  "bloques": [
+   "B01",
+   "B05"
+  ]
+ },
+ {
+  "termino": "dispersión de semillas",
+  "simple": "Forma en que las semillas viajan lejos de la planta, con el viento, el agua o los animales.",
+  "tecnica": "Transporte de semillas o frutos desde la planta madre por agentes como viento, agua, animales o mecanismos propios, que permite la colonización de nuevos sitios y reduce la competencia entre parientes.",
+  "ingles": "seed dispersal",
+  "bloques": [
+   "B01"
+  ]
+ },
+ {
+  "termino": "planta nativa",
+  "simple": "Planta que vive naturalmente en Chile desde antes de la llegada de personas de otros continentes.",
+  "tecnica": "Especie que forma parte de la flora de un territorio por procesos naturales, sin introducción humana; puede ser endémica si solo crece allí. En Chile se valora para jardines de bajo riego y la conservación.",
+  "confundir": "No es lo mismo que endémica: una nativa puede crecer también en otros países.",
+  "ingles": "native plant",
+  "bloques": [
+   "B01",
+   "B05"
+  ]
+ },
+ {
+  "termino": "planta tóxica",
+  "simple": "Planta que puede enfermar si se come o toca; no se prueba ni se toca sin un adulto que la conozca.",
+  "tecnica": "Planta que contiene compuestos capaces de causar daño por ingestión, contacto o inhalación; su peligro depende de la parte, la cantidad y la persona o animal expuesto. Ante una sospecha se consulta al centro de información toxicológica.",
+  "confundir": "Que una planta sea bonita o la coman las aves no significa que sea segura para personas o mascotas.",
+  "ingles": "poisonous plant",
+  "bloques": [
+   "B01",
+   "B02"
+  ]
+ },
+ {
+  "termino": "supervisión adulta",
+  "simple": "Que una persona adulta acompañe y cuide a niñas y niños durante una actividad.",
+  "tecnica": "Presencia activa y continua de una persona adulta responsable que guía, autoriza y vigila las actividades infantiles, especialmente las que implican herramientas, agua, alimentos o plantas desconocidas.",
+  "ingles": "adult supervision",
+  "bloques": [
+   "B01",
+   "B04"
+  ]
+ },
+ {
+  "termino": "herramienta a escala infantil",
+  "simple": "Herramienta pequeña y liviana, sin filo peligroso, hecha para manos de niños.",
+  "tecnica": "Utensilio de jardinería de tamaño, peso y diseño adaptados a la ergonomía infantil, sin filos ni puntas agresivas, usado bajo supervisión y con reglas de transporte, uso y guardado.",
+  "ingles": "child-size tool",
+  "bloques": [
+   "B01"
+  ]
+ },
+ {
+  "termino": "diario de cultivo",
+  "simple": "Cuaderno donde se anota y dibuja lo que pasa con las plantas cada día o semana.",
+  "tecnica": "Registro sistemático, escrito o gráfico, de fechas, observaciones, mediciones, intervenciones y resultados de un cultivo, que permite comparar, aprender de errores y fundamentar decisiones.",
+  "ingles": "garden journal",
+  "bloques": [
+   "B01",
+   "B02"
+  ]
+ },
+ {
+  "termino": "pictograma",
+  "simple": "Dibujo sencillo que representa una idea, como un sol para un día soleado.",
+  "tecnica": "Signo gráfico icónico que representa un objeto, acción o estado de forma comprensible sin texto, usado en educación inicial y en comunicación accesible para registrar el tiempo o instrucciones.",
+  "ingles": "pictogram",
+  "bloques": [
+   "B01"
+  ]
+ },
+ {
+  "termino": "estación del año",
+  "simple": "Cada una de las cuatro partes del año: primavera, verano, otoño e invierno.",
+  "tecnica": "Periodo del año definido por la posición de la Tierra respecto del Sol, con patrones característicos de temperatura y duración del día; en el hemisferio sur la primavera comienza en septiembre.",
+  "confundir": "En Chile las estaciones están invertidas respecto del hemisferio norte.",
+  "ingles": "season",
+  "bloques": [
+   "B01"
+  ]
+ },
+ {
+  "termino": "calendario de siembra",
+  "simple": "Tabla que indica qué se puede sembrar en cada mes según la zona.",
+  "tecnica": "Herramienta de planificación que asigna épocas de siembra, trasplante y cosecha a cada especie según el clima local, el riesgo de heladas y la duración del ciclo; varía entre zonas de Chile.",
+  "ingles": "planting calendar",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "ciclo de cultivo",
+  "simple": "Tiempo que pasa desde que se siembra una planta hasta que se cosecha.",
+  "tecnica": "Duración y secuencia de fases fenológicas de un cultivo, desde la siembra o plantación hasta la cosecha, que depende de la especie, la variedad y la temperatura acumulada.",
+  "ingles": "crop cycle",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "cosecha",
+  "simple": "Recoger lo que se cultivó cuando está listo para comer o guardar.",
+  "tecnica": "Recolección de los órganos aprovechables de un cultivo en el momento de madurez adecuado para su destino, seguida de manejo para conservar calidad e inocuidad.",
+  "ingles": "harvest",
+  "bloques": [
+   "B01",
+   "B02"
+  ]
+ },
+ {
+  "termino": "excedente",
+  "simple": "Parte de la cosecha que sobra después de lo que se come en casa.",
+  "tecnica": "Volumen de producción que supera las necesidades de autoconsumo y puede intercambiarse, regalarse o venderse, sujeto en este último caso a normas sanitarias y tributarias.",
+  "ingles": "surplus",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "autocultivo",
+  "simple": "Cultivar alimentos propios para la casa o la familia.",
+  "tecnica": "Producción de alimentos u otras plantas por la propia persona o familia, principalmente para su consumo, en espacios domésticos o comunitarios.",
+  "confundir": "No es lo mismo que la agricultura familiar campesina, que es un sector productivo rural.",
+  "ingles": "home growing",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "autoconsumo",
+  "simple": "Comer lo que uno mismo produce, sin venderlo.",
+  "tecnica": "Destino de la producción agrícola al consumo del propio hogar productor, sin pasar por el mercado; es un componente relevante de la seguridad alimentaria rural y urbana.",
+  "ingles": "self-consumption",
+  "bloques": [
+   "B02",
+   "B04"
+  ]
+ },
+ {
+  "termino": "plaga de huerto",
+  "simple": "Bicho, como pulgones o caracoles, que en gran cantidad daña las plantas del huerto.",
+  "tecnica": "Población de organismos herbívoros que alcanza densidades capaces de causar daño relevante a un cultivo; en el huerto doméstico se previene con diversidad, observación, barreras y control manual.",
+  "confundir": "La presencia de algunos insectos no es plaga: muchos son benéficos o inofensivos.",
+  "ingles": "garden pest",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "insecto benéfico",
+  "simple": "Insecto que ayuda al huerto, como la chinita que come pulgones o la abeja que poliniza.",
+  "tecnica": "Insecto que aporta servicios al agroecosistema como depredación o parasitismo de plagas, polinización o descomposición de materia orgánica; su presencia se favorece con flores y sin plaguicidas.",
+  "ingles": "beneficial insect",
+  "bloques": [
+   "B01",
+   "B02"
+  ]
+ },
+ {
+  "termino": "chinita",
+  "simple": "Pequeño escarabajo de colores, a menudo rojo con puntos, que come pulgones.",
+  "tecnica": "Nombre común en Chile de los coccinélidos, escarabajos de la familia Coccinellidae, muchos de ellos depredadores de pulgones y escamas en estado larval y adulto.",
+  "confundir": "Su larva, alargada y oscura, suele confundirse con una plaga.",
+  "ingles": "ladybird",
+  "bloques": [
+   "B01"
+  ]
+ },
+ {
+  "termino": "pulgón",
+  "simple": "Insecto muy pequeño, verde o negro, que chupa la savia de las hojas nuevas.",
+  "tecnica": "Insecto hemíptero de la familia Aphididae que se alimenta de savia del floema, se reproduce rápidamente, excreta mielecilla y puede transmitir virus vegetales.",
+  "ingles": "aphid",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "barrera física",
+  "simple": "Malla, red o anillo que impide que bichos o aves lleguen a las plantas.",
+  "tecnica": "Medida de protección que impide mecánicamente el acceso de plagas al cultivo, como mallas antiinsectos, cubiertas flotantes, collares o cintas, sin uso de sustancias químicas.",
+  "ingles": "physical barrier",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "moho",
+  "simple": "Hongo que parece pelusa sobre la comida o la tierra; se mira sin tocar ni oler de cerca.",
+  "tecnica": "Crecimiento visible de hongos filamentosos sobre sustratos húmedos como alimentos, restos o suelo; algunos producen esporas alergénicas o micotoxinas, por lo que se observa sin manipular.",
+  "ingles": "mold",
+  "bloques": [
+   "B01"
+  ]
+ },
+ {
+  "termino": "intoxicación accidental",
+  "simple": "Enfermarse por tragar, tocar o respirar algo dañino sin querer, como un producto de jardín.",
+  "tecnica": "Daño a la salud causado por la exposición no intencional a una sustancia tóxica, frecuente en niños y mascotas con productos domésticos, plantas o agroquímicos; se previene con almacenamiento bajo llave y envases originales.",
+  "confundir": "Ante una sospecha se llama a un centro de información toxicológica o servicio de urgencia; no se inducen vómitos por cuenta propia.",
+  "ingles": "accidental poisoning",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "envase original",
+  "simple": "El frasco o caja en que vino un producto, con su etiqueta; nunca se cambia a botellas de bebida.",
+  "tecnica": "Recipiente rotulado de fábrica que conserva la identificación, las advertencias y las instrucciones de un producto; trasvasar productos químicos a envases de alimentos es una causa conocida de intoxicaciones.",
+  "ingles": "original container",
+  "bloques": [
+   "B02"
+  ]
+ },
+ {
+  "termino": "ordenanza de arbolado urbano",
+  "simple": "Regla de una municipalidad que dice cómo plantar, cuidar o podar los árboles de calles y plazas de la comuna.",
+  "tecnica": "Norma local dictada por una municipalidad que regula la plantación, mantención, poda, extracción y protección del arbolado en espacios públicos y, a veces, privados, con permisos y sanciones propios de cada comuna.",
+  "ingles": "urban tree ordinance",
+  "bloques": [
+   "B05"
+  ]
+ },
+ {
+  "termino": "lavado de vegetales",
+  "simple": "Limpiar con agua potable frutas y verduras antes de comerlas para sacar tierra y gérmenes.",
+  "tecnica": "Remoción de suelo, restos y parte de la carga microbiana de productos frescos mediante agua potable y fricción, eventualmente seguida de desinfección con productos autorizados para alimentos según su etiqueta.",
+  "confundir": "Lavar no es desinfectar: el lavado reduce suciedad, la desinfección reduce microorganismos.",
+  "ingles": "produce washing",
+  "bloques": [
+   "B01",
+   "B04"
+  ]
+ },
+ {
+  "termino": "contaminación cruzada",
+  "simple": "Cuando gérmenes pasan de un alimento crudo o sucio a otro limpio, por ejemplo usando la misma tabla.",
+  "tecnica": "Transferencia de microorganismos, alérgenos o sustancias desde una fuente a un alimento por contacto directo, utensilios, superficies o manos, que es una causa frecuente de enfermedades transmitidas por alimentos.",
+  "ingles": "cross-contamination",
+  "bloques": [
+   "B04"
+  ]
+ },
+ {
+  "termino": "conserva casera",
+  "simple": "Alimento guardado en frascos cerrados para que dure meses, que debe hacerse con mucho cuidado.",
+  "tecnica": "Alimento sometido en el hogar a tratamiento térmico y envasado hermético para prolongar su vida útil; en alimentos poco ácidos mal procesados existe riesgo de botulismo, por lo que se siguen métodos validados.",
+  "ingles": "home canning",
+  "bloques": [
+   "B04"
+  ]
+ },
+ {
+  "termino": "botulismo",
+  "simple": "Enfermedad grave causada por una toxina que puede formarse en conservas mal hechas.",
+  "tecnica": "Intoxicación grave producida por la neurotoxina de Clostridium botulinum, bacteria que prolifera sin oxígeno en alimentos poco ácidos mal conservados; un frasco abombado o con olor extraño se descarta sin probar.",
+  "ingles": "botulism",
+  "bloques": [
+   "B04"
+  ]
+ },
+ {
+  "termino": "fermentación láctica",
+  "simple": "Proceso en que bacterias buenas transforman los azúcares de verduras en ácido, como en el chucrut.",
+  "tecnica": "Transformación anaerobia de azúcares en ácido láctico por bacterias lácticas, que acidifica el alimento y limita microorganismos dañinos; requiere sal, higiene y control del proceso.",
+  "ingles": "lactic fermentation",
+  "bloques": [
+   "B04"
+  ]
+ },
+ {
+  "termino": "encurtido",
+  "simple": "Verdura conservada en vinagre o salmuera, como los pepinillos.",
+  "tecnica": "Alimento vegetal conservado por acidificación, ya sea por adición de vinagre o por fermentación láctica en salmuera, con o sin tratamiento térmico posterior.",
+  "ingles": "pickle",
+  "bloques": [
+   "B04"
+  ]
+ },
+ {
+  "termino": "deshidratado solar",
+  "simple": "Secar frutas o hierbas con el calor del sol para guardarlas.",
+  "tecnica": "Reducción del contenido de agua de alimentos mediante energía solar, directa o en secadores protegidos, hasta un nivel que limite el crecimiento microbiano; exige higiene y protección de insectos y polvo.",
+  "ingles": "solar drying",
+  "bloques": [
+   "B04"
+  ]
+ },
+ {
+  "termino": "aprovechamiento integral",
+  "simple": "Usar todas las partes comestibles de un alimento, como hojas de betarraga o tallos, para no botar comida.",
+  "tecnica": "Uso culinario de partes comestibles habitualmente descartadas, como tallos, hojas y cáscaras, y de excedentes, para reducir el desperdicio alimentario y aumentar el valor nutricional de la dieta.",
+  "ingles": "whole-food use",
+  "bloques": [
+   "B04"
+  ]
+ },
+ {
+  "termino": "temporada",
+  "simple": "Época del año en que una fruta o verdura se cosecha naturalmente en una zona.",
+  "tecnica": "Periodo del año en que un producto se cosecha localmente al aire libre, con mejor disponibilidad, frescura y precio; comer de temporada reduce transporte y almacenamiento.",
+  "ingles": "harvest season",
+  "bloques": [
+   "B04"
+  ]
+ },
+ {
+  "termino": "etiqueta nutricional",
+  "simple": "Cuadro en el envase que dice cuánta energía, azúcar, grasa y sal tiene un alimento.",
+  "tecnica": "Información obligatoria del rotulado de alimentos envasados que declara contenido energético y de nutrientes por porción y por 100 g o 100 ml; en Chile se complementa con sellos de advertencia.",
+  "ingles": "nutrition label",
+  "bloques": [
+   "B04"
+  ]
+ },
+ {
+  "termino": "sello de advertencia",
+  "simple": "Octágono negro en algunos envases que avisa que el alimento es alto en azúcar, sal, grasas o calorías.",
+  "tecnica": "Símbolo octogonal negro exigido en Chile en alimentos envasados que superan límites establecidos de calorías, azúcares, sodio o grasas saturadas, para informar al consumidor.",
+  "ingles": "warning label",
+  "bloques": [
+   "B04"
+  ]
+ },
+ {
+  "termino": "xerojardinería",
+  "simple": "Jardín diseñado para gastar muy poca agua, con plantas que aguantan la sequía.",
+  "tecnica": "Enfoque de diseño y manejo de jardines que reduce el consumo hídrico mediante agrupamiento por necesidades de agua, especies adaptadas, suelos mejorados, acolchado y riego eficiente.",
+  "confundir": "No es solo un jardín de piedras y cactus: puede ser diverso y verde.",
+  "ingles": "xeriscaping",
+  "bloques": [
+   "B05"
+  ]
+ },
+ {
+  "termino": "cubresuelo",
+  "simple": "Planta baja que se extiende y tapa la tierra como una alfombra.",
+  "tecnica": "Especie herbácea o arbustiva rastrera que cubre densamente la superficie del suelo, reduce evaporación y erosión y puede reemplazar al césped en áreas de bajo tránsito.",
+  "ingles": "groundcover",
+  "bloques": [
+   "B05"
+  ]
+ },
+ {
+  "termino": "césped",
+  "simple": "Pasto bajo y parejo que cubre parques y jardines.",
+  "tecnica": "Cubierta vegetal de gramíneas perennes mantenida a baja altura mediante corte frecuente; su elevada demanda de agua en climas mediterráneos motiva alternativas de menor consumo.",
+  "ingles": "lawn",
+  "bloques": [
+   "B05"
+  ]
+ },
+ {
+  "termino": "arbolado urbano",
+  "simple": "Conjunto de árboles que hay en calles, plazas y parques de una ciudad.",
+  "tecnica": "Población de árboles en espacio urbano público y privado, que provee sombra, regulación térmica, hábitat y bienestar, y cuya gestión incluye selección de especies, plantación, poda, inventario y evaluación de riesgo.",
+  "ingles": "urban forest",
+  "bloques": [
+   "B05"
+  ]
+ },
+ {
+  "termino": "poda de formación",
+  "simple": "Cortar algunas ramas a un árbol joven para que crezca con buena forma y fuerte.",
+  "tecnica": "Poda aplicada en los primeros años de un árbol para establecer una estructura de ramas bien distribuida y con uniones sólidas, reduciendo intervenciones drásticas futuras.",
+  "confundir": "La poda drástica o desmoche de árboles adultos los debilita y no equivale a formación; podar en altura es tarea de personal capacitado.",
+  "ingles": "formative pruning",
+  "bloques": [
+   "B05"
+  ]
+ },
+ {
+  "termino": "evaluación de riesgo de arbolado",
+  "simple": "Revisión de un árbol por una persona experta para saber si puede caerse o soltar ramas.",
+  "tecnica": "Procedimiento sistemático en que personal calificado estima la probabilidad de falla de un árbol o sus partes, la de impacto sobre un blanco y las consecuencias, para definir medidas de mitigación.",
+  "ingles": "tree risk assessment",
+  "bloques": [
+   "B05"
+  ]
+ },
+ {
+  "termino": "jardín de lluvia",
+  "simple": "Hondonada con plantas donde se junta el agua de lluvia para que se infiltre en la tierra.",
+  "tecnica": "Depresión vegetada que recibe escorrentía de techos o pavimentos y favorece su infiltración y retención temporal, como parte de los sistemas urbanos de drenaje sostenible.",
+  "ingles": "rain garden",
+  "bloques": [
+   "B05"
+  ]
+ },
+ {
+  "termino": "techo verde",
+  "simple": "Techo cubierto con tierra y plantas.",
+  "tecnica": "Cubierta de edificio con capas de impermeabilización, drenaje, sustrato y vegetación, que aporta aislación térmica, retención de lluvia y hábitat; exige verificar la capacidad estructural.",
+  "ingles": "green roof",
+  "bloques": [
+   "B03",
+   "B05"
+  ]
+ },
+ {
+  "termino": "bonsái",
+  "simple": "Árbol cultivado en una maceta pequeña y podado para que se mantenga en miniatura.",
+  "tecnica": "Técnica de cultivo de árboles y arbustos en contenedores reducidos mediante poda de raíces y ramas, alambrado y control del vigor para lograr formas en miniatura de aspecto natural.",
+  "ingles": "bonsai",
+  "bloques": [
+   "B05"
+  ]
+ },
+ {
+  "termino": "planta de interior",
+  "simple": "Planta que se cultiva dentro de la casa porque tolera poca luz.",
+  "tecnica": "Especie ornamental adaptada a condiciones de luz reducida, temperatura estable y baja humedad ambiental de interiores, con manejo de riego y sustrato acorde; algunas son tóxicas para mascotas.",
+  "ingles": "houseplant",
+  "bloques": [
+   "B05"
+  ]
+ }
+]

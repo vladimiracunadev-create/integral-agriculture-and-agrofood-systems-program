@@ -1,0 +1,1150 @@
+[
+ {
+  "termino": "amenaza",
+  "simple": "Algo que podría pasar y causar daño, como una sequía, un incendio o una plaga.",
+  "tecnica": "Fenómeno natural, biológico, tecnológico o social con potencial de causar pérdidas en un territorio y un período, caracterizado por su probabilidad, intensidad y alcance; combinado con la exposición y la vulnerabilidad determina el riesgo de desastre.",
+  "confundir": "Se confunde con riesgo: la amenaza es el evento posible; el riesgo combina la amenaza con lo expuesto y su vulnerabilidad.",
+  "ingles": "hazard",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "termino": "vulnerabilidad",
+  "simple": "Qué tan fácil es que algo o alguien sufra daño cuando ocurre un evento peligroso.",
+  "tecnica": "Conjunto de condiciones físicas, sociales, económicas y ambientales que aumentan la susceptibilidad de personas, sistemas productivos o bienes a sufrir daños ante una amenaza, y que limitan su capacidad de respuesta.",
+  "ingles": "vulnerability",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "termino": "riesgo de desastres",
+  "simple": "Posibilidad de perder vidas, cosechas, animales o bienes si una amenaza golpea lo que es frágil.",
+  "tecnica": "Probabilidad de consecuencias negativas resultantes de la interacción entre amenazas, exposición y vulnerabilidad, menos las capacidades existentes; su gestión abarca prevención, mitigación, preparación, respuesta y recuperación.",
+  "ingles": "disaster risk",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "termino": "resiliencia",
+  "simple": "Capacidad de una familia, predio o comunidad de aguantar un golpe, recuperarse y aprender.",
+  "tecnica": "Capacidad de un sistema, comunidad o explotación expuesto a amenazas para resistir, absorber, adaptarse y recuperarse de sus efectos de forma oportuna y eficiente, preservando o restaurando sus funciones esenciales.",
+  "confundir": "Se confunde con resistencia: resistir es no cambiar ante el golpe; la resiliencia incluye adaptarse y transformarse.",
+  "ingles": "resilience",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "termino": "mapa de vulnerabilidad",
+  "simple": "Plano del predio que marca los lugares y cosas más expuestos a daños.",
+  "tecnica": "Representación espacial que cruza amenazas, elementos expuestos y factores de fragilidad, como pendientes, cauces, bodegas o accesos únicos, para priorizar medidas de prevención y respuesta en una explotación o territorio.",
+  "ingles": "vulnerability map",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "termino": "sequía",
+  "simple": "Período en que llueve o corre mucho menos agua de lo normal.",
+  "tecnica": "Déficit prolongado de disponibilidad hídrica respecto de lo normal para una zona; se distinguen sequía meteorológica, agrícola, hidrológica y socioeconómica según el componente afectado.",
+  "confundir": "Se confunde con escasez hídrica estructural, que puede deberse a sobreuso del agua aunque llueva lo normal.",
+  "ingles": "drought",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "termino": "contaminación de fuente de riego",
+  "simple": "Cuando el agua de un canal, río o pozo usado para regar se ensucia con sustancias o microbios peligrosos.",
+  "tecnica": "Alteración de la calidad del agua de riego por descargas, derrames, escurrimientos o rebalses que introducen patógenos, metales u otras sustancias en niveles que pueden afectar cultivos, inocuidad y salud; su manejo requiere aviso a la autoridad y análisis acreditado.",
+  "ingles": "irrigation water contamination",
+  "bloques": [
+   "B63",
+   "B64"
+  ]
+ },
+ {
+  "termino": "emergencia agrícola por heladas",
+  "simple": "Noche en que la temperatura baja tanto que el frío daña plantas y frutos.",
+  "tecnica": "Descenso de la temperatura del aire o de los tejidos vegetales a niveles que causan daño por congelamiento; se distinguen heladas radiativas, de noches despejadas y sin viento, y advectivas, por ingreso de masas de aire frío.",
+  "ingles": "frost",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "termino": "interfaz urbano-rural",
+  "simple": "Zona donde las casas y la ciudad se mezclan con campos, matorrales o bosques.",
+  "tecnica": "Área de contacto o mezcla entre construcciones y vegetación combustible donde los incendios pueden propagarse entre ambos; su gestión incluye cortafuegos, manejo de combustible, accesos y planes comunitarios.",
+  "ingles": "wildland-urban interface",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "termino": "cortafuego",
+  "simple": "Franja de terreno sin vegetación que ayuda a frenar el avance de un incendio.",
+  "tecnica": "Faja de terreno donde se elimina o reduce la vegetación combustible para interrumpir la continuidad del combustible y facilitar el control de incendios; su diseño y mantención deben coordinarse con la normativa y recomendaciones de CONAF.",
+  "ingles": "firebreak",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "termino": "bioseguridad",
+  "simple": "Medidas para evitar que entren o se esparzan enfermedades y plagas en un predio.",
+  "tecnica": "Conjunto de prácticas y barreras físicas, sanitarias y de manejo para prevenir la introducción, diseminación y salida de agentes patógenos y plagas en explotaciones agrícolas y pecuarias, incluidas restricciones de ingreso y desinfección.",
+  "confundir": "Se confunde con bioseguridad en biotecnología, que se refiere al manejo de organismos genéticamente modificados.",
+  "ingles": "biosecurity",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "termino": "emergencia zoosanitaria",
+  "simple": "Aparición de una enfermedad animal grave que obliga a la autoridad a actuar rápido.",
+  "tecnica": "Situación declarada por la autoridad veterinaria ante la sospecha o confirmación de una enfermedad animal de notificación obligatoria o exótica, que habilita medidas de control como cuarentenas, restricción de movimientos y vigilancia.",
+  "ingles": "animal health emergency",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "termino": "plaga cuarentenaria",
+  "simple": "Plaga que no existe en el país o en una zona y que la autoridad trata de mantener fuera.",
+  "tecnica": "Plaga de importancia económica potencial para un área en peligro donde aún no está presente, o lo está con distribución limitada bajo control oficial, según la Convención Internacional de Protección Fitosanitaria.",
+  "ingles": "quarantine pest",
+  "bloques": [
+   "B63",
+   "B62"
+  ]
+ },
+ {
+  "termino": "continuidad operativa",
+  "simple": "Seguir funcionando, aunque sea a medias, durante y después de una emergencia.",
+  "tecnica": "Capacidad de una organización de mantener sus funciones críticas a un nivel aceptable durante una interrupción y de restablecerlas en plazos definidos, mediante análisis de impacto, estrategias alternativas y planes probados.",
+  "ingles": "business continuity",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "termino": "plan de continuidad de operaciones",
+  "simple": "Documento que dice qué hacer para seguir produciendo si falla el agua, la luz, el transporte o el personal.",
+  "tecnica": "Documento que identifica procesos críticos, dependencias, tiempos máximos tolerables de interrupción, recursos alternativos, responsables y procedimientos de activación y recuperación, que se mantiene vigente mediante ejercicios.",
+  "confundir": "Se confunde con un plan de emergencia, centrado en proteger personas en el momento del evento, no en sostener la operación.",
+  "ingles": "business continuity plan",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "termino": "análisis de impacto en el negocio",
+  "simple": "Revisar qué actividades son imprescindibles y cuánto tiempo podrían estar detenidas sin causar un daño grave.",
+  "tecnica": "Etapa de la gestión de continuidad que evalúa consecuencias operativas, económicas y legales de interrumpir cada proceso para fijar prioridades y tiempos objetivo de recuperación.",
+  "ingles": "business impact analysis",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "termino": "cadena de frío",
+  "simple": "Mantener un alimento frío sin cortes desde la cosecha hasta que llega a quien lo consume.",
+  "tecnica": "Sucesión controlada de etapas de enfriamiento, almacenamiento, transporte y exhibición a temperatura definida que preserva calidad e inocuidad de productos perecibles; un quiebre puede obligar a evaluar o descartar el lote.",
+  "ingles": "cold chain",
+  "bloques": [
+   "B63",
+   "B62"
+  ]
+ },
+ {
+  "termino": "ficha de afectación",
+  "simple": "Formulario oficial para registrar los daños que sufrió un agricultor en una emergencia.",
+  "tecnica": "Instrumento estandarizado usado por servicios públicos para catastrar daños en personas, viviendas, producción e infraestructura tras una emergencia, base para asignar ayudas; su formato y uso dependen del organismo que lo aplica.",
+  "ingles": "damage assessment form",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "termino": "evaluación de daños y necesidades",
+  "simple": "Revisión ordenada después de un desastre para saber qué se perdió y qué se necesita para recuperarse.",
+  "tecnica": "Metodología que cuantifica daños físicos, pérdidas económicas y necesidades de recuperación tras un desastre, por sector y territorio, para orientar la asignación de recursos y la reconstrucción.",
+  "ingles": "damage and needs assessment",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "termino": "comunicación de riesgo",
+  "simple": "Informar a la gente sobre un peligro de manera clara, honesta y a tiempo.",
+  "tecnica": "Intercambio de información entre autoridades, expertos y comunidades sobre riesgos y medidas de protección, que busca comprensión, confianza y acciones adecuadas, reconociendo la incertidumbre y evitando alarmas o minimizaciones.",
+  "ingles": "risk communication",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "termino": "Senapred",
+  "simple": "Servicio público de Chile que coordina la prevención y respuesta ante emergencias y desastres.",
+  "tecnica": "Servicio Nacional de Prevención y Respuesta ante Desastres, sucesor de la ONEMI, que coordina el sistema nacional de gestión del riesgo, emite alertas y articula a los organismos sectoriales y territoriales.",
+  "ingles": "National Disaster Prevention and Response Service",
+  "bloques": [
+   "B63",
+   "B67"
+  ]
+ },
+ {
+  "termino": "alerta temprana",
+  "simple": "Aviso con anticipación de que viene un peligro, para alcanzar a prepararse.",
+  "tecnica": "Sistema integrado de monitoreo, pronóstico, análisis de riesgo, difusión y preparación que permite a personas y organizaciones actuar con antelación ante una amenaza para reducir daños.",
+  "ingles": "early warning",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "termino": "recuperación productiva",
+  "simple": "Volver a poner en marcha la producción después de un desastre, paso a paso.",
+  "tecnica": "Fase de la gestión del riesgo orientada a restablecer capacidades productivas, ingresos y medios de vida afectados, idealmente reduciendo vulnerabilidades previas bajo el principio de reconstruir mejor.",
+  "ingles": "productive recovery",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "termino": "lecciones aprendidas",
+  "simple": "Lo que se aprendió de una crisis para hacerlo mejor la próxima vez.",
+  "tecnica": "Proceso estructurado de revisión posterior a un evento que identifica aciertos, fallas, causas y mejoras, y las incorpora a planes, capacitación y procedimientos con responsables y seguimiento.",
+  "ingles": "lessons learned",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "termino": "impacto ambiental",
+  "simple": "Cambio, bueno o malo, que una actividad provoca en el agua, el suelo, el aire, la flora o la fauna.",
+  "tecnica": "Alteración del medio ambiente provocada directa o indirectamente por un proyecto o actividad en un área determinada; su evaluación considera magnitud, extensión, duración, reversibilidad y probabilidad.",
+  "confundir": "Se confunde con daño ambiental, que es un impacto significativo con consecuencias legales de reparación.",
+  "ingles": "environmental impact",
+  "bloques": [
+   "B64"
+  ]
+ },
+ {
+  "termino": "economía circular",
+  "simple": "Forma de producir en que los residuos se reutilizan o vuelven a la tierra en vez de botarse.",
+  "tecnica": "Modelo económico que busca mantener productos, materiales y nutrientes en uso el mayor tiempo posible, reducir la extracción de recursos y regenerar sistemas naturales, mediante rediseño, reutilización, reciclaje y valorización.",
+  "confundir": "Se confunde con reciclaje: el reciclaje es solo una de sus estrategias, después de reducir y reutilizar.",
+  "ingles": "circular economy",
+  "bloques": [
+   "B64"
+  ]
+ },
+ {
+  "termino": "residuo peligroso",
+  "simple": "Desecho que puede dañar la salud o el ambiente, como envases de plaguicidas o aceites usados.",
+  "tecnica": "Residuo que presenta riesgo para la salud pública o el ambiente por características como toxicidad, inflamabilidad, reactividad o corrosividad, cuyo almacenamiento, transporte y eliminación están regulados y deben realizarse con operadores autorizados.",
+  "ingles": "hazardous waste",
+  "bloques": [
+   "B64"
+  ]
+ },
+ {
+  "termino": "triple lavado",
+  "simple": "Enjuagar tres veces un envase vacío de plaguicida antes de entregarlo para reciclaje.",
+  "tecnica": "Procedimiento de enjuague repetido de envases rígidos vacíos de plaguicidas, incorporando el agua de lavado a la mezcla de aplicación, para reducir residuos y permitir su recepción en programas autorizados de recuperación, según la etiqueta y el programa vigente.",
+  "ingles": "triple rinsing",
+  "bloques": [
+   "B64"
+  ]
+ },
+ {
+  "termino": "valorización de residuos",
+  "simple": "Darle un nuevo uso a un residuo, como convertirlo en compost, energía o materia prima.",
+  "tecnica": "Conjunto de acciones cuyo objetivo es recuperar un residuo o sus componentes, mediante reutilización, reciclaje, compostaje o valorización energética, de acuerdo con la jerarquía de gestión de residuos.",
+  "ingles": "waste recovery",
+  "bloques": [
+   "B64"
+  ]
+ },
+ {
+  "termino": "desperdicio alimentario",
+  "simple": "Comida buena que se bota en tiendas, restaurantes o casas.",
+  "tecnica": "Fracción de alimentos aptos para consumo humano que se descarta en etapas de venta minorista, servicios de alimentación y hogares, distinta de la pérdida de alimentos en producción, poscosecha y procesamiento.",
+  "confundir": "Se confunde con pérdida de alimentos, que ocurre antes, entre la cosecha y la venta minorista.",
+  "ingles": "food waste",
+  "bloques": [
+   "B64",
+   "B65"
+  ]
+ },
+ {
+  "termino": "donación de alimentos",
+  "simple": "Entregar alimentos que no se vendieron, pero que están en buen estado, a quienes los necesitan.",
+  "tecnica": "Transferencia de alimentos aptos para consumo a organizaciones receptoras o bancos de alimentos, sujeta a condiciones de inocuidad, trazabilidad y rotulación, con un marco legal en Chile que regula responsabilidades y prohíbe destruir alimentos aptos en ciertos casos.",
+  "ingles": "food donation",
+  "bloques": [
+   "B64",
+   "B65"
+  ]
+ },
+ {
+  "termino": "digestión anaerobia",
+  "simple": "Proceso en que microbios descomponen restos orgánicos sin aire y producen biogás.",
+  "tecnica": "Proceso biológico de degradación de materia orgánica en ausencia de oxígeno, en etapas de hidrólisis, acidogénesis, acetogénesis y metanogénesis, que genera biogás rico en metano y un digestato aprovechable bajo control.",
+  "confundir": "Se confunde con el compostaje, que es aeróbico y produce compost, no biogás.",
+  "ingles": "anaerobic digestion",
+  "bloques": [
+   "B64"
+  ]
+ },
+ {
+  "termino": "digestato",
+  "simple": "Lo que queda después de producir biogás, que puede usarse como abono si se maneja bien.",
+  "tecnica": "Residuo sólido o líquido resultante de la digestión anaerobia, con nutrientes y materia orgánica estabilizada parcialmente, cuyo uso agrícola requiere caracterización y cumplimiento de la normativa sanitaria y ambiental.",
+  "ingles": "digestate",
+  "bloques": [
+   "B64"
+  ]
+ },
+ {
+  "termino": "subproducto",
+  "simple": "Material que sale junto con el producto principal y que todavía tiene valor, como el orujo de la uva.",
+  "tecnica": "Material resultante de un proceso productivo cuyo objetivo primario no es producirlo, pero que puede usarse directamente o con transformación mínima sin dejar de cumplir requisitos ambientales y sanitarios, a diferencia de un residuo.",
+  "ingles": "by-product",
+  "bloques": [
+   "B64"
+  ]
+ },
+ {
+  "termino": "riles",
+  "simple": "Aguas sucias que salen de industrias, como lecherías, bodegas de vino o plantas de proceso.",
+  "tecnica": "Residuos industriales líquidos generados por procesos productivos y agroindustriales, cuya descarga a alcantarillado, cursos de agua o suelo está regulada por normas de emisión que exigen caracterización y, en su caso, tratamiento.",
+  "ingles": "industrial wastewater",
+  "bloques": [
+   "B64"
+  ]
+ },
+ {
+  "termino": "norma de emisión",
+  "simple": "Regla que fija cuánta contaminación puede soltar una fuente al agua o al aire.",
+  "tecnica": "Norma ambiental que establece la cantidad máxima de un contaminante que puede emitir una fuente al ambiente, distinta de la norma de calidad, que fija concentraciones aceptables en el medio receptor.",
+  "confundir": "Se confunde con la norma de calidad ambiental, que se mide en el río o el aire y no en la descarga.",
+  "ingles": "emission standard",
+  "bloques": [
+   "B64"
+  ]
+ },
+ {
+  "termino": "humedal construido",
+  "simple": "Estanque o lecho con plantas hecho por personas para limpiar aguas residuales de forma natural.",
+  "tecnica": "Sistema de tratamiento de aguas residuales que imita procesos de humedales naturales mediante lechos con sustrato y vegetación, con flujo superficial o subsuperficial, que requiere diseño, mantención y control de calidad del efluente.",
+  "ingles": "constructed wetland",
+  "bloques": [
+   "B64"
+  ]
+ },
+ {
+  "termino": "reúso de aguas tratadas",
+  "simple": "Volver a usar agua residual que ya fue limpiada, por ejemplo para regar, solo con autorización.",
+  "tecnica": "Utilización de aguas residuales tratadas para fines como riego, sujeta a calidad según uso, autorización de la autoridad sanitaria y la normativa de aguas grises o servidas vigente, y a restricciones para cultivos de consumo crudo.",
+  "ingles": "treated water reuse",
+  "bloques": [
+   "B64"
+  ]
+ },
+ {
+  "termino": "material particulado",
+  "simple": "Polvo y partículas muy finas en el aire que dañan los pulmones.",
+  "tecnica": "Partículas sólidas o líquidas suspendidas en el aire, clasificadas por tamaño en fracciones gruesas y finas, generadas entre otras fuentes por quemas, polvo de caminos y combustión, reguladas por normas de calidad del aire.",
+  "ingles": "particulate matter",
+  "bloques": [
+   "B64"
+  ]
+ },
+ {
+  "termino": "lavado verde",
+  "simple": "Cuando una empresa dice ser más ecológica de lo que realmente es para vender más.",
+  "tecnica": "Práctica de comunicación que presenta afirmaciones ambientales vagas, engañosas, no verificables o selectivas sobre productos u organizaciones; puede vulnerar normas de publicidad y protección del consumidor.",
+  "ingles": "greenwashing",
+  "bloques": [
+   "B64"
+  ]
+ },
+ {
+  "termino": "certificación de sostenibilidad",
+  "simple": "Sello que da una entidad independiente cuando una producción cumple ciertos estándares ambientales o sociales.",
+  "tecnica": "Verificación por un organismo de tercera parte acreditado del cumplimiento de un estándar voluntario de prácticas ambientales, sociales o de inocuidad, con auditorías periódicas y uso controlado del sello.",
+  "confundir": "Se confunde con una autodeclaración, que no tiene verificación independiente.",
+  "ingles": "sustainability certification",
+  "bloques": [
+   "B64"
+  ]
+ },
+ {
+  "termino": "restauración ecológica",
+  "simple": "Ayudar a que un ecosistema dañado vuelva a estar sano.",
+  "tecnica": "Proceso de asistir la recuperación de un ecosistema degradado, dañado o destruido, restableciendo estructura, funciones y composición de especies nativas, compatible en ciertos casos con usos productivos.",
+  "ingles": "ecological restoration",
+  "bloques": [
+   "B64"
+  ]
+ },
+ {
+  "termino": "indicador ambiental",
+  "simple": "Número que permite medir cómo va algo del ambiente, como el agua usada por kilo.",
+  "tecnica": "Parámetro o valor derivado que describe el estado o la presión sobre el ambiente, con método, unidad, línea de base y frecuencia definidos, que permite seguimiento y verificación independiente.",
+  "ingles": "environmental indicator",
+  "bloques": [
+   "B64"
+  ]
+ },
+ {
+  "termino": "plan de gestión ambiental",
+  "simple": "Documento con las acciones para reducir los impactos de un predio y cumplir las normas.",
+  "tecnica": "Instrumento que organiza la identificación de aspectos ambientales, obligaciones legales, objetivos, medidas, responsables, monitoreo y mejora continua de una explotación u organización.",
+  "ingles": "environmental management plan",
+  "bloques": [
+   "B64"
+  ]
+ },
+ {
+  "termino": "sociología rural",
+  "simple": "Estudio de cómo viven, se organizan y cambian las comunidades del campo.",
+  "tecnica": "Disciplina que analiza estructuras sociales, relaciones de trabajo y propiedad, identidades, migraciones e instituciones de los territorios rurales y sus vínculos con el sistema agroalimentario y urbano.",
+  "ingles": "rural sociology",
+  "bloques": [
+   "B65"
+  ]
+ },
+ {
+  "termino": "medios de vida",
+  "simple": "Todo lo que una familia usa para vivir: tierra, trabajo, saberes, redes y otros ingresos.",
+  "tecnica": "Capacidades, activos naturales, físicos, humanos, financieros y sociales, y actividades necesarias para ganarse la vida de manera sostenible frente a perturbaciones.",
+  "ingles": "livelihoods",
+  "bloques": [
+   "B65"
+  ]
+ },
+ {
+  "termino": "recambio generacional",
+  "simple": "Que gente joven tome el lugar de los mayores en el trabajo del campo.",
+  "tecnica": "Proceso de incorporación de nuevas generaciones a la gestión y propiedad de explotaciones y organizaciones rurales, condicionado por acceso a tierra, crédito, servicios y expectativas de vida.",
+  "ingles": "generational renewal",
+  "bloques": [
+   "B65"
+  ]
+ },
+ {
+  "termino": "inseguridad alimentaria",
+  "simple": "Cuando una persona o familia no tiene acceso seguro a comida suficiente.",
+  "tecnica": "Situación de acceso limitado o incierto a alimentos adecuados; se mide con escalas de experiencia, como la FIES de la FAO, que clasifican niveles moderados y severos.",
+  "ingles": "food insecurity",
+  "bloques": [
+   "B65"
+  ]
+ },
+ {
+  "termino": "desierto alimentario",
+  "simple": "Zona donde es difícil comprar alimentos frescos y sanos cerca o a buen precio.",
+  "tecnica": "Área urbana o rural con acceso físico o económico limitado a alimentos frescos y saludables por ausencia o lejanía de puntos de venta, transporte o precios, que contribuye a desigualdades en alimentación.",
+  "ingles": "food desert",
+  "bloques": [
+   "B65"
+  ]
+ },
+ {
+  "termino": "derecho humano al agua",
+  "simple": "Derecho de todas las personas a tener agua suficiente, segura y accesible para beber y vivir.",
+  "tecnica": "Derecho reconocido por las Naciones Unidas a disponer de agua suficiente, salubre, aceptable, accesible y asequible para uso personal y doméstico; en Chile el Código de Aguas reformado prioriza el consumo humano.",
+  "ingles": "human right to water",
+  "bloques": [
+   "B65"
+  ]
+ },
+ {
+  "termino": "servicio sanitario rural",
+  "simple": "Sistemas que llevan agua potable a localidades del campo, administrados por la propia comunidad.",
+  "tecnica": "Sistemas de abastecimiento de agua potable para localidades rurales, gestionados por comités o cooperativas y regulados como servicios sanitarios rurales con apoyo técnico del Ministerio de Obras Públicas.",
+  "ingles": "rural drinking water systems",
+  "bloques": [
+   "B65"
+  ]
+ },
+ {
+  "termino": "compras públicas locales",
+  "simple": "Cuando escuelas, hospitales u otras instituciones compran alimentos a productores de la zona.",
+  "tecnica": "Estrategia de adquisición estatal que prioriza proveedores locales o de agricultura familiar para alimentación institucional, conforme a la normativa de compras públicas y los programas que la habilitan.",
+  "ingles": "local public procurement",
+  "bloques": [
+   "B65"
+  ]
+ },
+ {
+  "termino": "evaluación social de proyectos",
+  "simple": "Revisar si un proyecto beneficia a la sociedad en su conjunto, no solo a quien invierte.",
+  "tecnica": "Análisis que valora beneficios y costos de un proyecto para la sociedad usando precios sociales, externalidades y efectos distributivos; en Chile la metodología la orienta el Ministerio de Desarrollo Social y Familia.",
+  "confundir": "Se confunde con la evaluación privada, que mira solo la rentabilidad del inversionista.",
+  "ingles": "social project appraisal",
+  "bloques": [
+   "B65"
+  ]
+ },
+ {
+  "termino": "enfoque de género",
+  "simple": "Mirar cómo afectan las decisiones de forma distinta a mujeres y hombres, para que haya igualdad.",
+  "tecnica": "Perspectiva de análisis y planificación que identifica desigualdades de acceso a recursos, trabajo, decisión y beneficios entre géneros y orienta acciones para corregirlas.",
+  "ingles": "gender approach",
+  "bloques": [
+   "B65"
+  ]
+ },
+ {
+  "termino": "participación comunitaria",
+  "simple": "Que la gente de un lugar opine y decida sobre los proyectos que la afectan.",
+  "tecnica": "Proceso en que miembros de una comunidad intervienen en diagnóstico, diseño, decisión, ejecución y evaluación de iniciativas, con niveles que van desde la información hasta la cogestión.",
+  "ingles": "community participation",
+  "bloques": [
+   "B65"
+  ]
+ },
+ {
+  "termino": "desigualdad territorial",
+  "simple": "Diferencias entre lugares en acceso a salud, educación, caminos o trabajo.",
+  "tecnica": "Brechas persistentes entre territorios en ingresos, servicios, infraestructura y oportunidades, explicadas por factores geográficos, históricos e institucionales.",
+  "ingles": "territorial inequality",
+  "bloques": [
+   "B65"
+  ]
+ },
+ {
+  "termino": "saber tradicional",
+  "simple": "Conocimiento sobre la tierra, el clima o las plantas que se ha pasado de generación en generación.",
+  "tecnica": "Conjunto de conocimientos, prácticas y creencias desarrollados y transmitidos por comunidades locales e indígenas en relación con su entorno, dinámico y adaptativo, protegido por convenios internacionales.",
+  "ingles": "traditional knowledge",
+  "bloques": [
+   "B66"
+  ]
+ },
+ {
+  "termino": "andenes",
+  "simple": "Terrazas de cultivo en laderas, con muros de piedra, típicas de la zona andina.",
+  "tecnica": "Sistema de terrazas agrícolas construidas en laderas con muros de contención y relleno de suelo, que controla erosión, mejora el uso del agua y crea microclimas; característico de culturas andinas.",
+  "confundir": "Se confunde con las terrazas modernas mecanizadas, que no usan muros de piedra ni conocimientos tradicionales.",
+  "ingles": "agricultural terraces",
+  "bloques": [
+   "B66"
+  ]
+ },
+ {
+  "termino": "pastoreo en bofedales",
+  "simple": "Humedal de altura con pasto verde todo el año, donde pastan llamas y alpacas.",
+  "tecnica": "Humedal altoandino de vegetación densa en cojines, alimentado por aguas superficiales o subterráneas, clave para pastoreo de camélidos, regulación hídrica y biodiversidad, sensible a extracción de agua.",
+  "ingles": "high-Andean peatland",
+  "bloques": [
+   "B66"
+  ]
+ },
+ {
+  "termino": "chacra",
+  "simple": "Pequeño terreno de cultivo familiar con varias especies juntas.",
+  "tecnica": "Unidad productiva familiar de pequeña escala, con policultivos y manejo tradicional; en contextos andinos alude a parcelas de cultivo como maíz y papa.",
+  "ingles": "small farm plot",
+  "bloques": [
+   "B66"
+  ]
+ },
+ {
+  "termino": "papas nativas de Chiloé",
+  "simple": "Cientos de variedades de papa cultivadas tradicionalmente en Chiloé.",
+  "tecnica": "Variedades locales de papa conservadas y seleccionadas por familias chilotas, centro secundario de diversidad del cultivo, que integran el sistema agrícola de Chiloé reconocido como SIPAM por la FAO.",
+  "ingles": "Chiloé native potatoes",
+  "bloques": [
+   "B66"
+  ]
+ },
+ {
+  "termino": "guardián de semillas",
+  "simple": "Persona que guarda, siembra y comparte semillas antiguas para que no se pierdan.",
+  "tecnica": "Agricultor o agricultora que conserva, multiplica e intercambia variedades locales y patrimoniales, contribuyendo a la diversidad genética en finca; su labor se reconoce en redes campesinas y tratados internacionales.",
+  "ingles": "seed guardian",
+  "bloques": [
+   "B66"
+  ]
+ },
+ {
+  "termino": "variedad criolla",
+  "simple": "Planta o fruta antigua adaptada a un lugar por años de cultivo local.",
+  "tecnica": "Variedad local o tradicional seleccionada por agricultores durante generaciones, con alta diversidad genética y adaptación local, no necesariamente registrada formalmente.",
+  "confundir": "Se confunde con una variedad comercial mejorada, que es más uniforme y está registrada.",
+  "ingles": "landrace",
+  "bloques": [
+   "B66"
+  ]
+ },
+ {
+  "termino": "trueque",
+  "simple": "Intercambiar productos sin usar dinero.",
+  "tecnica": "Intercambio directo de bienes o servicios sin mediación monetaria, persistente en ferias y redes campesinas como práctica económica y social.",
+  "ingles": "barter",
+  "bloques": [
+   "B66"
+  ]
+ },
+ {
+  "termino": "SIPAM",
+  "simple": "Reconocimiento de la FAO a sistemas agrícolas tradicionales valiosos del mundo.",
+  "tecnica": "Sistemas Importantes del Patrimonio Agrícola Mundial, programa de la FAO que reconoce paisajes y sistemas agrícolas con biodiversidad, saberes y valor cultural; Chiloé es un ejemplo en Chile.",
+  "ingles": "GIAHS",
+  "bloques": [
+   "B66"
+  ]
+ },
+ {
+  "termino": "consentimiento libre, previo e informado",
+  "simple": "Derecho de una comunidad a aceptar o no un proyecto, después de conocerlo bien y sin presiones.",
+  "tecnica": "Principio del derecho internacional sobre pueblos indígenas que exige que las decisiones que los afecten se tomen con información completa, antes de iniciarse y sin coerción; su alcance jurídico en Chile se vincula con la consulta indígena.",
+  "confundir": "Se confunde con la simple información a la comunidad, que no supone su aceptación.",
+  "ingles": "free, prior and informed consent",
+  "bloques": [
+   "B66"
+  ]
+ },
+ {
+  "termino": "diálogo de saberes",
+  "simple": "Conversación respetuosa entre conocimientos científicos y tradicionales.",
+  "tecnica": "Enfoque de intercambio horizontal entre sistemas de conocimiento científicos y locales que reconoce su validez en sus contextos y busca soluciones conjuntas sin subordinar uno al otro.",
+  "ingles": "knowledge dialogue",
+  "bloques": [
+   "B66"
+  ]
+ },
+ {
+  "termino": "calendario agrícola tradicional",
+  "simple": "Forma antigua de organizar siembras y cosechas según señales de la naturaleza.",
+  "tecnica": "Sistema de organización temporal de labores basado en observación de astros, fenología, comportamiento animal y celebraciones, propio de comunidades campesinas e indígenas.",
+  "ingles": "traditional agricultural calendar",
+  "bloques": [
+   "B66"
+  ]
+ },
+ {
+  "termino": "ODEPA",
+  "simple": "Oficina del Ministerio de Agricultura que estudia precios, mercados y políticas del agro.",
+  "tecnica": "Oficina de Estudios y Políticas Agrarias, servicio del Ministerio de Agricultura que produce información de precios, mercados y comercio exterior y apoya el diseño de políticas sectoriales.",
+  "ingles": "Office of Agricultural Studies and Policies",
+  "bloques": [
+   "B67"
+  ]
+ },
+ {
+  "termino": "SAG",
+  "simple": "Servicio que cuida la sanidad de plantas y animales, y fiscaliza normas agrícolas en Chile.",
+  "tecnica": "Servicio Agrícola y Ganadero, organismo del Ministerio de Agricultura a cargo de la protección fitosanitaria y zoosanitaria, el control de insumos, la certificación de exportaciones y fiscalizaciones sectoriales.",
+  "ingles": "Agricultural and Livestock Service",
+  "bloques": [
+   "B67",
+   "B61"
+  ]
+ },
+ {
+  "termino": "INDAP",
+  "simple": "Institución que apoya a la pequeña agricultura con créditos, asesoría y programas.",
+  "tecnica": "Instituto de Desarrollo Agropecuario, servicio del Ministerio de Agricultura que fomenta la agricultura familiar campesina mediante financiamiento, asistencia técnica e inversión.",
+  "ingles": "Agricultural Development Institute",
+  "bloques": [
+   "B67"
+  ]
+ },
+ {
+  "termino": "INIA",
+  "simple": "Instituto de investigación que desarrolla y prueba tecnologías agrícolas en Chile.",
+  "tecnica": "Instituto de Investigaciones Agropecuarias, corporación de derecho privado vinculada al Ministerio de Agricultura que realiza investigación, mejoramiento genético y transferencia tecnológica.",
+  "ingles": "Agricultural Research Institute",
+  "bloques": [
+   "B67",
+   "B68"
+  ]
+ },
+ {
+  "termino": "FIA",
+  "simple": "Fundación que financia y promueve la innovación en el agro.",
+  "tecnica": "Fundación para la Innovación Agraria, institución del Ministerio de Agricultura que promueve la innovación en el sector agroalimentario y forestal mediante convocatorias, redes y difusión.",
+  "ingles": "Foundation for Agrarian Innovation",
+  "bloques": [
+   "B67",
+   "B70"
+  ]
+ },
+ {
+  "termino": "CNR",
+  "simple": "Comisión que apoya inversiones en riego y drenaje.",
+  "tecnica": "Comisión Nacional de Riego, organismo que coordina políticas de riego y administra la ley de fomento a la inversión privada en obras de riego y drenaje mediante concursos.",
+  "ingles": "National Irrigation Commission",
+  "bloques": [
+   "B67"
+  ]
+ },
+ {
+  "termino": "DGA",
+  "simple": "Dirección encargada del agua: derechos, mediciones y fiscalización.",
+  "tecnica": "Dirección General de Aguas, servicio del Ministerio de Obras Públicas que planifica recursos hídricos, constituye derechos, mantiene registros y redes de monitoreo y fiscaliza el uso del agua.",
+  "ingles": "General Water Directorate",
+  "bloques": [
+   "B67",
+   "B60"
+  ]
+ },
+ {
+  "termino": "CONAF",
+  "simple": "Corporación que cuida los bosques y combate incendios forestales.",
+  "tecnica": "Corporación Nacional Forestal, encargada de fomentar el desarrollo forestal, administrar áreas silvestres protegidas, fiscalizar la normativa forestal y prevenir y combatir incendios.",
+  "ingles": "National Forestry Corporation",
+  "bloques": [
+   "B67"
+  ]
+ },
+ {
+  "termino": "CIREN",
+  "simple": "Centro con información sobre suelos, agua y recursos naturales.",
+  "tecnica": "Centro de Información de Recursos Naturales, institución que genera y difunde datos y cartografía sobre suelos, aguas, clima y propiedad rural.",
+  "ingles": "Natural Resources Information Center",
+  "bloques": [
+   "B67"
+  ]
+ },
+ {
+  "termino": "PRODESAL",
+  "simple": "Programa de INDAP con municipios para apoyar a pequeños productores.",
+  "tecnica": "Programa de Desarrollo Local ejecutado por INDAP en convenio con municipalidades que entrega asesoría técnica e incentivos a productores de menor tamaño.",
+  "ingles": "Local Development Program",
+  "bloques": [
+   "B67"
+  ]
+ },
+ {
+  "termino": "SIRSD-S",
+  "simple": "Programa que incentiva prácticas para recuperar y conservar suelos.",
+  "tecnica": "Sistema de Incentivos para la Sustentabilidad Agroambiental de los Suelos Agropecuarios, instrumento ejecutado por SAG e INDAP que cofinancia prácticas de recuperación de suelos degradados.",
+  "ingles": "Soil Agro-environmental Incentive System",
+  "bloques": [
+   "B67"
+  ]
+ },
+ {
+  "termino": "FAO",
+  "simple": "Organización de las Naciones Unidas para la alimentación y la agricultura.",
+  "tecnica": "Organización de las Naciones Unidas para la Alimentación y la Agricultura, organismo especializado que promueve la seguridad alimentaria, genera estadísticas y brinda cooperación técnica.",
+  "ingles": "Food and Agriculture Organization",
+  "bloques": [
+   "B67"
+  ]
+ },
+ {
+  "termino": "IICA",
+  "simple": "Organismo de cooperación agrícola de las Américas.",
+  "tecnica": "Instituto Interamericano de Cooperación para la Agricultura, organismo del sistema interamericano que apoya a los Estados en desarrollo agrícola y rural.",
+  "ingles": "Inter-American Institute for Cooperation on Agriculture",
+  "bloques": [
+   "B67"
+  ]
+ },
+ {
+  "termino": "política pública",
+  "simple": "Acciones que organiza el Estado para resolver un problema social.",
+  "tecnica": "Conjunto de decisiones, programas y recursos que el Estado articula para enfrentar un problema público, con objetivos, instrumentos, actores y mecanismos de evaluación.",
+  "ingles": "public policy",
+  "bloques": [
+   "B67"
+  ]
+ },
+ {
+  "termino": "evaluación de políticas",
+  "simple": "Revisar si un programa público logra lo que promete.",
+  "tecnica": "Análisis sistemático del diseño, implementación, resultados e impactos de una intervención pública con indicadores y métodos que permitan atribuir efectos.",
+  "ingles": "policy evaluation",
+  "bloques": [
+   "B67"
+  ]
+ },
+ {
+  "termino": "pregunta de investigación",
+  "simple": "Pregunta clara y concreta que guía un estudio.",
+  "tecnica": "Formulación precisa del problema a investigar que delimita población, variables, contexto y alcance, y orienta diseño, métodos y análisis.",
+  "ingles": "research question",
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "termino": "hipótesis",
+  "simple": "Respuesta tentativa que se pondrá a prueba.",
+  "tecnica": "Proposición explicativa o predictiva, falsable y derivada de teoría, que establece una relación esperada entre variables y se contrasta con evidencia empírica.",
+  "confundir": "Se confunde con una opinión: la hipótesis debe poder refutarse con datos.",
+  "ingles": "hypothesis",
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "termino": "variable",
+  "simple": "Algo que se mide y puede cambiar, como rendimiento o temperatura.",
+  "tecnica": "Característica observable o medible que toma distintos valores; se distinguen variables independientes, dependientes y de control según su rol en el diseño.",
+  "ingles": "variable",
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "termino": "diseño experimental",
+  "simple": "Plan para organizar un ensayo y comparar tratamientos de forma justa.",
+  "tecnica": "Planificación de tratamientos, unidades experimentales, repeticiones, aleatorización y bloqueo para estimar efectos con validez y precisión, como bloques completos al azar o parcelas divididas.",
+  "ingles": "experimental design",
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "termino": "aleatorización",
+  "simple": "Asignar los tratamientos al azar para que nadie elija sin querer.",
+  "tecnica": "Procedimiento de asignar tratamientos a unidades experimentales mediante azar para evitar sesgos y validar inferencias estadísticas.",
+  "ingles": "randomization",
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "termino": "ensayo multilocal",
+  "simple": "Probar lo mismo en varios lugares y años.",
+  "tecnica": "Experimento repetido en distintas localidades y temporadas para evaluar estabilidad de respuestas y la interacción entre genotipo, ambiente y manejo.",
+  "ingles": "multi-environment trial",
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "termino": "sesgo",
+  "simple": "Error sistemático que distorsiona resultados.",
+  "tecnica": "Desviación sistemática de una estimación respecto del valor verdadero causada por diseño, selección, medición o análisis, que no se corrige aumentando el tamaño de muestra.",
+  "ingles": "bias",
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "termino": "significancia estadística",
+  "simple": "Indica que una diferencia probablemente no se debe al azar.",
+  "tecnica": "Resultado de una prueba de hipótesis en que el valor p es menor que un umbral prefijado; no informa por sí sola la magnitud ni la importancia práctica del efecto.",
+  "confundir": "Se confunde con importancia práctica: un efecto pequeño puede ser significativo.",
+  "ingles": "statistical significance",
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "termino": "inferencia causal",
+  "simple": "Determinar si algo realmente causa otra cosa.",
+  "tecnica": "Conjunto de métodos para estimar efectos causales distinguiéndolos de correlaciones, mediante experimentos aleatorizados o diseños cuasiexperimentales con supuestos explícitos.",
+  "confundir": "Se confunde con correlación, que solo indica que dos variables varían juntas.",
+  "ingles": "causal inference",
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "termino": "investigación participativa",
+  "simple": "Investigar junto a agricultores, no solo sobre ellos.",
+  "tecnica": "Enfoque en que productores y comunidades participan en definir problemas, diseñar y evaluar ensayos e interpretar resultados, integrando conocimiento local y científico.",
+  "ingles": "participatory research",
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "termino": "revisión por pares",
+  "simple": "Expertos revisan un trabajo antes de publicarlo.",
+  "tecnica": "Proceso de evaluación crítica de manuscritos por especialistas independientes antes de su publicación en revistas científicas, que mejora la calidad pero no garantiza ausencia de errores.",
+  "ingles": "peer review",
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "termino": "metaanálisis",
+  "simple": "Combinar resultados de varios estudios para una conclusión más sólida.",
+  "tecnica": "Método estadístico que integra cuantitativamente resultados de múltiples estudios comparables, ponderando por precisión y evaluando heterogeneidad y sesgo de publicación.",
+  "ingles": "meta-analysis",
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "termino": "principios FAIR",
+  "simple": "Reglas para que los datos científicos se encuentren y reutilicen.",
+  "tecnica": "Principios para datos encontrables, accesibles, interoperables y reutilizables, que promueven metadatos ricos, identificadores persistentes y licencias claras.",
+  "ingles": "FAIR principles",
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "termino": "ciencia abierta",
+  "simple": "Hacer la ciencia accesible a todos.",
+  "tecnica": "Movimiento que promueve acceso abierto a publicaciones, datos, código y métodos, y participación social en la investigación para mejorar transparencia y reproducibilidad.",
+  "ingles": "open science",
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "termino": "reproducibilidad",
+  "simple": "Que otros puedan repetir el estudio y obtener lo mismo.",
+  "tecnica": "Capacidad de obtener resultados consistentes usando los mismos datos y métodos, o nuevos datos con el mismo protocolo, apoyada por documentación y código abiertos.",
+  "ingles": "reproducibility",
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "termino": "consentimiento informado",
+  "simple": "Aceptar participar en un estudio sabiendo bien de qué trata.",
+  "tecnica": "Proceso por el cual una persona acepta voluntariamente participar en investigación tras recibir información sobre objetivos, riesgos, beneficios y derechos, incluido retirarse.",
+  "ingles": "informed consent",
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "termino": "ingeniero agrónomo",
+  "simple": "Profesional universitario que estudia y asesora la producción agrícola.",
+  "tecnica": "Profesional con formación universitaria en ciencias agrarias que diagnostica, planifica y asesora sistemas productivos; ciertas actuaciones, como recetas de plaguicidas, pueden requerir habilitación específica.",
+  "ingles": "agronomist",
+  "bloques": [
+   "B69"
+  ]
+ },
+ {
+  "termino": "técnico agrícola",
+  "simple": "Persona formada para tareas prácticas de producción en terreno.",
+  "tecnica": "Profesional de nivel técnico que ejecuta y supervisa labores productivas y operativas, con alcance diferente al ingeniero en diagnóstico y responsabilidad.",
+  "confundir": "Se confunde con ingeniero agrónomo, que tiene formación universitaria y mayor alcance de asesoría.",
+  "ingles": "agricultural technician",
+  "bloques": [
+   "B69"
+  ]
+ },
+ {
+  "termino": "extensión agrícola",
+  "simple": "Llevar conocimientos técnicos al productor y aprender de su experiencia.",
+  "tecnica": "Servicio y proceso educativo que facilita el intercambio de conocimientos entre técnicos, investigadores y productores para mejorar prácticas e innovación.",
+  "ingles": "agricultural extension",
+  "bloques": [
+   "B69"
+  ]
+ },
+ {
+  "termino": "extensionista",
+  "simple": "Persona que asesora y acompaña a productores en terreno.",
+  "tecnica": "Profesional o técnico que facilita aprendizaje y adopción de prácticas mediante visitas, demostraciones y grupos de productores.",
+  "ingles": "extension agent",
+  "bloques": [
+   "B69"
+  ]
+ },
+ {
+  "termino": "asesoría técnica",
+  "simple": "Orientación profesional para mejorar la producción.",
+  "tecnica": "Servicio en que un profesional evalúa condiciones de una explotación y recomienda opciones fundamentadas dentro de su competencia, documentando su análisis.",
+  "ingles": "technical advisory",
+  "bloques": [
+   "B69"
+  ]
+ },
+ {
+  "termino": "informe agronómico",
+  "simple": "Documento con diagnóstico y recomendaciones de un campo.",
+  "tecnica": "Documento técnico que describe antecedentes, métodos, observaciones, análisis y recomendaciones, diferenciando datos medidos de supuestos y límites.",
+  "ingles": "agronomic report",
+  "bloques": [
+   "B69"
+  ]
+ },
+ {
+  "termino": "derivación profesional",
+  "simple": "Enviar a otro especialista cuando el problema escapa a tu área.",
+  "tecnica": "Práctica de remitir un caso a un profesional competente cuando excede la formación, habilitación o alcance legal del asesor.",
+  "ingles": "professional referral",
+  "bloques": [
+   "B69"
+  ]
+ },
+ {
+  "termino": "conflicto de interés",
+  "simple": "Situación en que un interés propio puede influir en una recomendación.",
+  "tecnica": "Situación en que intereses personales, comerciales o institucionales pueden comprometer la imparcialidad de un juicio profesional; se gestiona mediante declaración y abstención.",
+  "ingles": "conflict of interest",
+  "bloques": [
+   "B69"
+  ]
+ },
+ {
+  "termino": "certificación de competencias laborales",
+  "simple": "Reconocimiento oficial de habilidades aprendidas trabajando.",
+  "tecnica": "Proceso de evaluación y certificación de competencias conforme a estándares sectoriales, en Chile coordinado por ChileValora.",
+  "ingles": "skills certification",
+  "bloques": [
+   "B69"
+  ]
+ },
+ {
+  "termino": "formación continua",
+  "simple": "Seguir aprendiendo durante toda la vida laboral.",
+  "tecnica": "Actualización permanente de conocimientos y habilidades mediante cursos, capacitación y experiencias para responder a cambios técnicos y normativos.",
+  "ingles": "continuing education",
+  "bloques": [
+   "B69"
+  ]
+ },
+ {
+  "termino": "transferencia tecnológica",
+  "simple": "Llevar resultados de investigación a uso real.",
+  "tecnica": "Proceso de traspaso de conocimientos, tecnologías o innovaciones desde investigación a usuarios mediante licencias, servicios, capacitación o emprendimientos.",
+  "ingles": "technology transfer",
+  "bloques": [
+   "B70"
+  ]
+ },
+ {
+  "termino": "madurez tecnológica",
+  "simple": "Qué tan lista está una tecnología para usarse.",
+  "tecnica": "Grado de desarrollo de una tecnología medido con escalas como TRL, desde concepto hasta uso operativo validado.",
+  "ingles": "technology readiness level",
+  "bloques": [
+   "B70"
+  ]
+ },
+ {
+  "termino": "prototipo",
+  "simple": "Versión simple de una solución para probarla.",
+  "tecnica": "Modelo preliminar de producto o servicio para evaluar funcionalidad, usabilidad y factibilidad antes de su desarrollo completo.",
+  "ingles": "prototype",
+  "bloques": [
+   "B70"
+  ]
+ },
+ {
+  "termino": "parcela demostrativa",
+  "simple": "Área para mostrar una práctica a otros productores.",
+  "tecnica": "Superficie manejada con una tecnología para observar resultados en condiciones reales y facilitar aprendizaje entre pares.",
+  "ingles": "demonstration plot",
+  "bloques": [
+   "B70"
+  ]
+ },
+ {
+  "termino": "escalamiento",
+  "simple": "Llevar una solución piloto a más usuarios o territorios.",
+  "tecnica": "Proceso de ampliar adopción de una innovación validada, considerando costos, capacidades, institucionalidad y adaptación local.",
+  "ingles": "scaling up",
+  "bloques": [
+   "B70"
+  ]
+ },
+ {
+  "termino": "tecnología apropiada",
+  "simple": "Tecnología adaptada a recursos y contexto local.",
+  "tecnica": "Tecnología de costo accesible, mantenimiento local y bajo consumo energético que responde a condiciones sociales, económicas y ambientales específicas.",
+  "ingles": "appropriate technology",
+  "bloques": [
+   "B70"
+  ]
+ },
+ {
+  "termino": "alfabetización digital",
+  "simple": "Saber usar herramientas digitales de forma útil y segura.",
+  "tecnica": "Conjunto de habilidades para acceder, evaluar, usar y crear información digital, incluyendo seguridad y privacidad.",
+  "ingles": "digital literacy",
+  "bloques": [
+   "B70"
+  ]
+ },
+ {
+  "termino": "dependencia tecnológica",
+  "simple": "Quedar atado a un proveedor sin poder cambiar.",
+  "tecnica": "Situación en que el usuario depende de formatos, licencias o servicios propietarios que dificultan migrar o mantener sistemas.",
+  "ingles": "vendor lock-in",
+  "bloques": [
+   "B70"
+  ]
+ },
+ {
+  "termino": "vigilancia tecnológica",
+  "simple": "Estar atento a nuevas tecnologías y tendencias.",
+  "tecnica": "Proceso sistemático de captura y análisis de información científica, tecnológica y de mercado para anticipar oportunidades y amenazas.",
+  "ingles": "technology watch",
+  "bloques": [
+   "B70"
+  ]
+ },
+ {
+  "termino": "capital de riesgo",
+  "simple": "Inversión en emprendimientos nuevos con alto potencial.",
+  "tecnica": "Financiamiento a empresas emergentes con alto riesgo y potencial de crecimiento, a cambio de participación accionaria.",
+  "ingles": "venture capital",
+  "bloques": [
+   "B70"
+  ]
+ },
+ {
+  "termino": "laboratorio vivo",
+  "simple": "Espacio real donde usuarios y expertos prueban innovaciones juntos.",
+  "tecnica": "Entorno de innovación abierta en condiciones reales donde usuarios, empresas e investigadores co-crean y evalúan soluciones.",
+  "ingles": "living lab",
+  "bloques": [
+   "B70"
+  ]
+ },
+ {
+  "termino": "evaluación de impacto",
+  "simple": "Medir el efecto real de una innovación.",
+  "tecnica": "Análisis que estima cambios atribuibles a una intervención comparándolos con un escenario contrafactual mediante métodos rigurosos.",
+  "ingles": "impact evaluation",
+  "bloques": [
+   "B70",
+   "B68"
+  ]
+ },
+ {
+  "termino": "portafolio profesional",
+  "simple": "Colección de trabajos que muestran lo que sabes hacer.",
+  "tecnica": "Conjunto organizado de evidencias de aprendizaje y desempeño, como proyectos, informes y reflexiones, que demuestra competencias adquiridas.",
+  "ingles": "professional portfolio",
+  "bloques": [
+   "B71",
+   "B69"
+  ]
+ },
+ {
+  "termino": "proyecto integrador",
+  "simple": "Proyecto que junta lo aprendido en varias materias.",
+  "tecnica": "Trabajo aplicado que integra conocimientos y habilidades de distintas áreas para resolver un problema real con planificación y evaluación.",
+  "ingles": "capstone project",
+  "bloques": [
+   "B71"
+  ]
+ },
+ {
+  "termino": "inventario de gases de efecto invernadero",
+  "simple": "Cuenta ordenada de los gases que calientan el planeta que emite un predio o una empresa, y de dónde salen.",
+  "tecnica": "Registro cuantificado de emisiones y absorciones de gases de efecto invernadero por fuente y sumidero, con límites organizacionales y operacionales declarados, factores de emisión documentados y año base, que sustenta metas de reducción y reportes verificables.",
+  "confundir": "Se confunde con la huella de carbono de un producto: el inventario se refiere a una organización o territorio, no a una unidad de producto.",
+  "ingles": "greenhouse gas inventory",
+  "bloques": [
+   "B64"
+  ]
+ }
+]

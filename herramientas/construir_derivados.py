@@ -7,6 +7,7 @@ Genera desde curriculo/catalogo.json:
   - curriculo/bloques/Bxx.md (índice navegable con anterior/siguiente)
   - curriculo/ampliaciones/README.md (registro de ampliaciones con su justificación)
   - las zonas marcadas del README.md (<!-- cifras:... --> y <!-- bloques:... -->)
+  - los glosarios de documentacion/ (desde data/glosario/, ver glosarios.py)
 
 Uso:
     python herramientas/construir_derivados.py              # escribe
@@ -118,6 +119,10 @@ def readme(texto, bloques, por_area, rutas):
     out.append('<!-- bloques:fin -->')
     texto = re.sub(r'(?s)<!-- cifras:inicio -->.*?<!-- cifras:fin -->', lambda _: cifras, texto)
     texto = re.sub(r'(?s)<!-- bloques:inicio -->.*?<!-- bloques:fin -->', lambda _: '\n'.join(out), texto)
+    # Insignia de clases y bloques: se calcula, no se escribe a mano.
+    texto = re.sub(r'badge/clases-[^-)]+-15803d', f"badge/clases-{miles(total)}%20·%20{len(bloques)}%20bloques-15803d", texto)
+    import glosarios  # noqa: E402
+    texto = re.sub(r'(?s)<!-- glosarios:inicio -->.*?<!-- glosarios:fin -->', lambda _: glosarios.zona_readme(), texto)
     return texto
 
 
@@ -159,6 +164,8 @@ def derivados():
     archivos[CUR / 'ampliaciones' / 'README.md'] = ampliaciones_md(bloques)
     rd = ROOT / 'README.md'
     archivos[rd] = readme(rd.read_text(encoding='utf-8'), bloques, por_area, rutas)
+    import glosarios  # noqa: E402  (mismo directorio)
+    archivos.update(glosarios.paginas())
     return archivos
 
 

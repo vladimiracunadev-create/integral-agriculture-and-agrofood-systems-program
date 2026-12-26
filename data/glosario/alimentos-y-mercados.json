@@ -1,0 +1,1224 @@
+[
+ {
+  "termino": "poscosecha",
+  "simple": "Todo lo que pasa con un producto desde que se cosecha hasta que llega a quien lo come.",
+  "tecnica": "Conjunto de procesos fisiológicos y operaciones técnicas (enfriamiento, selección, embalaje, almacenamiento, transporte) que ocurren entre la cosecha y el consumo, cuyo manejo determina calidad, inocuidad, vida útil y pérdidas.",
+  "confundir": "Se confunde con la cosecha: la cosecha es el acto de recolectar; la poscosecha, todo lo que sigue.",
+  "ingles": "postharvest",
+  "bloques": [
+   "B50"
+  ]
+ },
+ {
+  "termino": "respiración de productos cosechados",
+  "simple": "Los frutos y verduras siguen vivos después de cosechados: consumen azúcares y oxígeno y liberan calor.",
+  "tecnica": "Proceso metabólico por el cual los tejidos cosechados oxidan reservas, consumen oxígeno y liberan dióxido de carbono, agua y calor; su tasa aumenta con la temperatura y se relaciona inversamente con la vida de almacenamiento.",
+  "confundir": "Se confunde con la transpiración, que es pérdida de agua y no consumo de reservas.",
+  "ingles": "respiration",
+  "bloques": [
+   "B50"
+  ]
+ },
+ {
+  "termino": "calor vital",
+  "simple": "Calor que producen los frutos y verduras por estar vivos, que hay que sacar en la cámara.",
+  "tecnica": "Calor liberado por la respiración de productos frescos, que forma parte de la carga térmica a remover en el diseño de sistemas de refrigeración y almacenamiento.",
+  "confundir": "Se confunde con el calor de campo, que es el calor que el producto trae desde el huerto.",
+  "ingles": "vital heat / heat of respiration",
+  "bloques": [
+   "B50"
+  ]
+ },
+ {
+  "termino": "manejo del etileno en poscosecha",
+  "simple": "Controlar el gas que hace madurar las frutas para que no se echen a perder antes de tiempo.",
+  "tecnica": "Conjunto de prácticas que regulan la exposición de productos cosechados al etileno, mediante ventilación, separación de productos incompatibles, absorbentes, inhibidores autorizados o maduración controlada en cámaras, para gestionar maduración y senescencia.",
+  "ingles": "ethylene management",
+  "bloques": [
+   "B50"
+  ]
+ },
+ {
+  "termino": "deshidratación de productos frescos",
+  "simple": "Cuando un fruto o verdura pierde agua y se arruga o se pone blando.",
+  "tecnica": "Pérdida de agua por transpiración de productos cosechados, impulsada por el déficit de presión de vapor con el ambiente; causa merma de peso, marchitez y pérdida de firmeza, y se reduce con baja temperatura y alta humedad relativa.",
+  "confundir": "Se confunde con la deshidratación de alimentos, que es un proceso deliberado de secado.",
+  "ingles": "water loss",
+  "bloques": [
+   "B50"
+  ]
+ },
+ {
+  "termino": "daño por frío",
+  "simple": "Daño que sufren algunas frutas tropicales o verduras si se guardan demasiado frías, aunque no se congelen.",
+  "tecnica": "Desorden fisiológico en especies sensibles almacenadas a temperaturas bajas pero sobre el punto de congelación, que provoca manchas, pardeamiento, maduración irregular o pudriciones.",
+  "confundir": "Se confunde con el daño por congelación, que ocurre al formarse hielo en los tejidos.",
+  "ingles": "chilling injury",
+  "bloques": [
+   "B50"
+  ]
+ },
+ {
+  "termino": "preenfriamiento",
+  "simple": "Enfriar rápido la fruta o verdura recién cosechada para sacarle el calor del campo.",
+  "tecnica": "Remoción rápida del calor de campo inmediatamente después de la cosecha mediante aire forzado, agua, hielo o vacío, antes del almacenamiento o transporte refrigerado.",
+  "confundir": "Se confunde con el almacenamiento refrigerado, que mantiene la temperatura pero no está diseñado para bajarla rápido.",
+  "ingles": "precooling",
+  "bloques": [
+   "B50"
+  ]
+ },
+ {
+  "termino": "enfriamiento por aire forzado",
+  "simple": "Método que hace pasar aire frío a través de las cajas para enfriar rápido el producto.",
+  "tecnica": "Método de preenfriamiento que genera una diferencia de presión para forzar aire refrigerado a través de las perforaciones de los envases, logrando enfriamiento más rápido y uniforme que en cámara convencional.",
+  "ingles": "forced-air cooling",
+  "bloques": [
+   "B50"
+  ]
+ },
+ {
+  "termino": "hidroenfriamiento",
+  "simple": "Enfriar el producto con agua muy fría, mojándolo o sumergiéndolo.",
+  "tecnica": "Método de preenfriamiento por inmersión o ducha con agua fría; requiere control de la calidad sanitaria del agua y de su desinfección para no contaminar el producto.",
+  "ingles": "hydrocooling",
+  "bloques": [
+   "B50"
+  ]
+ },
+ {
+  "termino": "atmósfera controlada",
+  "simple": "Guardar frutas en cámaras donde se cambia la cantidad de oxígeno y de gas carbónico para que duren más.",
+  "tecnica": "Técnica de almacenamiento en que se mantienen concentraciones reguladas de oxígeno y dióxido de carbono, distintas del aire, para reducir respiración y maduración; requiere control continuo y protocolos de seguridad por riesgo de asfixia al ingresar a la cámara.",
+  "confundir": "Se confunde con la atmósfera modificada, que se genera de forma pasiva en el envase y no se regula activamente.",
+  "ingles": "controlled atmosphere (CA)",
+  "bloques": [
+   "B50"
+  ]
+ },
+ {
+  "termino": "atmósfera modificada",
+  "simple": "Envasar el producto en bolsas o envases donde cambia el aire de adentro para que dure más.",
+  "tecnica": "Técnica en que la composición gaseosa dentro de un envase se altera por la respiración del producto o por inyección inicial de gases, y evoluciona según la permeabilidad del material.",
+  "ingles": "modified atmosphere packaging (MAP)",
+  "bloques": [
+   "B50"
+  ]
+ },
+ {
+  "termino": "tratamiento cuarentenario de poscosecha",
+  "simple": "Tratamiento obligatorio para que un producto exportado no lleve plagas a otro país.",
+  "tecnica": "Procedimiento oficial (frío, fumigación, irradiación, calor u otros) exigido por el país importador para eliminar o inactivar plagas cuarentenarias, aplicado bajo supervisión de la autoridad fitosanitaria.",
+  "ingles": "quarantine treatment",
+  "bloques": [
+   "B50"
+  ]
+ },
+ {
+  "termino": "calibre",
+  "simple": "Tamaño de una fruta o verdura según categorías.",
+  "tecnica": "Clasificación de productos por tamaño, diámetro o peso, según normas comerciales o del comprador, que determina presentación, envase y precio.",
+  "confundir": "Se confunde con la categoría de calidad, que considera defectos y aspecto además del tamaño.",
+  "ingles": "size grade",
+  "bloques": [
+   "B50",
+   "B54"
+  ]
+ },
+ {
+  "termino": "paletización",
+  "simple": "Armar las cajas ordenadas sobre un pallet para moverlas y transportarlas.",
+  "tecnica": "Agrupación de envases sobre una plataforma normalizada, con esquineros y amarras, que facilita manipulación mecanizada, aprovecha volumen y permite el flujo de aire en frío.",
+  "ingles": "palletizing",
+  "bloques": [
+   "B50",
+   "B53"
+  ]
+ },
+ {
+  "termino": "selección óptica",
+  "simple": "Máquinas con cámaras que separan frutas según color, tamaño o defectos.",
+  "tecnica": "Sistema automatizado que clasifica productos mediante cámaras visibles, infrarrojas u otros sensores y algoritmos de visión, separando por calibre, color, defectos internos o externos.",
+  "ingles": "optical sorting",
+  "bloques": [
+   "B50",
+   "B51"
+  ]
+ },
+ {
+  "termino": "registrador de temperatura",
+  "simple": "Aparato pequeño que va con la carga y anota la temperatura durante el viaje.",
+  "tecnica": "Dispositivo que registra temperatura, y a veces humedad, a intervalos durante almacenamiento y transporte, permitiendo verificar el cumplimiento de la cadena de frío y respaldar reclamos.",
+  "ingles": "temperature data logger",
+  "bloques": [
+   "B50",
+   "B53"
+  ]
+ },
+ {
+  "termino": "vida útil",
+  "simple": "Tiempo en que un alimento se mantiene bueno para vender y comer.",
+  "tecnica": "Período durante el cual un alimento, almacenado en condiciones definidas, conserva sus características de inocuidad y calidad; se determina mediante estudios de almacenamiento o métodos acelerados validados.",
+  "confundir": "Se confunde con la fecha de vencimiento impresa, que es la expresión en el envase del resultado del estudio.",
+  "ingles": "shelf life",
+  "bloques": [
+   "B50",
+   "B51"
+  ]
+ },
+ {
+  "termino": "pérdida poscosecha",
+  "simple": "Comida que se pierde o se echa a perder después de cosecharla y antes de llegar a la mesa.",
+  "tecnica": "Disminución cuantitativa o cualitativa de alimentos entre la cosecha y la venta minorista por daño, deterioro, mermas o descarte; se distingue del desperdicio, que ocurre en la venta y el consumo.",
+  "confundir": "Se confunde con el desperdicio de alimentos, que corresponde a descartes en comercio y hogares.",
+  "ingles": "postharvest loss",
+  "bloques": [
+   "B50",
+   "B53"
+  ]
+ },
+ {
+  "termino": "humedad de equilibrio del grano",
+  "simple": "Humedad que alcanza el grano según el aire que lo rodea en la bodega.",
+  "tecnica": "Contenido de humedad que alcanza un grano o semilla en equilibrio con la temperatura y humedad relativa del aire; condiciona riesgo de hongos, insectos y micotoxinas en el almacenamiento.",
+  "ingles": "equilibrium moisture content",
+  "bloques": [
+   "B50"
+  ]
+ },
+ {
+  "termino": "tecnología de alimentos",
+  "simple": "Ciencia que estudia cómo transformar, conservar y envasar alimentos de forma segura.",
+  "tecnica": "Disciplina que aplica química, microbiología, ingeniería y nutrición a la selección, transformación, conservación, envasado y distribución de alimentos inocuos y de calidad.",
+  "ingles": "food technology",
+  "bloques": [
+   "B51"
+  ]
+ },
+ {
+  "termino": "operación unitaria",
+  "simple": "Cada paso básico de un proceso, como lavar, moler, secar o enfriar.",
+  "tecnica": "Etapa elemental de un proceso industrial con principios físicos comunes (transferencia de calor, masa o cantidad de movimiento), como molienda, evaporación, secado o filtración, que se combinan en líneas de proceso.",
+  "ingles": "unit operation",
+  "bloques": [
+   "B51"
+  ]
+ },
+ {
+  "termino": "balance de materia",
+  "simple": "Cuenta de cuánto entra y cuánto sale en cada paso de un proceso.",
+  "tecnica": "Aplicación del principio de conservación de la masa a un proceso, que relaciona entradas, salidas, acumulación y pérdidas; permite calcular rendimientos y coproductos.",
+  "ingles": "mass balance",
+  "bloques": [
+   "B51"
+  ]
+ },
+ {
+  "termino": "actividad de agua",
+  "simple": "Medida del agua disponible en un alimento para que crezcan microbios.",
+  "tecnica": "Relación entre la presión de vapor del agua en un alimento y la del agua pura a la misma temperatura; determina estabilidad microbiológica y química, y explica la conservación de alimentos secos o con mucho azúcar o sal.",
+  "confundir": "Se confunde con el contenido de humedad: dos alimentos con igual humedad pueden tener distinta actividad de agua.",
+  "ingles": "water activity (aw)",
+  "bloques": [
+   "B51",
+   "B52"
+  ]
+ },
+ {
+  "termino": "deshidratación de alimentos",
+  "simple": "Sacar agua a un alimento, por ejemplo al hacer pasas o frutas secas, para que dure más.",
+  "tecnica": "Operación que reduce el contenido de agua mediante aire caliente, sol, vacío o liofilización, disminuyendo la actividad de agua; debe controlar higiene, temperatura y uniformidad para evitar deterioro.",
+  "ingles": "food dehydration / drying",
+  "bloques": [
+   "B51"
+  ]
+ },
+ {
+  "termino": "liofilización",
+  "simple": "Secar un alimento congelándolo y sacándole el hielo al vacío, sin derretirlo.",
+  "tecnica": "Proceso de secado en que el agua congelada sublima a baja presión, preservando estructura, aroma y nutrientes, con alto costo energético e inversión.",
+  "confundir": "Se confunde con el secado al vacío común, en que el agua se evapora líquida y no sublima desde hielo.",
+  "ingles": "freeze-drying",
+  "bloques": [
+   "B51"
+  ]
+ },
+ {
+  "termino": "congelación",
+  "simple": "Bajar la temperatura del alimento hasta que su agua se vuelva hielo, para conservarlo.",
+  "tecnica": "Conservación por descenso de temperatura bajo el punto de congelación, que reduce la actividad microbiana y enzimática sin eliminar microorganismos; la velocidad de congelación influye en el tamaño de cristales y la textura.",
+  "confundir": "Se confunde con la refrigeración, que mantiene el alimento frío sin formar hielo.",
+  "ingles": "freezing",
+  "bloques": [
+   "B51"
+  ]
+ },
+ {
+  "termino": "pasteurización",
+  "simple": "Calentar un alimento lo justo para matar microbios dañinos sin cocinarlo demasiado.",
+  "tecnica": "Tratamiento térmico de intensidad moderada, definido por combinación validada de tiempo y temperatura, que elimina patógenos vegetativos y reduce alteradores, pero no esteriliza, por lo que el producto suele requerir refrigeración.",
+  "confundir": "Se confunde con la esterilización, que busca eliminar también esporas y permite conservar a temperatura ambiente.",
+  "ingles": "pasteurization",
+  "bloques": [
+   "B51"
+  ]
+ },
+ {
+  "termino": "esterilización comercial",
+  "simple": "Calentar un alimento envasado lo suficiente para que dure mucho sin refrigerar.",
+  "tecnica": "Tratamiento térmico que inactiva microorganismos capaces de crecer en condiciones normales de almacenamiento, incluyendo esporas de patógenos, en alimentos herméticamente envasados; requiere procesos validados por profesionales.",
+  "ingles": "commercial sterilization",
+  "bloques": [
+   "B51"
+  ]
+ },
+ {
+  "termino": "alimento de baja acidez",
+  "simple": "Alimento poco ácido, como porotos o choclo, que necesita un tratamiento muy seguro para envasarse.",
+  "tecnica": "Alimento con pH alto en que pueden crecer bacterias formadoras de esporas como Clostridium botulinum; su conservación hermética exige esterilización comercial validada y no puede hacerse con métodos caseros improvisados.",
+  "confundir": "Se confunde con el alimento acidificado, cuyo pH se baja deliberadamente para permitir tratamientos térmicos más suaves.",
+  "ingles": "low-acid food",
+  "bloques": [
+   "B51",
+   "B52"
+  ]
+ },
+ {
+  "termino": "Clostridium botulinum",
+  "simple": "Bacteria que, sin aire y en alimentos poco ácidos mal envasados, puede formar una toxina muy peligrosa.",
+  "tecnica": "Bacteria anaerobia formadora de esporas cuya neurotoxina causa botulismo, intoxicación potencialmente mortal; sus esporas resisten la cocción común, por lo que las conservas de baja acidez exigen esterilización comercial validada y control de pH.",
+  "ingles": "Clostridium botulinum",
+  "bloques": [
+   "B52",
+   "B51"
+  ]
+ },
+ {
+  "termino": "fermentación alcohólica",
+  "simple": "Proceso en que levaduras convierten el azúcar en alcohol y gas, como en el vino o la cerveza.",
+  "tecnica": "Proceso anaeróbico en que levaduras transforman azúcares en etanol y dióxido de carbono; su elaboración comercial está regulada y requiere autorización sanitaria y tributaria.",
+  "ingles": "alcoholic fermentation",
+  "bloques": [
+   "B51"
+  ]
+ },
+ {
+  "termino": "malteado",
+  "simple": "Hacer germinar granos de cebada y luego secarlos para preparar cerveza.",
+  "tecnica": "Proceso de remojo, germinación controlada y secado de cereales que activa enzimas capaces de convertir almidón en azúcares fermentables durante la maceración.",
+  "ingles": "malting",
+  "bloques": [
+   "B51"
+  ]
+ },
+ {
+  "termino": "concentración por evaporación",
+  "simple": "Sacar parte del agua de un jugo calentándolo para que quede más espeso.",
+  "tecnica": "Operación que elimina agua de un alimento líquido por ebullición, a menudo al vacío para reducir temperatura, obteniendo concentrados de menor volumen y mayor estabilidad.",
+  "ingles": "evaporation",
+  "bloques": [
+   "B51"
+  ]
+ },
+ {
+  "termino": "etiquetado de alimentos",
+  "simple": "Información obligatoria que va en el envase: qué contiene, quién lo hace y hasta cuándo dura.",
+  "tecnica": "Conjunto de información declarada en el envase (denominación, ingredientes, alérgenos, fecha, lote, elaborador, información nutricional y advertencias), cuyo contenido regula el reglamento sanitario de alimentos vigente en Chile.",
+  "confundir": "Se confunde con el empaque publicitario: lo obligatorio del rótulo no puede reemplazarse por mensajes comerciales.",
+  "ingles": "food labelling",
+  "bloques": [
+   "B51",
+   "B52"
+  ]
+ },
+ {
+  "termino": "control estadístico de procesos",
+  "simple": "Usar gráficos y números para ver si un proceso funciona estable o se está saliendo de control.",
+  "tecnica": "Método que monitorea variables de proceso mediante gráficos de control y límites estadísticos, para distinguir variación natural de causas especiales y actuar antes de producir no conformidades.",
+  "confundir": "Se confunde con la inspección final, que detecta defectos después y no previene durante el proceso.",
+  "ingles": "statistical process control (SPC)",
+  "bloques": [
+   "B51"
+  ]
+ },
+ {
+  "termino": "limpieza y desinfección",
+  "simple": "Primero sacar la suciedad y después matar los microbios de superficies y equipos.",
+  "tecnica": "Secuencia de operaciones que elimina residuos visibles con detergentes y luego reduce microorganismos con desinfectantes autorizados, según procedimientos operativos estandarizados de sanitización y verificación.",
+  "confundir": "Se confunde a menudo: desinfectar sin limpiar antes es poco eficaz, porque la suciedad protege a los microbios.",
+  "ingles": "cleaning and sanitation",
+  "bloques": [
+   "B51",
+   "B52"
+  ]
+ },
+ {
+  "termino": "diseño higiénico",
+  "simple": "Hacer equipos y salas fáciles de limpiar, sin rincones donde se acumulen restos.",
+  "tecnica": "Principios de diseño de equipos e instalaciones que evitan zonas muertas, uniones porosas y superficies difíciles de limpiar, usando materiales aptos para contacto con alimentos y flujos que separan áreas sucias y limpias.",
+  "confundir": "Se confunde con la limpieza frecuente, que no compensa un equipo mal diseñado.",
+  "ingles": "hygienic design",
+  "bloques": [
+   "B51"
+  ]
+ },
+ {
+  "termino": "coproducto",
+  "simple": "Lo que queda al procesar un alimento y que se puede aprovechar, como el orujo de la uva.",
+  "tecnica": "Material generado junto al producto principal de un proceso con valor de uso propio, como orujos, cáscaras o sueros, valorizable como ingrediente, alimento animal, compost o energía.",
+  "confundir": "Se confunde con el residuo, que no tiene uso definido y debe gestionarse para su disposición.",
+  "ingles": "co-product / by-product",
+  "bloques": [
+   "B51",
+   "B49"
+  ]
+ },
+ {
+  "termino": "sala de proceso autorizada",
+  "simple": "Lugar para elaborar alimentos que cumple las reglas sanitarias y tiene permiso.",
+  "tecnica": "Instalación destinada a elaborar o envasar alimentos que cuenta con autorización sanitaria de la autoridad regional de salud, cumpliendo requisitos de infraestructura, agua, higiene y personal.",
+  "confundir": "Se confunde con una cocina doméstica, que no cuenta con autorización para elaborar alimentos a la venta.",
+  "ingles": "licensed food processing facility",
+  "bloques": [
+   "B51"
+  ]
+ },
+ {
+  "termino": "inocuidad alimentaria",
+  "simple": "Que un alimento no le haga daño a la salud de quien lo come.",
+  "tecnica": "Garantía de que un alimento no causará daño al consumidor cuando se prepare o consuma según su uso previsto, mediante el control de peligros biológicos, químicos y físicos a lo largo de la cadena.",
+  "confundir": "Se confunde con la calidad: un alimento puede verse feo y ser inocuo, o verse bien y estar contaminado.",
+  "ingles": "food safety",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "termino": "peligro alimentario",
+  "simple": "Algo en el alimento que puede enfermar o lastimar: un microbio, un químico o un objeto.",
+  "tecnica": "Agente biológico, químico o físico presente en un alimento, o condición de este, que puede causar un efecto adverso para la salud.",
+  "confundir": "Se confunde con el riesgo, que combina la probabilidad de que el peligro ocurra y la gravedad de su efecto.",
+  "ingles": "food hazard",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "termino": "buenas prácticas agrícolas",
+  "simple": "Formas correctas de producir en el campo para cuidar la salud, el ambiente y a los trabajadores.",
+  "tecnica": "Conjunto de principios y prácticas aplicadas en la producción primaria para obtener alimentos inocuos y de calidad, con protección ambiental, bienestar de trabajadores y registros verificables.",
+  "confundir": "Se confunde con la certificación: se pueden aplicar buenas prácticas sin estar certificado.",
+  "ingles": "good agricultural practices (GAP)",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "termino": "buenas prácticas de manufactura",
+  "simple": "Reglas de higiene y orden para elaborar alimentos de forma segura.",
+  "tecnica": "Requisitos de higiene, infraestructura, mantenimiento, personal, control de plagas y documentación que constituyen la base para la elaboración de alimentos inocuos y el prerrequisito de los sistemas de análisis de peligros.",
+  "confundir": "Se confunde con HACCP: las buenas prácticas son la base general; HACCP controla peligros específicos.",
+  "ingles": "good manufacturing practices (GMP)",
+  "bloques": [
+   "B52",
+   "B51"
+  ]
+ },
+ {
+  "termino": "enfermedad transmitida por alimentos",
+  "simple": "Enfermedad que da por comer o beber algo contaminado.",
+  "tecnica": "Síndrome originado por la ingestión de alimentos o agua que contienen agentes patógenos o sus toxinas en cantidades suficientes para afectar la salud; su vigilancia en Chile corresponde a la autoridad sanitaria.",
+  "confundir": "Se confunde con la alergia alimentaria, que no la causa un contaminante sino la reacción de la persona.",
+  "ingles": "foodborne illness",
+  "bloques": [
+   "B52",
+   "B55"
+  ]
+ },
+ {
+  "termino": "Listeria monocytogenes",
+  "simple": "Bacteria que puede crecer incluso en el refrigerador y es peligrosa para embarazadas y personas mayores.",
+  "tecnica": "Bacteria patógena capaz de multiplicarse a temperaturas de refrigeración, persistente en ambientes húmedos de plantas de proceso; causa listeriosis, de especial gravedad en gestantes, recién nacidos, personas mayores e inmunodeprimidas.",
+  "confundir": "Se confunde con otras bacterias que se detienen en el refrigerador; Listeria puede seguir creciendo en frío.",
+  "ingles": "Listeria monocytogenes",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "termino": "Salmonella",
+  "simple": "Bacteria que puede venir en huevos, carnes o verduras contaminadas y causa diarrea y fiebre.",
+  "tecnica": "Género de bacterias entéricas que causan salmonelosis; puede contaminar productos frescos a través de agua, estiércol o manipulación, y se controla con buenas prácticas, cocción adecuada y prevención de contaminación cruzada.",
+  "ingles": "Salmonella",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "termino": "Escherichia coli productora de toxina Shiga",
+  "simple": "Tipo de bacteria E. coli peligrosa que puede causar diarrea con sangre y daño a los riñones.",
+  "tecnica": "Grupo de cepas de E. coli que producen toxinas Shiga y pueden causar colitis hemorrágica y síndrome hemolítico urémico, especialmente en niños; se asocia a carnes poco cocidas, leche cruda y vegetales regados con agua contaminada.",
+  "confundir": "Se confunde con E. coli genérica, que en análisis se usa como indicador de contaminación fecal y no siempre es patógena.",
+  "ingles": "Shiga toxin-producing Escherichia coli (STEC)",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "termino": "alérgeno alimentario",
+  "simple": "Ingrediente que a algunas personas les provoca una reacción del sistema de defensa, a veces grave.",
+  "tecnica": "Componente, generalmente proteico, de un alimento que desencadena reacciones inmunológicas en personas sensibilizadas; su gestión incluye declaración en la etiqueta, separación en la elaboración y limpieza validada.",
+  "confundir": "Se confunde con un contaminante: el alérgeno puede ser un ingrediente normal, inocuo para la mayoría.",
+  "ingles": "food allergen",
+  "bloques": [
+   "B52",
+   "B55"
+  ]
+ },
+ {
+  "termino": "análisis de peligros y puntos críticos de control",
+  "simple": "Método ordenado para encontrar los pasos peligrosos de un proceso de alimentos y controlarlos.",
+  "tecnica": "Sistema preventivo reconocido por el Codex Alimentarius que identifica, evalúa y controla peligros significativos mediante siete principios: análisis de peligros, puntos críticos, límites críticos, monitoreo, acciones correctivas, verificación y registros.",
+  "ingles": "hazard analysis and critical control points (HACCP)",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "termino": "punto crítico de control",
+  "simple": "Paso del proceso donde, si no se controla bien, el alimento puede quedar peligroso.",
+  "tecnica": "Etapa en la que puede aplicarse un control esencial para prevenir, eliminar o reducir a un nivel aceptable un peligro significativo, con límites críticos medibles y monitoreo.",
+  "confundir": "Se confunde con un punto de control cualquiera: solo es crítico si no hay una etapa posterior que elimine el peligro.",
+  "ingles": "critical control point (CCP)",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "termino": "trazabilidad alimentaria",
+  "simple": "Poder seguir un alimento hacia atrás y hacia adelante: de dónde vino y a dónde fue.",
+  "tecnica": "Capacidad de seguir el movimiento de un alimento a través de etapas específicas de producción, transformación y distribución, mediante identificación de lotes y registros de proveedores y clientes inmediatos.",
+  "confundir": "Se confunde con la transparencia total de la cadena: la trazabilidad mínima exige conocer un paso hacia atrás y uno hacia adelante.",
+  "ingles": "food traceability",
+  "bloques": [
+   "B52",
+   "B47"
+  ]
+ },
+ {
+  "termino": "lote",
+  "simple": "Grupo de productos hechos o cosechados en las mismas condiciones, que llevan el mismo código.",
+  "tecnica": "Conjunto de unidades de un alimento producidas, cosechadas o envasadas en condiciones prácticamente idénticas, identificado con un código que permite trazabilidad y retiro selectivo.",
+  "confundir": "Se confunde con el número de serie, que identifica una unidad individual y no un grupo.",
+  "ingles": "batch / lot",
+  "bloques": [
+   "B52",
+   "B53"
+  ]
+ },
+ {
+  "termino": "retiro de productos",
+  "simple": "Sacar del mercado un producto que puede ser peligroso y avisar a la gente.",
+  "tecnica": "Procedimiento para retirar de la cadena de distribución o del consumidor productos que representan un riesgo, coordinado con la autoridad sanitaria, con comunicación pública cuando corresponde.",
+  "confundir": "Se confunde con el retiro comercial, motivado por calidad o etiquetado sin riesgo para la salud.",
+  "ingles": "product recall",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "termino": "no conformidad",
+  "simple": "Cuando algo no cumple con lo que debía cumplir según una norma o procedimiento.",
+  "tecnica": "Incumplimiento de un requisito especificado en una norma, procedimiento o contrato, que se registra, analiza en su causa raíz y se trata con acciones correctivas verificadas.",
+  "confundir": "Se confunde con un incidente sanitario: toda no conformidad debe tratarse, pero no todas implican riesgo.",
+  "ingles": "nonconformity",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "termino": "micotoxina",
+  "simple": "Veneno que producen algunos hongos en granos, frutos secos o frutas mal guardadas.",
+  "tecnica": "Metabolito secundario tóxico producido por hongos como Aspergillus, Penicillium o Fusarium, entre ellas aflatoxinas, ocratoxina y patulina; resiste muchos tratamientos térmicos y se previene con buen manejo de cosecha, secado y almacenamiento.",
+  "confundir": "Se confunde con el moho visible: puede haber micotoxinas sin moho aparente y moho sin micotoxinas.",
+  "ingles": "mycotoxin",
+  "bloques": [
+   "B52",
+   "B50"
+  ]
+ },
+ {
+  "termino": "carencia de un plaguicida",
+  "simple": "Días que deben pasar entre la última aplicación de un producto y la cosecha.",
+  "tecnica": "Intervalo mínimo entre la última aplicación de un plaguicida y la cosecha, indicado en la etiqueta autorizada, para que los residuos no superen los límites permitidos.",
+  "confundir": "Se confunde con el reingreso, que es el tiempo para volver a entrar al área tratada sin protección.",
+  "ingles": "pre-harvest interval (PHI)",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "termino": "Codex Alimentarius",
+  "simple": "Conjunto internacional de normas sobre alimentos, preparado por la FAO y la OMS.",
+  "tecnica": "Comisión y conjunto de normas, directrices y códigos de prácticas internacionales sobre alimentos establecidos conjuntamente por la FAO y la OMS, que sirven de referencia para legislaciones nacionales y el comercio.",
+  "ingles": "Codex Alimentarius",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "termino": "auditoría de inocuidad",
+  "simple": "Revisión ordenada para ver si un lugar cumple las reglas de inocuidad.",
+  "tecnica": "Examen sistemático, independiente y documentado de evidencias para determinar si un sistema de gestión o un establecimiento cumple criterios definidos; puede ser interna, de segunda parte (cliente) o de tercera parte (certificación).",
+  "confundir": "Se confunde con la inspección oficial, que realiza la autoridad con facultades legales.",
+  "ingles": "food safety audit",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "termino": "certificación orgánica",
+  "simple": "Garantía de que un producto se hizo siguiendo las reglas de la agricultura orgánica.",
+  "tecnica": "Procedimiento por el cual un organismo de certificación o un sistema de certificación participativa reconocido verifica el cumplimiento de la norma orgánica nacional y la cadena de custodia; en Chile el sistema lo supervisa el servicio agrícola oficial.",
+  "confundir": "Se confunde con productos naturales o agroecológicos sin certificar, que no garantizan el cumplimiento de la norma.",
+  "ingles": "organic certification",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "termino": "cadena de custodia de productos certificados",
+  "simple": "Registro que asegura que un producto certificado no se mezcló con otros en el camino.",
+  "tecnica": "Sistema de control documental y físico que mantiene la identidad y separación de productos certificados a través de cada etapa de manipulación, transformación y comercialización.",
+  "ingles": "chain of custody",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "termino": "fraude alimentario",
+  "simple": "Engañar con un alimento para ganar dinero, como diluir miel o mentir sobre el origen.",
+  "tecnica": "Sustitución, adición, adulteración, falsificación o declaración engañosa deliberada sobre alimentos, ingredientes o envases con fines económicos; se previene con evaluación de vulnerabilidad y análisis de autenticidad.",
+  "confundir": "Se confunde con la defensa alimentaria, que protege contra contaminación intencional para causar daño.",
+  "ingles": "food fraud",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "termino": "defensa alimentaria",
+  "simple": "Medidas para impedir que alguien contamine a propósito los alimentos.",
+  "tecnica": "Conjunto de medidas para proteger los alimentos contra la adulteración intencional con propósito de dañar, mediante control de accesos, evaluación de vulnerabilidades y vigilancia de insumos y procesos.",
+  "ingles": "food defence",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "termino": "cultura de inocuidad",
+  "simple": "Cuando todas las personas de una organización se toman en serio la seguridad de los alimentos.",
+  "tecnica": "Valores, creencias y normas compartidas que influyen en las actitudes y conductas respecto de la inocuidad en una organización, sustentadas en liderazgo, capacitación, comunicación y mejora continua.",
+  "confundir": "Se confunde con tener procedimientos escritos, que sin práctica cotidiana no aseguran conductas seguras.",
+  "ingles": "food safety culture",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "termino": "toxina natural de los alimentos",
+  "simple": "Sustancia dañina que produce la propia planta u hongo, como la solanina de las papas verdes.",
+  "tecnica": "Compuesto tóxico de origen natural presente en plantas, hongos o algas, como glicoalcaloides en papas verdeadas, cianógenos en ciertas semillas o toxinas de hongos silvestres; se previene con selección, almacenamiento y preparación adecuados.",
+  "confundir": "Se confunde con los residuos de plaguicidas, que provienen de productos aplicados y no de la planta misma.",
+  "ingles": "natural food toxin",
+  "bloques": [
+   "B52",
+   "B55"
+  ]
+ },
+ {
+  "termino": "mercado mayorista",
+  "simple": "Mercado grande donde los productores o intermediarios venden en cantidad a comerciantes.",
+  "tecnica": "Espacio de transacción de alto volumen entre productores, intermediarios y comerciantes minoristas, que concentra oferta, forma precios de referencia y distribuye productos frescos a ferias y comercio.",
+  "confundir": "Se confunde con un supermercado mayorista, que vende al por mayor envasados pero no forma precios de productos frescos.",
+  "ingles": "wholesale market",
+  "bloques": [
+   "B53",
+   "B54"
+  ]
+ },
+ {
+  "termino": "intermediario",
+  "simple": "Persona o empresa que compra al productor y vende a otro, en el medio de la cadena.",
+  "tecnica": "Agente que adquiere, transporta, consolida o financia productos entre productor y comprador final, prestando servicios logísticos y comerciales y capturando un margen.",
+  "confundir": "Se confunde con el especulador: muchos intermediarios prestan servicios reales de transporte, acopio y financiamiento.",
+  "ingles": "intermediary / middleman",
+  "bloques": [
+   "B53",
+   "B54"
+  ]
+ },
+ {
+  "termino": "canal HORECA",
+  "simple": "Venta a hoteles, restaurantes y casinos.",
+  "tecnica": "Segmento de comercialización dirigido a hoteles, restaurantes y servicios de alimentación colectiva, con requerimientos de regularidad, calibres, formatos y facturación.",
+  "ingles": "HORECA channel",
+  "bloques": [
+   "B53",
+   "B54"
+  ]
+ },
+ {
+  "termino": "banco de alimentos",
+  "simple": "Organización que recibe comida que se iba a perder y la reparte a quienes la necesitan.",
+  "tecnica": "Organización que recupera excedentes aptos para el consumo de productores, industria y comercio, y los redistribuye a instituciones sociales, aplicando controles de inocuidad y trazabilidad.",
+  "confundir": "Se confunde con una olla común, que prepara y sirve comidas en vez de redistribuir alimentos.",
+  "ingles": "food bank",
+  "bloques": [
+   "B53"
+  ]
+ },
+ {
+  "termino": "centro de distribución",
+  "simple": "Bodega grande desde donde se reparten los productos a muchas tiendas.",
+  "tecnica": "Instalación logística que recibe, almacena, prepara pedidos y despacha mercaderías a puntos de venta, coordinando inventario, transporte y, en perecibles, cadena de frío.",
+  "confundir": "Se confunde con una bodega de almacenaje, donde los productos permanecen sin el flujo continuo de preparación de pedidos.",
+  "ingles": "distribution centre",
+  "bloques": [
+   "B53"
+  ]
+ },
+ {
+  "termino": "logística refrigerada",
+  "simple": "Transportar y guardar alimentos con frío controlado.",
+  "tecnica": "Gestión de almacenamiento y transporte a temperatura controlada mediante vehículos, contenedores y bodegas refrigeradas, con registro y verificación del cumplimiento de rangos térmicos.",
+  "confundir": "Se confunde con la cadena de frío, que es el resultado buscado; la logística refrigerada es la gestión que la hace posible.",
+  "ingles": "cold-chain logistics",
+  "bloques": [
+   "B53"
+  ]
+ },
+ {
+  "termino": "FEFO",
+  "simple": "Regla de bodega: lo que vence primero, sale primero.",
+  "tecnica": "Criterio de rotación de inventario en que se despachan primero las unidades con fecha de vencimiento más próxima, independiente de su orden de ingreso; esencial en productos perecibles.",
+  "confundir": "Se confunde con FIFO, que despacha según orden de llegada y no según fecha de vencimiento.",
+  "ingles": "first expired, first out (FEFO)",
+  "bloques": [
+   "B53"
+  ]
+ },
+ {
+  "termino": "gestión de inventarios",
+  "simple": "Controlar cuánto producto hay, cuánto entra y cuánto sale para que no falte ni sobre.",
+  "tecnica": "Planificación y control de existencias, puntos de reposición y rotación para equilibrar disponibilidad y costos, considerando en perecibles la vida útil restante.",
+  "confundir": "Se confunde con el conteo de bodega, que es solo una de sus tareas.",
+  "ingles": "inventory management",
+  "bloques": [
+   "B53"
+  ]
+ },
+ {
+  "termino": "logística inversa",
+  "simple": "Devolver envases, productos rechazados o residuos desde el cliente hacia atrás en la cadena.",
+  "tecnica": "Gestión de flujos desde el consumidor o el comercio hacia el origen, como devoluciones, envases retornables, productos rechazados y residuos para reciclaje o valorización.",
+  "confundir": "Se confunde con la retirada de productos, que es un caso específico motivado por riesgo.",
+  "ingles": "reverse logistics",
+  "bloques": [
+   "B53"
+  ]
+ },
+ {
+  "termino": "última milla",
+  "simple": "El último tramo del reparto, desde el centro de distribución hasta la casa o la tienda.",
+  "tecnica": "Tramo final de la distribución hasta el destinatario, de alto costo relativo y complejidad en zonas rurales dispersas y urbanas congestionadas.",
+  "ingles": "last mile",
+  "bloques": [
+   "B53"
+  ]
+ },
+ {
+  "termino": "circuito corto de comercialización",
+  "simple": "Venta con muy pocos intermediarios, o ninguno, entre quien produce y quien compra.",
+  "tecnica": "Forma de comercialización con a lo sumo un intermediario entre productor y consumidor, como venta directa, ferias, canastas o compras institucionales locales, que favorece el margen del productor y la relación de confianza.",
+  "confundir": "Se confunde con lo local: un circuito puede ser corto en intermediarios y no en distancia, o al revés.",
+  "ingles": "short food supply chain",
+  "bloques": [
+   "B53",
+   "B54"
+  ]
+ },
+ {
+  "termino": "previsión de demanda",
+  "simple": "Estimar cuánto se va a vender, para planificar la producción y los envíos.",
+  "tecnica": "Estimación cuantitativa de ventas futuras por producto y canal a partir de series históricas, estacionalidad, precios y eventos, que orienta producción, compras y logística con un margen de incertidumbre explícito.",
+  "confundir": "Se confunde con una meta de ventas, que expresa un deseo y no una estimación basada en datos.",
+  "ingles": "demand forecasting",
+  "bloques": [
+   "B53",
+   "B54"
+  ]
+ },
+ {
+  "termino": "resiliencia del abastecimiento",
+  "simple": "Capacidad de que la comida siga llegando aunque haya un terremoto, incendio o corte de caminos.",
+  "tecnica": "Capacidad de una red de abastecimiento alimentario para anticipar, absorber, adaptarse y recuperarse de interrupciones, mediante redundancia de rutas y proveedores, inventarios estratégicos y coordinación territorial.",
+  "ingles": "supply chain resilience",
+  "bloques": [
+   "B53"
+  ]
+ },
+ {
+  "termino": "compras públicas de alimentos",
+  "simple": "Cuando el Estado compra alimentos, por ejemplo para escuelas u hospitales.",
+  "tecnica": "Adquisición de alimentos por organismos públicos para programas de alimentación escolar, hospitales, fuerzas armadas u otros, mediante procesos regulados de licitación o convenios que pueden incluir criterios de compra local.",
+  "ingles": "public food procurement",
+  "bloques": [
+   "B53",
+   "B54"
+  ]
+ },
+ {
+  "termino": "formación de precios",
+  "simple": "Cómo se llega al precio de un producto según cuánto hay y cuánto se quiere comprar.",
+  "tecnica": "Proceso por el cual interactúan oferta, demanda, costos, calidad, estacionalidad, poder de negociación e información para determinar precios en un mercado.",
+  "confundir": "Se confunde con la fijación de precios, que es la decisión de un vendedor y no el resultado del mercado.",
+  "ingles": "price formation",
+  "bloques": [
+   "B54"
+  ]
+ },
+ {
+  "termino": "estacionalidad de precios",
+  "simple": "Los precios suben o bajan en ciertas épocas del año según la cosecha.",
+  "tecnica": "Patrón recurrente de variación de precios a lo largo del año asociado a los calendarios de producción y consumo; se analiza con series históricas de precios mayoristas.",
+  "ingles": "price seasonality",
+  "bloques": [
+   "B54"
+  ]
+ },
+ {
+  "termino": "elasticidad precio de la demanda",
+  "simple": "Cuánto cambia lo que la gente compra cuando sube o baja el precio.",
+  "tecnica": "Variación porcentual de la cantidad demandada ante una variación porcentual del precio; en alimentos básicos suele ser baja y en productos diferenciados más alta.",
+  "confundir": "Se confunde con la pendiente de la curva de demanda, que depende de las unidades de medida.",
+  "ingles": "price elasticity of demand",
+  "bloques": [
+   "B54"
+  ]
+ },
+ {
+  "termino": "segmentación de clientes",
+  "simple": "Dividir a los compradores en grupos parecidos para ofrecerles lo que buscan.",
+  "tecnica": "Agrupación de clientes según características, necesidades o comportamientos comunes (canal, volumen, precio, atributos valorados) para diseñar ofertas y comunicación diferenciadas.",
+  "ingles": "customer segmentation",
+  "bloques": [
+   "B54"
+  ]
+ },
+ {
+  "termino": "propuesta de valor",
+  "simple": "Lo que hace especial al producto o servicio y por qué el cliente lo elegiría.",
+  "tecnica": "Descripción de los beneficios específicos que un producto o servicio ofrece a un segmento de clientes y que lo distinguen de alternativas, como frescura, origen, método productivo o servicio.",
+  "confundir": "Se confunde con el eslogan, que es solo una forma de comunicarla.",
+  "ingles": "value proposition",
+  "bloques": [
+   "B54"
+  ]
+ },
+ {
+  "termino": "feria libre",
+  "simple": "Mercado callejero de barrio, típico de Chile, donde se venden frutas, verduras y otros productos.",
+  "tecnica": "Mercado minorista itinerante en vía pública, autorizado por municipalidades, con puestos de feriantes que abastecen a gran parte de los hogares chilenos de frutas y hortalizas.",
+  "confundir": "Se confunde con la feria campesina, donde venden directamente los productores.",
+  "ingles": "street market (feria libre)",
+  "bloques": [
+   "B53",
+   "B54"
+  ]
+ },
+ {
+  "termino": "agricultura por contrato",
+  "simple": "Acuerdo en que el agricultor se compromete a producir y un comprador a comprarle, con condiciones fijadas antes.",
+  "tecnica": "Modalidad en que productor y comprador acuerdan antes de la producción cantidades, calidades, plazos y mecanismos de precio, a veces con asistencia técnica o insumos; reduce incertidumbre pero puede generar dependencia.",
+  "confundir": "Se confunde con la venta a futuro informal, que no fija calidades ni obligaciones de ambas partes.",
+  "ingles": "contract farming",
+  "bloques": [
+   "B54"
+  ]
+ },
+ {
+  "termino": "margen de comercialización",
+  "simple": "Diferencia entre lo que paga el consumidor y lo que recibe el productor.",
+  "tecnica": "Diferencia entre el precio de venta en una etapa de la cadena y el precio pagado en la etapa anterior, que remunera costos de transporte, almacenamiento, pérdidas, riesgo y utilidad.",
+  "confundir": "Se confunde con la ganancia: el margen incluye costos y no es todo utilidad.",
+  "ingles": "marketing margin",
+  "bloques": [
+   "B54"
+  ]
+ },
+ {
+  "termino": "canasta de productores",
+  "simple": "Caja con productos de temporada que el agricultor entrega a clientes cada semana o mes.",
+  "tecnica": "Esquema de venta directa por suscripción o pedido periódico en que productores entregan surtidos de temporada, con planificación compartida de demanda y logística de reparto.",
+  "confundir": "Se confunde con la venta por aplicación de reparto, donde el cliente elige cada producto y no recibe la temporada.",
+  "ingles": "farm box / CSA",
+  "bloques": [
+   "B54"
+  ]
+ },
+ {
+  "termino": "comercio electrónico de alimentos",
+  "simple": "Vender alimentos por internet, con pedido y pago en línea.",
+  "tecnica": "Venta de alimentos mediante plataformas digitales con catálogo, pedido, pago electrónico y despacho, sujeta a normas sanitarias, de protección del consumidor y de datos personales.",
+  "confundir": "Se confunde con vender por mensajería informal, que no siempre cumple obligaciones de información y garantía.",
+  "ingles": "online food retail",
+  "bloques": [
+   "B54",
+   "B53"
+  ]
+ },
+ {
+  "termino": "indicación geográfica",
+  "simple": "Nombre de un lugar que indica que un producto tiene calidad por venir de allí.",
+  "tecnica": "Signo distintivo que identifica un producto como originario de un territorio cuando determinada calidad, reputación u otra característica es imputable a su origen geográfico; en Chile se registra ante el organismo de propiedad industrial.",
+  "confundir": "Se confunde con la denominación de origen, más exigente, en que factores naturales y humanos del lugar determinan las características del producto.",
+  "ingles": "geographical indication (GI)",
+  "bloques": [
+   "B54"
+  ]
+ },
+ {
+  "termino": "marca colectiva",
+  "simple": "Marca que comparten varios productores de una asociación o cooperativa.",
+  "tecnica": "Signo registrado por una agrupación que distingue productos o servicios de sus miembros, regulado por un reglamento de uso común.",
+  "confundir": "Se confunde con la indicación geográfica, que protege un origen y no pertenece a una sola asociación.",
+  "ingles": "collective trademark",
+  "bloques": [
+   "B54"
+  ]
+ },
+ {
+  "termino": "fijación de precios",
+  "simple": "Decidir a cuánto vender un producto considerando costos, clientes y competencia.",
+  "tecnica": "Proceso de determinación del precio de venta considerando costos totales unitarios, margen objetivo, precios de referencia, disposición a pagar y estrategia comercial.",
+  "ingles": "pricing",
+  "bloques": [
+   "B54"
+  ]
+ },
+ {
+  "termino": "negociación comercial",
+  "simple": "Conversar con un comprador para llegar a un acuerdo de precio, cantidad y condiciones.",
+  "tecnica": "Proceso de intercambio entre partes para acordar precio, volumen, calidad, plazos de pago y entrega, en que influyen la información disponible, las alternativas de cada parte y la confianza.",
+  "ingles": "commercial negotiation",
+  "bloques": [
+   "B54"
+  ]
+ },
+ {
+  "termino": "servicio posventa",
+  "simple": "Atención al cliente después de la venta, por ejemplo si un producto llegó mal.",
+  "tecnica": "Conjunto de acciones posteriores a la venta (seguimiento, reclamos, devoluciones, reposición) que sostienen la satisfacción y fidelización de clientes.",
+  "confundir": "Se confunde con la atención de ventas, que ocurre antes de la compra.",
+  "ingles": "after-sales service",
+  "bloques": [
+   "B54"
+  ]
+ },
+ {
+  "termino": "nutrición",
+  "simple": "Cómo el cuerpo usa los alimentos para crecer, moverse y mantenerse sano.",
+  "tecnica": "Ciencia que estudia los procesos por los cuales el organismo ingiere, digiere, absorbe, transporta, utiliza y excreta los nutrientes, y su relación con la salud y la enfermedad a nivel individual y poblacional.",
+  "confundir": "Se confunde con alimentación: la alimentación es el acto voluntario de comer; la nutrición, los procesos fisiológicos posteriores.",
+  "ingles": "nutrition",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "macronutriente alimentario",
+  "simple": "Nutrientes que necesitamos en mayor cantidad: carbohidratos, proteínas y grasas.",
+  "tecnica": "Nutrientes requeridos en cantidades relativamente grandes que aportan energía y materiales estructurales: carbohidratos, proteínas y lípidos.",
+  "confundir": "Se confunde con el macronutriente de las plantas, como nitrógeno o potasio, que es otro concepto.",
+  "ingles": "macronutrient (human nutrition)",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "micronutriente alimentario",
+  "simple": "Vitaminas y minerales que el cuerpo necesita en poca cantidad, pero que son esenciales.",
+  "tecnica": "Vitaminas y minerales requeridos en pequeñas cantidades para funciones metabólicas, cuya carencia o exceso afecta la salud.",
+  "confundir": "Se confunde con el micronutriente vegetal, como boro o zinc en el suelo, que se refiere a la nutrición de cultivos.",
+  "ingles": "micronutrient (human nutrition)",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "caloría alimentaria",
+  "simple": "Unidad que mide la energía que nos dan los alimentos.",
+  "tecnica": "Unidad de energía usada en nutrición, equivalente a la kilocaloría, que expresa la energía metabolizable aportada por los alimentos; en el sistema internacional se usa también el kilojulio.",
+  "confundir": "Se confunde con la caloría de la física, mil veces menor que la kilocaloría usada en etiquetas.",
+  "ingles": "dietary calorie (kcal)",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "balance energético",
+  "simple": "Comparación entre la energía que comemos y la que gasta el cuerpo.",
+  "tecnica": "Relación entre la energía ingerida y la gastada por metabolismo basal, actividad física y termogénesis; su desequilibrio sostenido modifica el peso corporal, influido por factores biológicos, sociales y ambientales.",
+  "ingles": "energy balance",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "fibra dietética",
+  "simple": "Parte de los vegetales que no digerimos y que ayuda al funcionamiento del intestino.",
+  "tecnica": "Componentes vegetales resistentes a la digestión en el intestino delgado, como celulosa, hemicelulosa, pectinas y almidón resistente, que pueden ser fermentados por la microbiota y se asocian a beneficios digestivos y metabólicos.",
+  "confundir": "Se confunde con la fibra textil o con la hebra visible de un alimento, que no siempre es fibra dietética.",
+  "ingles": "dietary fibre",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "proteína de alto valor biológico",
+  "simple": "Proteína que trae todos los aminoácidos que el cuerpo necesita en buenas proporciones.",
+  "tecnica": "Proteína que aporta los aminoácidos esenciales en proporciones cercanas a los requerimientos y con buena digestibilidad; las combinaciones de legumbres y cereales mejoran el perfil de proteínas vegetales.",
+  "ingles": "high biological value protein",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "ácido graso esencial",
+  "simple": "Grasa que el cuerpo no puede fabricar y debe obtener de los alimentos.",
+  "tecnica": "Ácido graso poliinsaturado que el organismo humano no sintetiza y debe ingerir, como el linoleico (omega 6) y el alfa linolénico (omega 3), precursores de compuestos con funciones estructurales y reguladoras.",
+  "ingles": "essential fatty acid",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "grasa trans",
+  "simple": "Tipo de grasa, presente sobre todo en algunos productos industriales, que daña el corazón.",
+  "tecnica": "Ácidos grasos insaturados con configuración trans, formados principalmente en la hidrogenación parcial industrial de aceites, cuyo consumo se asocia a mayor riesgo cardiovascular; su presencia está restringida por normas sanitarias.",
+  "confundir": "Se confunde con la grasa saturada, que es otro tipo de grasa con distinta estructura química.",
+  "ingles": "trans fat",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "vitamina",
+  "simple": "Sustancia que el cuerpo necesita en pequeñas cantidades para funcionar bien.",
+  "tecnica": "Compuesto orgánico esencial requerido en pequeñas cantidades para funciones metabólicas, que el organismo no sintetiza en cantidad suficiente; se clasifica en hidrosolubles y liposolubles.",
+  "confundir": "Se confunde con los minerales, que son elementos inorgánicos y no compuestos orgánicos.",
+  "ingles": "vitamin",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "densidad nutricional",
+  "simple": "Cuántos nutrientes trae un alimento en relación con la energía que aporta.",
+  "tecnica": "Relación entre el contenido de nutrientes esenciales de un alimento y su aporte energético; los alimentos de alta densidad entregan vitaminas, minerales y fibra con relativamente pocas calorías.",
+  "ingles": "nutrient density",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "fitoquímico",
+  "simple": "Compuesto natural de las plantas, como los que dan color a frutas y verduras, que puede beneficiar la salud.",
+  "tecnica": "Compuesto bioactivo no nutriente de origen vegetal, como polifenoles, carotenoides o glucosinolatos, con posibles efectos sobre la salud cuya evidencia varía según el compuesto y el tipo de estudio.",
+  "confundir": "Se confunde con un nutriente esencial: los fitoquímicos no son indispensables para vivir.",
+  "ingles": "phytochemical",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "superalimento",
+  "simple": "Palabra de publicidad para alimentos que se presentan como milagrosos, sin respaldo científico claro.",
+  "tecnica": "Término comercial sin definición científica ni regulatoria que atribuye beneficios excepcionales a ciertos alimentos; la evidencia nutricional favorece patrones alimentarios variados por sobre alimentos individuales.",
+  "confundir": "Se confunde con alimento de alta densidad nutricional, que es un concepto medible y no publicitario.",
+  "ingles": "superfood",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "guías alimentarias",
+  "simple": "Recomendaciones oficiales para que la población coma de forma saludable.",
+  "tecnica": "Recomendaciones basadas en evidencia, elaboradas por la autoridad sanitaria para la población general, que traducen metas nutricionales en mensajes sobre alimentos y hábitos; no reemplazan la indicación profesional individual.",
+  "confundir": "Se confunde con una dieta individual, que solo puede indicarla un profesional según cada persona.",
+  "ingles": "dietary guidelines",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "dieta mediterránea",
+  "simple": "Forma tradicional de comer con muchas verduras, frutas, legumbres, granos, aceite de oliva y pescado.",
+  "tecnica": "Patrón alimentario tradicional de la cuenca mediterránea caracterizado por alto consumo de vegetales, legumbres, cereales integrales, frutos secos y aceite de oliva, consumo moderado de pescado y lácteos, y bajo de carnes rojas y ultraprocesados.",
+  "ingles": "Mediterranean diet",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "alimento ultraprocesado",
+  "simple": "Producto industrial hecho principalmente con ingredientes refinados y aditivos, como bebidas azucaradas o snacks.",
+  "tecnica": "Formulación industrial elaborada mayoritariamente con sustancias extraídas o derivadas de alimentos y aditivos, con poco o ningún alimento entero, según la clasificación NOVA; su consumo elevado se asocia a peores resultados de salud.",
+  "confundir": "Se confunde con alimento procesado: un queso o una conserva simple son procesados, pero no ultraprocesados.",
+  "ingles": "ultra-processed food",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "clasificación NOVA",
+  "simple": "Forma de ordenar los alimentos en cuatro grupos según cuánto se procesaron.",
+  "tecnica": "Sistema que agrupa alimentos según la naturaleza, extensión y propósito del procesamiento industrial en cuatro categorías: sin procesar o mínimamente procesados, ingredientes culinarios, procesados y ultraprocesados.",
+  "confundir": "Se confunde con la clasificación por nutrientes, que mira la composición y no el grado de procesamiento.",
+  "ingles": "NOVA classification",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "sellos de advertencia nutricional",
+  "simple": "Octágonos negros que avisan en el envase si un alimento tiene mucha azúcar, sal, grasas o calorías.",
+  "tecnica": "Etiquetado frontal obligatorio en Chile para alimentos envasados que superan límites establecidos de sodio, azúcares, grasas saturadas o energía, acompañado de restricciones de publicidad dirigida a menores y de venta en escuelas.",
+  "confundir": "Se confunde con la tabla nutricional, que informa composición y no advierte excesos.",
+  "ingles": "front-of-package warning labels",
+  "bloques": [
+   "B55",
+   "B54"
+  ]
+ },
+ {
+  "termino": "acrilamida",
+  "simple": "Sustancia que se forma al freír u hornear mucho alimentos con almidón, como papas fritas muy doradas.",
+  "tecnica": "Compuesto formado por la reacción de Maillard entre azúcares reductores y asparagina en alimentos ricos en almidón cocinados a altas temperaturas; clasificado como probable carcinógeno, su formación se reduce evitando el tostado excesivo.",
+  "confundir": "Se confunde con un aditivo agregado, aunque se forma espontáneamente durante la cocción.",
+  "ingles": "acrylamide",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "reacción de Maillard",
+  "simple": "Reacción que dora los alimentos al cocinarlos y les da aroma y sabor.",
+  "tecnica": "Conjunto de reacciones no enzimáticas entre azúcares reductores y grupos amino durante el calentamiento, que genera color, aroma y sabor, y también compuestos indeseables como la acrilamida.",
+  "confundir": "Se confunde con la caramelización, que involucra solo azúcares sin proteínas.",
+  "ingles": "Maillard reaction",
+  "bloques": [
+   "B55",
+   "B51"
+  ]
+ },
+ {
+  "termino": "temperatura interna de cocción",
+  "simple": "Temperatura que alcanza el centro del alimento al cocinarlo, que asegura que se mataron los microbios.",
+  "tecnica": "Temperatura alcanzada en el punto más frío de un alimento durante la cocción, medida con termómetro, que determina la inactivación de patógenos; los valores de referencia los establecen las autoridades sanitarias.",
+  "confundir": "Se confunde con la temperatura del horno o del aceite, que no indica la del centro del alimento.",
+  "ingles": "internal cooking temperature",
+  "bloques": [
+   "B55",
+   "B52"
+  ]
+ },
+ {
+  "termino": "índice glicémico",
+  "simple": "Qué tan rápido sube el azúcar en la sangre después de comer un alimento con carbohidratos.",
+  "tecnica": "Medida relativa de la respuesta glucémica de un alimento con carbohidratos frente a un alimento de referencia; depende de la fibra, el procesamiento, la cocción y la combinación de alimentos.",
+  "confundir": "Se confunde con la carga glicémica, que considera también la cantidad de carbohidrato consumida.",
+  "ingles": "glycaemic index",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "anemia ferropénica",
+  "simple": "Falta de glóbulos rojos sanos por no tener suficiente hierro, que causa cansancio.",
+  "tecnica": "Disminución de la hemoglobina por deficiencia de hierro, prevalente en lactantes, niños y mujeres en edad fértil; su diagnóstico y tratamiento corresponden a profesionales de salud.",
+  "ingles": "iron-deficiency anaemia",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "malnutrición",
+  "simple": "Alimentación que no le da al cuerpo lo que necesita, ya sea por falta o por exceso.",
+  "tecnica": "Estado de desequilibrio nutricional que incluye la desnutrición, las deficiencias de micronutrientes y el sobrepeso u obesidad; su doble carga coexiste en hogares y territorios.",
+  "confundir": "Se confunde con desnutrición, que es solo una de sus formas.",
+  "ingles": "malnutrition",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "intolerancia alimentaria",
+  "simple": "Molestia al comer ciertos alimentos porque el cuerpo no los digiere bien, sin reacción alérgica.",
+  "tecnica": "Reacción adversa a un alimento no mediada por el sistema inmune, como la intolerancia a la lactosa por déficit de lactasa; su diagnóstico requiere evaluación profesional.",
+  "confundir": "Se confunde con la alergia, que es una reacción inmunológica y puede ser grave aun con cantidades mínimas.",
+  "ingles": "food intolerance",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "enfermedad celíaca",
+  "simple": "Enfermedad en que el gluten del trigo, la cebada y el centeno daña el intestino.",
+  "tecnica": "Enfermedad autoinmune desencadenada por el gluten en personas genéticamente predispuestas, que daña la mucosa del intestino delgado; requiere diagnóstico médico y exclusión estricta del gluten indicada por profesionales.",
+  "ingles": "coeliac disease",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "suplemento alimentario",
+  "simple": "Producto en cápsulas, polvos o líquidos que agrega nutrientes u otras sustancias a la dieta.",
+  "tecnica": "Producto destinado a complementar la dieta con nutrientes u otras sustancias en formas dosificadas; no reemplaza una alimentación variada, puede interactuar con medicamentos y su uso debe evaluarse con profesionales de salud.",
+  "confundir": "Se confunde con un medicamento, que está sujeto a otros controles y tiene indicaciones terapéuticas.",
+  "ingles": "dietary supplement",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "ambiente alimentario",
+  "simple": "Lo que rodea a las personas y que influye en qué comen: tiendas, precios, publicidad.",
+  "tecnica": "Conjunto de condiciones físicas, económicas, políticas y socioculturales (disponibilidad, precios, publicidad, información) que influyen en las elecciones alimentarias de la población.",
+  "confundir": "Se confunde con las preferencias personales, que el ambiente moldea pero no son lo mismo.",
+  "ingles": "food environment",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "dieta sostenible",
+  "simple": "Forma de comer saludable que además cuida el planeta y es justa y accesible.",
+  "tecnica": "Patrón alimentario con bajo impacto ambiental que contribuye a la seguridad alimentaria y la salud, es culturalmente aceptable, accesible, económicamente justo y nutricionalmente adecuado.",
+  "confundir": "Se confunde con una dieta exclusivamente vegetal: puede incluir alimentos de origen animal en proporciones adecuadas.",
+  "ingles": "sustainable diet",
+  "bloques": [
+   "B55"
+  ]
+ },
+ {
+  "termino": "desinformación nutricional",
+  "simple": "Mensajes falsos o engañosos sobre alimentación que circulan, por ejemplo, en redes sociales.",
+  "tecnica": "Información incorrecta o engañosa sobre alimentos y salud, frecuentemente basada en estudios aislados, anécdotas o intereses comerciales; se contrasta revisando la calidad de la evidencia y la fuente.",
+  "confundir": "Se confunde con la controversia científica legítima, que se discute con evidencia y en espacios de revisión.",
+  "ingles": "nutrition misinformation",
+  "bloques": [
+   "B55"
+  ]
+ }
+]

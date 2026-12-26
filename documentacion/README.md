@@ -5,6 +5,7 @@
 | Documento | Público | Contenido |
 |---|---|---|
 | [Empieza aquí](EMPIEZA-AQUI.md) | Todas las personas | Cómo elegir por dónde empezar |
+| [Glosarios](GLOSARIO.md) | Todas las personas | Glosario simple y técnico, vocabulario del campo, diccionario por letra y por área, pares que se confunden, inglés–español y siglas |
 | [Rutas formativas](RUTAS-FORMATIVAS.md) | Estudiantes, docentes, familias | 31 itinerarios por bloques y evidencias de logro |
 | [Guía del formador](GUIA-DEL-FORMADOR.md) | Docentes, monitores, extensionistas | Sesiones, secuencias, seguridad y evaluación |
 | [Ampliaciones](../curriculo/ampliaciones/README.md) | Mantenedores y revisores | Clases añadidas, posición y justificación |
@@ -28,5 +29,6 @@
 | ![Ciclo de una unidad](../assets/ciclo-unidad.svg) | Estados de una unidad y criterios de avance |
 | ![Estado del desarrollo](../assets/estado.svg) | Avance real calculado desde los archivos |
 | ![Arquitectura del repositorio](../assets/arquitectura.svg) | Flujo de datos y validación del repositorio |
+| ![Glosarios](../assets/glosarios.svg) | Glosarios disponibles, sus entradas y términos por área |
 
 Todas se generan con `python herramientas/generar_visuales.py` desde el catálogo; no se editan a mano.

@@ -1,0 +1,1758 @@
+[
+ {
+  "termino": "mecanización agrícola",
+  "simple": "Usar máquinas para hacer las labores del campo que antes se hacían a mano o con animales.",
+  "tecnica": "Incorporación de máquinas, implementos y fuentes de potencia a las labores agrícolas para aumentar capacidad de trabajo, oportunidad y calidad de las operaciones, considerando costos, escala predial, suelo, seguridad y empleo.",
+  "confundir": "No es lo mismo que automatización: la mecanización reemplaza fuerza humana o animal, mientras la automatización reemplaza decisiones o control por sistemas.",
+  "ingles": "agricultural mechanization",
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "termino": "tractor",
+  "simple": "Máquina con motor que tira, empuja o mueve los implementos con que se trabaja la tierra.",
+  "tecnica": "Vehículo autopropulsado diseñado para generar tracción en la barra de tiro, accionar implementos por la toma de fuerza y el sistema hidráulico, y sostenerlos mediante el enganche de tres puntos; se clasifica por potencia, tracción (simple o doble) y tipo de rodado.",
+  "confundir": "Se confunde con un vehículo de transporte: el tractor está pensado para tracción y accionar implementos, no para circular rápido por caminos.",
+  "ingles": "tractor",
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "termino": "toma de fuerza",
+  "simple": "Eje que gira en la parte trasera del tractor y entrega movimiento a una máquina enganchada.",
+  "tecnica": "Eje estriado accionado por el motor del tractor que transmite potencia rotativa a implementos como segadoras, picadoras o pulverizadores; opera a velocidades normalizadas y exige protector y cardán resguardado, pues el atrapamiento es una causa grave de accidentes.",
+  "confundir": "Se confunde con el sistema hidráulico: la toma de fuerza entrega giro mecánico; el hidráulico entrega aceite a presión para levantar o mover cilindros.",
+  "ingles": "power take-off (PTO)",
+  "bloques": [
+   "B39",
+   "B40"
+  ]
+ },
+ {
+  "termino": "enganche de tres puntos",
+  "simple": "Sistema de tres brazos del tractor que sujeta y levanta los implementos.",
+  "tecnica": "Sistema de acople formado por dos brazos inferiores y un tercer punto superior, accionado hidráulicamente, que permite montar, levantar y controlar la profundidad de implementos; sus dimensiones se agrupan en categorías normalizadas según la potencia del tractor.",
+  "confundir": "Se confunde con la barra de tiro, que solo arrastra el implemento sin levantarlo ni controlar su profundidad.",
+  "ingles": "three-point hitch",
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "termino": "patinaje",
+  "simple": "Cuando las ruedas del tractor giran más de lo que avanzan, como si resbalaran.",
+  "tecnica": "Diferencia relativa entre el avance teórico de las ruedas motrices y el avance real del tractor; un patinaje excesivo indica pérdida de eficiencia de tracción, mayor consumo y desgaste, mientras uno nulo puede señalar exceso de lastre y compactación.",
+  "confundir": "Se confunde con el deslizamiento lateral en pendiente, que es pérdida de estabilidad y no de tracción.",
+  "ingles": "wheel slip",
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "termino": "lastre",
+  "simple": "Peso extra que se pone al tractor para que no resbale ni se levante adelante.",
+  "tecnica": "Masa añadida al tractor, mediante contrapesos o líquido en neumáticos, para mejorar la adherencia y la estabilidad longitudinal; debe equilibrarse con la labor, porque un exceso aumenta la compactación del suelo y el consumo.",
+  "confundir": "Se confunde con la carga transportada: el lastre se añade para mejorar adherencia y estabilidad, no como mercancía.",
+  "ingles": "ballast",
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "termino": "estructura de protección antivuelco",
+  "simple": "Marco o cabina reforzada que protege a quien maneja si el tractor se da vuelta.",
+  "tecnica": "Estructura certificada (arco o cabina) que limita la zona de aplastamiento del operador en caso de vuelco; su efecto protector depende del uso simultáneo del cinturón de seguridad y de no modificarla ni perforarla.",
+  "ingles": "rollover protective structure (ROPS)",
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "termino": "subsolador",
+  "simple": "Implemento con brazos largos que rompe la capa dura del suelo en profundidad sin darlo vuelta.",
+  "tecnica": "Implemento de labranza vertical con brazos rígidos que fracturan capas compactadas o pie de arado bajo la profundidad de trabajo habitual, mejorando infiltración y enraizamiento sin invertir el perfil; su eficacia depende de trabajar con suelo en humedad adecuada.",
+  "confundir": "Se confunde con el arado: el arado corta e invierte la capa superficial, el subsolador fisura en profundidad sin voltear.",
+  "ingles": "subsoiler",
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "termino": "rastra de discos",
+  "simple": "Implemento con discos que desmenuza los terrones después de arar.",
+  "tecnica": "Implemento de labranza secundaria formado por cuerpos de discos cóncavos que cortan y mezclan el suelo y los residuos, afinando la cama de semillas; su uso repetido puede pulverizar el suelo y formar capas compactadas.",
+  "confundir": "Se confunde con el arado de discos, que voltea el suelo en profundidad en vez de afinar la superficie.",
+  "ingles": "disc harrow",
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "termino": "sembradora de precisión",
+  "simple": "Máquina que deja cada semilla a la distancia exacta y a la profundidad correcta.",
+  "tecnica": "Sembradora que dosifica semillas de forma individual mediante discos o sistemas neumáticos, logrando distanciamiento uniforme sobre la hilera y profundidad controlada; se usa en maíz, maravilla, hortalizas y otros cultivos de baja densidad.",
+  "confundir": "Se confunde con la sembradora a chorrillo, que deja caer un flujo continuo de semillas sin espaciarlas una por una.",
+  "ingles": "precision planter",
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "termino": "calibración de equipos",
+  "simple": "Revisar y ajustar una máquina para que entregue la cantidad que corresponde.",
+  "tecnica": "Procedimiento para medir el caudal o la cantidad real que entrega una sembradora, abonadora o pulverizador a una velocidad y ancho de trabajo dados, y ajustarla a la recomendación técnica o de etiqueta; se repite periódicamente y tras cambios de boquillas, semilla o producto.",
+  "confundir": "Se confunde con la regulación: regular es fijar ajustes; calibrar es medir lo que realmente entrega el equipo y corregirlo.",
+  "ingles": "equipment calibration",
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "termino": "boquilla de pulverización",
+  "simple": "Pieza pequeña por donde sale el líquido del pulverizador en forma de gotas.",
+  "tecnica": "Elemento que fracciona el líquido a presión en gotas y define el caudal, el ángulo y el tamaño de gota; su tipo y desgaste influyen en la cobertura y en la deriva, por lo que se seleccionan según el producto, el objetivo y las indicaciones de la etiqueta.",
+  "ingles": "spray nozzle",
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "termino": "deriva de aplicación",
+  "simple": "Cuando las gotas de un producto se van con el viento fuera del lugar donde se quería aplicar.",
+  "tecnica": "Desplazamiento de gotas o vapores de un producto aplicado fuera del área objetivo, influido por el tamaño de gota, la altura de aplicación, el viento, la temperatura y la humedad; afecta a personas, cultivos vecinos, abejas y cursos de agua.",
+  "confundir": "No es lo mismo que escurrimiento: la deriva viaja por el aire durante la aplicación; el escurrimiento corre por la superficie después.",
+  "ingles": "spray drift",
+  "bloques": [
+   "B39",
+   "B44"
+  ]
+ },
+ {
+  "termino": "pulverizador hidroneumático",
+  "simple": "Máquina que lanza las gotas con un ventilador para alcanzar todo el follaje de árboles.",
+  "tecnica": "Pulverizador en que una corriente de aire generada por un ventilador transporta las gotas hacia el follaje de frutales y viñas; requiere ajustar el volumen de aire y las boquillas al tamaño y densidad de la copa para reducir pérdidas y deriva.",
+  "ingles": "airblast sprayer",
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "termino": "empacadora",
+  "simple": "Máquina que junta el pasto seco y lo aprieta en fardos.",
+  "tecnica": "Máquina que recoge el forraje hilerado, lo comprime y lo amarra formando fardos prismáticos o rollos cilíndricos, facilitando su transporte y almacenaje; la calidad del producto depende de la humedad del forraje al empacar.",
+  "confundir": "Se confunde con la enfardadora de ensilaje, que además envuelve el rollo en film para fermentarlo sin aire.",
+  "ingles": "baler",
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "termino": "cosechadora de cereales",
+  "simple": "Máquina grande que corta el trigo u otro grano y lo separa de la paja en el mismo paso.",
+  "tecnica": "Máquina autopropulsada que siega, trilla, separa y limpia granos en una sola pasada mediante cabezal, cilindro o rotor de trilla, sacapajas y zarandas; su regulación determina pérdidas, daño del grano y limpieza.",
+  "ingles": "combine harvester",
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "termino": "costo horario de maquinaria",
+  "simple": "Cuánto cuesta en total usar una máquina durante una hora de trabajo.",
+  "tecnica": "Suma de costos fijos (depreciación, interés del capital, seguros, techo) y variables (combustible, lubricantes, reparaciones, mano de obra) expresada por hora de uso; permite comparar compra, arriendo o contratación de servicios.",
+  "confundir": "Se confunde con la tarifa del contratista, que además incluye su margen, traslado y riesgo.",
+  "ingles": "machinery hourly cost",
+  "bloques": [
+   "B39"
+  ]
+ },
+ {
+  "termino": "depreciación",
+  "simple": "Pérdida de valor de una máquina con el paso del tiempo y el uso.",
+  "tecnica": "Disminución del valor de un activo por desgaste, obsolescencia y antigüedad, que se distribuye como costo a lo largo de su vida útil mediante métodos lineales u otros; es un componente central del costo de poseer maquinaria.",
+  "confundir": "Se confunde con el gasto de reparación: la depreciación es pérdida de valor del activo, no un desembolso.",
+  "ingles": "depreciation",
+  "bloques": [
+   "B39",
+   "B40"
+  ]
+ },
+ {
+  "termino": "potencia",
+  "simple": "Rapidez con que una máquina puede hacer un trabajo.",
+  "tecnica": "Magnitud física que expresa trabajo realizado por unidad de tiempo, medida en vatios o kilovatios (y en caballos de fuerza en uso comercial); en tractores se distingue entre potencia del motor, a la toma de fuerza y en la barra de tiro.",
+  "confundir": "Se confunde con el torque: el torque es la fuerza de giro; la potencia combina ese torque con la velocidad de rotación.",
+  "ingles": "power",
+  "bloques": [
+   "B40",
+   "B39"
+  ]
+ },
+ {
+  "termino": "torque",
+  "simple": "Fuerza que hace girar un eje, como cuando se aprieta una tuerca con una llave.",
+  "tecnica": "Momento de fuerza aplicado sobre un eje de rotación, expresado en newton metro; en motores, la curva de torque según las revoluciones indica la capacidad de mantener la labor ante aumentos de carga.",
+  "ingles": "torque",
+  "bloques": [
+   "B40"
+  ]
+ },
+ {
+  "termino": "transmisión",
+  "simple": "Conjunto de piezas que lleva el movimiento del motor a las ruedas o a la máquina.",
+  "tecnica": "Sistema de engranajes, ejes, embragues, correas o cadenas que transfiere y modifica velocidad y torque entre la fuente de potencia y el elemento accionado; puede ser mecánica, hidrostática o de variación continua.",
+  "confundir": "Se confunde con el motor: el motor genera la potencia y la transmisión la conduce y adapta.",
+  "ingles": "transmission",
+  "bloques": [
+   "B40"
+  ]
+ },
+ {
+  "termino": "sistema hidráulico",
+  "simple": "Sistema que usa aceite a presión para levantar o mover partes de una máquina.",
+  "tecnica": "Conjunto de bomba, depósito, válvulas, mangueras y actuadores que transmite energía mediante un fluido a presión; en maquinaria agrícola acciona el levante, los cilindros de implementos y motores hidráulicos, y exige no buscar fugas con la mano por el riesgo de inyección de aceite.",
+  "ingles": "hydraulic system",
+  "bloques": [
+   "B40",
+   "B39"
+  ]
+ },
+ {
+  "termino": "cilindro hidráulico",
+  "simple": "Pieza con un vástago que sale o entra empujado por aceite a presión.",
+  "tecnica": "Actuador lineal en que el fluido a presión desplaza un pistón y su vástago, generando fuerza en línea recta; puede ser de simple o doble efecto según si la presión actúa en uno o ambos sentidos.",
+  "confundir": "Se confunde con el motor hidráulico, que produce giro continuo en vez de movimiento lineal.",
+  "ingles": "hydraulic cylinder",
+  "bloques": [
+   "B40"
+  ]
+ },
+ {
+  "termino": "neumática",
+  "simple": "Uso de aire comprimido para mover o accionar herramientas y máquinas.",
+  "tecnica": "Rama de la técnica que emplea aire comprimido para transmitir energía a actuadores y herramientas; se usa en clasificadoras, envasadoras y talleres, y requiere tratamiento del aire, válvulas de seguridad y control de presión.",
+  "confundir": "Se confunde con la hidráulica: la neumática usa aire, compresible y de menor fuerza; la hidráulica usa líquido, casi incompresible y de mayor fuerza.",
+  "ingles": "pneumatics",
+  "bloques": [
+   "B40"
+  ]
+ },
+ {
+  "termino": "rodamiento",
+  "simple": "Pieza con bolitas o rodillos que permite que un eje gire con poco roce.",
+  "tecnica": "Elemento mecánico que soporta un eje y reduce la fricción mediante elementos rodantes entre anillos; su vida útil depende de la carga, la lubricación, la alineación y la protección contra polvo y agua.",
+  "ingles": "bearing",
+  "bloques": [
+   "B40"
+  ]
+ },
+ {
+  "termino": "lubricación",
+  "simple": "Poner aceite o grasa entre piezas para que no se gasten al rozar.",
+  "tecnica": "Interposición de un lubricante entre superficies en movimiento relativo para reducir fricción, desgaste y temperatura; incluye seleccionar el tipo y la viscosidad, respetar intervalos del fabricante y gestionar el aceite usado como residuo.",
+  "ingles": "lubrication",
+  "bloques": [
+   "B40"
+  ]
+ },
+ {
+  "termino": "viscosidad",
+  "simple": "Qué tan espeso es un líquido y cuánto le cuesta fluir.",
+  "tecnica": "Resistencia de un fluido a fluir, que varía con la temperatura; en aceites de motor e hidráulicos se expresa con grados normalizados y su elección según el fabricante condiciona la protección de los componentes.",
+  "confundir": "Se confunde con la densidad: un líquido puede ser denso y fluir con facilidad, o liviano y espeso.",
+  "ingles": "viscosity",
+  "bloques": [
+   "B40"
+  ]
+ },
+ {
+  "termino": "corrosión",
+  "simple": "Deterioro del metal, como el óxido, por el agua, el aire o productos químicos.",
+  "tecnica": "Degradación de un material, generalmente metálico, por reacción química o electroquímica con su entorno; en el agro se acelera con fertilizantes, humedad y estiércol, y se controla con selección de materiales, recubrimientos y limpieza.",
+  "confundir": "Se confunde con el desgaste: el desgaste es pérdida mecánica por roce; la corrosión es un ataque químico.",
+  "ingles": "corrosion",
+  "bloques": [
+   "B40"
+  ]
+ },
+ {
+  "termino": "fatiga de materiales",
+  "simple": "Cuando una pieza se rompe después de muchas vibraciones o esfuerzos repetidos, aunque cada uno sea pequeño.",
+  "tecnica": "Falla progresiva de un material sometido a cargas cíclicas por debajo de su resistencia estática, que inicia grietas en puntos de concentración de esfuerzos como soldaduras, agujeros o cambios de sección.",
+  "confundir": "Se confunde con la sobrecarga: la sobrecarga rompe la pieza de una vez; la fatiga la rompe tras muchos ciclos menores.",
+  "ingles": "material fatigue",
+  "bloques": [
+   "B40"
+  ]
+ },
+ {
+  "termino": "diseño asistido por computador",
+  "simple": "Dibujar piezas y máquinas en el computador con medidas exactas.",
+  "tecnica": "Uso de software para crear, modificar y documentar modelos geométricos bidimensionales o tridimensionales de componentes, con cotas, tolerancias y ensambles, como base para fabricación, simulación o impresión 3D.",
+  "ingles": "computer-aided design (CAD)",
+  "bloques": [
+   "B40"
+  ]
+ },
+ {
+  "termino": "tolerancia dimensional",
+  "simple": "Cuánto puede variar una medida de una pieza sin que deje de servir.",
+  "tecnica": "Rango admisible de variación de una dimensión respecto de su valor nominal, especificado en planos para asegurar intercambiabilidad y ajuste entre piezas fabricadas.",
+  "confundir": "Se confunde con el juego o ajuste entre piezas, que resulta de combinar las tolerancias de ambas.",
+  "ingles": "dimensional tolerance",
+  "bloques": [
+   "B40"
+  ]
+ },
+ {
+  "termino": "mantenimiento preventivo",
+  "simple": "Revisar y cambiar piezas según un calendario, antes de que la máquina falle.",
+  "tecnica": "Estrategia de mantenimiento basada en intervenciones programadas por tiempo, horas de uso o ciclos, según el manual del fabricante, para reducir la probabilidad de falla y prolongar la vida útil.",
+  "confundir": "Se confunde con el predictivo: el preventivo sigue un calendario; el predictivo interviene según el estado medido de la máquina.",
+  "ingles": "preventive maintenance",
+  "bloques": [
+   "B40",
+   "B39"
+  ]
+ },
+ {
+  "termino": "mantenimiento predictivo",
+  "simple": "Medir señales de la máquina, como vibración o calor, para anticipar cuándo va a fallar.",
+  "tecnica": "Estrategia que monitorea variables de condición (vibraciones, temperatura, análisis de aceite, consumo eléctrico) para estimar el deterioro y programar la intervención justo antes de la falla probable.",
+  "ingles": "predictive maintenance",
+  "bloques": [
+   "B40"
+  ]
+ },
+ {
+  "termino": "bloqueo y etiquetado",
+  "simple": "Cortar y asegurar la energía de una máquina con candado y tarjeta antes de repararla.",
+  "tecnica": "Procedimiento de seguridad que aísla todas las fuentes de energía de un equipo (eléctrica, hidráulica, neumática, mecánica), las bloquea con dispositivos personales y las señaliza, verificando energía cero antes de intervenir; lo ejecuta personal capacitado.",
+  "ingles": "lockout/tagout (LOTO)",
+  "bloques": [
+   "B40"
+  ]
+ },
+ {
+  "termino": "confiabilidad",
+  "simple": "Probabilidad de que una máquina funcione bien sin fallar durante un tiempo.",
+  "tecnica": "Probabilidad de que un equipo cumpla su función en condiciones definidas durante un período determinado; se estima con historiales de fallas e indicadores como el tiempo medio entre fallas.",
+  "confundir": "Se confunde con la disponibilidad: la confiabilidad mide cuánto dura sin fallar; la disponibilidad, qué fracción del tiempo está lista para usarse, incluyendo reparaciones.",
+  "ingles": "reliability",
+  "bloques": [
+   "B40"
+  ]
+ },
+ {
+  "termino": "tiempo medio entre fallas",
+  "simple": "Cuánto tiempo, en promedio, funciona una máquina entre una falla y la siguiente.",
+  "tecnica": "Indicador de confiabilidad que promedia el tiempo de operación transcurrido entre fallas sucesivas de un equipo reparable; junto al tiempo medio de reparación permite calcular la disponibilidad.",
+  "ingles": "mean time between failures (MTBF)",
+  "bloques": [
+   "B40"
+  ]
+ },
+ {
+  "termino": "impresión 3D",
+  "simple": "Fabricar un objeto capa por capa a partir de un diseño en el computador.",
+  "tecnica": "Fabricación aditiva que construye piezas depositando o solidificando material por capas a partir de un modelo digital; útil para prototipos y repuestos no críticos, considerando la resistencia del material y no reemplazando piezas de seguridad.",
+  "confundir": "Se confunde con el mecanizado, que fabrica quitando material de un bloque en vez de añadirlo por capas.",
+  "ingles": "3D printing",
+  "bloques": [
+   "B40"
+  ]
+ },
+ {
+  "termino": "sistema fotovoltaico",
+  "simple": "Paneles solares que transforman la luz del sol en electricidad.",
+  "tecnica": "Conjunto de módulos fotovoltaicos, inversor, protecciones y, en su caso, baterías, que convierte la radiación solar en energía eléctrica; puede operar aislado o conectado a la red, y su instalación en Chile la realizan instaladores autorizados.",
+  "ingles": "photovoltaic system",
+  "bloques": [
+   "B41"
+  ]
+ },
+ {
+  "termino": "inversor",
+  "simple": "Aparato que cambia la electricidad de los paneles o baterías para que sirva en los enchufes y motores.",
+  "tecnica": "Equipo electrónico que convierte corriente continua en corriente alterna con la tensión y frecuencia requeridas; en bombeo solar suele incluir variación de frecuencia para ajustar el motor a la radiación disponible.",
+  "confundir": "Se confunde con el regulador de carga, que controla la carga de baterías y no convierte corriente continua en alterna.",
+  "ingles": "inverter",
+  "bloques": [
+   "B41"
+  ]
+ },
+ {
+  "termino": "bombeo solar",
+  "simple": "Sacar agua de un pozo o estanque con una bomba que funciona con paneles solares.",
+  "tecnica": "Sistema en que una bomba es alimentada por un generador fotovoltaico, generalmente sin baterías, almacenando agua en estanques en lugar de energía; su diseño considera altura total, caudal requerido y radiación del lugar.",
+  "confundir": "Se confunde con un sistema fotovoltaico con baterías: el bombeo solar suele almacenar agua, no electricidad.",
+  "ingles": "solar water pumping",
+  "bloques": [
+   "B41"
+  ]
+ },
+ {
+  "termino": "biogás",
+  "simple": "Gas que sale cuando el guano o restos de plantas se descomponen sin aire, y que sirve como combustible.",
+  "tecnica": "Mezcla gaseosa compuesta principalmente por metano y dióxido de carbono, producida por digestión anaeróbica de materia orgánica en biodigestores; es inflamable y puede contener sulfuro de hidrógeno tóxico, por lo que exige diseño y operación seguros.",
+  "confundir": "Se confunde con el gas licuado, que es de origen fósil y tiene otra composición.",
+  "ingles": "biogas",
+  "bloques": [
+   "B41",
+   "B49"
+  ]
+ },
+ {
+  "termino": "biodigestor",
+  "simple": "Estanque cerrado donde la materia orgánica se pudre sin aire y produce biogás y abono.",
+  "tecnica": "Reactor hermético donde microorganismos degradan materia orgánica en ausencia de oxígeno, generando biogás y un efluente llamado digestato, utilizable como enmienda tras evaluar su calidad sanitaria y química.",
+  "confundir": "Se confunde con la compostera, donde la descomposición ocurre con oxígeno y no produce biogás.",
+  "ingles": "anaerobic digester",
+  "bloques": [
+   "B41"
+  ]
+ },
+ {
+  "termino": "hidrógeno verde",
+  "simple": "Hidrógeno que se obtiene del agua usando electricidad de fuentes renovables.",
+  "tecnica": "Hidrógeno producido por electrólisis del agua con electricidad de origen renovable; en el agro se estudia como vector energético y materia prima de fertilizantes nitrogenados de menor huella, con desafíos de costo, almacenamiento y seguridad.",
+  "confundir": "Se confunde con el hidrógeno gris, producido a partir de gas natural con emisiones de dióxido de carbono.",
+  "ingles": "green hydrogen",
+  "bloques": [
+   "B41"
+  ]
+ },
+ {
+  "termino": "microrred",
+  "simple": "Pequeña red eléctrica local que junta paneles, baterías o generadores y puede funcionar sola.",
+  "tecnica": "Sistema eléctrico local que integra generación distribuida, almacenamiento y cargas con control propio, capaz de operar conectado a la red o en modo isla; mejora la resiliencia de predios y localidades aisladas.",
+  "confundir": "Se confunde con un generador de respaldo, que es una sola fuente sin gestión integrada de cargas y almacenamiento.",
+  "ingles": "microgrid",
+  "bloques": [
+   "B41"
+  ]
+ },
+ {
+  "termino": "eficiencia energética",
+  "simple": "Hacer el mismo trabajo gastando menos energía.",
+  "tecnica": "Relación entre el servicio útil obtenido y la energía consumida; en predios se mejora con motores de alta eficiencia, variadores de frecuencia, aislación de cámaras, mantenimiento y gestión de horarios.",
+  "confundir": "Se confunde con el ahorro por dejar de usar: la eficiencia mantiene el servicio con menos energía.",
+  "ingles": "energy efficiency",
+  "bloques": [
+   "B41",
+   "B40"
+  ]
+ },
+ {
+  "termino": "variador de frecuencia",
+  "simple": "Aparato que cambia la velocidad de un motor eléctrico según lo que se necesite.",
+  "tecnica": "Dispositivo electrónico que regula la velocidad de motores de corriente alterna modificando la frecuencia y tensión de alimentación; reduce consumo en bombas y ventiladores y suaviza arranques.",
+  "ingles": "variable frequency drive (VFD)",
+  "bloques": [
+   "B41",
+   "B40"
+  ]
+ },
+ {
+  "termino": "factor de potencia",
+  "simple": "Medida de qué tan bien se aprovecha la electricidad que llega a un equipo.",
+  "tecnica": "Cociente entre la potencia activa y la potencia aparente en un circuito de corriente alterna; valores bajos, típicos de motores sin compensar, aumentan pérdidas y pueden generar recargos en la tarifa eléctrica.",
+  "ingles": "power factor",
+  "bloques": [
+   "B41"
+  ]
+ },
+ {
+  "termino": "puesta a tierra",
+  "simple": "Conexión de las instalaciones eléctricas al suelo para que una descarga no pase por las personas.",
+  "tecnica": "Unión eléctrica intencional de masas metálicas y sistemas a electrodos enterrados, que permite despejar fallas y limitar tensiones peligrosas; su diseño, ejecución y medición corresponden a profesionales autorizados.",
+  "confundir": "Se confunde con el neutro, que es un conductor de servicio y no la protección de las personas.",
+  "ingles": "grounding / earthing",
+  "bloques": [
+   "B41"
+  ]
+ },
+ {
+  "termino": "conectividad rural",
+  "simple": "Posibilidad de tener internet y señal de teléfono en el campo.",
+  "tecnica": "Disponibilidad, calidad y costo de servicios de telecomunicaciones en zonas rurales mediante redes móviles, satelitales, radioenlaces o fibra; condiciona el uso de sensores, plataformas digitales y servicios de extensión.",
+  "ingles": "rural connectivity",
+  "bloques": [
+   "B41",
+   "B43"
+  ]
+ },
+ {
+  "termino": "agricultura de precisión",
+  "simple": "Manejar cada parte del campo según lo que necesita, usando mapas, GPS y datos.",
+  "tecnica": "Enfoque de gestión que mide, analiza y responde a la variabilidad espacial y temporal dentro de los predios mediante posicionamiento satelital, sensores y sistemas de información, para ajustar insumos y labores en un ciclo de observación, decisión, acción y evaluación.",
+  "confundir": "No es solo tecnología: sin diagnóstico agronómico y validación en terreno, los datos no mejoran decisiones.",
+  "ingles": "precision agriculture",
+  "bloques": [
+   "B42"
+  ]
+ },
+ {
+  "termino": "sistema global de navegación por satélite",
+  "simple": "Sistemas de satélites, como el GPS, que permiten saber dónde estamos en la Tierra.",
+  "tecnica": "Término genérico para constelaciones satelitales de posicionamiento (GPS, GLONASS, Galileo, BeiDou) que permiten calcular coordenadas y tiempo a partir de señales de varios satélites; su precisión mejora con correcciones diferenciales.",
+  "confundir": "Se confunde con GPS, que es solo una de las constelaciones, la de Estados Unidos.",
+  "ingles": "global navigation satellite system (GNSS)",
+  "bloques": [
+   "B42"
+  ]
+ },
+ {
+  "termino": "cinemática en tiempo real",
+  "simple": "Técnica que corrige la señal del GPS para ubicar algo con precisión de centímetros.",
+  "tecnica": "Técnica de posicionamiento diferencial que usa una estación base o red de referencia para transmitir correcciones de fase de portadora a un receptor móvil, alcanzando precisión centimétrica para guiado, topografía y trazado.",
+  "ingles": "real-time kinematic (RTK)",
+  "bloques": [
+   "B42"
+  ]
+ },
+ {
+  "termino": "sistema de coordenadas de referencia",
+  "simple": "Reglas para expresar en números la ubicación de un punto sobre un mapa.",
+  "tecnica": "Definición matemática que vincula coordenadas con posiciones en la Tierra mediante un datum, un elipsoide y, si corresponde, una proyección; en Chile es habitual el sistema SIRGAS-Chile y proyecciones UTM, y mezclar sistemas produce desplazamientos de capas.",
+  "ingles": "coordinate reference system (CRS)",
+  "bloques": [
+   "B42"
+  ]
+ },
+ {
+  "termino": "proyección cartográfica",
+  "simple": "Forma de pasar la superficie curva de la Tierra a un mapa plano.",
+  "tecnica": "Transformación matemática de coordenadas geográficas sobre el elipsoide a coordenadas planas, que inevitablemente deforma áreas, distancias o ángulos; la proyección UTM divide el mundo en husos y es común en cartografía predial.",
+  "ingles": "map projection",
+  "bloques": [
+   "B42"
+  ]
+ },
+ {
+  "termino": "sistema de información geográfica",
+  "simple": "Programa y método para guardar, ver y analizar mapas con datos.",
+  "tecnica": "Conjunto de software, datos, métodos y personas para capturar, almacenar, analizar y representar información georreferenciada en capas; permite cruzar suelos, cultivos, agua y rendimiento en el espacio.",
+  "ingles": "geographic information system (GIS)",
+  "bloques": [
+   "B42"
+  ]
+ },
+ {
+  "termino": "QGIS",
+  "simple": "Programa gratuito y libre para hacer y analizar mapas.",
+  "tecnica": "Sistema de información geográfica de código abierto que permite editar capas vectoriales y raster, realizar análisis espaciales, georreferenciar y producir cartografía; su uso libre lo hace adecuado para cooperativas y educación.",
+  "confundir": "Se confunde con un visor de mapas en línea, que muestra capas pero no permite análisis espacial completo.",
+  "ingles": "QGIS",
+  "bloques": [
+   "B42"
+  ]
+ },
+ {
+  "termino": "dato vectorial",
+  "simple": "Mapa hecho con puntos, líneas y polígonos, como un pozo, un canal o un potrero.",
+  "tecnica": "Modelo de datos espaciales que representa entidades discretas mediante geometrías de punto, línea o polígono asociadas a una tabla de atributos.",
+  "confundir": "Se confunde con el raster: el vectorial dibuja objetos con bordes; el raster divide el espacio en una grilla de celdas con valores.",
+  "ingles": "vector data",
+  "bloques": [
+   "B42"
+  ]
+ },
+ {
+  "termino": "dato raster",
+  "simple": "Mapa hecho de cuadritos, donde cada cuadrito tiene un valor, como una foto.",
+  "tecnica": "Modelo de datos espaciales en forma de grilla regular de celdas o píxeles, cada una con un valor (elevación, reflectancia, humedad); su resolución espacial es el tamaño de la celda.",
+  "confundir": "Se confunde con una fotografía común: un raster puede contener alturas o mediciones, no solo colores.",
+  "ingles": "raster data",
+  "bloques": [
+   "B42"
+  ]
+ },
+ {
+  "termino": "interpolación espacial",
+  "simple": "Estimar valores en los lugares donde no se midió, usando los puntos cercanos que sí se midieron.",
+  "tecnica": "Conjunto de métodos (distancia inversa ponderada, kriging, entre otros) que estiman valores de una variable en ubicaciones no muestreadas a partir de observaciones vecinas; la calidad depende de la densidad del muestreo y la estructura espacial.",
+  "confundir": "Se confunde con la extrapolación, que estima fuera del área muestreada y es mucho menos confiable.",
+  "ingles": "spatial interpolation",
+  "bloques": [
+   "B42"
+  ]
+ },
+ {
+  "termino": "kriging",
+  "simple": "Método estadístico para dibujar un mapa continuo a partir de muestras de suelo u otros datos.",
+  "tecnica": "Método geoestadístico de interpolación que estima valores no muestreados como combinación ponderada de observaciones, con pesos derivados del semivariograma, y que entrega además una estimación del error.",
+  "confundir": "Se confunde con el promedio simple de vecinos, que no modela la estructura espacial ni entrega error.",
+  "ingles": "kriging",
+  "bloques": [
+   "B42"
+  ]
+ },
+ {
+  "termino": "modelo digital de elevación",
+  "simple": "Mapa que indica la altura del terreno en cada punto.",
+  "tecnica": "Representación raster de la elevación de una superficie; incluye el modelo digital de terreno (suelo desnudo) y el modelo digital de superficie (con vegetación y construcciones), y permite derivar pendientes y escurrimiento.",
+  "confundir": "Se confunde con el modelo de superficie: el de terreno quita árboles y edificios; el de superficie los incluye.",
+  "ingles": "digital elevation model (DEM)",
+  "bloques": [
+   "B42",
+   "B44"
+  ]
+ },
+ {
+  "termino": "mapa de rendimiento",
+  "simple": "Mapa que muestra cuánto se cosechó en cada parte del potrero.",
+  "tecnica": "Mapa generado a partir de monitores de rendimiento en cosechadoras, que registran flujo de grano, humedad y posición; requiere limpieza de datos erróneos antes de su interpretación agronómica.",
+  "confundir": "Se confunde con un mapa de vigor satelital, que estima el estado del cultivo antes de la cosecha y no lo cosechado.",
+  "ingles": "yield map",
+  "bloques": [
+   "B42"
+  ]
+ },
+ {
+  "termino": "teledetección",
+  "simple": "Obtener información de los cultivos o el suelo desde lejos, con satélites, aviones o drones.",
+  "tecnica": "Adquisición de información sobre la superficie terrestre mediante sensores que registran radiación electromagnética reflejada o emitida, sin contacto directo; incluye sensores ópticos, térmicos, radar y LiDAR.",
+  "confundir": "Se confunde con la fotografía aérea común, que no registra bandas fuera del visible ni calibra la radiación.",
+  "ingles": "remote sensing",
+  "bloques": [
+   "B42",
+   "B44"
+  ]
+ },
+ {
+  "termino": "reflectancia",
+  "simple": "Parte de la luz que una hoja o el suelo devuelve, en cada color o banda.",
+  "tecnica": "Proporción de radiación incidente que una superficie refleja en una longitud de onda determinada; la firma espectral de la vegetación sana combina baja reflectancia en el rojo y alta en el infrarrojo cercano.",
+  "confundir": "Se confunde con el brillo de la imagen, que depende también de la iluminación y del sensor.",
+  "ingles": "reflectance",
+  "bloques": [
+   "B42"
+  ]
+ },
+ {
+  "termino": "imagen multiespectral",
+  "simple": "Imagen que registra varios colores, incluso algunos que el ojo no ve, como el infrarrojo.",
+  "tecnica": "Imagen compuesta por varias bandas espectrales discretas (por ejemplo azul, verde, rojo, borde rojo e infrarrojo cercano) que permite calcular índices de vegetación y discriminar coberturas.",
+  "confundir": "Se confunde con la hiperespectral, que registra cientos de bandas angostas y continuas.",
+  "ingles": "multispectral image",
+  "bloques": [
+   "B42",
+   "B44"
+  ]
+ },
+ {
+  "termino": "índice de vegetación de diferencia normalizada",
+  "simple": "Número calculado con imágenes que indica qué tan verde y vigoroso está un cultivo.",
+  "tecnica": "Índice espectral calculado como la diferencia entre la reflectancia en el infrarrojo cercano y en el rojo, dividida por su suma; varía entre menos uno y uno y se asocia a biomasa y vigor, aunque se satura en coberturas densas y no identifica por sí solo la causa de un estrés.",
+  "ingles": "normalized difference vegetation index (NDVI)",
+  "bloques": [
+   "B42",
+   "B44"
+  ]
+ },
+ {
+  "termino": "zona de manejo",
+  "simple": "Parte del campo que se comporta parecido y se puede manejar igual.",
+  "tecnica": "Subdivisión de un predio con características relativamente homogéneas de suelo, relieve o rendimiento histórico, delimitada mediante análisis espacial, que se maneja con una misma estrategia de insumos o labores.",
+  "confundir": "Se confunde con el potrero o cuartel, que es una división administrativa y no necesariamente homogénea.",
+  "ingles": "management zone",
+  "bloques": [
+   "B42"
+  ]
+ },
+ {
+  "termino": "aplicación de tasa variable",
+  "simple": "Echar más o menos insumo en cada parte del potrero según un mapa.",
+  "tecnica": "Técnica que ajusta automáticamente la cantidad de semilla, fertilizante o producto aplicado según una prescripción georreferenciada o sensores en línea; requiere controladores compatibles y una base agronómica validada.",
+  "confundir": "Se confunde con el control de secciones, que solo enciende o apaga, sin variar la cantidad.",
+  "ingles": "variable rate application (VRA)",
+  "bloques": [
+   "B42",
+   "B39"
+  ]
+ },
+ {
+  "termino": "guiado automático",
+  "simple": "Sistema que maneja el tractor en línea recta siguiendo el GPS.",
+  "tecnica": "Sistema de autoguiado que, mediante un receptor GNSS y un controlador de dirección, conduce la máquina por trayectorias predefinidas, reduciendo traslapes y fatiga; el operador sigue siendo responsable de la seguridad.",
+  "confundir": "Se confunde con la conducción autónoma: en el guiado hay un operador a bordo responsable de la máquina.",
+  "ingles": "auto-steering",
+  "bloques": [
+   "B42",
+   "B39"
+  ]
+ },
+ {
+  "termino": "control de secciones",
+  "simple": "Apagar automáticamente partes de la barra donde ya se aplicó, para no repetir.",
+  "tecnica": "Función que abre o cierra secciones de pulverizadores o sembradoras según la posición GNSS y los límites ya cubiertos, evitando sobreaplicación en cabeceras y zonas irregulares.",
+  "ingles": "section control",
+  "bloques": [
+   "B42",
+   "B39"
+  ]
+ },
+ {
+  "termino": "radar de apertura sintética",
+  "simple": "Tipo de imagen de satélite que funciona con ondas de radar y ve a través de las nubes.",
+  "tecnica": "Sistema de teledetección activo que emite microondas y registra su retrodispersión, generando imágenes independientes de la luz solar y de la nubosidad; es útil para humedad superficial, estructura de cultivos e inundaciones.",
+  "confundir": "Se confunde con el radar meteorológico, que mide precipitación en la atmósfera y no la superficie.",
+  "ingles": "synthetic aperture radar (SAR)",
+  "bloques": [
+   "B42"
+  ]
+ },
+ {
+  "termino": "sensor",
+  "simple": "Aparato que mide algo, como la temperatura o la humedad, y lo convierte en una señal.",
+  "tecnica": "Dispositivo que detecta una magnitud física, química o biológica y la transforma en una señal eléctrica o digital interpretable; se caracteriza por su rango, resolución, exactitud, precisión y tiempo de respuesta.",
+  "confundir": "Se confunde con el transmisor o el registrador, que envían o guardan la señal pero no la miden.",
+  "ingles": "sensor",
+  "bloques": [
+   "B43"
+  ]
+ },
+ {
+  "termino": "exactitud y precisión",
+  "simple": "Exactitud es acertar al valor real; precisión es repetir casi el mismo resultado cada vez.",
+  "tecnica": "La exactitud expresa la cercanía de una medición al valor verdadero; la precisión, la dispersión entre mediciones repetidas; un sensor puede ser preciso pero inexacto si tiene un sesgo sistemático corregible por calibración.",
+  "confundir": "Se confunden en el habla diaria, pero son propiedades distintas de una medición.",
+  "ingles": "accuracy and precision",
+  "bloques": [
+   "B43"
+  ]
+ },
+ {
+  "termino": "calibración metrológica",
+  "simple": "Comparar un instrumento con un patrón confiable para saber cuánto se equivoca.",
+  "tecnica": "Conjunto de operaciones que establece la relación entre los valores indicados por un instrumento y los de un patrón de referencia trazable, documentando la incertidumbre; es distinta del ajuste, que corrige el instrumento.",
+  "confundir": "Se confunde con el ajuste: calibrar documenta el error; ajustar lo corrige.",
+  "ingles": "metrological calibration",
+  "bloques": [
+   "B43"
+  ]
+ },
+ {
+  "termino": "trazabilidad metrológica",
+  "simple": "Poder demostrar que una medición se compara, paso a paso, con patrones reconocidos.",
+  "tecnica": "Propiedad de un resultado de medición por la cual puede relacionarse con una referencia mediante una cadena ininterrumpida y documentada de calibraciones, cada una con su incertidumbre.",
+  "confundir": "Se confunde con la trazabilidad de alimentos, que sigue lotes de producto y no mediciones.",
+  "ingles": "metrological traceability",
+  "bloques": [
+   "B43"
+  ]
+ },
+ {
+  "termino": "reflectometría en el dominio del tiempo",
+  "simple": "Método que mide la humedad del suelo mandando un pulso eléctrico por unas varillas.",
+  "tecnica": "Técnica que estima el contenido volumétrico de agua del suelo a partir del tiempo de viaje de un pulso electromagnético por guías enterradas, relacionado con la permitividad dieléctrica; requiere calibración según el suelo.",
+  "confundir": "Se confunde con el tensiómetro, que mide la tensión con que el suelo retiene el agua y no su contenido.",
+  "ingles": "time-domain reflectometry (TDR)",
+  "bloques": [
+   "B43"
+  ]
+ },
+ {
+  "termino": "dendrómetro",
+  "simple": "Sensor que mide cómo se hincha y se encoge el tronco de una planta durante el día.",
+  "tecnica": "Sensor que registra variaciones micrométricas del diámetro de tronco o fruto; la contracción diaria máxima se usa como indicador del estado hídrico de la planta en programación de riego.",
+  "confundir": "Se confunde con la forcípula, que mide el diámetro de árboles una sola vez, sin registro continuo.",
+  "ingles": "dendrometer",
+  "bloques": [
+   "B43"
+  ]
+ },
+ {
+  "termino": "microcontrolador",
+  "simple": "Pequeño computador en un chip que lee sensores y controla aparatos.",
+  "tecnica": "Circuito integrado que combina procesador, memoria y periféricos de entrada y salida, programado para tareas dedicadas como adquirir datos de sensores, accionar relés y comunicarse; plataformas abiertas facilitan prototipos educativos.",
+  "confundir": "Se confunde con un microcomputador de placa única, que ejecuta un sistema operativo completo.",
+  "ingles": "microcontroller",
+  "bloques": [
+   "B43"
+  ]
+ },
+ {
+  "termino": "internet de las cosas",
+  "simple": "Objetos y sensores conectados a internet que envían datos y pueden recibir órdenes.",
+  "tecnica": "Paradigma en que dispositivos con sensores, actuadores y capacidad de comunicación se conectan a redes para intercambiar datos y ser monitoreados o controlados a distancia; en el agro exige diseño para baja conectividad, energía limitada y seguridad.",
+  "confundir": "Se confunde con la automatización industrial tradicional, que suele operar en redes cerradas y sin internet.",
+  "ingles": "internet of things (IoT)",
+  "bloques": [
+   "B43"
+  ]
+ },
+ {
+  "termino": "LoRaWAN",
+  "simple": "Forma de comunicación inalámbrica que llega lejos gastando muy poca batería, útil en el campo.",
+  "tecnica": "Protocolo de red de área amplia y bajo consumo basado en modulación LoRa, que conecta sensores a pasarelas a distancias de kilómetros con baja tasa de datos; adecuado para mediciones periódicas, no para video.",
+  "confundir": "Se confunde con wifi: wifi transmite muchos datos a corta distancia; LoRaWAN pocos datos a gran distancia.",
+  "ingles": "LoRaWAN",
+  "bloques": [
+   "B43"
+  ]
+ },
+ {
+  "termino": "MQTT",
+  "simple": "Sistema liviano para que sensores y programas se manden mensajes a través de un intermediario.",
+  "tecnica": "Protocolo de mensajería de publicación y suscripción, ligero y orientado a redes inestables, en que los dispositivos publican en temas gestionados por un intermediario (broker) y los clientes se suscriben a ellos.",
+  "confundir": "Se confunde con HTTP, que funciona por solicitud y respuesta y no por publicación y suscripción.",
+  "ingles": "MQTT",
+  "bloques": [
+   "B43"
+  ]
+ },
+ {
+  "termino": "pasarela",
+  "simple": "Equipo que recibe los datos de los sensores y los manda a internet.",
+  "tecnica": "Dispositivo que conecta redes de sensores locales con redes de mayor alcance, traduciendo protocolos y, a menudo, almacenando datos cuando la conexión se interrumpe.",
+  "confundir": "Se confunde con el enrutador doméstico, que no traduce protocolos de sensores.",
+  "ingles": "gateway",
+  "bloques": [
+   "B43"
+  ]
+ },
+ {
+  "termino": "computación en el borde",
+  "simple": "Procesar los datos en el mismo predio, cerca del sensor, sin depender de internet.",
+  "tecnica": "Arquitectura que ejecuta procesamiento, filtrado o inferencia cerca de la fuente de datos, reduciendo latencia, consumo de ancho de banda y dependencia de conectividad.",
+  "confundir": "Se confunde con la nube: en la nube el cálculo ocurre en servidores remotos.",
+  "ingles": "edge computing",
+  "bloques": [
+   "B43",
+   "B46"
+  ]
+ },
+ {
+  "termino": "firmware",
+  "simple": "Programa interno que hace funcionar un aparato electrónico.",
+  "tecnica": "Software almacenado en la memoria no volátil de un dispositivo que controla su funcionamiento básico; su actualización remota debe ser segura y reversible para evitar dejar inoperantes los equipos en terreno.",
+  "confundir": "Se confunde con la aplicación del teléfono, que corre en otro equipo y solo se comunica con el dispositivo.",
+  "ingles": "firmware",
+  "bloques": [
+   "B43"
+  ]
+ },
+ {
+  "termino": "serie temporal",
+  "simple": "Lista de mediciones ordenadas en el tiempo, como la temperatura cada hora.",
+  "tecnica": "Conjunto de observaciones de una variable registradas en instantes sucesivos; su análisis considera tendencia, estacionalidad, autocorrelación y datos faltantes.",
+  "confundir": "Se confunde con un conjunto de datos sin orden: en una serie el orden en el tiempo es parte de la información.",
+  "ingles": "time series",
+  "bloques": [
+   "B43",
+   "B46",
+   "B47"
+  ]
+ },
+ {
+  "termino": "grado de protección IP",
+  "simple": "Código que indica cuánto aguanta un equipo el polvo y el agua.",
+  "tecnica": "Clasificación normalizada en dos dígitos que expresa la protección de una envolvente frente al ingreso de sólidos y de agua; orienta la selección de equipos para intemperie.",
+  "confundir": "Se confunde con la protección contra golpes, que se expresa con otro código distinto.",
+  "ingles": "ingress protection rating (IP code)",
+  "bloques": [
+   "B43"
+  ]
+ },
+ {
+  "termino": "aeronave no tripulada",
+  "simple": "Aparato que vuela sin piloto a bordo y se maneja a distancia o con un plan de vuelo: un dron.",
+  "tecnica": "Aeronave operada sin tripulación a bordo, de ala fija, multirrotor o híbrida, controlada remotamente o en modo autónomo; en Chile su operación está regulada por la autoridad aeronáutica civil según peso, zona y tipo de operación.",
+  "ingles": "unmanned aircraft (UAV/drone)",
+  "bloques": [
+   "B44"
+  ]
+ },
+ {
+  "termino": "fotogrametría",
+  "simple": "Técnica para medir y hacer mapas en 3D a partir de muchas fotos que se traslapan.",
+  "tecnica": "Disciplina que obtiene medidas y modelos tridimensionales a partir de imágenes con traslape, mediante correspondencia de puntos y reconstrucción geométrica; requiere puntos de control para asegurar exactitud absoluta.",
+  "confundir": "Se confunde con LiDAR, que mide distancias con láser en vez de reconstruir a partir de fotos.",
+  "ingles": "photogrammetry",
+  "bloques": [
+   "B44"
+  ]
+ },
+ {
+  "termino": "ortomosaico",
+  "simple": "Foto aérea grande, armada con muchas fotos, corregida para que se pueda medir como un mapa.",
+  "tecnica": "Imagen continua formada por la unión de fotografías ortorrectificadas, en que se han corregido las distorsiones de perspectiva y relieve, de modo que tiene escala uniforme y puede superponerse a cartografía.",
+  "confundir": "Se confunde con un mosaico simple de fotos, que no corrige distorsiones y no sirve para medir.",
+  "ingles": "orthomosaic",
+  "bloques": [
+   "B44"
+  ]
+ },
+ {
+  "termino": "punto de control terrestre",
+  "simple": "Marca en el suelo con ubicación conocida que sirve para ajustar el mapa hecho con dron.",
+  "tecnica": "Punto visible en las imágenes cuyas coordenadas se miden con precisión, usado para georreferenciar y validar productos fotogramétricos.",
+  "confundir": "Se confunde con el punto de verificación, que se usa solo para evaluar la exactitud y no para ajustar.",
+  "ingles": "ground control point (GCP)",
+  "bloques": [
+   "B44"
+  ]
+ },
+ {
+  "termino": "distancia de muestreo en terreno",
+  "simple": "Tamaño del pedazo de suelo que representa cada píxel de la foto.",
+  "tecnica": "Distancia en terreno entre los centros de dos píxeles adyacentes, determinada por la altura de vuelo, la distancia focal y el tamaño del sensor; define el nivel de detalle detectable.",
+  "confundir": "Se confunde con la resolución de la cámara en megapíxeles, que no considera la altura de vuelo.",
+  "ingles": "ground sampling distance (GSD)",
+  "bloques": [
+   "B44"
+  ]
+ },
+ {
+  "termino": "LiDAR",
+  "simple": "Sensor que dispara pulsos de luz láser y mide cuánto tardan en volver para dibujar el terreno en 3D.",
+  "tecnica": "Sistema de teledetección activa que emite pulsos láser y registra sus retornos para generar nubes de puntos tridimensionales; permite estimar altura y estructura del dosel y modelar el terreno bajo vegetación.",
+  "ingles": "light detection and ranging (LiDAR)",
+  "bloques": [
+   "B44"
+  ]
+ },
+ {
+  "termino": "termografía",
+  "simple": "Tomar imágenes que muestran la temperatura de las cosas.",
+  "tecnica": "Técnica que registra la radiación infrarroja térmica emitida por superficies para estimar su temperatura; se aplica en estrés hídrico de cultivos, fugas de riego y diagnóstico de equipos, considerando la emisividad y las condiciones ambientales.",
+  "confundir": "Se confunde con la visión nocturna, que amplifica luz y no mide temperatura.",
+  "ingles": "thermography",
+  "bloques": [
+   "B44",
+   "B40"
+  ]
+ },
+ {
+  "termino": "nube de puntos",
+  "simple": "Montón de puntos con posición en 3D que juntos forman la forma de un terreno o una planta.",
+  "tecnica": "Conjunto de puntos con coordenadas tridimensionales y atributos, obtenido por LiDAR o fotogrametría, que representa superficies y objetos; base para modelos de elevación y mediciones de volumen.",
+  "ingles": "point cloud",
+  "bloques": [
+   "B44"
+  ]
+ },
+ {
+  "termino": "línea de vista visual",
+  "simple": "Volar el dron siempre viéndolo directamente con los ojos.",
+  "tecnica": "Condición operacional en que el piloto mantiene contacto visual directo, sin ayudas ópticas, con la aeronave no tripulada; las operaciones fuera de esa condición requieren autorizaciones específicas.",
+  "ingles": "visual line of sight (VLOS)",
+  "bloques": [
+   "B44"
+  ]
+ },
+ {
+  "termino": "robótica de campo",
+  "simple": "Robots hechos para trabajar al aire libre en cultivos, huertos o con animales.",
+  "tecnica": "Rama de la robótica que diseña sistemas capaces de operar en entornos no estructurados y variables, como cultivos y praderas, integrando percepción, navegación, manipulación y seguridad.",
+  "confundir": "Se confunde con la robótica industrial, que opera en ambientes fijos y estructurados como una línea de montaje.",
+  "ingles": "field robotics",
+  "bloques": [
+   "B45"
+  ]
+ },
+ {
+  "termino": "control de lazo cerrado",
+  "simple": "Control que mide el resultado y corrige solo, como un termostato.",
+  "tecnica": "Esquema de control en que la variable controlada se mide y se compara con un valor deseado, y el error resultante ajusta la acción del actuador mediante realimentación.",
+  "confundir": "Se confunde con lazo abierto, que actúa sin medir el resultado, como un riego temporizado sin sensor.",
+  "ingles": "closed-loop control",
+  "bloques": [
+   "B45"
+  ]
+ },
+ {
+  "termino": "controlador PID",
+  "simple": "Regla de control que corrige según el error actual, el acumulado y qué tan rápido cambia.",
+  "tecnica": "Algoritmo de control que calcula la acción como suma de términos proporcional, integral y derivativo del error; su sintonía determina estabilidad, rapidez y sobreoscilación.",
+  "confundir": "Se confunde con un control todo o nada, que solo enciende o apaga sin dosificar la acción.",
+  "ingles": "PID controller",
+  "bloques": [
+   "B45"
+  ]
+ },
+ {
+  "termino": "actuador",
+  "simple": "Pieza que hace el movimiento o la acción, como un motor o una válvula.",
+  "tecnica": "Dispositivo que convierte una señal de control en una acción física (movimiento, apertura, calor), como motores, servomotores, cilindros y electroválvulas.",
+  "confundir": "Se confunde con el sensor: el sensor mide; el actuador actúa.",
+  "ingles": "actuator",
+  "bloques": [
+   "B45"
+  ]
+ },
+ {
+  "termino": "odometría",
+  "simple": "Calcular cuánto y hacia dónde se movió un robot contando las vueltas de sus ruedas.",
+  "tecnica": "Estimación de la posición relativa de un robot móvil integrando mediciones de movimiento de ruedas o de inerciales; acumula error con el tiempo, por lo que se combina con GNSS u otras referencias.",
+  "confundir": "Se confunde con el posicionamiento GNSS, que da una posición absoluta y no relativa.",
+  "ingles": "odometry",
+  "bloques": [
+   "B45"
+  ]
+ },
+ {
+  "termino": "fusión sensorial",
+  "simple": "Juntar datos de varios sensores para tener una idea más confiable de lo que pasa.",
+  "tecnica": "Combinación de información de múltiples sensores (GNSS, inerciales, cámaras, LiDAR) mediante filtros estadísticos como el de Kalman, para obtener estimaciones más exactas y robustas que con cada sensor por separado.",
+  "confundir": "Se confunde con promediar sensores: la fusión pondera según la confiabilidad de cada fuente.",
+  "ingles": "sensor fusion",
+  "bloques": [
+   "B45"
+  ]
+ },
+ {
+  "termino": "visión por computador",
+  "simple": "Que una máquina pueda ver y entender imágenes, por ejemplo distinguir una maleza de un cultivo.",
+  "tecnica": "Campo que desarrolla métodos para extraer información de imágenes y videos (detección, segmentación, clasificación, medición), combinando procesamiento de imágenes y aprendizaje automático.",
+  "confundir": "Se confunde con la simple captura de imágenes con cámara, que no implica interpretarlas.",
+  "ingles": "computer vision",
+  "bloques": [
+   "B45",
+   "B46"
+  ]
+ },
+ {
+  "termino": "efector final",
+  "simple": "La mano o herramienta en la punta del brazo de un robot, como una pinza para tomar fruta.",
+  "tecnica": "Dispositivo en el extremo de un manipulador que interactúa con el objeto, como pinzas, ventosas o cuchillas; en cosecha debe sujetar sin dañar productos delicados.",
+  "ingles": "end effector",
+  "bloques": [
+   "B45"
+  ]
+ },
+ {
+  "termino": "controlador lógico programable",
+  "simple": "Computador industrial resistente que controla máquinas, riego o invernaderos.",
+  "tecnica": "Equipo industrial programable que lee entradas de sensores y gobierna salidas según una lógica definida, con alta robustez y funcionamiento en tiempo real; se programa en lenguajes normalizados como diagrama escalera.",
+  "confundir": "Se confunde con un computador de escritorio, que no está diseñado para control continuo y robusto en tiempo real.",
+  "ingles": "programmable logic controller (PLC)",
+  "bloques": [
+   "B45",
+   "B48"
+  ]
+ },
+ {
+  "termino": "SCADA",
+  "simple": "Sistema para vigilar y manejar a distancia procesos como el riego o una planta de proceso.",
+  "tecnica": "Sistema de supervisión, control y adquisición de datos que centraliza la información de controladores y sensores, muestra alarmas e históricos y permite comandos remotos; requiere segmentación de red y medidas de ciberseguridad.",
+  "confundir": "Se confunde con el PLC: el PLC controla en terreno; el SCADA supervisa y coordina varios controladores.",
+  "ingles": "supervisory control and data acquisition (SCADA)",
+  "bloques": [
+   "B45",
+   "B47"
+  ]
+ },
+ {
+  "termino": "parada de emergencia",
+  "simple": "Botón o sistema que detiene la máquina de inmediato si hay peligro.",
+  "tecnica": "Función de seguridad que lleva un equipo a un estado seguro con prioridad sobre cualquier otro comando, mediante pulsadores, cables o señales remotas; en robots y vehículos autónomos es requisito básico de diseño.",
+  "ingles": "emergency stop",
+  "bloques": [
+   "B45",
+   "B40"
+  ]
+ },
+ {
+  "termino": "interacción humano-robot",
+  "simple": "Cómo trabajan juntos y de forma segura las personas y los robots.",
+  "tecnica": "Campo que estudia el diseño de la comunicación, la seguridad y la colaboración entre personas y sistemas robóticos, incluyendo zonas de trabajo compartidas, interfaces y confianza.",
+  "ingles": "human-robot interaction",
+  "bloques": [
+   "B45"
+  ]
+ },
+ {
+  "termino": "simulación robótica",
+  "simple": "Probar un robot en el computador antes de construirlo o llevarlo al campo.",
+  "tecnica": "Uso de entornos virtuales con modelos físicos de robots, sensores y escenarios para desarrollar y validar algoritmos de control y navegación con bajo riesgo y costo.",
+  "ingles": "robot simulation",
+  "bloques": [
+   "B45"
+  ]
+ },
+ {
+  "termino": "aprendizaje automático",
+  "simple": "Programas que aprenden patrones a partir de ejemplos, en vez de seguir solo reglas escritas a mano.",
+  "tecnica": "Rama de la inteligencia artificial en que los modelos ajustan sus parámetros a partir de datos para predecir, clasificar o agrupar; su desempeño depende de la calidad y representatividad de los datos y debe evaluarse con datos no usados en el entrenamiento.",
+  "confundir": "Se confunde con la inteligencia artificial en general, que también incluye sistemas basados en reglas.",
+  "ingles": "machine learning",
+  "bloques": [
+   "B46"
+  ]
+ },
+ {
+  "termino": "aprendizaje supervisado",
+  "simple": "El programa aprende con ejemplos que ya traen la respuesta correcta.",
+  "tecnica": "Tipo de aprendizaje automático en que el modelo se entrena con pares de entrada y salida etiquetada, para predecir valores (regresión) o categorías (clasificación) en casos nuevos.",
+  "confundir": "Se confunde con el no supervisado, que busca grupos o patrones sin respuestas conocidas.",
+  "ingles": "supervised learning",
+  "bloques": [
+   "B46"
+  ]
+ },
+ {
+  "termino": "aprendizaje no supervisado",
+  "simple": "El programa busca grupos o patrones en los datos sin que nadie le diga la respuesta.",
+  "tecnica": "Familia de métodos que identifican estructura en datos sin etiquetas, como agrupamiento o reducción de dimensionalidad; en agronomía se usa, por ejemplo, para proponer zonas de manejo.",
+  "ingles": "unsupervised learning",
+  "bloques": [
+   "B46"
+  ]
+ },
+ {
+  "termino": "aprendizaje profundo",
+  "simple": "Tipo de inteligencia artificial con muchas capas, muy usado para reconocer imágenes.",
+  "tecnica": "Subcampo del aprendizaje automático basado en redes neuronales con múltiples capas que aprenden representaciones jerárquicas; es eficaz con imágenes y señales, pero exige muchos datos y es menos interpretable.",
+  "confundir": "Se confunde con todo aprendizaje automático, aunque muchos problemas agrícolas se resuelven mejor con modelos simples.",
+  "ingles": "deep learning",
+  "bloques": [
+   "B46"
+  ]
+ },
+ {
+  "termino": "sobreajuste",
+  "simple": "Cuando un programa aprende de memoria sus ejemplos y falla con casos nuevos.",
+  "tecnica": "Situación en que un modelo captura ruido o particularidades del conjunto de entrenamiento y pierde capacidad de generalizar; se detecta comparando el desempeño en datos de validación y prueba.",
+  "confundir": "Se confunde con un modelo muy preciso: acertar en el entrenamiento no garantiza acertar en terreno.",
+  "ingles": "overfitting",
+  "bloques": [
+   "B46"
+  ]
+ },
+ {
+  "termino": "validación cruzada",
+  "simple": "Probar un modelo varias veces con distintos pedazos de los datos para saber si funciona de verdad.",
+  "tecnica": "Procedimiento que divide los datos en particiones, entrena con unas y evalúa con otras de forma rotativa; en datos agrícolas conviene separar por predio, temporada o zona para evitar estimaciones optimistas.",
+  "ingles": "cross-validation",
+  "bloques": [
+   "B46"
+  ]
+ },
+ {
+  "termino": "conjunto de entrenamiento",
+  "simple": "Los datos de ejemplo con que se enseña a un modelo.",
+  "tecnica": "Subconjunto de datos usado para ajustar los parámetros de un modelo, que debe ser representativo de las condiciones de uso (variedades, suelos, climas y tipos de productor) y estar separado de los datos de prueba.",
+  "confundir": "Se confunde con el conjunto de prueba, que debe mantenerse aparte para evaluar con honestidad.",
+  "ingles": "training set",
+  "bloques": [
+   "B46"
+  ]
+ },
+ {
+  "termino": "segmentación de imágenes",
+  "simple": "Separar en una imagen qué píxeles son cultivo, cuáles maleza y cuáles suelo.",
+  "tecnica": "Tarea de visión por computador que asigna una clase a cada píxel o delimita objetos individuales en una imagen; se usa para estimar cobertura, contar plantas o guiar desmalezado.",
+  "confundir": "Se confunde con la clasificación de imágenes, que asigna una sola etiqueta a la imagen completa.",
+  "ingles": "image segmentation",
+  "bloques": [
+   "B46",
+   "B45"
+  ]
+ },
+ {
+  "termino": "detección de anomalías",
+  "simple": "Encontrar datos raros que no se parecen a lo normal, como un sensor que se volvió loco.",
+  "tecnica": "Identificación de observaciones que se desvían significativamente del comportamiento esperado, útil para detectar fallas de sensores, fugas o eventos inusuales; requiere distinguir error de medición de un fenómeno real.",
+  "ingles": "anomaly detection",
+  "bloques": [
+   "B46",
+   "B43"
+  ]
+ },
+ {
+  "termino": "modelo de lenguaje",
+  "simple": "Programa de inteligencia artificial que escribe y responde textos a partir de lo que aprendió leyendo mucho.",
+  "tecnica": "Modelo estadístico entrenado con grandes corpus de texto para predecir y generar lenguaje; puede producir respuestas plausibles pero incorrectas, por lo que en extensión agrícola debe usarse con fuentes verificadas y revisión humana.",
+  "confundir": "Se confunde con un buscador: el modelo genera texto probable, no recupera necesariamente información verificada.",
+  "ingles": "language model",
+  "bloques": [
+   "B46"
+  ]
+ },
+ {
+  "termino": "generación aumentada por recuperación",
+  "simple": "Técnica en que la IA primero busca documentos confiables y luego responde basándose en ellos.",
+  "tecnica": "Arquitectura que combina un sistema de búsqueda sobre una base documental con un modelo de lenguaje, de modo que las respuestas se apoyan en fragmentos recuperados y citables; reduce, pero no elimina, las respuestas inventadas.",
+  "ingles": "retrieval-augmented generation (RAG)",
+  "bloques": [
+   "B46"
+  ]
+ },
+ {
+  "termino": "alucinación de un modelo",
+  "simple": "Cuando una inteligencia artificial inventa un dato y lo dice con seguridad.",
+  "tecnica": "Generación por un modelo de contenido fluido pero falso o no respaldado por sus fuentes; es un riesgo crítico en recomendaciones de dosis, diagnósticos o normativa.",
+  "confundir": "Se confunde con un error de cálculo, aunque la alucinación suele presentarse con apariencia convincente.",
+  "ingles": "hallucination",
+  "bloques": [
+   "B46"
+  ]
+ },
+ {
+  "termino": "agente de inteligencia artificial",
+  "simple": "Programa que puede observar, decidir y hacer tareas por sí solo, dentro de límites.",
+  "tecnica": "Sistema que percibe su entorno mediante datos, planifica y ejecuta acciones con herramientas para cumplir objetivos; en el agro debe operar con permisos acotados, registro de acciones y supervisión humana en decisiones de riesgo.",
+  "confundir": "Se confunde con un asistente conversacional, que solo responde y no ejecuta acciones por sí mismo.",
+  "ingles": "AI agent",
+  "bloques": [
+   "B46"
+  ]
+ },
+ {
+  "termino": "explicabilidad",
+  "simple": "Poder entender por qué un modelo dio cierta respuesta.",
+  "tecnica": "Capacidad de un sistema de IA de ofrecer razones comprensibles sobre sus predicciones, mediante modelos interpretables o técnicas de atribución; facilita detectar errores y generar confianza informada.",
+  "ingles": "explainability",
+  "bloques": [
+   "B46"
+  ]
+ },
+ {
+  "termino": "calibración de modelos",
+  "simple": "Que cuando un modelo dice estar seguro en cierto porcentaje, efectivamente acierte en esa proporción.",
+  "tecnica": "Correspondencia entre las probabilidades predichas por un modelo y las frecuencias observadas de los eventos; un modelo mal calibrado puede ser sobreconfiado aunque tenga buena exactitud global.",
+  "confundir": "Se confunde con la calibración de sensores, que ajusta instrumentos de medición contra patrones.",
+  "ingles": "model calibration",
+  "bloques": [
+   "B46"
+  ]
+ },
+ {
+  "termino": "deriva de datos",
+  "simple": "Cuando los datos nuevos cambian respecto de los que usó el modelo para aprender y empieza a fallar.",
+  "tecnica": "Cambio en la distribución de los datos de entrada o en la relación entre entradas y salidas a lo largo del tiempo, por clima, variedades o prácticas nuevas, que degrada el desempeño y exige monitoreo y reentrenamiento.",
+  "confundir": "Se confunde con la deriva de aplicación, que es el desplazamiento de gotas de un producto por el viento.",
+  "ingles": "data drift",
+  "bloques": [
+   "B46"
+  ]
+ },
+ {
+  "termino": "MLOps",
+  "simple": "Prácticas para poner modelos de IA en uso real y mantenerlos funcionando bien.",
+  "tecnica": "Conjunto de prácticas que integra desarrollo, despliegue, versionado, monitoreo y reentrenamiento de modelos de aprendizaje automático en producción, con trazabilidad de datos y modelos.",
+  "ingles": "MLOps",
+  "bloques": [
+   "B46",
+   "B47"
+  ]
+ },
+ {
+  "termino": "sesgo algorítmico",
+  "simple": "Cuando un sistema de IA funciona peor o es injusto con ciertos grupos o territorios.",
+  "tecnica": "Error sistemático en los resultados de un modelo que perjudica a determinados grupos, territorios o tipos de productor, originado en datos poco representativos, variables mal elegidas o diseño; se detecta evaluando el desempeño por subgrupos.",
+  "ingles": "algorithmic bias",
+  "bloques": [
+   "B46"
+  ]
+ },
+ {
+  "termino": "interfaz de programación de aplicaciones",
+  "simple": "Puerta ordenada para que un programa pida o entregue datos a otro.",
+  "tecnica": "Conjunto documentado de operaciones, formatos y reglas por el que sistemas de software intercambian datos y servicios; en el agro facilita conectar sensores, maquinaria, plataformas de gestión y fuentes públicas.",
+  "confundir": "Se confunde con la interfaz de usuario, que es para personas y no para programas.",
+  "ingles": "application programming interface (API)",
+  "bloques": [
+   "B47"
+  ]
+ },
+ {
+  "termino": "interoperabilidad",
+  "simple": "Que distintos sistemas o máquinas puedan entenderse y compartir datos sin problemas.",
+  "tecnica": "Capacidad de sistemas heterogéneos para intercambiar y usar información de forma coherente, gracias a estándares de formato, vocabulario y protocolos; evita la dependencia de un único proveedor.",
+  "ingles": "interoperability",
+  "bloques": [
+   "B47"
+  ]
+ },
+ {
+  "termino": "base de datos relacional",
+  "simple": "Forma de guardar datos en tablas conectadas entre sí, como potreros, cultivos y cosechas.",
+  "tecnica": "Sistema que organiza datos en tablas con claves y relaciones, consultadas con SQL, garantizando integridad y consistencia; es habitual para registros prediales, lotes e inventarios.",
+  "confundir": "Se confunde con una planilla de cálculo, que no asegura integridad entre tablas relacionadas.",
+  "ingles": "relational database",
+  "bloques": [
+   "B47"
+  ]
+ },
+ {
+  "termino": "PostGIS",
+  "simple": "Complemento que permite guardar y consultar mapas dentro de una base de datos.",
+  "tecnica": "Extensión de código abierto del sistema PostgreSQL que añade tipos de datos geométricos, índices espaciales y funciones para consultas geográficas, como intersecciones o distancias.",
+  "ingles": "PostGIS",
+  "bloques": [
+   "B47",
+   "B42"
+  ]
+ },
+ {
+  "termino": "aplicación offline-first",
+  "simple": "Aplicación que funciona sin internet y sincroniza los datos cuando vuelve la señal.",
+  "tecnica": "Diseño de software en que los datos se guardan y procesan primero en el dispositivo local y se sincronizan con el servidor cuando hay conectividad, resolviendo conflictos de edición; clave en zonas rurales.",
+  "ingles": "offline-first application",
+  "bloques": [
+   "B47"
+  ]
+ },
+ {
+  "termino": "sincronización de datos",
+  "simple": "Igualar la información entre el teléfono y el servidor para que ambos tengan lo mismo.",
+  "tecnica": "Proceso de reconciliar cambios entre copias distribuidas de datos, detectando y resolviendo conflictos según reglas definidas, como última escritura o fusión por campos.",
+  "ingles": "data synchronization",
+  "bloques": [
+   "B47"
+  ]
+ },
+ {
+  "termino": "planificación de recursos empresariales",
+  "simple": "Programa que junta en un solo sistema las compras, ventas, bodega y contabilidad de una empresa.",
+  "tecnica": "Sistema integrado de gestión que unifica procesos financieros, logísticos, productivos y comerciales en una base común; su adopción por productores pequeños depende de costo, simplicidad y soporte.",
+  "ingles": "enterprise resource planning (ERP)",
+  "bloques": [
+   "B47"
+  ]
+ },
+ {
+  "termino": "extracción, transformación y carga",
+  "simple": "Pasos para sacar datos de una fuente, ordenarlos y guardarlos donde se van a usar.",
+  "tecnica": "Proceso de integración que extrae datos de fuentes diversas, los limpia y transforma a un esquema común y los carga en un repositorio analítico; debe documentar fuentes, licencias y fechas.",
+  "ingles": "extract, transform, load (ETL)",
+  "bloques": [
+   "B47"
+  ]
+ },
+ {
+  "termino": "metadatos",
+  "simple": "Datos que explican otros datos: quién los hizo, cuándo, cómo y qué significan.",
+  "tecnica": "Información estructurada que describe el origen, contenido, calidad, formato, licencia y condiciones de uso de un conjunto de datos, necesaria para encontrarlo, interpretarlo y reutilizarlo.",
+  "confundir": "Se confunde con los datos mismos: los metadatos los describen, no los contienen.",
+  "ingles": "metadata",
+  "bloques": [
+   "B47"
+  ]
+ },
+ {
+  "termino": "datos abiertos",
+  "simple": "Datos que cualquiera puede usar, compartir y reutilizar libremente.",
+  "tecnica": "Datos publicados en formatos accesibles y legibles por máquina, con licencias que permiten su reutilización; en Chile instituciones públicas difunden datos agroclimáticos, de precios y censales.",
+  "confundir": "Se confunde con datos públicos visibles: si no hay licencia de reutilización o formato legible, no son abiertos.",
+  "ingles": "open data",
+  "bloques": [
+   "B47"
+  ]
+ },
+ {
+  "termino": "gobernanza de datos",
+  "simple": "Reglas sobre quién puede usar los datos, para qué y cómo se cuidan.",
+  "tecnica": "Marco de roles, políticas y procedimientos que define la propiedad, el acceso, la calidad, la seguridad y los usos permitidos de los datos; en el agro incluye derechos de productores sobre datos generados en sus predios.",
+  "ingles": "data governance",
+  "bloques": [
+   "B47",
+   "B46"
+  ]
+ },
+ {
+  "termino": "autenticación multifactor",
+  "simple": "Entrar a una cuenta usando la clave y además otra prueba, como un código en el celular.",
+  "tecnica": "Mecanismo de verificación de identidad que exige dos o más factores independientes (algo que se sabe, se tiene o se es), reduciendo el riesgo de acceso no autorizado por robo de contraseñas.",
+  "ingles": "multi-factor authentication (MFA)",
+  "bloques": [
+   "B47"
+  ]
+ },
+ {
+  "termino": "control de acceso",
+  "simple": "Decidir quién puede ver o cambiar cada información del sistema.",
+  "tecnica": "Conjunto de mecanismos que autoriza o deniega operaciones sobre recursos según la identidad y el rol del usuario, aplicando el principio de mínimo privilegio.",
+  "ingles": "access control",
+  "bloques": [
+   "B47"
+  ]
+ },
+ {
+  "termino": "copia de respaldo",
+  "simple": "Copia de seguridad de los datos para recuperarlos si se pierden o se dañan.",
+  "tecnica": "Duplicado de datos almacenado de forma independiente, idealmente fuera del sitio y con versiones, cuya restauración se prueba periódicamente; base de la recuperación ante fallas o ataques de secuestro de datos.",
+  "confundir": "Se confunde con la sincronización en la nube, que también replica los borrados y cifrados accidentales.",
+  "ingles": "backup",
+  "bloques": [
+   "B47"
+  ]
+ },
+ {
+  "termino": "secuestro de datos",
+  "simple": "Ataque informático que bloquea los archivos y pide dinero para devolverlos.",
+  "tecnica": "Tipo de software malicioso que cifra o bloquea sistemas y datos de la víctima y exige un rescate; su impacto se reduce con respaldos aislados, actualizaciones, segmentación y planes de respuesta.",
+  "ingles": "ransomware",
+  "bloques": [
+   "B47"
+  ]
+ },
+ {
+  "termino": "incidente de ciberseguridad",
+  "simple": "Hecho que pone en riesgo los sistemas o datos, como un ataque o una filtración.",
+  "tecnica": "Evento que compromete la confidencialidad, integridad o disponibilidad de sistemas o información, y que activa procedimientos de contención, análisis, recuperación y, cuando corresponda, notificación a la autoridad.",
+  "ingles": "cybersecurity incident",
+  "bloques": [
+   "B47"
+  ]
+ },
+ {
+  "termino": "software libre",
+  "simple": "Programas que se pueden usar, estudiar, modificar y compartir libremente.",
+  "tecnica": "Software distribuido con licencias que otorgan las libertades de ejecutar, estudiar, modificar y redistribuir el código; reduce costos de licencia y dependencia, aunque requiere capacidades de soporte.",
+  "confundir": "Se confunde con software gratuito: puede ser gratis sin permitir estudiar ni modificar su código.",
+  "ingles": "free and open-source software",
+  "bloques": [
+   "B47"
+  ]
+ },
+ {
+  "termino": "observabilidad",
+  "simple": "Poder saber qué está pasando dentro de un sistema informático mirando sus registros y métricas.",
+  "tecnica": "Capacidad de inferir el estado interno de un sistema en producción a partir de registros, métricas y trazas, para detectar fallas y degradaciones oportunamente.",
+  "ingles": "observability",
+  "bloques": [
+   "B47"
+  ]
+ },
+ {
+  "termino": "agricultura protegida",
+  "simple": "Cultivar bajo estructuras como invernaderos o túneles que protegen las plantas del clima.",
+  "tecnica": "Sistemas de producción bajo estructuras y cubiertas (invernaderos, macrotúneles, mallas) que modifican el microclima para proteger cultivos de heladas, lluvia, viento o radiación excesiva y extender temporadas.",
+  "ingles": "protected agriculture",
+  "bloques": [
+   "B48"
+  ]
+ },
+ {
+  "termino": "radiación fotosintéticamente activa",
+  "simple": "La parte de la luz del sol que las plantas usan para hacer fotosíntesis.",
+  "tecnica": "Fracción de la radiación electromagnética comprendida aproximadamente entre los cuatrocientos y setecientos nanómetros, utilizable en la fotosíntesis; se mide como densidad de flujo de fotones.",
+  "ingles": "photosynthetically active radiation (PAR)",
+  "bloques": [
+   "B48",
+   "B43"
+  ]
+ },
+ {
+  "termino": "pantalla térmica",
+  "simple": "Tela o malla que se extiende dentro del invernadero para sombrear o guardar el calor de noche.",
+  "tecnica": "Material móvil instalado bajo la cubierta para reducir la radiación incidente, conservar energía nocturna o controlar el fotoperiodo, según su composición y porosidad.",
+  "ingles": "thermal screen",
+  "bloques": [
+   "B48"
+  ]
+ },
+ {
+  "termino": "sustrato",
+  "simple": "Material donde crecen las raíces en lugar del suelo, como fibra de coco o perlita.",
+  "tecnica": "Medio sólido, distinto del suelo in situ, que da soporte y retiene agua y aire para las raíces; puede ser inerte (perlita, lana de roca) u orgánico (fibra de coco, turba), y se caracteriza por porosidad, capacidad de retención y conductividad.",
+  "confundir": "Se confunde con el suelo: el sustrato es un medio preparado, generalmente en contenedores, sin la estructura viva del suelo.",
+  "ingles": "growing medium / substrate",
+  "bloques": [
+   "B48"
+  ]
+ },
+ {
+  "termino": "hidroponía",
+  "simple": "Cultivar plantas sin suelo, con las raíces en agua con nutrientes o en un sustrato inerte.",
+  "tecnica": "Técnica de cultivo sin suelo en que los nutrientes minerales se suministran disueltos en una solución acuosa, con raíces en el líquido o en sustratos inertes; exige control de pH, conductividad, oxigenación e higiene.",
+  "confundir": "Se confunde con la acuaponía, que además cría peces y aporta nutrientes desde sus desechos.",
+  "ingles": "hydroponics",
+  "bloques": [
+   "B48"
+  ]
+ },
+ {
+  "termino": "técnica de película nutritiva",
+  "simple": "Sistema hidropónico donde una capa delgada de agua con nutrientes corre por canales.",
+  "tecnica": "Sistema hidropónico recirculante en que una lámina delgada de solución nutritiva fluye continuamente por canales inclinados sobre las raíces; es sensible a cortes de energía por su escaso volumen de reserva.",
+  "confundir": "Se confunde con la raíz flotante, que mantiene un gran volumen de solución en vez de una lámina delgada.",
+  "ingles": "nutrient film technique (NFT)",
+  "bloques": [
+   "B48"
+  ]
+ },
+ {
+  "termino": "raíz flotante",
+  "simple": "Sistema hidropónico donde las plantas flotan en placas sobre un estanque con agua y nutrientes.",
+  "tecnica": "Sistema hidropónico en que las plantas se sostienen en placas flotantes sobre un volumen de solución nutritiva aireada; es común en lechugas y hojas, y su gran volumen amortigua cambios de temperatura y nutrientes.",
+  "ingles": "deep water culture / floating raft",
+  "bloques": [
+   "B48"
+  ]
+ },
+ {
+  "termino": "solución nutritiva",
+  "simple": "Agua con los nutrientes disueltos que necesitan las plantas en hidroponía.",
+  "tecnica": "Disolución acuosa de sales fertilizantes formulada para aportar macro y micronutrientes en proporciones equilibradas según cultivo y etapa; su preparación usa sales concentradas que requieren equipo de protección y almacenamiento seguro.",
+  "confundir": "Se confunde con el fertilizante foliar, que se aplica sobre las hojas y no se renueva en la zona de raíces.",
+  "ingles": "nutrient solution",
+  "bloques": [
+   "B48"
+  ]
+ },
+ {
+  "termino": "conductividad eléctrica de la solución",
+  "simple": "Medida que indica cuántas sales hay disueltas en el agua de riego o en la solución nutritiva.",
+  "tecnica": "Capacidad de una solución de conducir corriente, proporcional a la concentración de iones disueltos; se usa como indicador indirecto de concentración salina y nutritiva, sin informar qué nutrientes específicos están presentes.",
+  "confundir": "Se confunde con el pH: la conductividad indica cantidad de sales; el pH, acidez.",
+  "ingles": "electrical conductivity (EC)",
+  "bloques": [
+   "B48",
+   "B43"
+  ]
+ },
+ {
+  "termino": "oxígeno disuelto",
+  "simple": "Cantidad de oxígeno mezclado en el agua, que necesitan las raíces y los peces.",
+  "tecnica": "Concentración de oxígeno molecular presente en el agua, que disminuye al aumentar la temperatura; su déficit en soluciones nutritivas y estanques causa asfixia radicular y estrés en peces.",
+  "ingles": "dissolved oxygen (DO)",
+  "bloques": [
+   "B48",
+   "B43"
+  ]
+ },
+ {
+  "termino": "aeroponía",
+  "simple": "Cultivo en que las raíces cuelgan en el aire y se mojan con una neblina de agua con nutrientes.",
+  "tecnica": "Sistema de cultivo sin suelo en que las raíces suspendidas reciben pulverizaciones periódicas de solución nutritiva, logrando alta oxigenación pero gran dependencia del suministro eléctrico y de boquillas limpias.",
+  "ingles": "aeroponics",
+  "bloques": [
+   "B48"
+  ]
+ },
+ {
+  "termino": "acuaponía",
+  "simple": "Sistema que junta la crianza de peces con el cultivo de plantas: los desechos de los peces alimentan a las plantas.",
+  "tecnica": "Sistema integrado que combina acuicultura e hidroponía en recirculación, donde bacterias nitrificantes transforman los desechos nitrogenados de los peces en nitrato asimilable por las plantas; exige equilibrar calidad de agua, densidad de peces y bienestar animal.",
+  "ingles": "aquaponics",
+  "bloques": [
+   "B48"
+  ]
+ },
+ {
+  "termino": "agricultura vertical",
+  "simple": "Cultivar en repisas o torres apiladas, muchas veces en interiores con luz artificial.",
+  "tecnica": "Producción en capas superpuestas dentro de ambientes controlados, frecuentemente con iluminación LED y climatización, que maximiza producción por superficie pero con alto consumo energético e inversión.",
+  "confundir": "Se confunde con el jardín vertical decorativo, que no está diseñado para producción comercial.",
+  "ingles": "vertical farming",
+  "bloques": [
+   "B48"
+  ]
+ },
+ {
+  "termino": "fotoperiodo",
+  "simple": "Cantidad de horas de luz que recibe una planta en el día.",
+  "tecnica": "Duración diaria del período de luz, que regula procesos como la floración en especies sensibles; en ambientes controlados se manipula con iluminación artificial o pantallas de oscurecimiento.",
+  "ingles": "photoperiod",
+  "bloques": [
+   "B48"
+  ]
+ },
+ {
+  "termino": "microvegetales",
+  "simple": "Plantitas muy jóvenes que se cosechan pocos días después de germinar, para comer.",
+  "tecnica": "Plántulas de hortalizas y hierbas cosechadas en estado de cotiledones o primeras hojas verdaderas, cultivadas en sustrato o bandejas; su producción exige semillas aptas para consumo e higiene estricta.",
+  "confundir": "Se confunden con los brotes germinados, que se cultivan en agua y se consumen con semilla y raíz, con mayor riesgo microbiológico.",
+  "ingles": "microgreens",
+  "bloques": [
+   "B48"
+  ]
+ },
+ {
+  "termino": "cultivo in vitro",
+  "simple": "Hacer crecer partes de plantas en frascos limpios, con un alimento especial, en un laboratorio.",
+  "tecnica": "Técnica de cultivo de células, tejidos u órganos vegetales en medios nutritivos estériles bajo condiciones controladas de luz y temperatura, base de la micropropagación, el saneamiento y la conservación de germoplasma.",
+  "confundir": "Se confunde con el cultivo en almácigo, que ocurre sin condiciones estériles.",
+  "ingles": "in vitro culture",
+  "bloques": [
+   "B49"
+  ]
+ },
+ {
+  "termino": "micropropagación",
+  "simple": "Multiplicar muchas plantas iguales a partir de pedacitos pequeños en laboratorio.",
+  "tecnica": "Propagación clonal masiva de plantas mediante cultivo in vitro en etapas de establecimiento, multiplicación, enraizamiento y aclimatación, que produce material uniforme y, con indexación, libre de patógenos.",
+  "confundir": "Se confunde con la propagación por estacas, que también es clonal pero se hace fuera del laboratorio y a menor escala.",
+  "ingles": "micropropagation",
+  "bloques": [
+   "B49"
+  ]
+ },
+ {
+  "termino": "asepsia",
+  "simple": "Trabajar sin microbios que contaminen, limpiando y esterilizando todo.",
+  "tecnica": "Conjunto de procedimientos (esterilización de medios e instrumentos, cámaras de flujo laminar, desinfección de explantes) que previenen la contaminación microbiana en el trabajo de laboratorio.",
+  "ingles": "aseptic technique",
+  "bloques": [
+   "B49"
+  ]
+ },
+ {
+  "termino": "explante",
+  "simple": "Pedacito de planta que se pone en el frasco para empezar un cultivo in vitro.",
+  "tecnica": "Porción de tejido u órgano vegetal (meristema, yema, segmento de hoja) aislada y desinfectada para iniciar un cultivo in vitro.",
+  "ingles": "explant",
+  "bloques": [
+   "B49"
+  ]
+ },
+ {
+  "termino": "germoplasma",
+  "simple": "Semillas, plantas o tejidos que guardan la diversidad genética de un cultivo.",
+  "tecnica": "Conjunto de material genético vivo de una especie (semillas, tejidos, plantas) conservado en bancos o colecciones para mejoramiento, investigación y resguardo de la diversidad; en Chile existen bancos de germoplasma públicos.",
+  "confundir": "Se confunde con la semilla comercial, que es solo una forma de material genético destinada a siembra.",
+  "ingles": "germplasm",
+  "bloques": [
+   "B49"
+  ]
+ },
+ {
+  "termino": "reacción en cadena de la polimerasa",
+  "simple": "Técnica de laboratorio que copia muchas veces un trozo de ADN para detectar, por ejemplo, un virus de la planta.",
+  "tecnica": "Técnica molecular que amplifica exponencialmente una secuencia específica de ADN mediante ciclos térmicos y una polimerasa; su variante cuantitativa estima la cantidad inicial del objetivo y se usa en diagnóstico de patógenos.",
+  "confundir": "Se confunde con la secuenciación: la PCR copia un fragmento conocido; la secuenciación lee su orden.",
+  "ingles": "polymerase chain reaction (PCR)",
+  "bloques": [
+   "B49"
+  ]
+ },
+ {
+  "termino": "marcador molecular",
+  "simple": "Señal en el ADN que sirve para identificar plantas o seguir un rasgo al mejorarlas.",
+  "tecnica": "Secuencia de ADN polimórfica y heredable asociada a un locus, usada para identificar variedades, estudiar diversidad y seleccionar caracteres de interés de forma asistida.",
+  "ingles": "molecular marker",
+  "bloques": [
+   "B49"
+  ]
+ },
+ {
+  "termino": "secuenciación genómica",
+  "simple": "Leer el orden de las letras del ADN de un organismo.",
+  "tecnica": "Determinación del orden de nucleótidos de fragmentos o genomas completos mediante plataformas de distintas generaciones; genera grandes volúmenes de datos que requieren bioinformática para su análisis.",
+  "ingles": "genome sequencing",
+  "bloques": [
+   "B49"
+  ]
+ },
+ {
+  "termino": "bioinformática",
+  "simple": "Uso de computadores para analizar datos biológicos, como secuencias de ADN.",
+  "tecnica": "Disciplina que aplica métodos computacionales y estadísticos para almacenar, analizar e interpretar datos biológicos, como ensamblaje de genomas, anotación de genes y análisis de diversidad.",
+  "ingles": "bioinformatics",
+  "bloques": [
+   "B49"
+  ]
+ },
+ {
+  "termino": "edición génica",
+  "simple": "Técnicas para hacer cambios precisos en el ADN de un organismo.",
+  "tecnica": "Conjunto de técnicas, como las basadas en CRISPR-Cas, que modifican secuencias específicas del genoma; su regulación varía entre países según el tipo de cambio y si introduce ADN foráneo, y en Chile se evalúa caso a caso.",
+  "confundir": "Se confunde con la transgénesis: la transgénesis introduce genes de otras especies; la edición puede limitarse a cambios puntuales.",
+  "ingles": "gene editing",
+  "bloques": [
+   "B49"
+  ]
+ },
+ {
+  "termino": "bioestimulante",
+  "simple": "Producto que ayuda a la planta a crecer mejor o a soportar estrés, sin ser un fertilizante ni un pesticida.",
+  "tecnica": "Sustancia o microorganismo que, aplicado a plantas o suelo, estimula procesos naturales que mejoran la absorción de nutrientes, la tolerancia al estrés o la calidad, independientemente de su contenido nutricional; su eficacia debe demostrarse con ensayos.",
+  "ingles": "biostimulant",
+  "bloques": [
+   "B49"
+  ]
+ },
+ {
+  "termino": "biofertilizante",
+  "simple": "Producto con microbios vivos que ayudan a la planta a conseguir nutrientes.",
+  "tecnica": "Insumo que contiene microorganismos vivos, como fijadores de nitrógeno, solubilizadores de fósforo o micorrizas, que favorecen la disponibilidad o absorción de nutrientes; su efecto depende de la viabilidad de la cepa y las condiciones del suelo.",
+  "confundir": "Se confunde con el bioestimulante: el biofertilizante actúa sobre la nutrición mediante microorganismos; el bioestimulante, sobre procesos fisiológicos.",
+  "ingles": "biofertilizer",
+  "bloques": [
+   "B49"
+  ]
+ },
+ {
+  "termino": "biocontrol microbiano",
+  "simple": "Usar hongos, bacterias o virus buenos para controlar plagas o enfermedades.",
+  "tecnica": "Uso de microorganismos antagonistas o entomopatógenos y sus metabolitos para suprimir plagas y patógenos; los productos comerciales en Chile requieren autorización del organismo oficial competente.",
+  "ingles": "microbial biocontrol",
+  "bloques": [
+   "B49"
+  ]
+ },
+ {
+  "termino": "bioeconomía",
+  "simple": "Economía que usa recursos biológicos renovables para producir alimentos, materiales y energía.",
+  "tecnica": "Modelo económico basado en la producción y uso sostenible de recursos biológicos y conocimiento biotecnológico para generar alimentos, materiales, químicos y energía, buscando sustituir insumos fósiles.",
+  "confundir": "Se confunde con la economía circular, que se centra en reutilizar materiales sin ser necesariamente biológicos.",
+  "ingles": "bioeconomy",
+  "bloques": [
+   "B49"
+  ]
+ },
+ {
+  "termino": "biorrefinería",
+  "simple": "Planta que transforma restos agrícolas en varios productos útiles, como energía y materiales.",
+  "tecnica": "Instalación que convierte biomasa en múltiples productos (energía, biocombustibles, químicos, materiales) mediante procesos integrados, maximizando el valor de cada fracción.",
+  "ingles": "biorefinery",
+  "bloques": [
+   "B49"
+  ]
+ },
+ {
+  "termino": "fermentación de precisión",
+  "simple": "Usar microorganismos programados para producir proteínas u otros ingredientes específicos.",
+  "tecnica": "Proceso en que microorganismos modificados producen moléculas específicas, como proteínas lácteas o enzimas, en biorreactores controlados, con posterior purificación; está sujeto a evaluación de inocuidad.",
+  "confundir": "Se confunde con la fermentación tradicional, que transforma un alimento completo con microorganismos no modificados.",
+  "ingles": "precision fermentation",
+  "bloques": [
+   "B49"
+  ]
+ },
+ {
+  "termino": "bioprospección",
+  "simple": "Buscar en la naturaleza organismos o sustancias que puedan ser útiles.",
+  "tecnica": "Exploración sistemática de la biodiversidad para identificar genes, compuestos u organismos con potencial aplicación, sujeta a normas de acceso a recursos genéticos y distribución justa de beneficios.",
+  "confundir": "Se confunde con la biopiratería, que es el uso de recursos genéticos sin consentimiento ni reparto de beneficios.",
+  "ingles": "bioprospecting",
+  "bloques": [
+   "B49"
+  ]
+ },
+ {
+  "termino": "acceso y participación en los beneficios",
+  "simple": "Reglas para usar recursos genéticos con permiso y compartir justamente lo que se gane con ellos.",
+  "tecnica": "Principio de derecho internacional derivado del Convenio sobre la Diversidad Biológica y el Protocolo de Nagoya, que exige consentimiento previo y condiciones acordadas para usar recursos genéticos y conocimientos tradicionales, con distribución equitativa de beneficios.",
+  "ingles": "access and benefit-sharing (ABS)",
+  "bloques": [
+   "B49"
+  ]
+ },
+ {
+  "termino": "bioseguridad biotecnológica",
+  "simple": "Medidas para que los organismos modificados no dañen a las personas ni al ambiente.",
+  "tecnica": "Conjunto de evaluaciones y medidas de contención y manejo que previenen riesgos para la salud y el ambiente derivados del uso de organismos genéticamente modificados u otros productos biotecnológicos.",
+  "ingles": "biosafety",
+  "bloques": [
+   "B49"
+  ]
+ },
+ {
+  "termino": "escalamiento de procesos",
+  "simple": "Pasar de producir poquito en laboratorio a producir mucho en una planta.",
+  "tecnica": "Transferencia de un proceso desde escala de laboratorio a piloto e industrial, ajustando transferencia de calor y masa, esterilidad y costos, pues los resultados no se mantienen linealmente al aumentar el tamaño.",
+  "confundir": "Se confunde con multiplicar lo mismo muchas veces: al crecer, cambian el calor, la mezcla y la contaminación.",
+  "ingles": "scale-up",
+  "bloques": [
+   "B49"
+  ]
+ }
+]

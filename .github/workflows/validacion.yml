@@ -28,7 +28,10 @@ jobs:
       - name: Catálogo (fotografía inicial intacta · IDs · orden · mínimos)
         run: python herramientas/validar_curriculo.py
 
-      - name: Derivados al día (CSV, malla, bloques, README)
+      - name: Glosarios (sin repetidos, campos completos, bloques reales, sin dosis)
+        run: python herramientas/glosarios.py --validar
+
+      - name: Derivados al día (CSV, malla, bloques, README, glosarios)
         run: python herramientas/construir_derivados.py --verificar
 
       - name: Figuras SVG al día con el catálogo

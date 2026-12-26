@@ -319,8 +319,45 @@ def arquitectura(d):
                'Flujo: ' + '; '.join(f'{p} {t}: {s}' for p, t, s, _ in pasos) + '.', ''.join(c))
 
 
+def glosarios_svg(d):
+    """Portada visual de los glosarios: cada glosario con sus entradas y los términos por área."""
+    import glosarios
+    g = glosarios.cifras()
+    w = 960
+    tarjetas = [('Glosario simple', 'para quien empieza', g['terminos'], '#4d7c0f'),
+                ('Glosario técnico', 'definición, inglés y bloques', g['terminos'], '#0f766e'),
+                ('Vocabulario del campo', 'chilenismos, labores y medidas', g['vocabulario'], '#92400e'),
+                ('Frente a frente', 'pares que se confunden', g['pares'], '#6d28d9'),
+                ('Se suelen confundir', 'advertencias por término', g['confundir'], '#be123c'),
+                ('Inglés – español', 'equivalencias y falsos amigos', g['ingles'], '#1d4ed8'),
+                ('Siglas', 'instituciones, normas y unidades', g['siglas'], '#c2410c')]
+    filas = -(-len(tarjetas) // 2)
+    y_areas = 120 + filas * 84 + 30
+    h = y_areas + 50 + 4 * 46 + 40
+    c = encabezado(w, h, 'Los glosarios del programa', 'Elige según lo que buscas: lenguaje simple, técnico, del campo o en inglés')
+    for i, (t, sub, n, col) in enumerate(tarjetas):
+        x, y = 40 + (i % 2) * 450, 116 + (i // 2) * 84
+        c.append(f"<rect x='{x}' y='{y}' width='430' height='70' rx='12' fill='#fff' stroke='{col}' stroke-width='2'/>")
+        c.append(f"<rect x='{x}' y='{y}' width='10' height='70' rx='5' fill='{col}'/>")
+        c.append(txt(x + 26, y + 31, t, 20, '#1c1917', 700, maxw=300))
+        c.append(txt(x + 26, y + 56, sub, 17, '#57534e', maxw=300))
+        c.append(txt(x + 412, y + 46, miles(n), 30, col, 700, anchor='end', maxw=100))
+    c.append(txt(40, y_areas + 24, 'Términos por área', 22, '#14281d', 700))
+    mx = max([n for _, _, n in g['por_area']] + [1])
+    for i, (corto, _, n) in enumerate(g['por_area']):
+        x, y = 40 + (i % 2) * 450, y_areas + 50 + (i // 2) * 46
+        col = list(AREA_COLOR.values())[i]
+        c.append(txt(x, y + 22, corto, 18, '#1c1917', maxw=220))
+        bw = 150 * n / mx
+        c.append(f"<rect x='{x + 230}' y='{y + 6}' width='{max(bw, 2):.1f}' height='22' rx='4' fill='{col}'/>")
+        c.append(txt(x + 238 + bw, y + 23, miles(n), 18, '#1c1917', 700, maxw=60))
+    desc = ('Glosarios: ' + '; '.join(f'{t}: {n} entradas' for t, _, n, _ in tarjetas) + '. Términos por área: '
+            + '; '.join(f'{a}: {n}' for a, _, n in g['por_area']) + '.')
+    return svg(w, h, 'Los glosarios del programa', desc, ''.join(c))
+
+
 FIGURAS = {'portada.svg': portada, 'mapa-areas.svg': mapa_areas, 'cadena-alimentaria.svg': cadena,
-           'rutas.svg': rutas, 'ciclo-unidad.svg': ciclo, 'estado.svg': estado, 'arquitectura.svg': arquitectura}
+           'rutas.svg': rutas, 'ciclo-unidad.svg': ciclo, 'estado.svg': estado, 'arquitectura.svg': arquitectura, 'glosarios.svg': glosarios_svg}
 
 
 def main():

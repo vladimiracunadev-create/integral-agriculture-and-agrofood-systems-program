@@ -119,6 +119,8 @@ def main():
     if f:
         cat.setdefault('migraciones', []).append(f.stem.split('-')[0])
         print(f'Renumeración registrada en {f.relative_to(ROOT)}: actualiza rutas y documentos con esa tabla.')
+        import glosarios  # noqa: E402
+        glosarios.migrar_bloques({a: n for t, a, n, _ in viejos if t == 'bloque'})
     despues = (len(cat['bloques']), sum(len(b['clases']) for b in cat['bloques']))
     CATALOGO.write_text(json.dumps(cat, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(f"Ampliación {amp['id']} aplicada: {antes[0]} → {despues[0]} bloques, {antes[1]} → {despues[1]} clases.")

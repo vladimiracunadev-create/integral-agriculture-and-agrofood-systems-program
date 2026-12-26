@@ -1,0 +1,1156 @@
+[
+ {
+  "sigla": "SAG",
+  "significado": "Servicio Agrícola y Ganadero",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B67",
+   "B52",
+   "B34"
+  ]
+ },
+ {
+  "sigla": "INDAP",
+  "significado": "Instituto de Desarrollo Agropecuario",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B67",
+   "B65",
+   "B58"
+  ]
+ },
+ {
+  "sigla": "INIA",
+  "significado": "Instituto de Investigaciones Agropecuarias",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B67",
+   "B68",
+   "B70"
+  ]
+ },
+ {
+  "sigla": "ODEPA",
+  "significado": "Oficina de Estudios y Políticas Agrarias",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B67",
+   "B54",
+   "B56"
+  ]
+ },
+ {
+  "sigla": "CNR",
+  "significado": "Comisión Nacional de Riego",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B67",
+   "B19",
+   "B18"
+  ]
+ },
+ {
+  "sigla": "DGA",
+  "significado": "Dirección General de Aguas",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B18",
+   "B60",
+   "B67"
+  ]
+ },
+ {
+  "sigla": "DOH",
+  "significado": "Dirección de Obras Hidráulicas",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B18",
+   "B41",
+   "B67"
+  ]
+ },
+ {
+  "sigla": "CONAF",
+  "significado": "Corporación Nacional Forestal",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B31",
+   "B67",
+   "B63"
+  ]
+ },
+ {
+  "sigla": "SMA",
+  "significado": "Superintendencia del Medio Ambiente",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B64",
+   "B60"
+  ]
+ },
+ {
+  "sigla": "SEA",
+  "significado": "Servicio de Evaluación Ambiental",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B64",
+   "B60"
+  ]
+ },
+ {
+  "sigla": "SEIA",
+  "significado": "Sistema de Evaluación de Impacto Ambiental",
+  "ambito": "norma o certificación",
+  "bloques": [
+   "B64",
+   "B60"
+  ]
+ },
+ {
+  "sigla": "ACHIPIA",
+  "significado": "Agencia Chilena para la Inocuidad y Calidad Alimentaria",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B52",
+   "B67"
+  ]
+ },
+ {
+  "sigla": "ISP",
+  "significado": "Instituto de Salud Pública de Chile",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B52",
+   "B55",
+   "B20"
+  ]
+ },
+ {
+  "sigla": "MINSAL",
+  "significado": "Ministerio de Salud",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B55",
+   "B52",
+   "B61"
+  ]
+ },
+ {
+  "sigla": "MINAGRI",
+  "significado": "Ministerio de Agricultura",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B67",
+   "B59"
+  ]
+ },
+ {
+  "sigla": "SEREMI",
+  "significado": "Secretaría Regional Ministerial",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B67",
+   "B52",
+   "B61"
+  ]
+ },
+ {
+  "sigla": "FIA",
+  "significado": "Fundación para la Innovación Agraria",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B70",
+   "B67",
+   "B57"
+  ]
+ },
+ {
+  "sigla": "CORFO",
+  "significado": "Corporación de Fomento de la Producción",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B58",
+   "B57",
+   "B70"
+  ]
+ },
+ {
+  "sigla": "SERNAPESCA",
+  "significado": "Servicio Nacional de Pesca y Acuicultura",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B67",
+   "B48"
+  ]
+ },
+ {
+  "sigla": "SERNAGEOMIN",
+  "significado": "Servicio Nacional de Geología y Minería",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B63",
+   "B13"
+  ]
+ },
+ {
+  "sigla": "SENAPRED",
+  "significado": "Servicio Nacional de Prevención y Respuesta ante Desastres",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "sigla": "DMC",
+  "significado": "Dirección Meteorológica de Chile",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B21",
+   "B63"
+  ]
+ },
+ {
+  "sigla": "CIREN",
+  "significado": "Centro de Información de Recursos Naturales",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B13",
+   "B14",
+   "B42"
+  ]
+ },
+ {
+  "sigla": "INFOR",
+  "significado": "Instituto Forestal",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B31",
+   "B67"
+  ]
+ },
+ {
+  "sigla": "INE",
+  "significado": "Instituto Nacional de Estadísticas",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B11",
+   "B67",
+   "B56"
+  ]
+ },
+ {
+  "sigla": "SII",
+  "significado": "Servicio de Impuestos Internos",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B61",
+   "B56"
+  ]
+ },
+ {
+  "sigla": "ProChile",
+  "significado": "Organismo público de promoción de exportaciones de Chile",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B62",
+   "B54"
+  ]
+ },
+ {
+  "sigla": "SERCOTEC",
+  "significado": "Servicio de Cooperación Técnica",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B57",
+   "B58"
+  ]
+ },
+ {
+  "sigla": "SENCE",
+  "significado": "Servicio Nacional de Capacitación y Empleo",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B69",
+   "B61"
+  ]
+ },
+ {
+  "sigla": "DT",
+  "significado": "Dirección del Trabajo",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B61"
+  ]
+ },
+ {
+  "sigla": "CONADI",
+  "significado": "Corporación Nacional de Desarrollo Indígena",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B66",
+   "B65"
+  ]
+ },
+ {
+  "sigla": "PRODESAL",
+  "significado": "Programa de Desarrollo Local de INDAP",
+  "ambito": "institución chilena",
+  "bloques": [
+   "B65",
+   "B67",
+   "B69"
+  ]
+ },
+ {
+  "sigla": "FAO",
+  "significado": "Organización de las Naciones Unidas para la Alimentación y la Agricultura",
+  "ambito": "organismo internacional",
+  "bloques": [
+   "B06",
+   "B65",
+   "B67"
+  ]
+ },
+ {
+  "sigla": "IICA",
+  "significado": "Instituto Interamericano de Cooperación para la Agricultura",
+  "ambito": "organismo internacional",
+  "bloques": [
+   "B67",
+   "B70"
+  ]
+ },
+ {
+  "sigla": "OMC",
+  "significado": "Organización Mundial del Comercio",
+  "ambito": "organismo internacional",
+  "bloques": [
+   "B62"
+  ]
+ },
+ {
+  "sigla": "OMS",
+  "significado": "Organización Mundial de la Salud",
+  "ambito": "organismo internacional",
+  "bloques": [
+   "B55",
+   "B52"
+  ]
+ },
+ {
+  "sigla": "OPS",
+  "significado": "Organización Panamericana de la Salud",
+  "ambito": "organismo internacional",
+  "bloques": [
+   "B55",
+   "B20"
+  ]
+ },
+ {
+  "sigla": "OMSA",
+  "significado": "Organización Mundial de Sanidad Animal (antes OIE)",
+  "ambito": "organismo internacional",
+  "bloques": [
+   "B33",
+   "B62"
+  ]
+ },
+ {
+  "sigla": "CIPF",
+  "significado": "Convención Internacional de Protección Fitosanitaria",
+  "ambito": "organismo internacional",
+  "bloques": [
+   "B34",
+   "B62",
+   "B52"
+  ]
+ },
+ {
+  "sigla": "Codex",
+  "significado": "Codex Alimentarius, comisión FAO/OMS de normas alimentarias",
+  "ambito": "organismo internacional",
+  "bloques": [
+   "B52",
+   "B62"
+  ]
+ },
+ {
+  "sigla": "FIDA",
+  "significado": "Fondo Internacional de Desarrollo Agrícola",
+  "ambito": "organismo internacional",
+  "bloques": [
+   "B65",
+   "B58"
+  ]
+ },
+ {
+  "sigla": "PMA",
+  "significado": "Programa Mundial de Alimentos",
+  "ambito": "organismo internacional",
+  "bloques": [
+   "B65",
+   "B63"
+  ]
+ },
+ {
+  "sigla": "PNUMA",
+  "significado": "Programa de las Naciones Unidas para el Medio Ambiente",
+  "ambito": "organismo internacional",
+  "bloques": [
+   "B64",
+   "B22"
+  ]
+ },
+ {
+  "sigla": "IPCC",
+  "significado": "Grupo Intergubernamental de Expertos sobre el Cambio Climático",
+  "ambito": "organismo internacional",
+  "bloques": [
+   "B21",
+   "B64"
+  ]
+ },
+ {
+  "sigla": "CGIAR",
+  "significado": "Grupo Consultivo para la Investigación Agrícola Internacional",
+  "ambito": "organismo internacional",
+  "bloques": [
+   "B68",
+   "B49"
+  ]
+ },
+ {
+  "sigla": "CIP",
+  "significado": "Centro Internacional de la Papa",
+  "ambito": "organismo internacional",
+  "bloques": [
+   "B25",
+   "B68"
+  ]
+ },
+ {
+  "sigla": "CIMMYT",
+  "significado": "Centro Internacional de Mejoramiento de Maíz y Trigo",
+  "ambito": "organismo internacional",
+  "bloques": [
+   "B23",
+   "B08"
+  ]
+ },
+ {
+  "sigla": "ISO",
+  "significado": "Organización Internacional de Normalización",
+  "ambito": "organismo internacional",
+  "bloques": [
+   "B52",
+   "B47"
+  ]
+ },
+ {
+  "sigla": "UPOV",
+  "significado": "Unión Internacional para la Protección de las Obtenciones Vegetales",
+  "ambito": "organismo internacional",
+  "bloques": [
+   "B10",
+   "B49"
+  ]
+ },
+ {
+  "sigla": "OCDE",
+  "significado": "Organización para la Cooperación y el Desarrollo Económicos",
+  "ambito": "organismo internacional",
+  "bloques": [
+   "B62",
+   "B56"
+  ]
+ },
+ {
+  "sigla": "CEPAL",
+  "significado": "Comisión Económica para América Latina y el Caribe",
+  "ambito": "organismo internacional",
+  "bloques": [
+   "B65",
+   "B56"
+  ]
+ },
+ {
+  "sigla": "APEC",
+  "significado": "Foro de Cooperación Económica Asia-Pacífico",
+  "ambito": "organismo internacional",
+  "bloques": [
+   "B62"
+  ]
+ },
+ {
+  "sigla": "BPA",
+  "significado": "Buenas Prácticas Agrícolas",
+  "ambito": "norma o certificación",
+  "bloques": [
+   "B52",
+   "B37",
+   "B34"
+  ]
+ },
+ {
+  "sigla": "BPM",
+  "significado": "Buenas Prácticas de Manufactura",
+  "ambito": "norma o certificación",
+  "bloques": [
+   "B51",
+   "B52"
+  ]
+ },
+ {
+  "sigla": "BPG",
+  "significado": "Buenas Prácticas Ganaderas",
+  "ambito": "norma o certificación",
+  "bloques": [
+   "B32",
+   "B52"
+  ]
+ },
+ {
+  "sigla": "HACCP",
+  "significado": "Análisis de Peligros y Puntos Críticos de Control",
+  "ambito": "norma o certificación",
+  "bloques": [
+   "B52",
+   "B51"
+  ]
+ },
+ {
+  "sigla": "PCC",
+  "significado": "Punto Crítico de Control",
+  "ambito": "norma o certificación",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "sigla": "POES",
+  "significado": "Procedimientos Operativos Estandarizados de Sanitización",
+  "ambito": "norma o certificación",
+  "bloques": [
+   "B52",
+   "B51"
+  ]
+ },
+ {
+  "sigla": "GlobalG.A.P.",
+  "significado": "Norma privada internacional de buenas prácticas agrícolas",
+  "ambito": "norma o certificación",
+  "bloques": [
+   "B52",
+   "B62"
+  ]
+ },
+ {
+  "sigla": "BRCGS",
+  "significado": "Norma de seguridad alimentaria de origen británico, reconocida por GFSI",
+  "ambito": "norma o certificación",
+  "bloques": [
+   "B52",
+   "B62"
+  ]
+ },
+ {
+  "sigla": "IFS",
+  "significado": "International Featured Standards, normas de seguridad alimentaria",
+  "ambito": "norma o certificación",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "sigla": "GFSI",
+  "significado": "Global Food Safety Initiative, iniciativa que reconoce esquemas de inocuidad",
+  "ambito": "norma o certificación",
+  "bloques": [
+   "B52",
+   "B62"
+  ]
+ },
+ {
+  "sigla": "FSSC 22000",
+  "significado": "Esquema de certificación de sistemas de inocuidad basado en ISO 22000",
+  "ambito": "norma o certificación",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "sigla": "MIP",
+  "significado": "Manejo Integrado de Plagas",
+  "ambito": "norma o certificación",
+  "bloques": [
+   "B34",
+   "B36",
+   "B22"
+  ]
+ },
+ {
+  "sigla": "LMR",
+  "significado": "Límite Máximo de Residuos de plaguicidas en alimentos",
+  "ambito": "norma o certificación",
+  "bloques": [
+   "B52",
+   "B62",
+   "B34"
+  ]
+ },
+ {
+  "sigla": "DO",
+  "significado": "Denominación de Origen",
+  "ambito": "norma o certificación",
+  "bloques": [
+   "B28",
+   "B54",
+   "B66"
+  ]
+ },
+ {
+  "sigla": "IG",
+  "significado": "Indicación Geográfica",
+  "ambito": "norma o certificación",
+  "bloques": [
+   "B54",
+   "B66"
+  ]
+ },
+ {
+  "sigla": "SIPAM",
+  "significado": "Sistemas Importantes del Patrimonio Agrícola Mundial (programa de FAO)",
+  "ambito": "norma o certificación",
+  "bloques": [
+   "B66",
+   "B22"
+  ]
+ },
+ {
+  "sigla": "FSC",
+  "significado": "Forest Stewardship Council, certificación de manejo forestal",
+  "ambito": "norma o certificación",
+  "bloques": [
+   "B31",
+   "B64"
+  ]
+ },
+ {
+  "sigla": "pH",
+  "significado": "Potencial de hidrógeno: medida de acidez o alcalinidad",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B16",
+   "B12",
+   "B20"
+  ]
+ },
+ {
+  "sigla": "CE",
+  "significado": "Conductividad eléctrica, indicador de salinidad del suelo o del agua",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B16",
+   "B20",
+   "B48"
+  ]
+ },
+ {
+  "sigla": "CIC",
+  "significado": "Capacidad de intercambio catiónico del suelo",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B16",
+   "B14"
+  ]
+ },
+ {
+  "sigla": "MO",
+  "significado": "Materia orgánica del suelo",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B16",
+   "B17"
+  ]
+ },
+ {
+  "sigla": "RAS",
+  "significado": "Razón de adsorción de sodio, indicador del riesgo de sodicidad del agua de riego",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B20",
+   "B16",
+   "B19"
+  ]
+ },
+ {
+  "sigla": "ETo",
+  "significado": "Evapotranspiración de referencia",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B19",
+   "B21",
+   "B15"
+  ]
+ },
+ {
+  "sigla": "ETc",
+  "significado": "Evapotranspiración del cultivo",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B19",
+   "B21"
+  ]
+ },
+ {
+  "sigla": "Kc",
+  "significado": "Coeficiente de cultivo que relaciona ETc con ETo",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B19",
+   "B21"
+  ]
+ },
+ {
+  "sigla": "CC",
+  "significado": "Capacidad de campo: contenido de agua del suelo tras drenar el exceso",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B15",
+   "B19"
+  ]
+ },
+ {
+  "sigla": "PMP",
+  "significado": "Punto de marchitez permanente",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B15",
+   "B19",
+   "B09"
+  ]
+ },
+ {
+  "sigla": "NDVI",
+  "significado": "Índice de vegetación de diferencia normalizada",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B44",
+   "B42"
+  ]
+ },
+ {
+  "sigla": "IAF",
+  "significado": "Índice de área foliar",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B09",
+   "B44"
+  ]
+ },
+ {
+  "sigla": "ppm",
+  "significado": "Partes por millón",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B12",
+   "B20",
+   "B48"
+  ]
+ },
+ {
+  "sigla": "DBO",
+  "significado": "Demanda bioquímica de oxígeno",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B20",
+   "B64"
+  ]
+ },
+ {
+  "sigla": "DQO",
+  "significado": "Demanda química de oxígeno",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B20",
+   "B64"
+  ]
+ },
+ {
+  "sigla": "OD",
+  "significado": "Oxígeno disuelto",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B20",
+   "B48"
+  ]
+ },
+ {
+  "sigla": "UFC",
+  "significado": "Unidades formadoras de colonias",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B12",
+   "B52",
+   "B20"
+  ]
+ },
+ {
+  "sigla": "NMP",
+  "significado": "Número más probable, método de recuento microbiológico",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B20",
+   "B52"
+  ]
+ },
+ {
+  "sigla": "GD",
+  "significado": "Grados día, acumulación térmica para fenología",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B21",
+   "B34",
+   "B09"
+  ]
+ },
+ {
+  "sigla": "HF",
+  "significado": "Horas frío, acumulación invernal para salir de la dormancia",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B21",
+   "B26"
+  ]
+ },
+ {
+  "sigla": "°Brix",
+  "significado": "Grados Brix: sólidos solubles, usado como indicador de azúcar en jugos y frutos",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B38",
+   "B50",
+   "B28"
+  ]
+ },
+ {
+  "sigla": "DAP",
+  "significado": "Diámetro a la altura del pecho, medición forestal",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B31"
+  ]
+ },
+ {
+  "sigla": "UA",
+  "significado": "Unidad animal, equivalencia para cargas ganaderas",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B30",
+   "B32"
+  ]
+ },
+ {
+  "sigla": "ANOVA",
+  "significado": "Análisis de varianza",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B11",
+   "B68"
+  ]
+ },
+ {
+  "sigla": "DCA",
+  "significado": "Diseño completamente al azar",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B68",
+   "B11"
+  ]
+ },
+ {
+  "sigla": "DBCA",
+  "significado": "Diseño en bloques completos al azar",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B68",
+   "B11"
+  ]
+ },
+ {
+  "sigla": "CV",
+  "significado": "Coeficiente de variación",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B11",
+   "B68"
+  ]
+ },
+ {
+  "sigla": "VAN",
+  "significado": "Valor actual neto",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B56",
+   "B58"
+  ]
+ },
+ {
+  "sigla": "TIR",
+  "significado": "Tasa interna de retorno",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B56",
+   "B58"
+  ]
+ },
+ {
+  "sigla": "PAR",
+  "significado": "Radiación fotosintéticamente activa",
+  "ambito": "unidad o indicador",
+  "bloques": [
+   "B09",
+   "B48",
+   "B21"
+  ]
+ },
+ {
+  "sigla": "SIG",
+  "significado": "Sistema de información geográfica",
+  "ambito": "tecnología",
+  "bloques": [
+   "B42",
+   "B13"
+  ]
+ },
+ {
+  "sigla": "GNSS",
+  "significado": "Sistema global de navegación por satélite",
+  "ambito": "tecnología",
+  "bloques": [
+   "B42",
+   "B39"
+  ]
+ },
+ {
+  "sigla": "GPS",
+  "significado": "Sistema de posicionamiento global (constelación estadounidense de GNSS)",
+  "ambito": "tecnología",
+  "bloques": [
+   "B42",
+   "B39"
+  ]
+ },
+ {
+  "sigla": "RTK",
+  "significado": "Cinemática en tiempo real, corrección GNSS de precisión centimétrica",
+  "ambito": "tecnología",
+  "bloques": [
+   "B42",
+   "B45"
+  ]
+ },
+ {
+  "sigla": "IoT",
+  "significado": "Internet de las cosas",
+  "ambito": "tecnología",
+  "bloques": [
+   "B43",
+   "B47"
+  ]
+ },
+ {
+  "sigla": "LoRaWAN",
+  "significado": "Protocolo de red de largo alcance y bajo consumo para sensores",
+  "ambito": "tecnología",
+  "bloques": [
+   "B43",
+   "B41"
+  ]
+ },
+ {
+  "sigla": "PLC",
+  "significado": "Controlador lógico programable",
+  "ambito": "tecnología",
+  "bloques": [
+   "B45",
+   "B40"
+  ]
+ },
+ {
+  "sigla": "SCADA",
+  "significado": "Sistema de supervisión, control y adquisición de datos",
+  "ambito": "tecnología",
+  "bloques": [
+   "B45",
+   "B41",
+   "B47"
+  ]
+ },
+ {
+  "sigla": "IA",
+  "significado": "Inteligencia artificial",
+  "ambito": "tecnología",
+  "bloques": [
+   "B46"
+  ]
+ },
+ {
+  "sigla": "LiDAR",
+  "significado": "Detección y medición de distancias por luz láser",
+  "ambito": "tecnología",
+  "bloques": [
+   "B44",
+   "B45"
+  ]
+ },
+ {
+  "sigla": "UAV",
+  "significado": "Vehículo aéreo no tripulado (dron)",
+  "ambito": "tecnología",
+  "bloques": [
+   "B44"
+  ]
+ },
+ {
+  "sigla": "VANT",
+  "significado": "Vehículo aéreo no tripulado (equivalente en español de UAV)",
+  "ambito": "tecnología",
+  "bloques": [
+   "B44"
+  ]
+ },
+ {
+  "sigla": "MDE",
+  "significado": "Modelo digital de elevación",
+  "ambito": "tecnología",
+  "bloques": [
+   "B42",
+   "B44",
+   "B13"
+  ]
+ },
+ {
+  "sigla": "ISOBUS",
+  "significado": "Norma de comunicación entre tractor e implementos (ISO 11783)",
+  "ambito": "tecnología",
+  "bloques": [
+   "B39",
+   "B42"
+  ]
+ },
+ {
+  "sigla": "VRT",
+  "significado": "Tecnología de dosificación variable",
+  "ambito": "tecnología",
+  "bloques": [
+   "B42",
+   "B39"
+  ]
+ },
+ {
+  "sigla": "API",
+  "significado": "Interfaz de programación de aplicaciones",
+  "ambito": "tecnología",
+  "bloques": [
+   "B47"
+  ]
+ },
+ {
+  "sigla": "ERP",
+  "significado": "Sistema de planificación de recursos empresariales",
+  "ambito": "tecnología",
+  "bloques": [
+   "B47",
+   "B56"
+  ]
+ },
+ {
+  "sigla": "RFID",
+  "significado": "Identificación por radiofrecuencia",
+  "ambito": "tecnología",
+  "bloques": [
+   "B52",
+   "B53",
+   "B32"
+  ]
+ },
+ {
+  "sigla": "NFT (hidroponía)",
+  "significado": "Técnica de la película nutritiva en hidroponía",
+  "ambito": "tecnología",
+  "bloques": [
+   "B48"
+  ]
+ },
+ {
+  "sigla": "CRISPR",
+  "significado": "Repeticiones palindrómicas cortas agrupadas y regularmente interespaciadas, herramienta de edición génica",
+  "ambito": "tecnología",
+  "bloques": [
+   "B49",
+   "B08"
+  ]
+ },
+ {
+  "sigla": "PCR",
+  "significado": "Reacción en cadena de la polimerasa",
+  "ambito": "tecnología",
+  "bloques": [
+   "B12",
+   "B35",
+   "B49"
+  ]
+ },
+ {
+  "sigla": "ADN",
+  "significado": "Ácido desoxirribonucleico",
+  "ambito": "tecnología",
+  "bloques": [
+   "B08",
+   "B49"
+  ]
+ },
+ {
+  "sigla": "OGM",
+  "significado": "Organismo genéticamente modificado",
+  "ambito": "tecnología",
+  "bloques": [
+   "B49",
+   "B08"
+  ]
+ },
+ {
+  "sigla": "ELISA",
+  "significado": "Ensayo inmunoenzimático, prueba de laboratorio usada en diagnóstico",
+  "ambito": "tecnología",
+  "bloques": [
+   "B35",
+   "B12"
+  ]
+ },
+ {
+  "sigla": "AC",
+  "significado": "Atmósfera controlada en almacenamiento de frutas",
+  "ambito": "tecnología",
+  "bloques": [
+   "B50"
+  ]
+ },
+ {
+  "sigla": "AM",
+  "significado": "Atmósfera modificada en envases",
+  "ambito": "tecnología",
+  "bloques": [
+   "B50"
+  ]
+ },
+ {
+  "sigla": "1-MCP",
+  "significado": "1-metilciclopropeno, inhibidor de la acción del etileno en poscosecha",
+  "ambito": "tecnología",
+  "bloques": [
+   "B50"
+  ]
+ }
+]

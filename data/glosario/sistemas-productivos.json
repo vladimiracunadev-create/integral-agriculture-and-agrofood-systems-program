@@ -1,0 +1,1835 @@
+[
+ {
+  "termino": "acame",
+  "simple": "Cuando las plantas de cereal se caen o se doblan antes de la cosecha.",
+  "tecnica": "Volcamiento o quiebre de tallos de cereales por viento, lluvia, exceso de nitrógeno o tallos débiles, que reduce rendimiento, calidad y eficiencia de cosecha.",
+  "ingles": "lodging",
+  "bloques": [
+   "B23"
+  ]
+ },
+ {
+  "termino": "aceite esencial",
+  "simple": "El aceite perfumado que se saca de plantas como la lavanda o la menta.",
+  "tecnica": "Mezcla de compuestos volátiles aromáticos obtenida generalmente por destilación de plantas aromáticas, cuyo rendimiento y composición dependen de especie, clima y momento de cosecha.",
+  "ingles": "essential oil",
+  "bloques": [
+   "B29"
+  ]
+ },
+ {
+  "termino": "acolchado plástico",
+  "simple": "Un plástico que se pone sobre la tierra alrededor de las plantas.",
+  "tecnica": "Cobertura de polietileno u otro material extendido sobre camellones para controlar malezas, conservar humedad, modificar la temperatura del suelo y proteger el fruto; su retiro y reciclaje requieren gestión.",
+  "confundir": "Con acolchado orgánico: el orgánico usa paja o restos vegetales y se incorpora al suelo.",
+  "ingles": "plastic mulch",
+  "bloques": [
+   "B25",
+   "B36"
+  ]
+ },
+ {
+  "termino": "agricultura de contrato",
+  "simple": "Cuando el agricultor acuerda de antemano con una empresa qué va a sembrar y a qué precio venderá.",
+  "tecnica": "Acuerdo entre productor y comprador o agroindustria que fija con anticipación condiciones de producción, calidad, volumen, precio o asistencia técnica.",
+  "ingles": "contract farming",
+  "bloques": [
+   "B29"
+  ]
+ },
+ {
+  "termino": "alelopatía",
+  "simple": "Cuando una planta suelta sustancias que frenan a otras plantas cercanas.",
+  "tecnica": "Interacción química en la que una planta libera compuestos que inhiben o estimulan la germinación o crecimiento de otras, aprovechable con cultivos o residuos supresores.",
+  "ingles": "allelopathy",
+  "bloques": [
+   "B36"
+  ]
+ },
+ {
+  "termino": "alfalfa",
+  "simple": "Una leguminosa forrajera muy nutritiva que se corta varias veces al año.",
+  "tecnica": "Leguminosa perenne (Medicago sativa) de raíz profunda, alta producción y proteína, usada en corte, henificación y pastoreo controlado, sensible a suelos ácidos y al anegamiento.",
+  "ingles": "alfalfa (lucerne)",
+  "bloques": [
+   "B30"
+  ]
+ },
+ {
+  "termino": "apicultura",
+  "simple": "Criar abejas para obtener miel y otros productos o para polinizar.",
+  "tecnica": "Actividad de manejo de colonias de abejas melíferas (Apis mellifera) para producir miel, polen, propóleo, cera y servicios de polinización, con registro y sanidad apícola.",
+  "ingles": "beekeeping",
+  "confundir": "Con meliponicultura: esta última cría abejas sin aguijón, no Apis mellifera.",
+  "bloques": [
+   "B32"
+  ]
+ },
+ {
+  "termino": "artrópodo",
+  "simple": "Animal con patas articuladas y esqueleto por fuera, como insectos, arañas y ácaros.",
+  "tecnica": "Invertebrado con exoesqueleto quitinoso y apéndices articulados, que incluye insectos, arácnidos, crustáceos y miriápodos.",
+  "ingles": "arthropod",
+  "confundir": "Con insecto: los insectos son un grupo de artrópodos; arañas y ácaros también lo son, sin ser insectos.",
+  "bloques": [
+   "B34"
+  ]
+ },
+ {
+  "termino": "autoincompatibilidad",
+  "simple": "Cuando una planta no puede fecundarse con su propio polen.",
+  "tecnica": "Mecanismo genético que impide la fecundación con polen de la misma planta o variedad, obligando a la polinización cruzada con variedades compatibles.",
+  "ingles": "self-incompatibility",
+  "bloques": [
+   "B26"
+  ]
+ },
+ {
+  "termino": "añerismo",
+  "simple": "Cuando un frutal da mucha fruta un año y poca al siguiente.",
+  "tecnica": "Alternancia productiva o vecería en que años de alta carga frutal reducen la inducción floral del siguiente, común en olivo, palto, manzano y otros frutales.",
+  "ingles": "alternate bearing",
+  "bloques": [
+   "B26",
+   "B27"
+  ]
+ },
+ {
+  "termino": "ballica",
+  "simple": "Un pasto muy usado en las praderas del sur de Chile.",
+  "tecnica": "Gramínea forrajera del género Lolium, como ballica perenne e italiana, de alta calidad nutritiva y rápido establecimiento, base de praderas lecheras del sur de Chile.",
+  "ingles": "ryegrass",
+  "confundir": "Con festuca: la festuca es otra gramínea, más rústica y tolerante a sequía.",
+  "bloques": [
+   "B30"
+  ]
+ },
+ {
+  "termino": "banco de semillas del suelo",
+  "simple": "Todas las semillas de malezas que están guardadas en el suelo esperando germinar.",
+  "tecnica": "Reserva de semillas viables en el suelo, acumulada durante años, que determina la infestación futura y cuyo manejo es base del control preventivo de malezas.",
+  "ingles": "soil seed bank",
+  "confundir": "Con banco de germoplasma: este conserva semillas en instalaciones para preservar diversidad genética.",
+  "bloques": [
+   "B36"
+  ]
+ },
+ {
+  "termino": "berry",
+  "simple": "Fruta pequeña y blanda como el arándano, la frambuesa o la frutilla.",
+  "tecnica": "Término comercial que agrupa frutas pequeñas y perecibles como arándano, frambuesa, mora, frutilla y grosella, con alta exigencia de mano de obra y cadena de frío.",
+  "ingles": "berry",
+  "confundir": "Con baya botánica: en botánica la frutilla y la frambuesa no son bayas, aunque comercialmente se llamen berries.",
+  "bloques": [
+   "B27"
+  ]
+ },
+ {
+  "termino": "bienestar animal",
+  "simple": "Que los animales estén sanos, cómodos y sin sufrir.",
+  "tecnica": "Estado del animal en relación con su capacidad de adaptarse a su ambiente, evaluado en salud, nutrición, comportamiento y estado afectivo; se expresa en principios como las cinco libertades.",
+  "ingles": "animal welfare",
+  "bloques": [
+   "B32",
+   "B33"
+  ]
+ },
+ {
+  "termino": "bioseguridad pecuaria",
+  "simple": "Las medidas para que las enfermedades no entren ni salgan de un criadero o campo.",
+  "tecnica": "Conjunto de prácticas de manejo, aislamiento, limpieza, control de visitas y vehículos que reducen la introducción y propagación de agentes infecciosos en unidades productivas.",
+  "ingles": "livestock biosecurity",
+  "bloques": [
+   "B32",
+   "B33"
+  ]
+ },
+ {
+  "termino": "bosque nativo",
+  "simple": "Un bosque formado por árboles propios de Chile que crecen de forma natural.",
+  "tecnica": "Formación forestal compuesta por especies autóctonas originadas por regeneración natural o plantación bajo dosel con especies del mismo lugar, protegida por normativa específica de manejo.",
+  "confundir": "Con plantación forestal: la plantación es sembrada, generalmente con especies exóticas.",
+  "ingles": "native forest",
+  "bloques": [
+   "B31"
+  ]
+ },
+ {
+  "termino": "botritis",
+  "simple": "Un moho gris que pudre frutas y flores, sobre todo con humedad.",
+  "tecnica": "Enfermedad causada por Botrytis cinerea que produce pudrición con moho gris en flores, frutos y tejidos, favorecida por humedad alta y heridas, también relevante en poscosecha.",
+  "ingles": "gray mold",
+  "bloques": [
+   "B35",
+   "B28"
+  ]
+ },
+ {
+  "termino": "brassica",
+  "simple": "La familia del repollo, el brócoli y la coliflor.",
+  "tecnica": "Género de la familia Brassicaceae que incluye repollo, brócoli, coliflor, repollito de Bruselas, nabo y raps, con requerimientos de frío y sensibilidades sanitarias comunes.",
+  "ingles": "brassica",
+  "bloques": [
+   "B25"
+  ]
+ },
+ {
+  "termino": "bulbificación",
+  "simple": "Cuando la cebolla o el ajo forman su cabeza bajo la tierra.",
+  "tecnica": "Formación del bulbo en especies como cebolla y ajo, inducida principalmente por fotoperíodo y temperatura; determina la elección de variedades de día corto, intermedio o largo.",
+  "ingles": "bulbing",
+  "bloques": [
+   "B25"
+  ]
+ },
+ {
+  "termino": "calafate",
+  "simple": "Un arbusto espinoso de la Patagonia con bayas azul oscuro.",
+  "tecnica": "Arbusto nativo patagónico (Berberis microphylla) de frutos morados ricos en compuestos fenólicos, aprovechado principalmente por recolección con criterios de sustentabilidad.",
+  "ingles": "calafate",
+  "bloques": [
+   "B27"
+  ]
+ },
+ {
+  "termino": "calendario agrícola",
+  "simple": "El plan del año que dice cuándo sembrar, regar, podar y cosechar.",
+  "tecnica": "Programación temporal de labores y cultivos de un predio según fenología, clima, mercados y disponibilidad de recursos.",
+  "ingles": "crop calendar",
+  "bloques": [
+   "B37"
+  ]
+ },
+ {
+  "termino": "calibre de fruta",
+  "simple": "El tamaño de una fruta o verdura, que se usa para clasificarla.",
+  "tecnica": "Dimensión o peso del fruto que define categorías comerciales, establecidas por normas de mercado y de exportación para cada especie.",
+  "ingles": "fruit size grade",
+  "bloques": [
+   "B26",
+   "B38"
+  ]
+ },
+ {
+  "termino": "calor de campo",
+  "simple": "El calor que trae la fruta desde el campo y que acelera su deterioro.",
+  "tecnica": "Energía térmica acumulada en el producto al momento de la cosecha, que debe retirarse rápidamente para preservar su calidad y vida poscosecha.",
+  "ingles": "field heat",
+  "bloques": [
+   "B38"
+  ]
+ },
+ {
+  "termino": "calostro",
+  "simple": "La primera leche de la madre después del parto, que protege al recién nacido.",
+  "tecnica": "Secreción mamaria de los primeros días posparto rica en inmunoglobulinas, cuya ingestión temprana y suficiente es esencial para la inmunidad pasiva del recién nacido.",
+  "ingles": "colostrum",
+  "confundir": "Con leche de transición: el calostro es la secreción de los primeros días, más rica en anticuerpos.",
+  "bloques": [
+   "B33"
+  ]
+ },
+ {
+  "termino": "camélido sudamericano",
+  "simple": "Los animales como la llama, la alpaca, la vicuña y el guanaco.",
+  "tecnica": "Grupo de mamíferos andinos domésticos (llama y alpaca) y silvestres (guanaco y vicuña), adaptados a la altura y aprovechados por su fibra, carne y transporte.",
+  "ingles": "South American camelid",
+  "bloques": [
+   "B32"
+  ]
+ },
+ {
+  "termino": "canal",
+  "simple": "El cuerpo del animal faenado, sin cabeza, cuero ni vísceras.",
+  "tecnica": "Cuerpo del animal sacrificado tras el desangrado, desollado, eviscerado y separación de cabeza y extremidades, clasificado por conformación, gordura y tipificación oficial.",
+  "ingles": "carcass",
+  "confundir": "Con carne: la canal es el cuerpo faenado completo; la carne se obtiene al despostarlo.",
+  "bloques": [
+   "B33"
+  ]
+ },
+ {
+  "termino": "cancro",
+  "simple": "Una herida hundida en el tronco o las ramas causada por un hongo o bacteria.",
+  "tecnica": "Lesión necrótica localizada, frecuentemente hundida, en la corteza y el leño de tallos y ramas, que puede anillar órganos y causar muerte regresiva.",
+  "ingles": "canker",
+  "bloques": [
+   "B35"
+  ]
+ },
+ {
+  "termino": "canola",
+  "simple": "Un tipo de raps mejorado para dar un aceite comestible de buena calidad.",
+  "tecnica": "Variedades de raps (Brassica napus) con bajo contenido de ácido erúcico y glucosinolatos, aptas para aceite comestible y harinas de alimentación animal.",
+  "confundir": "Con raps tradicional: el tradicional puede tener alto ácido erúcico y usos industriales.",
+  "ingles": "canola",
+  "bloques": [
+   "B24"
+  ]
+ },
+ {
+  "termino": "canopia",
+  "simple": "El follaje de una planta o de una hilera de plantas: hojas, brotes y racimos.",
+  "tecnica": "Conjunto de órganos aéreos de la planta, especialmente hojas y brotes, cuyo manejo regula intercepción de luz, microclima del racimo, sanidad y madurez.",
+  "ingles": "canopy",
+  "confundir": "Con dosel forestal: el dosel es el estrato superior de un bosque; la canopia refiere al follaje de un cultivo.",
+  "bloques": [
+   "B28"
+  ]
+ },
+ {
+  "termino": "capacidad de carga animal",
+  "simple": "Cuántos animales puede alimentar un terreno sin dañarlo.",
+  "tecnica": "Número de animales o unidades animales que una superficie puede sostener durante un período sin degradar la pradera ni el suelo, según la oferta de forraje y el manejo.",
+  "confundir": "Con carga animal: la carga es la cantidad real de animales; la capacidad es el máximo sostenible.",
+  "ingles": "carrying capacity",
+  "bloques": [
+   "B30"
+  ]
+ },
+ {
+  "termino": "cepa",
+  "simple": "Cada tipo o variedad de uva, como el país o el cabernet.",
+  "tecnica": "En el uso vitivinícola chileno, variedad de vid (Vitis vinifera) cultivada para vino o mesa; también designa la planta individual de vid en el viñedo.",
+  "ingles": "grape variety (cultivar)",
+  "confundir": "Con clon: dentro de una misma cepa pueden existir distintos clones seleccionados.",
+  "bloques": [
+   "B28"
+  ]
+ },
+ {
+  "termino": "cereal",
+  "simple": "Una planta de la familia del pasto que se cultiva por sus granos, como el trigo o el maíz.",
+  "tecnica": "Especie de la familia Poaceae cultivada por sus cariópsides ricas en almidón, como trigo, maíz, arroz, cebada, avena, centeno y triticale; base de la alimentación humana y animal.",
+  "confundir": "Con pseudocereal: el pseudocereal produce granos similares pero no pertenece a las gramíneas.",
+  "ingles": "cereal",
+  "bloques": [
+   "B23"
+  ]
+ },
+ {
+  "termino": "certificación forestal",
+  "simple": "Un sello que muestra que la madera viene de un bosque bien manejado.",
+  "tecnica": "Verificación independiente de que la gestión forestal cumple estándares ambientales, sociales y económicos, con cadena de custodia para los productos derivados.",
+  "ingles": "forest certification",
+  "bloques": [
+   "B31"
+  ]
+ },
+ {
+  "termino": "componentes del rendimiento",
+  "simple": "Las partes que explican cuánto produce un cereal: plantas, espigas, granos y peso del grano.",
+  "tecnica": "Descomposición del rendimiento de grano en número de plantas por superficie, espigas por planta, granos por espiga y peso unitario del grano, útil para diagnosticar limitantes.",
+  "ingles": "yield components",
+  "bloques": [
+   "B23"
+  ]
+ },
+ {
+  "termino": "confusión sexual",
+  "simple": "Llenar el aire con olor de feromona para que los insectos machos no encuentren a las hembras.",
+  "tecnica": "Técnica de control que satura el ambiente con feromonas sintéticas para interferir en la localización de parejas y reducir el apareamiento de la plaga.",
+  "ingles": "mating disruption",
+  "confundir": "Con trampa de feromona: la trampa captura insectos; la confusión no los mata, impide que se encuentren.",
+  "bloques": [
+   "B34"
+  ]
+ },
+ {
+  "termino": "control biológico",
+  "simple": "Usar enemigos naturales, como insectos o microbios, para controlar plagas.",
+  "tecnica": "Regulación de poblaciones de plagas mediante depredadores, parasitoides o patógenos, por conservación, aumento o introducción oficial de agentes con evaluación de riesgos.",
+  "ingles": "biological control",
+  "confundir": "Con producto biológico: no todo producto de origen natural es un agente de control biológico.",
+  "bloques": [
+   "B34",
+   "B35"
+  ]
+ },
+ {
+  "termino": "cortina cortaviento",
+  "simple": "Una fila de árboles plantados para frenar el viento.",
+  "tecnica": "Barrera vegetal de árboles o arbustos dispuesta perpendicular al viento dominante para reducir su velocidad, proteger cultivos y animales y disminuir la erosión eólica.",
+  "ingles": "windbreak",
+  "bloques": [
+   "B30",
+   "B21"
+  ]
+ },
+ {
+  "termino": "cosechadora automotriz",
+  "simple": "Una máquina grande que corta, trilla y limpia el grano en el campo.",
+  "tecnica": "Máquina autopropulsada que integra corte, trilla, separación y limpieza de granos en una sola operación, con ajustes según cultivo, humedad y pérdidas admisibles.",
+  "ingles": "combine harvester",
+  "bloques": [
+   "B23",
+   "B38"
+  ]
+ },
+ {
+  "termino": "costo por labor",
+  "simple": "Lo que cuesta hacer cada trabajo en el campo, como podar o cosechar.",
+  "tecnica": "Valorización de insumos, mano de obra, maquinaria y servicios asociados a una labor específica, usada para comparar alternativas y calcular márgenes por cultivo.",
+  "ingles": "operation cost",
+  "bloques": [
+   "B37"
+  ]
+ },
+ {
+  "termino": "crotal",
+  "simple": "Un aro con número que se pone en la oreja del animal para identificarlo.",
+  "tecnica": "Dispositivo de identificación individual, visual o electrónico, aplicado en la oreja del animal para su registro y trazabilidad en programas sanitarios oficiales.",
+  "ingles": "ear tag",
+  "bloques": [
+   "B33",
+   "B32"
+  ]
+ },
+ {
+  "termino": "cuaderno de campo",
+  "simple": "Un registro donde se anota todo lo que se hace en el cultivo.",
+  "tecnica": "Registro sistemático de labores, insumos aplicados, riegos, cosechas y observaciones de un predio, exigido en buenas prácticas agrícolas y base de la trazabilidad.",
+  "ingles": "farm record book",
+  "confundir": "Con libro contable: el cuaderno registra labores e insumos, no la contabilidad financiera.",
+  "bloques": [
+   "B37"
+  ]
+ },
+ {
+  "termino": "cuadrilla de cosecha",
+  "simple": "Un grupo de trabajadores que cosecha juntos con un encargado.",
+  "tecnica": "Equipo organizado de cosecheros con supervisión, metas, rotación de tareas y medidas de seguridad, que requiere planificación según volumen y ventana de cosecha.",
+  "ingles": "harvest crew",
+  "bloques": [
+   "B38"
+  ]
+ },
+ {
+  "termino": "cuartel",
+  "simple": "Una parte de un huerto o campo que se maneja como unidad.",
+  "tecnica": "División interna de un predio, especialmente frutícola, con especie, variedad y manejo homogéneos, usada para programar labores, registros y trazabilidad.",
+  "ingles": "orchard block",
+  "confundir": "Con potrero: el potrero se usa en ganadería; el cuartel, en huertos y viñedos.",
+  "bloques": [
+   "B37",
+   "B38"
+  ]
+ },
+ {
+  "termino": "cubierta antilluvia",
+  "simple": "Un techo de plástico sobre los árboles que protege la fruta de la lluvia.",
+  "tecnica": "Estructura de cobertura plástica instalada sobre frutales como el cerezo para reducir partiduras por lluvia y daños climáticos, que también modifica microclima y sanidad.",
+  "ingles": "rain cover",
+  "bloques": [
+   "B26"
+  ]
+ },
+ {
+  "termino": "cucurbitácea",
+  "simple": "La familia del zapallo, el pepino, el melón y la sandía.",
+  "tecnica": "Familia botánica de plantas generalmente rastreras o trepadoras con flores unisexuales, como zapallo, pepino, melón y sandía, que dependen de polinizadores para cuajar frutos.",
+  "ingles": "cucurbit",
+  "bloques": [
+   "B25"
+  ]
+ },
+ {
+  "termino": "cultivo de primor",
+  "simple": "Una hortaliza producida antes de la temporada normal para venderla a mejor precio.",
+  "tecnica": "Producción temprana de hortalizas o frutas mediante zonas climáticas favorables, variedades precoces o protección como túneles e invernaderos, para acceder a precios de inicio de temporada.",
+  "ingles": "early crop",
+  "bloques": [
+   "B25"
+  ]
+ },
+ {
+  "termino": "cultivo emergente",
+  "simple": "Un cultivo nuevo o poco común que se está probando en una zona.",
+  "tecnica": "Especie con escasa superficie local pero potencial comercial o agronómico creciente, cuya adopción requiere evaluar adaptación, mercado, cadena de valor y riesgos.",
+  "ingles": "emerging crop",
+  "bloques": [
+   "B29"
+  ]
+ },
+ {
+  "termino": "cultivo en sustrato",
+  "simple": "Plantar en macetas o bolsas con un material distinto del suelo, como fibra de coco.",
+  "tecnica": "Sistema de producción en contenedores con medios inertes u orgánicos (fibra de coco, turba, perlita) con riego y nutrición controlados, que independiza al cultivo del suelo natural.",
+  "confundir": "Con hidroponía: en hidroponía estricta las raíces crecen en solución nutritiva sin sustrato sólido.",
+  "ingles": "substrate culture",
+  "bloques": [
+   "B27",
+   "B25"
+  ]
+ },
+ {
+  "termino": "cultivo industrial",
+  "simple": "Una planta que se cultiva para que una fábrica la transforme, como la remolacha para hacer azúcar.",
+  "tecnica": "Especie cultivada principalmente como materia prima para procesos agroindustriales, como remolacha azucarera, tomate para pasta, achicoria, lúpulo o fibras, generalmente bajo contrato.",
+  "ingles": "industrial crop",
+  "bloques": [
+   "B29"
+  ]
+ },
+ {
+  "termino": "daño abiótico",
+  "simple": "Un daño en la planta que no causan microbios ni plagas, sino el frío, el sol o la falta de agua.",
+  "tecnica": "Alteración causada por factores no vivos, como heladas, golpe de sol, déficit hídrico, toxicidad o deficiencia nutricional, que debe distinguirse de una enfermedad infecciosa en el diagnóstico.",
+  "ingles": "abiotic disorder",
+  "bloques": [
+   "B35"
+  ]
+ },
+ {
+  "termino": "daño mecánico",
+  "simple": "Golpes, roces o cortes que sufre el producto al cosecharlo o transportarlo.",
+  "tecnica": "Lesiones físicas por impacto, compresión, abrasión o corte durante cosecha y manipulación, que reducen calidad y favorecen pudriciones y pérdidas.",
+  "ingles": "mechanical damage",
+  "bloques": [
+   "B38"
+  ]
+ },
+ {
+  "termino": "dendrología",
+  "simple": "El estudio de los árboles para aprender a reconocerlos.",
+  "tecnica": "Rama de la botánica forestal que estudia la identificación, clasificación, morfología y distribución de especies leñosas.",
+  "ingles": "dendrology",
+  "bloques": [
+   "B31"
+  ]
+ },
+ {
+  "termino": "deriva de plaguicidas",
+  "simple": "Cuando gotas del producto aplicado se van con el viento a otro lugar.",
+  "tecnica": "Movimiento de plaguicida fuera del área objetivo como gotas o vapor durante o después de la aplicación, que puede dañar cultivos vecinos, personas, abejas y cursos de agua.",
+  "ingles": "pesticide drift",
+  "bloques": [
+   "B36",
+   "B34"
+  ]
+ },
+ {
+  "termino": "diagnóstico molecular",
+  "simple": "Identificar un microbio en un laboratorio leyendo su material genético.",
+  "tecnica": "Detección e identificación de patógenos mediante técnicas basadas en ácidos nucleicos, como PCR, con alta sensibilidad pero dependiente de un muestreo e interpretación correctos.",
+  "ingles": "molecular diagnostics",
+  "bloques": [
+   "B35"
+  ]
+ },
+ {
+  "termino": "digestibilidad",
+  "simple": "Qué parte de un alimento logra aprovechar el animal.",
+  "tecnica": "Proporción de un alimento o nutriente que es digerida y absorbida por el animal, indicador clave de la calidad del forraje que disminuye con la madurez de la planta.",
+  "ingles": "digestibility",
+  "confundir": "Con palatabilidad: la palatabilidad indica cuánto le agrada al animal, no cuánto aprovecha.",
+  "bloques": [
+   "B30",
+   "B33"
+  ]
+ },
+ {
+  "termino": "diámetro a la altura del pecho",
+  "simple": "El grosor de un árbol medido a la altura del pecho de una persona.",
+  "tecnica": "Medida estándar del diámetro del fuste a una altura convenida sobre el suelo, base para calcular área basal, volumen y crecimiento.",
+  "ingles": "diameter at breast height (DBH)",
+  "bloques": [
+   "B31"
+  ]
+ },
+ {
+  "termino": "enfermedad de declaración obligatoria",
+  "simple": "Una enfermedad animal que hay que avisar de inmediato a la autoridad.",
+  "tecnica": "Enfermedad animal incluida en la lista oficial cuya sospecha o confirmación debe notificarse al servicio sanitario competente, como fiebre aftosa o influenza aviar en Chile.",
+  "ingles": "notifiable disease",
+  "bloques": [
+   "B33"
+  ]
+ },
+ {
+  "termino": "enfermedad de la madera",
+  "simple": "Enfermedades de hongos que pudren por dentro el tronco y los brazos de la vid.",
+  "tecnica": "Complejo de enfermedades causadas por hongos que colonizan el leño de vides y frutales, como eutipiosis, botriosferia o yesca, asociadas a heridas de poda y a declinación de plantas.",
+  "ingles": "grapevine trunk disease",
+  "bloques": [
+   "B28",
+   "B35"
+  ]
+ },
+ {
+  "termino": "ensilaje",
+  "simple": "Pasto o maíz picado y guardado sin aire, que fermenta y se conserva.",
+  "tecnica": "Método de conservación de forraje húmedo mediante fermentación láctica anaeróbica en silos, que requiere compactación, sellado y control de humedad.",
+  "ingles": "silage",
+  "bloques": [
+   "B30"
+  ]
+ },
+ {
+  "termino": "ensilaje de maíz",
+  "simple": "Maíz cortado entero y guardado sin aire para alimentar al ganado en invierno.",
+  "tecnica": "Forraje conservado por fermentación láctica en ausencia de oxígeno a partir de la planta completa de maíz picada en estado de grano pastoso a duro.",
+  "ingles": "corn silage",
+  "confundir": "Con maíz grano: en el ensilaje se cosecha y conserva la planta entera, no solo el grano.",
+  "bloques": [
+   "B23",
+   "B30"
+  ]
+ },
+ {
+  "termino": "envero",
+  "simple": "Cuando las uvas empiezan a cambiar de color y ablandarse.",
+  "tecnica": "Estado fenológico de la vid en que las bayas inician el cambio de color, ablandamiento y acumulación de azúcares, marcando el comienzo de la maduración.",
+  "ingles": "veraison",
+  "confundir": "Con cosecha: el envero marca el inicio de la maduración, no su término.",
+  "bloques": [
+   "B28"
+  ]
+ },
+ {
+  "termino": "equipo de protección personal",
+  "simple": "La ropa y los elementos que protegen al trabajador, como guantes y máscara.",
+  "tecnica": "Conjunto de elementos como guantes, overol, protección respiratoria y ocular, adecuados al riesgo y a lo indicado en la etiqueta, como última barrera ante la exposición.",
+  "ingles": "personal protective equipment (PPE)",
+  "bloques": [
+   "B34"
+  ]
+ },
+ {
+  "termino": "ergonomía agrícola",
+  "simple": "Organizar el trabajo para que no dañe el cuerpo de quienes lo hacen.",
+  "tecnica": "Disciplina que adapta tareas, herramientas y ritmos de trabajo agrícola a las capacidades humanas para prevenir trastornos musculoesqueléticos y fatiga.",
+  "ingles": "agricultural ergonomics",
+  "confundir": "Con equipo de protección personal: la ergonomía rediseña el trabajo; el EPP protege frente a un riesgo que persiste.",
+  "bloques": [
+   "B38",
+   "B37"
+  ]
+ },
+ {
+  "termino": "espaldera",
+  "simple": "Una forma de conducir plantas en hileras con alambres, como un muro verde.",
+  "tecnica": "Sistema de conducción en que los brotes se disponen en un plano vertical sostenido por postes y alambres, común en viñedos viníferos y frutales de alta densidad.",
+  "ingles": "vertical trellis",
+  "bloques": [
+   "B28",
+   "B26"
+  ]
+ },
+ {
+  "termino": "especie invasora",
+  "simple": "Una planta o animal traído de otro lugar que se esparce sin control y daña la naturaleza.",
+  "tecnica": "Especie exótica establecida que se propaga con rapidez, desplaza especies nativas y altera ecosistemas o sistemas productivos, como la zarzamora o el aromo en Chile.",
+  "confundir": "Con especie exótica: no todas las exóticas son invasoras.",
+  "ingles": "invasive species",
+  "bloques": [
+   "B36"
+  ]
+ },
+ {
+  "termino": "estimación de cosecha",
+  "simple": "Calcular antes de cosechar cuánto se va a producir.",
+  "tecnica": "Pronóstico del volumen y calibre esperados mediante muestreos de carga, conteos y modelos, utilizado para planificar mano de obra, envases y compromisos comerciales.",
+  "ingles": "crop load estimation",
+  "bloques": [
+   "B38",
+   "B26"
+  ]
+ },
+ {
+  "termino": "estiércol",
+  "simple": "El excremento de los animales, que puede usarse como abono si se maneja bien.",
+  "tecnica": "Mezcla de heces, orina y material de cama generada en unidades pecuarias, cuyo manejo afecta la emisión de gases, la contaminación de aguas y su valor como fertilizante.",
+  "confundir": "Con purín: el purín es la fracción líquida o semilíquida.",
+  "ingles": "manure",
+  "bloques": [
+   "B32"
+  ]
+ },
+ {
+  "termino": "etiqueta del plaguicida",
+  "simple": "La información obligatoria del envase que indica cómo usar el producto con seguridad.",
+  "tecnica": "Documento legal adherido al envase que establece usos autorizados, precauciones, equipo de protección, período de carencia, reingreso y primeros auxilios; su cumplimiento es obligatorio.",
+  "ingles": "pesticide label",
+  "confundir": "Con ficha comercial: la etiqueta autorizada es el documento legal; la ficha publicitaria no la reemplaza.",
+  "bloques": [
+   "B34",
+   "B36"
+  ]
+ },
+ {
+  "termino": "factor antinutricional",
+  "simple": "Una sustancia de algunos granos que hace más difícil aprovechar sus nutrientes.",
+  "tecnica": "Compuesto natural de semillas, como inhibidores de proteasas, taninos, fitatos o lectinas, que reduce la digestibilidad o absorción de nutrientes y suele atenuarse con remojo o cocción.",
+  "ingles": "antinutritional factor",
+  "bloques": [
+   "B24"
+  ]
+ },
+ {
+  "termino": "fermentación entérica",
+  "simple": "Los gases que se forman en el estómago de las vacas y otros rumiantes al digerir pasto.",
+  "tecnica": "Proceso digestivo de los rumiantes en que microorganismos del rumen fermentan carbohidratos produciendo metano, principal fuente de emisiones de gases de efecto invernadero de la ganadería.",
+  "ingles": "enteric fermentation",
+  "bloques": [
+   "B32",
+   "B33"
+  ]
+ },
+ {
+  "termino": "firmeza de pulpa",
+  "simple": "Qué tan dura está una fruta, medida con un instrumento.",
+  "tecnica": "Resistencia de la pulpa del fruto a la penetración, medida con penetrómetro o durómetro, indicador de madurez y potencial de almacenamiento.",
+  "ingles": "flesh firmness",
+  "bloques": [
+   "B38"
+  ]
+ },
+ {
+  "termino": "fisiopatía",
+  "simple": "Un problema de la fruta o la planta que no causa ningún microbio, como el bitter pit.",
+  "tecnica": "Desorden fisiológico no infeccioso asociado a desequilibrios nutricionales, climáticos o de manejo, como el bitter pit en manzanas o la partidura en cerezas.",
+  "ingles": "physiological disorder",
+  "confundir": "Con enfermedad infecciosa: la fisiopatía no se contagia entre plantas.",
+  "bloques": [
+   "B35"
+  ]
+ },
+ {
+  "termino": "fitopatógeno",
+  "simple": "Un microbio que enferma a las plantas.",
+  "tecnica": "Organismo capaz de causar enfermedad en plantas, como hongos, oomicetos, bacterias, virus, viroides, fitoplasmas o nematodos fitoparásitos.",
+  "ingles": "plant pathogen",
+  "confundir": "Con plaga: el término plaga suele reservarse a animales; los fitopatógenos son microorganismos.",
+  "bloques": [
+   "B35"
+  ]
+ },
+ {
+  "termino": "flor de corte",
+  "simple": "Flores que se cultivan para cortarlas y venderlas en ramos.",
+  "tecnica": "Producción ornamental de tallos florales destinados al mercado fresco, con exigencias de longitud, apertura, sanidad y cadena de frío poscosecha.",
+  "ingles": "cut flower",
+  "bloques": [
+   "B29"
+  ]
+ },
+ {
+  "termino": "flora melífera",
+  "simple": "Las plantas que dan néctar y polen a las abejas.",
+  "tecnica": "Conjunto de especies vegetales que aportan néctar, polen o mielada aprovechables por las abejas, determinante de la producción y el tipo de miel de una zona.",
+  "ingles": "honey plants",
+  "bloques": [
+   "B32"
+  ]
+ },
+ {
+  "termino": "forraje",
+  "simple": "El pasto u otra planta que se usa como comida para los animales.",
+  "tecnica": "Material vegetal, fresco o conservado, utilizado en alimentación animal, como praderas, ensilajes, henos y cultivos suplementarios, valorado por su materia seca, energía y proteína.",
+  "confundir": "Con concentrado: el concentrado tiene alta energía o proteína y baja fibra.",
+  "ingles": "forage",
+  "bloques": [
+   "B30"
+  ]
+ },
+ {
+  "termino": "frutal de nuez",
+  "simple": "Un árbol que da frutos de cáscara dura, como el nogal o el almendro.",
+  "tecnica": "Especie leñosa cultivada por semillas comestibles de cubierta dura, como nogal, almendro, avellano europeo, pistacho y castaño, con manejos específicos de cosecha, secado y almacenamiento.",
+  "ingles": "nut crop",
+  "bloques": [
+   "B27"
+  ]
+ },
+ {
+  "termino": "fungicida",
+  "simple": "Un producto que controla los hongos que enferman a las plantas.",
+  "tecnica": "Plaguicida autorizado destinado a prevenir o controlar enfermedades causadas por hongos u oomicetos, clasificado según su modo de acción y riesgo de resistencia.",
+  "ingles": "fungicide",
+  "bloques": [
+   "B35"
+  ]
+ },
+ {
+  "termino": "gluten",
+  "simple": "Las proteínas del trigo que hacen que la masa se estire y el pan se infle.",
+  "tecnica": "Complejo proteico formado por gliadinas y gluteninas del trigo y otros cereales afines que confiere elasticidad y extensibilidad a las masas; determina la aptitud panadera.",
+  "ingles": "gluten",
+  "bloques": [
+   "B23"
+  ]
+ },
+ {
+  "termino": "heno",
+  "simple": "Pasto cortado y secado al sol que se guarda para alimentar animales.",
+  "tecnica": "Forraje conservado por deshidratación en campo hasta una humedad que impide su deterioro, almacenado en fardos o rollos; su calidad depende del estado de corte y del secado.",
+  "confundir": "Con ensilaje: el ensilaje se conserva húmedo por fermentación, no por secado.",
+  "ingles": "hay",
+  "bloques": [
+   "B30"
+  ]
+ },
+ {
+  "termino": "herbicida",
+  "simple": "Un producto que controla las malezas.",
+  "tecnica": "Plaguicida autorizado para controlar plantas, clasificado por selectividad, momento de aplicación (preemergente o postemergente) y modo de acción.",
+  "ingles": "herbicide",
+  "confundir": "Con desecante de cosecha: no toda aplicación sobre plantas busca controlar malezas.",
+  "bloques": [
+   "B36"
+  ]
+ },
+ {
+  "termino": "herbicida selectivo",
+  "simple": "Un herbicida que controla algunas malezas sin dañar el cultivo.",
+  "tecnica": "Herbicida que, en las condiciones indicadas en la etiqueta, controla ciertas especies de malezas sin afectar significativamente al cultivo, por diferencias fisiológicas o de posición.",
+  "confundir": "Con herbicida total: el no selectivo afecta a toda planta verde que alcanza.",
+  "ingles": "selective herbicide",
+  "bloques": [
+   "B36"
+  ]
+ },
+ {
+  "termino": "hoja de datos de seguridad",
+  "simple": "Un documento con todos los peligros de un producto químico y qué hacer en caso de accidente.",
+  "tecnica": "Documento estandarizado que describe identificación, peligros, composición, primeros auxilios, manipulación, almacenamiento y control de exposición de una sustancia química.",
+  "ingles": "safety data sheet (SDS)",
+  "confundir": "Con etiqueta: la etiqueta indica el uso autorizado; la hoja de seguridad detalla peligros y emergencias.",
+  "bloques": [
+   "B34"
+  ]
+ },
+ {
+  "termino": "hongo comestible cultivado",
+  "simple": "Una seta que se cultiva en sustratos para comer, como el champiñón.",
+  "tecnica": "Macrohongo producido en sustratos lignocelulósicos o compost bajo condiciones controladas, como champiñón, gírgola o shiitake, con requisitos estrictos de higiene.",
+  "ingles": "cultivated edible mushroom",
+  "bloques": [
+   "B29"
+  ]
+ },
+ {
+  "termino": "humedad del grano",
+  "simple": "Cuánta agua tiene el grano; si es mucha, se echa a perder al guardarlo.",
+  "tecnica": "Contenido de agua del grano expresado en porcentaje, determinante para el momento de cosecha, el secado y la conservación sin desarrollo de hongos ni micotoxinas.",
+  "ingles": "grain moisture content",
+  "confundir": "Con humedad ambiental: la del grano es agua contenida en el propio grano.",
+  "bloques": [
+   "B23"
+  ]
+ },
+ {
+  "termino": "indicador de desempeño",
+  "simple": "Un número que muestra si el campo va bien, como los kilos cosechados o el agua usada.",
+  "tecnica": "Medida cuantitativa o cualitativa que permite seguir el cumplimiento de objetivos productivos, económicos, ambientales o de seguridad de un predio a lo largo del tiempo.",
+  "ingles": "key performance indicator (KPI)",
+  "bloques": [
+   "B37"
+  ]
+ },
+ {
+  "termino": "inducción floral",
+  "simple": "El momento en que el árbol decide que una yema será flor y no hoja.",
+  "tecnica": "Proceso fisiológico en el que yemas vegetativas cambian a reproductivas en respuesta a señales hormonales, nutricionales y ambientales, generalmente la temporada anterior a la floración.",
+  "ingles": "floral induction",
+  "confundir": "Con floración: la inducción ocurre meses antes de que la flor se abra.",
+  "bloques": [
+   "B26"
+  ]
+ },
+ {
+  "termino": "inductor de resistencia",
+  "simple": "Un producto que activa las defensas propias de la planta.",
+  "tecnica": "Sustancia o microorganismo que activa los mecanismos de defensa vegetal, como la resistencia sistémica adquirida o inducida, sin acción directa sobre el patógeno; su eficacia es variable.",
+  "ingles": "resistance inducer",
+  "bloques": [
+   "B35"
+  ]
+ },
+ {
+  "termino": "inoculación de semillas",
+  "simple": "Agregar a la semilla las bacterias útiles antes de sembrarla.",
+  "tecnica": "Aplicación de inoculantes con cepas seleccionadas de rizobios u otros microorganismos autorizados sobre semilla o suelo para asegurar una simbiosis eficaz en el cultivo.",
+  "ingles": "seed inoculation",
+  "bloques": [
+   "B24"
+  ]
+ },
+ {
+  "termino": "inseminación artificial",
+  "simple": "Poner semen en la hembra sin que haya monta, para que quede preñada.",
+  "tecnica": "Técnica reproductiva que deposita semen seleccionado en el tracto reproductivo de la hembra mediante instrumental, permitiendo difundir mejora genética y controlar enfermedades venéreas.",
+  "ingles": "artificial insemination",
+  "bloques": [
+   "B33"
+  ]
+ },
+ {
+  "termino": "interfaz urbano-forestal",
+  "simple": "La zona donde las casas están junto a bosques o pastizales que pueden incendiarse.",
+  "tecnica": "Área de contacto entre viviendas e infraestructura y vegetación combustible, de alto riesgo de incendios y prioridad en prevención y planificación territorial.",
+  "ingles": "wildland-urban interface",
+  "bloques": [
+   "B31"
+  ]
+ },
+ {
+  "termino": "inventario forestal",
+  "simple": "Contar y medir los árboles de un bosque para saber cuánta madera y qué especies hay.",
+  "tecnica": "Recolección sistemática de datos sobre especies, diámetros, alturas, volumen, regeneración y estado sanitario de un bosque mediante parcelas de muestreo.",
+  "ingles": "forest inventory",
+  "confundir": "Con catastro forestal: el catastro cartografía superficies; el inventario mide árboles en parcelas.",
+  "bloques": [
+   "B31"
+  ]
+ },
+ {
+  "termino": "invernadero",
+  "simple": "Una construcción cubierta con plástico o vidrio donde las plantas crecen protegidas.",
+  "tecnica": "Estructura cerrada con cubierta transparente que modifica temperatura, humedad, radiación y viento para producir cultivos fuera de temporada o con mayor control sanitario.",
+  "confundir": "Con túnel: el túnel es una estructura baja o media, más simple y generalmente temporal.",
+  "ingles": "greenhouse",
+  "bloques": [
+   "B25"
+  ]
+ },
+ {
+  "termino": "labranza",
+  "simple": "Remover la tierra con herramientas o máquinas para prepararla para sembrar.",
+  "tecnica": "Conjunto de operaciones mecánicas sobre el suelo, primarias y secundarias, para preparar la cama de semillas, incorporar residuos y controlar malezas.",
+  "confundir": "Con laboreo de conservación: el de conservación reduce la intensidad y deja residuos en superficie.",
+  "ingles": "tillage",
+  "bloques": [
+   "B37"
+  ]
+ },
+ {
+  "termino": "leguminosa de grano",
+  "simple": "Una planta como el poroto o la lenteja que se cultiva por sus semillas secas.",
+  "tecnica": "Especie de la familia Fabaceae cosechada por sus semillas maduras ricas en proteína, como porotos, lentejas, garbanzos y arvejas, capaz de fijar nitrógeno en simbiosis.",
+  "ingles": "grain legume (pulse)",
+  "confundir": "Con leguminosa forrajera: la forrajera, como la alfalfa, se cultiva para alimentar animales y no por su grano.",
+  "bloques": [
+   "B24"
+  ]
+ },
+ {
+  "termino": "leña seca",
+  "simple": "Leña con poca humedad que quema mejor y contamina menos.",
+  "tecnica": "Combustible leñoso con contenido de humedad suficientemente bajo para combustión eficiente, que reduce emisiones de material particulado; se certifica en algunos programas regionales.",
+  "ingles": "seasoned firewood",
+  "bloques": [
+   "B31"
+  ]
+ },
+ {
+  "termino": "lote de cosecha",
+  "simple": "Un grupo de productos cosechados en las mismas condiciones, que se identifica junto.",
+  "tecnica": "Cantidad de producto cosechado en un mismo cuartel, fecha y condiciones, identificado con un código que permite su trazabilidad hasta el origen.",
+  "ingles": "harvest lot",
+  "confundir": "Con envío comercial: un envío puede reunir varios lotes distintos.",
+  "bloques": [
+   "B38"
+  ]
+ },
+ {
+  "termino": "lupino",
+  "simple": "Una leguminosa de flores en espiga cuyas semillas se usan como alimento rico en proteína.",
+  "tecnica": "Leguminosa del género Lupinus cultivada en el centro-sur de Chile para grano proteico de alimentación animal y humana; las variedades dulces tienen bajo contenido de alcaloides.",
+  "ingles": "lupin",
+  "confundir": "Con lupino silvestre ornamental: las variedades amargas tienen alcaloides y no son aptas para consumo directo.",
+  "bloques": [
+   "B24"
+  ]
+ },
+ {
+  "termino": "macollaje",
+  "simple": "Cuando una planta de trigo o pasto saca nuevos tallos desde su base.",
+  "tecnica": "Emisión de tallos secundarios o macollos desde las yemas basales de gramíneas, que determina el número potencial de espigas y la capacidad de cubrir el suelo.",
+  "ingles": "tillering",
+  "confundir": "Con ramificación de ramas: el macollo nace desde la base de la planta, no desde el tallo aéreo.",
+  "bloques": [
+   "B23",
+   "B30"
+  ]
+ },
+ {
+  "termino": "madurez fenólica",
+  "simple": "Cuando la piel y las semillas de la uva tienen sus sabores y colores en el mejor punto.",
+  "tecnica": "Estado de evolución de antocianinas, taninos y aromas en hollejos y semillas, complementario de la madurez tecnológica, determinante de la calidad de los vinos tintos.",
+  "confundir": "Con madurez tecnológica: la tecnológica mide azúcares y acidez.",
+  "ingles": "phenolic ripeness",
+  "bloques": [
+   "B28"
+  ]
+ },
+ {
+  "termino": "madurez fisiológica",
+  "simple": "El momento en que la fruta o el grano completó su desarrollo, aunque no esté listo para comerse.",
+  "tecnica": "Estado de desarrollo en el que el órgano ha completado su crecimiento y puede continuar la maduración tras la cosecha, distinto del punto óptimo de consumo.",
+  "confundir": "Con madurez de consumo: la de consumo es cuando el producto tiene sus mejores características para comer.",
+  "ingles": "physiological maturity",
+  "bloques": [
+   "B38"
+  ]
+ },
+ {
+  "termino": "maleza perenne",
+  "simple": "Una maleza que vive muchos años y rebrota desde raíces o tallos subterráneos.",
+  "tecnica": "Especie que persiste más de dos años y se propaga por estructuras vegetativas como rizomas, estolones o bulbos, como la chépica o la correhuela, difícil de controlar mecánicamente.",
+  "ingles": "perennial weed",
+  "confundir": "Con maleza anual: la anual completa su ciclo en un año y se propaga solo por semilla.",
+  "bloques": [
+   "B36"
+  ]
+ },
+ {
+  "termino": "malla antigranizo",
+  "simple": "Una red que protege a los frutales de las piedras de granizo.",
+  "tecnica": "Red de polietileno tendida sobre huertos para reducir daños por granizo y, según su color y densidad, también por radiación excesiva y golpe de sol.",
+  "ingles": "anti-hail net",
+  "bloques": [
+   "B26",
+   "B21"
+  ]
+ },
+ {
+  "termino": "maltería",
+  "simple": "La industria que hace germinar cebada para producir malta para cerveza.",
+  "tecnica": "Proceso de germinación controlada y secado de granos, principalmente cebada, para desarrollar enzimas y producir malta; exige calidad de grano en proteína, calibre y germinación.",
+  "ingles": "malting",
+  "confundir": "Con cervecería: la maltería produce la malta; la cervecería la usa para elaborar cerveza.",
+  "bloques": [
+   "B23"
+  ]
+ },
+ {
+  "termino": "manejo integrado de plagas",
+  "simple": "Combinar distintas formas de control y usar productos químicos solo cuando hace falta.",
+  "tecnica": "Estrategia que combina monitoreo, umbrales y métodos culturales, biológicos, físicos y químicos para mantener plagas bajo niveles de daño minimizando riesgos para personas y ambiente.",
+  "ingles": "integrated pest management (IPM)",
+  "bloques": [
+   "B34"
+  ]
+ },
+ {
+  "termino": "maqui",
+  "simple": "Un arbusto nativo de Chile que da bayas moradas muy oscuras.",
+  "tecnica": "Especie nativa (Aristotelia chilensis) de frutos ricos en antocianinas, recolectada de poblaciones silvestres y en domesticación incipiente, con interés para alimentos funcionales.",
+  "ingles": "maqui berry",
+  "bloques": [
+   "B27"
+  ]
+ },
+ {
+  "termino": "marco de plantación",
+  "simple": "La distancia entre plantas y entre hileras en un cultivo.",
+  "tecnica": "Disposición espacial de las plantas definida por la distancia sobre la hilera y entre hileras, que determina densidad, competencia, mecanización y productividad.",
+  "ingles": "planting pattern",
+  "confundir": "Con densidad de plantación: el marco describe las distancias; la densidad, el número de plantas por superficie.",
+  "bloques": [
+   "B37",
+   "B26"
+  ]
+ },
+ {
+  "termino": "mastitis",
+  "simple": "Una infección de la ubre de la vaca u otros animales que producen leche.",
+  "tecnica": "Inflamación de la glándula mamaria, generalmente de origen bacteriano, que reduce la producción y calidad de la leche y se detecta por recuento de células somáticas y signos clínicos.",
+  "ingles": "mastitis",
+  "confundir": "Con leche de mala calidad por mal ordeño: la mastitis es una enfermedad de la ubre, aunque ambas se relacionan.",
+  "bloques": [
+   "B33"
+  ]
+ },
+ {
+  "termino": "materia seca",
+  "simple": "Lo que queda de un alimento o forraje si le sacamos toda el agua.",
+  "tecnica": "Fracción de un forraje o alimento que permanece tras eliminar el agua, base de cálculo para rendimiento, raciones y composición nutritiva.",
+  "ingles": "dry matter",
+  "confundir": "Con alimento seco: todo forraje, incluso el verde, tiene una fracción de materia seca.",
+  "bloques": [
+   "B30",
+   "B33"
+  ]
+ },
+ {
+  "termino": "mejoramiento genético animal",
+  "simple": "Elegir los mejores animales como padres para que las crías sean mejores.",
+  "tecnica": "Selección y apareamiento planificados basados en registros productivos y valores genéticos estimados para mejorar caracteres de interés en las generaciones siguientes.",
+  "ingles": "animal breeding",
+  "bloques": [
+   "B33"
+  ]
+ },
+ {
+  "termino": "merma de cosecha",
+  "simple": "La parte del producto que se pierde o se descarta entre la cosecha y la venta.",
+  "tecnica": "Pérdida cuantitativa o cualitativa de producto por daños, descarte, deshidratación o deterioro en las etapas de cosecha, acondicionamiento y transporte.",
+  "ingles": "shrinkage (postharvest loss)",
+  "bloques": [
+   "B38"
+  ]
+ },
+ {
+  "termino": "metamorfosis",
+  "simple": "El cambio de forma que tienen muchos insectos al crecer, como de larva a mariposa.",
+  "tecnica": "Proceso de desarrollo de insectos con cambios morfológicos entre estados, completa (huevo, larva, pupa, adulto) o incompleta (huevo, ninfa, adulto).",
+  "ingles": "metamorphosis",
+  "bloques": [
+   "B34"
+  ]
+ },
+ {
+  "termino": "meteorismo",
+  "simple": "Una hinchazón peligrosa del estómago de vacas u ovejas por comer mucho trébol o alfalfa tierna.",
+  "tecnica": "Acumulación anormal de gases en el rumen, frecuentemente espumosa, asociada al consumo de leguminosas tiernas; constituye una emergencia que requiere atención veterinaria.",
+  "ingles": "bloat",
+  "bloques": [
+   "B30",
+   "B33"
+  ]
+ },
+ {
+  "termino": "mildiu",
+  "simple": "Una enfermedad que causa manchas en las hojas y un moho por debajo, con clima húmedo.",
+  "tecnica": "Enfermedad causada por oomicetos, como Plasmopara viticola o Phytophthora infestans, que produce manchas foliares y esporulación en el envés con agua libre y temperaturas moderadas.",
+  "ingles": "downy mildew",
+  "bloques": [
+   "B35"
+  ]
+ },
+ {
+  "termino": "modelo epidemiológico",
+  "simple": "Un cálculo que usa el clima para avisar cuándo puede aparecer una enfermedad.",
+  "tecnica": "Modelo que relaciona variables climáticas, fenología y biología del patógeno para estimar el riesgo de infección o desarrollo epidémico y apoyar decisiones de manejo.",
+  "ingles": "disease forecasting model",
+  "bloques": [
+   "B35"
+  ]
+ },
+ {
+  "termino": "modo de acción",
+  "simple": "La forma en que un plaguicida actúa dentro del organismo que controla.",
+  "tecnica": "Mecanismo bioquímico o fisiológico mediante el cual una sustancia afecta a la plaga, clasificado en grupos por comités internacionales para gestionar la resistencia.",
+  "ingles": "mode of action",
+  "confundir": "Con ingrediente activo: distintos ingredientes activos pueden compartir un mismo modo de acción.",
+  "bloques": [
+   "B34",
+   "B35",
+   "B36"
+  ]
+ },
+ {
+  "termino": "monitoreo de plagas",
+  "simple": "Revisar el cultivo de forma ordenada para saber qué plagas hay y cuántas.",
+  "tecnica": "Observación periódica y estandarizada de plagas y enemigos naturales mediante muestreos y trampas, registrada para decidir intervenciones con base en umbrales.",
+  "ingles": "pest monitoring",
+  "bloques": [
+   "B34"
+  ]
+ },
+ {
+  "termino": "monogástrico",
+  "simple": "Un animal con un solo estómago simple, como el cerdo o la gallina.",
+  "tecnica": "Animal con estómago simple y digestión principalmente enzimática, con capacidad limitada para aprovechar fibra, como cerdos, aves y conejos.",
+  "ingles": "monogastric animal",
+  "bloques": [
+   "B33"
+  ]
+ },
+ {
+  "termino": "mosca de la fruta",
+  "simple": "Moscas que ponen huevos dentro de las frutas, cuya presencia Chile vigila mucho.",
+  "tecnica": "Dípteros de la familia Tephritidae, como Ceratitis capitata, cuyas larvas se desarrollan en frutos; Chile mantiene un sistema nacional de vigilancia y erradicación para proteger sus exportaciones.",
+  "ingles": "fruit fly",
+  "bloques": [
+   "B34"
+  ]
+ },
+ {
+  "termino": "murta",
+  "simple": "Un arbusto nativo del sur de Chile con frutos rojos aromáticos, también llamado murtilla.",
+  "tecnica": "Especie nativa (Ugni molinae) de frutos aromáticos usados en postres y licores, con programas de domesticación y selección en el centro-sur de Chile.",
+  "ingles": "Chilean guava",
+  "bloques": [
+   "B27"
+  ]
+ },
+ {
+  "termino": "nematodo fitoparásito",
+  "simple": "Un gusano microscópico del suelo que ataca las raíces.",
+  "tecnica": "Nematodo con estilete que se alimenta de tejidos vegetales, como Meloidogyne formador de agallas, que reduce absorción y favorece otros patógenos.",
+  "confundir": "Con nematodo de vida libre: el de vida libre se alimenta de microbios y es parte de un suelo sano.",
+  "ingles": "plant-parasitic nematode",
+  "bloques": [
+   "B35"
+  ]
+ },
+ {
+  "termino": "nódulo radical",
+  "simple": "Una bolita en las raíces de las leguminosas donde viven bacterias que fijan nitrógeno.",
+  "tecnica": "Estructura formada en la raíz de leguminosas por infección de rizobios, en la que ocurre la fijación biológica de nitrógeno; un interior rosado indica actividad.",
+  "ingles": "root nodule",
+  "bloques": [
+   "B24"
+  ]
+ },
+ {
+  "termino": "oleaginosa",
+  "simple": "Una planta que se cultiva para sacarle aceite de sus semillas.",
+  "tecnica": "Especie cultivada por el alto contenido de lípidos de sus semillas o frutos, como raps, girasol, soya, maní, linaza y camelina, destinada a aceite, harinas proteicas y usos industriales.",
+  "ingles": "oilseed crop",
+  "confundir": "Con leguminosa: algunas especies son ambas cosas, como la soya y el maní, pero son categorías distintas.",
+  "bloques": [
+   "B24"
+  ]
+ },
+ {
+  "termino": "oomiceto",
+  "simple": "Un organismo parecido a un hongo que ama la humedad y causa pudriciones.",
+  "tecnica": "Microorganismo filamentoso no fúngico de pared celulósica, como Phytophthora o los mildius, favorecido por agua libre y que causa pudriciones radicales y tizones.",
+  "confundir": "Con hongo verdadero: aunque se parecen, los oomicetos pertenecen a otro grupo biológico.",
+  "ingles": "oomycete",
+  "bloques": [
+   "B35"
+  ]
+ },
+ {
+  "termino": "oídio",
+  "simple": "Una enfermedad que cubre las hojas de un polvo blanco.",
+  "tecnica": "Enfermedad causada por hongos de la familia Erysiphaceae que forman micelio superficial blanquecino sobre órganos verdes, favorecida por humedad ambiental moderada sin agua libre.",
+  "confundir": "Con mildiu: el mildiu lo causan oomicetos y necesita agua libre.",
+  "ingles": "powdery mildew",
+  "bloques": [
+   "B35"
+  ]
+ },
+ {
+  "termino": "palto",
+  "simple": "El árbol que da la palta.",
+  "tecnica": "Frutal subtropical perenne (Persea americana) muy sensible a la asfixia radical, a la salinidad y a las heladas, cultivado en laderas de Valparaíso, Coquimbo y la Región Metropolitana.",
+  "ingles": "avocado tree",
+  "confundir": "Con palta: el palto es el árbol; la palta, su fruto.",
+  "bloques": [
+   "B27"
+  ]
+ },
+ {
+  "termino": "papa semilla",
+  "simple": "Papas sanas y certificadas que se guardan para plantar, no para comer.",
+  "tecnica": "Tubérculo destinado a la propagación del cultivo de papa, producido bajo control sanitario y de certificación para limitar la transmisión de virus, bacterias y plagas cuarentenarias.",
+  "ingles": "seed potato",
+  "bloques": [
+   "B25"
+  ]
+ },
+ {
+  "termino": "parasitoide",
+  "simple": "Un insecto que pone sus huevos dentro de otro, y sus larvas terminan matándolo.",
+  "tecnica": "Insecto, generalmente avispa o mosca, cuyas larvas se desarrollan a expensas de un único hospedero al que finalmente matan; agente importante de control biológico.",
+  "confundir": "Con parásito: el parásito habitualmente no mata a su hospedero.",
+  "ingles": "parasitoid",
+  "bloques": [
+   "B34"
+  ]
+ },
+ {
+  "termino": "parasitosis",
+  "simple": "Cuando un animal tiene parásitos dentro o fuera del cuerpo, como gusanos o garrapatas.",
+  "tecnica": "Infestación por parásitos internos (nematodos, trematodos como Fasciola hepatica) o externos (garrapatas, piojos, sarna), cuyo control se basa en diagnóstico y manejo integrado con supervisión veterinaria.",
+  "ingles": "parasitic disease",
+  "bloques": [
+   "B33"
+  ]
+ },
+ {
+  "termino": "parrón",
+  "simple": "Una forma de conducir la vid sobre un techo de alambres, alto y horizontal.",
+  "tecnica": "Sistema de conducción de vid en que la canopia se dispone sobre un emparrado horizontal elevado, típico de la uva de mesa y de producciones pisqueras en Chile.",
+  "confundir": "Con espaldera: en espaldera la canopia se dispone en un plano vertical.",
+  "ingles": "overhead trellis (pergola)",
+  "bloques": [
+   "B28"
+  ]
+ },
+ {
+  "termino": "pastoreo rotativo",
+  "simple": "Mover a los animales de un potrero a otro para que el pasto descanse y vuelva a crecer.",
+  "tecnica": "Sistema de pastoreo que divide la superficie en potreros utilizados secuencialmente con períodos de ocupación y descanso definidos según el crecimiento de la pradera.",
+  "confundir": "Con pastoreo continuo: en el continuo los animales permanecen siempre en el mismo potrero.",
+  "ingles": "rotational grazing",
+  "bloques": [
+   "B30"
+  ]
+ },
+ {
+  "termino": "período crítico de competencia",
+  "simple": "El tiempo en que el cultivo más sufre si hay malezas.",
+  "tecnica": "Intervalo del ciclo del cultivo durante el cual la presencia de malezas reduce significativamente el rendimiento, y en el que el control es más necesario.",
+  "ingles": "critical period of weed control",
+  "bloques": [
+   "B36"
+  ]
+ },
+ {
+  "termino": "período de carencia",
+  "simple": "Los días que hay que esperar después de aplicar un plaguicida antes de cosechar.",
+  "tecnica": "Intervalo mínimo entre la última aplicación de un plaguicida y la cosecha, establecido en la etiqueta para que los residuos no superen los límites permitidos.",
+  "confundir": "Con período de reingreso: el de reingreso protege a las personas que vuelven a entrar al cultivo.",
+  "ingles": "pre-harvest interval",
+  "bloques": [
+   "B34",
+   "B36"
+  ]
+ },
+ {
+  "termino": "período de resguardo",
+  "simple": "El tiempo que hay que esperar después de dar un remedio a un animal antes de usar su leche o su carne.",
+  "tecnica": "Intervalo obligatorio entre la última administración de un medicamento veterinario y el aprovechamiento de leche, carne, huevos o miel, definido en el registro del producto.",
+  "ingles": "withdrawal period",
+  "confundir": "Con período de carencia: el de resguardo se aplica a medicamentos veterinarios; el de carencia, a plaguicidas en cultivos.",
+  "bloques": [
+   "B33"
+  ]
+ },
+ {
+  "termino": "peso del hectolitro",
+  "simple": "Cuánto pesa un volumen fijo de grano; indica si el grano está bien lleno.",
+  "tecnica": "Masa de grano contenida en un volumen de cien litros, indicador comercial de llenado, densidad y sanidad del grano usado en la clasificación de cereales.",
+  "ingles": "test weight",
+  "confundir": "Con peso de mil granos: este mide el tamaño de cada grano, no la densidad del volumen.",
+  "bloques": [
+   "B23"
+  ]
+ },
+ {
+  "termino": "plaga",
+  "simple": "Un animal, como un insecto, que daña los cultivos en cantidad suficiente para causar pérdidas.",
+  "tecnica": "Organismo, especialmente artrópodo, nematodo, molusco o vertebrado, cuya población causa daño económico a cultivos, productos almacenados o animales.",
+  "confundir": "Con insecto benéfico: muchos insectos presentes en un cultivo no son plagas.",
+  "ingles": "pest",
+  "bloques": [
+   "B34"
+  ]
+ },
+ {
+  "termino": "plaga de granos almacenados",
+  "simple": "Insectos como gorgojos y polillas que se comen los granos guardados.",
+  "tecnica": "Artrópodos que infestan granos y productos almacenados, como gorgojos y polillas, favorecidos por humedad y temperatura, que se previenen con limpieza, secado y control del almacenamiento.",
+  "ingles": "stored-grain pest",
+  "bloques": [
+   "B34",
+   "B23"
+  ]
+ },
+ {
+  "termino": "plaguicida",
+  "simple": "Un producto que se usa para matar o controlar plagas, malezas u hongos.",
+  "tecnica": "Sustancia o mezcla autorizada destinada a prevenir, destruir o controlar plagas, malezas o enfermedades; su uso legal se rige estrictamente por la etiqueta y la normativa vigente.",
+  "ingles": "pesticide",
+  "confundir": "Con fertilizante foliar: el fertilizante nutre a la planta; el plaguicida controla organismos dañinos.",
+  "bloques": [
+   "B34",
+   "B36"
+  ]
+ },
+ {
+  "termino": "plan de manejo de bosque predial",
+  "simple": "Un documento que dice cómo se va a cuidar y aprovechar un bosque.",
+  "tecnica": "Instrumento técnico que planifica la gestión de un bosque o plantación, incluyendo cortas, regeneración y protección, exigido para intervenciones y elaborado por profesionales habilitados.",
+  "ingles": "forest management plan",
+  "bloques": [
+   "B31"
+  ]
+ },
+ {
+  "termino": "planta medicinal",
+  "simple": "Una planta que se usa tradicionalmente para cuidar la salud, como el boldo o la manzanilla.",
+  "tecnica": "Especie con compuestos de uso terapéutico tradicional o reconocido, cuya producción y comercialización exige identificación botánica, control de calidad e inocuidad y cumplimiento de normativa sanitaria.",
+  "ingles": "medicinal plant",
+  "bloques": [
+   "B29"
+  ]
+ },
+ {
+  "termino": "planta tóxica para el ganado",
+  "simple": "Una planta que enferma o mata a los animales si la comen.",
+  "tecnica": "Especie vegetal con compuestos como alcaloides, glucósidos cianogénicos o nitratos que provocan intoxicación al ser consumida por el ganado, como el chamico o la cicuta.",
+  "ingles": "poisonous plant (livestock)",
+  "bloques": [
+   "B30",
+   "B36"
+  ]
+ },
+ {
+  "termino": "plantación de alta densidad",
+  "simple": "Un huerto con muchos árboles pequeños plantados juntos.",
+  "tecnica": "Sistema de plantación con muchas plantas por superficie sobre portainjertos de bajo vigor y conducción en ejes o muros frutales, que busca precocidad y mecanización.",
+  "ingles": "high-density planting",
+  "bloques": [
+   "B26"
+  ]
+ },
+ {
+  "termino": "poda en verde",
+  "simple": "Cortar o despuntar brotes y hojas mientras la planta está creciendo.",
+  "tecnica": "Conjunto de labores sobre órganos herbáceos en temporada, como desbrote, despunte y deshoje, para equilibrar vigor, exposición de racimos y aireación.",
+  "confundir": "Con poda seca: la seca se hace en invierno sobre madera.",
+  "ingles": "summer pruning",
+  "bloques": [
+   "B28"
+  ]
+ },
+ {
+  "termino": "polilla del racimo de la vid",
+  "simple": "Una polilla cuyas larvas dañan los racimos de uva.",
+  "tecnica": "Lepidóptero (Lobesia botrana) plaga de la vid y otros hospederos, sujeta a un programa oficial de control en Chile por su relevancia comercial y cuarentenaria.",
+  "ingles": "European grapevine moth",
+  "bloques": [
+   "B34"
+  ]
+ },
+ {
+  "termino": "polinizante",
+  "simple": "Un árbol de otra variedad que se planta para dar polen a la variedad principal.",
+  "tecnica": "Variedad compatible y de floración coincidente plantada entre la variedad principal para asegurar polinización cruzada en especies autoincompatibles como cerezo, almendro o manzano.",
+  "ingles": "pollinizer",
+  "confundir": "Con polinizador: el polinizante es una variedad de planta; el polinizador es el animal que transporta el polen.",
+  "bloques": [
+   "B26",
+   "B27"
+  ]
+ },
+ {
+  "termino": "pradera",
+  "simple": "Un terreno cubierto de pastos y tréboles donde come el ganado.",
+  "tecnica": "Comunidad vegetal herbácea, natural o sembrada, compuesta por gramíneas, leguminosas y otras especies, utilizada para pastoreo o corte de forraje.",
+  "ingles": "pasture (grassland)",
+  "confundir": "Con potrero: el potrero es la división cercada del terreno; la pradera es la vegetación que lo cubre.",
+  "bloques": [
+   "B30"
+  ]
+ },
+ {
+  "termino": "predio",
+  "simple": "Un terreno agrícola con sus límites, que pertenece a alguien o que alguien trabaja.",
+  "tecnica": "Unidad territorial de producción agrícola con límites definidos y uno o varios titulares, en la que se organizan recursos, infraestructura y actividades productivas.",
+  "ingles": "farm (property)",
+  "confundir": "Con rol de avalúo: el rol es la identificación tributaria del predio, no el predio mismo.",
+  "bloques": [
+   "B37"
+  ]
+ },
+ {
+  "termino": "procedimiento operativo estandarizado",
+  "simple": "Una guía escrita paso a paso para hacer una tarea siempre de la misma forma segura.",
+  "tecnica": "Documento que describe de forma detallada y verificable la ejecución de una tarea rutinaria, sus responsables, controles y registros.",
+  "ingles": "standard operating procedure (SOP)",
+  "bloques": [
+   "B37"
+  ]
+ },
+ {
+  "termino": "producción escalonada",
+  "simple": "Sembrar de a poco en distintas fechas para cosechar sin parar.",
+  "tecnica": "Programación de siembras o trasplantes sucesivos de un mismo cultivo para obtener cosechas continuas y abastecer el mercado con regularidad.",
+  "ingles": "staggered planting",
+  "confundir": "Con rotación: la escalonada repite el mismo cultivo en fechas sucesivas.",
+  "bloques": [
+   "B25"
+  ]
+ },
+ {
+  "termino": "producto forestal no maderero",
+  "simple": "Algo útil del bosque que no es madera, como hongos, frutos o hierbas.",
+  "tecnica": "Bien de origen biológico distinto de la madera obtenido de bosques y matorrales, como frutos, hongos, plantas medicinales, fibras o miel, cuyo aprovechamiento requiere manejo sostenible.",
+  "ingles": "non-timber forest product",
+  "bloques": [
+   "B30",
+   "B31"
+  ]
+ },
+ {
+  "termino": "pseudocereal",
+  "simple": "Una planta que da semillas parecidas a granos, pero que no es un pasto, como la quinoa.",
+  "tecnica": "Especie dicotiledónea de semillas amiláceas usadas como cereales, como quinoa, amaranto y trigo sarraceno, con perfiles proteicos de alto valor nutricional.",
+  "ingles": "pseudocereal",
+  "bloques": [
+   "B23"
+  ]
+ },
+ {
+  "termino": "purín",
+  "simple": "El estiércol líquido de los animales, mezclado con orina y agua.",
+  "tecnica": "Mezcla líquida o semilíquida de deyecciones animales y agua de lavado, rica en nitrógeno amoniacal, que requiere almacenamiento y aplicación controlados para evitar contaminación.",
+  "ingles": "slurry",
+  "bloques": [
+   "B32"
+  ]
+ },
+ {
+  "termino": "quinoa",
+  "simple": "Una planta andina con semillas muy nutritivas que se cocinan como un grano.",
+  "tecnica": "Pseudocereal andino (Chenopodium quinoa) tolerante a salinidad y sequía, con ecotipos chilenos del altiplano y de la costa centro-sur; sus semillas contienen saponinas que se eliminan antes del consumo.",
+  "ingles": "quinoa",
+  "bloques": [
+   "B23"
+  ]
+ },
+ {
+  "termino": "ración balanceada",
+  "simple": "La mezcla de alimentos que cubre lo que un animal necesita comer.",
+  "tecnica": "Combinación de alimentos que satisface los requerimientos de energía, proteína, minerales y vitaminas de un animal según especie, etapa y producción, formulada con apoyo profesional.",
+  "ingles": "balanced ration",
+  "bloques": [
+   "B32",
+   "B33"
+  ]
+ },
+ {
+  "termino": "raleo de frutos",
+  "simple": "Sacar algunos frutos chicos para que los que quedan crezcan más grandes y mejores.",
+  "tecnica": "Eliminación manual, mecánica o química autorizada de flores o frutos para regular la carga, mejorar calibre y calidad y evitar la alternancia productiva.",
+  "ingles": "fruit thinning",
+  "confundir": "Con poda: la poda corta madera; el raleo elimina flores o frutos.",
+  "bloques": [
+   "B26"
+  ]
+ },
+ {
+  "termino": "raleo forestal",
+  "simple": "Sacar algunos árboles para que los que quedan crezcan mejor.",
+  "tecnica": "Corta intermedia que reduce la densidad del rodal para concentrar el crecimiento en árboles seleccionados y mejorar su vigor y calidad.",
+  "ingles": "forest thinning",
+  "confundir": "Con tala rasa: el raleo extrae parte de los árboles; la tala rasa corta todo el rodal.",
+  "bloques": [
+   "B31"
+  ]
+ },
+ {
+  "termino": "receso invernal",
+  "simple": "El descanso que toman los frutales en invierno, cuando pierden las hojas.",
+  "tecnica": "Estado de dormancia de las yemas de frutales de hoja caduca que solo se supera tras acumular frío invernal suficiente y luego calor para la brotación.",
+  "ingles": "winter dormancy",
+  "confundir": "Con muerte de la planta: en receso la planta está viva, aunque no tenga hojas.",
+  "bloques": [
+   "B26"
+  ]
+ },
+ {
+  "termino": "recuento de células somáticas",
+  "simple": "Un análisis de la leche que indica si la ubre está sana.",
+  "tecnica": "Número de células, principalmente leucocitos, por unidad de volumen de leche; indicador de la salud mamaria y de la calidad higiénica en el pago de la leche.",
+  "ingles": "somatic cell count",
+  "bloques": [
+   "B33"
+  ]
+ },
+ {
+  "termino": "resistencia a plaguicidas",
+  "simple": "Cuando una plaga deja de morir con un producto que antes la controlaba.",
+  "tecnica": "Cambio heredable en la sensibilidad de una población a un plaguicida, seleccionado por su uso repetido, que reduce la eficacia del producto en condiciones de uso autorizado.",
+  "ingles": "pesticide resistance",
+  "bloques": [
+   "B34",
+   "B35"
+  ]
+ },
+ {
+  "termino": "resistencia antimicrobiana",
+  "simple": "Cuando los microbios dejan de responder a los antibióticos por usarlos mal.",
+  "tecnica": "Capacidad de microorganismos de sobrevivir a antimicrobianos que antes eran eficaces, favorecida por su uso inadecuado en medicina humana y veterinaria; abordada con el enfoque Una Salud.",
+  "ingles": "antimicrobial resistance",
+  "bloques": [
+   "B33"
+  ]
+ },
+ {
+  "termino": "resistencia varietal",
+  "simple": "Cuando una variedad de planta no se enferma o se enferma menos.",
+  "tecnica": "Capacidad genética de un cultivar para limitar la infección o el desarrollo de un patógeno, que puede ser vertical (específica) o horizontal (parcial y más durable).",
+  "ingles": "varietal resistance",
+  "bloques": [
+   "B35"
+  ]
+ },
+ {
+  "termino": "rizobio",
+  "simple": "Una bacteria que vive en las raíces de las leguminosas y les da nitrógeno del aire.",
+  "tecnica": "Bacteria del suelo de géneros como Rhizobium y Bradyrhizobium que forma nódulos en raíces de leguminosas y fija nitrógeno atmosférico en simbiosis específica con cada especie.",
+  "ingles": "rhizobium",
+  "confundir": "Con micorriza: el rizobio es una bacteria que fija nitrógeno; la micorriza es un hongo que ayuda a absorber fósforo y agua.",
+  "bloques": [
+   "B24"
+  ]
+ },
+ {
+  "termino": "roya",
+  "simple": "Una enfermedad que llena las hojas de puntitos de color óxido.",
+  "tecnica": "Enfermedad causada por hongos del orden Pucciniales que forman pústulas de esporas de color anaranjado a pardo, importante en cereales, frutales y ornamentales.",
+  "ingles": "rust",
+  "confundir": "Con oxidación del metal: el nombre alude solo al color de las pústulas.",
+  "bloques": [
+   "B35",
+   "B23"
+  ]
+ },
+ {
+  "termino": "rumen",
+  "simple": "La parte más grande del estómago de una vaca, donde los microbios digieren el pasto.",
+  "tecnica": "Primer y mayor compartimento del estómago de los rumiantes, donde una comunidad microbiana fermenta la fibra y produce ácidos grasos volátiles, proteína microbiana y gases.",
+  "ingles": "rumen",
+  "bloques": [
+   "B33"
+  ]
+ },
+ {
+  "termino": "rumiante",
+  "simple": "Un animal que vuelve a masticar lo que come, como la vaca o la oveja.",
+  "tecnica": "Mamífero herbívoro con estómago compuesto de cuatro compartimentos, donde la fermentación microbiana en el rumen permite digerir fibra vegetal, como bovinos, ovinos y caprinos.",
+  "confundir": "Con monogástrico: el monogástrico, como el cerdo, tiene un estómago simple.",
+  "ingles": "ruminant",
+  "bloques": [
+   "B32",
+   "B33"
+  ]
+ },
+ {
+  "termino": "signo",
+  "simple": "Algo del propio microbio que se ve en la planta, como un polvo blanco de hongo.",
+  "tecnica": "Presencia visible del patógeno o sus estructuras en el tejido afectado, como micelio, esporas, picnidios o exudado bacteriano, útil para el diagnóstico.",
+  "ingles": "sign (pathology)",
+  "bloques": [
+   "B35"
+  ]
+ },
+ {
+  "termino": "silvicultura",
+  "simple": "El arte y la ciencia de cuidar y manejar los bosques.",
+  "tecnica": "Disciplina que dirige el establecimiento, composición, crecimiento y regeneración de bosques mediante intervenciones como raleos, podas y cortas para objetivos productivos y de conservación.",
+  "ingles": "silviculture",
+  "confundir": "Con explotación forestal: la silvicultura incluye regenerar y cuidar el bosque, no solo cortarlo.",
+  "bloques": [
+   "B31",
+   "B30"
+  ]
+ },
+ {
+  "termino": "sistema de conducción",
+  "simple": "La forma en que se ordenan las ramas de los frutales, como en un muro o en un vaso.",
+  "tecnica": "Arquitectura del árbol o la planta definida por poda y estructuras de soporte (vaso, eje central, espaldera, parrón), que condiciona intercepción de luz, mecanización y calidad.",
+  "ingles": "training system",
+  "bloques": [
+   "B26",
+   "B28"
+  ]
+ },
+ {
+  "termino": "sistema silvopastoril",
+  "simple": "Un campo donde hay árboles, pasto y animales juntos.",
+  "tecnica": "Sistema agroforestal que combina deliberadamente árboles, forraje y ganado en la misma unidad, buscando sombra, abrigo, diversificación de productos y mejor uso del suelo.",
+  "ingles": "silvopastoral system",
+  "confundir": "Con plantación forestal pastoreada ocasionalmente: el silvopastoril se diseña para integrar ambos usos.",
+  "bloques": [
+   "B30"
+  ]
+ },
+ {
+  "termino": "solanácea",
+  "simple": "La familia del tomate, la papa, el pimiento y la berenjena.",
+  "tecnica": "Familia botánica que incluye tomate, papa, pimiento, ají y berenjena, con plagas y enfermedades comunes que hacen necesarias rotaciones con otras familias.",
+  "ingles": "solanaceous crop",
+  "bloques": [
+   "B25"
+  ]
+ },
+ {
+  "termino": "síntoma",
+  "simple": "El cambio que se ve en la planta enferma, como hojas amarillas o manchas.",
+  "tecnica": "Alteración visible de la planta como respuesta a una enfermedad o daño, como clorosis, necrosis, marchitez o deformaciones.",
+  "confundir": "Con signo: el signo es la estructura visible del propio patógeno, como esporas o micelio.",
+  "ingles": "symptom",
+  "bloques": [
+   "B35"
+  ]
+ },
+ {
+  "termino": "sólidos solubles",
+  "simple": "El azúcar y otras sustancias disueltas en el jugo de una fruta.",
+  "tecnica": "Contenido de compuestos solubles, principalmente azúcares, en el jugo de frutos, medido con refractómetro en grados Brix como índice de madurez y calidad.",
+  "ingles": "soluble solids (°Brix)",
+  "confundir": "Con dulzor percibido: el sabor depende también de la acidez y los aromas.",
+  "bloques": [
+   "B38"
+  ]
+ },
+ {
+  "termino": "terroir",
+  "simple": "Todo lo del lugar que influye en el sabor de un vino: suelo, clima y forma de trabajar.",
+  "tecnica": "Concepto que integra suelo, clima, relieve, material vegetal y prácticas humanas de un territorio delimitado como determinantes del carácter de sus productos, especialmente del vino.",
+  "ingles": "terroir",
+  "confundir": "Con denominación de origen: el terroir es un concepto agronómico y cultural; la denominación es una figura legal.",
+  "bloques": [
+   "B28"
+  ]
+ },
+ {
+  "termino": "tipo forestal",
+  "simple": "Un grupo de bosques que se parecen por los árboles que dominan.",
+  "tecnica": "Agrupación de bosques definida por las especies arbóreas dominantes y su ecología, como roble-raulí-coigüe o siempreverde, usada en la clasificación oficial del bosque nativo chileno.",
+  "ingles": "forest type",
+  "bloques": [
+   "B31"
+  ]
+ },
+ {
+  "termino": "trampa de feromona",
+  "simple": "Una trampa que atrae a los insectos con un olor que imita a su pareja.",
+  "tecnica": "Dispositivo con feromona sexual sintética que captura machos de una especie, utilizado para detectar presencia, seguir vuelos y apoyar decisiones de manejo.",
+  "ingles": "pheromone trap",
+  "bloques": [
+   "B34"
+  ]
+ },
+ {
+  "termino": "trashumancia",
+  "simple": "Mover el ganado o las colmenas de una zona a otra según la estación.",
+  "tecnica": "Desplazamiento estacional de ganado o colmenas entre zonas de distinta altitud o floración para aprovechar recursos forrajeros o melíferos, como las veranadas cordilleranas.",
+  "ingles": "transhumance",
+  "bloques": [
+   "B32",
+   "B33"
+  ]
+ },
+ {
+  "termino": "trazabilidad",
+  "simple": "Poder seguir el camino de un producto desde el campo hasta la mesa.",
+  "tecnica": "Capacidad de rastrear un alimento, animal o insumo a través de las etapas de producción, procesamiento y distribución mediante registros e identificación.",
+  "ingles": "traceability",
+  "confundir": "Con certificación: la trazabilidad permite seguir el producto; la certificación verifica el cumplimiento de un estándar.",
+  "bloques": [
+   "B38",
+   "B33"
+  ]
+ },
+ {
+  "termino": "trigo candeal",
+  "simple": "Un trigo de grano duro que se usa para hacer fideos.",
+  "tecnica": "Trigo duro (Triticum durum) de grano vítreo y alto contenido proteico, utilizado principalmente en sémolas y pastas, con requerimientos de calidad industrial específicos.",
+  "confundir": "Con trigo panadero: el panadero (Triticum aestivum) se usa para harinas de pan.",
+  "ingles": "durum wheat",
+  "bloques": [
+   "B23"
+  ]
+ },
+ {
+  "termino": "triángulo de la enfermedad",
+  "simple": "Para que una planta se enferme deben juntarse tres cosas: la planta susceptible, el microbio y el ambiente favorable.",
+  "tecnica": "Modelo que establece que una enfermedad vegetal ocurre por la interacción de un hospedero susceptible, un patógeno virulento y un ambiente favorable durante un tiempo suficiente.",
+  "ingles": "disease triangle",
+  "bloques": [
+   "B35"
+  ]
+ },
+ {
+  "termino": "tuberización",
+  "simple": "Cuando la planta de papa forma sus papas bajo tierra.",
+  "tecnica": "Proceso fisiológico de formación de tubérculos en estolones, regulado por fotoperíodo, temperatura, nitrógeno y hormonas, que determina número y tamaño de tubérculos.",
+  "ingles": "tuberization",
+  "confundir": "Con bulbificación: el tubérculo es un tallo engrosado; el bulbo está formado por hojas modificadas.",
+  "bloques": [
+   "B25"
+  ]
+ },
+ {
+  "termino": "umbral económico",
+  "simple": "El nivel de plaga a partir del cual conviene intervenir porque el daño costaría más que controlarla.",
+  "tecnica": "Densidad de plaga en la que debe aplicarse una medida de control para evitar que la población alcance el nivel de daño económico.",
+  "confundir": "Con nivel de daño económico: el nivel de daño es la densidad que causa pérdidas iguales al costo del control.",
+  "ingles": "economic threshold",
+  "bloques": [
+   "B34"
+  ]
+ },
+ {
+  "termino": "unidad animal",
+  "simple": "Una medida para comparar animales de distinto tamaño según lo que comen.",
+  "tecnica": "Unidad de equivalencia que expresa el consumo de forraje de distintas especies y categorías respecto de un animal de referencia, usada para calcular carga y capacidad de carga.",
+  "ingles": "animal unit",
+  "bloques": [
+   "B32",
+   "B30"
+  ]
+ },
+ {
+  "termino": "varroa",
+  "simple": "Un ácaro pequeño que ataca a las abejas y debilita las colmenas.",
+  "tecnica": "Ácaro parásito (Varroa destructor) de la abeja melífera que se alimenta de larvas y adultos y transmite virus; es la principal amenaza sanitaria de la apicultura y su manejo se ajusta a productos autorizados.",
+  "ingles": "varroa mite",
+  "bloques": [
+   "B32"
+  ]
+ },
+ {
+  "termino": "veranada",
+  "simple": "Los campos de la cordillera adonde se lleva el ganado a pastar en verano.",
+  "tecnica": "Pastizales de altura utilizados en verano por sistemas ganaderos trashumantes, especialmente en la precordillera y cordillera andina de Chile central y sur.",
+  "ingles": "summer upland pasture",
+  "confundir": "Con invernada: la invernada es el campo bajo donde el ganado pasa el invierno.",
+  "bloques": [
+   "B33"
+  ]
+ },
+ {
+  "termino": "virus vegetal",
+  "simple": "Un agente diminuto que enferma a las plantas y a menudo lo transmiten insectos.",
+  "tecnica": "Partícula infecciosa compuesta por ácido nucleico y proteína que se replica en células vegetales, frecuentemente transmitida por vectores o material de propagación, sin control curativo directo.",
+  "ingles": "plant virus",
+  "confundir": "Con bacteria: los virus no se controlan con productos antibacterianos ni fungicidas.",
+  "bloques": [
+   "B35"
+  ]
+ },
+ {
+  "termino": "zonificación predial",
+  "simple": "Dividir el campo en zonas según sus suelos, agua y usos posibles.",
+  "tecnica": "Delimitación de unidades internas de manejo según aptitud de suelos, pendiente, disponibilidad de agua, accesos y objetivos productivos.",
+  "ingles": "farm zoning",
+  "bloques": [
+   "B37"
+  ]
+ },
+ {
+  "termino": "zoonosis",
+  "simple": "Una enfermedad que pueden pasarse los animales y las personas.",
+  "tecnica": "Enfermedad o infección transmisible naturalmente entre animales vertebrados y seres humanos, como brucelosis, tuberculosis bovina, rabia o hidatidosis.",
+  "ingles": "zoonosis",
+  "confundir": "Con enfermedad animal en general: muchas enfermedades del ganado no se transmiten a las personas.",
+  "bloques": [
+   "B32",
+   "B33"
+  ]
+ },
+ {
+  "termino": "ácaro fitófago",
+  "simple": "Un bichito diminuto, pariente de las arañas, que chupa las hojas.",
+  "tecnica": "Arácnido de pequeño tamaño que se alimenta de tejidos vegetales, como la arañita roja, cuyas poblaciones se favorecen con calor, polvo y pérdida de depredadores.",
+  "ingles": "plant-feeding mite",
+  "confundir": "Con ácaro depredador: el depredador se alimenta de otros ácaros y es benéfico.",
+  "bloques": [
+   "B34"
+  ]
+ },
+ {
+  "termino": "índice de madurez",
+  "simple": "Una medida que dice si una fruta está lista para cosechar.",
+  "tecnica": "Parámetro físico o químico, como firmeza, sólidos solubles, color de fondo, materia seca o almidón, correlacionado con el estado fisiológico y usado para definir la fecha de cosecha.",
+  "ingles": "maturity index",
+  "bloques": [
+   "B26",
+   "B38"
+  ]
+ }
+]

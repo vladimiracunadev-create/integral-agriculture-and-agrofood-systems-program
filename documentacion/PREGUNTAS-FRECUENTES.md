@@ -20,6 +20,9 @@ Sí, en [B55](../curriculo/bloques/B55.md): nutrientes, alimentos de alto valor 
 **¿Dónde están las leyes que aplican a lo que hago?**
 Cada etapa tiene sus clases legales en el bloque que corresponde (por ejemplo, normas del hogar en B02, seguros de huertos escolares en B03, comercio electrónico en B54) y [B59](../curriculo/bloques/B59.md) reúne lo transversal: cómo leer una norma, fiscalizadores, consumidor, libre competencia, emergencias, denuncias, transparencia, recursos y tribunales. No reemplaza la asesoría jurídica.
 
+**¿Hay un glosario?**
+Sí: [glosarios](GLOSARIO.md) con versión simple y técnica de cada término, vocabulario del campo chileno, diccionario por letra y por área, pares que se confunden, equivalencias inglés–español y siglas. Cada término indica en qué bloques se estudia. Orientan la lectura; no reemplazan la etiqueta, la norma ni a un profesional.
+
 **¿Por qué los bloques tienen distinta cantidad de clases?**
 Porque cada tema necesita la profundidad que necesita (de 22 a 41 clases). Igualar bloques artificialmente generaría relleno o cortes.
 

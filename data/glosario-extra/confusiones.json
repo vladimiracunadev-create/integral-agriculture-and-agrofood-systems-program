@@ -1,0 +1,1104 @@
+[
+ {
+  "a": "abono",
+  "b": "fertilizante",
+  "diferencia": "Abono es un término amplio que incluye materiales orgánicos como estiércol o compost; fertilizante suele referirse a productos de composición definida y garantizada, minerales u orgánicos.",
+  "bloques": [
+   "B16",
+   "B17"
+  ]
+ },
+ {
+  "a": "compost",
+  "b": "humus",
+  "diferencia": "El compost es el producto de un proceso controlado de descomposición de restos orgánicos; el humus es la fracción orgánica estable y muy transformada que se forma en el suelo con el tiempo.",
+  "bloques": [
+   "B17",
+   "B16"
+  ]
+ },
+ {
+  "a": "textura del suelo",
+  "b": "estructura del suelo",
+  "diferencia": "La textura es la proporción de arena, limo y arcilla y casi no cambia con el manejo; la estructura es la forma en que esas partículas se agrupan en agregados y sí se daña o mejora con el manejo.",
+  "bloques": [
+   "B14",
+   "B15"
+  ]
+ },
+ {
+  "a": "evaporación",
+  "b": "evapotranspiración",
+  "diferencia": "La evaporación es la pérdida de agua desde el suelo o superficies de agua; la evapotranspiración suma esa pérdida y la transpiración de las plantas.",
+  "bloques": [
+   "B15",
+   "B19",
+   "B21"
+  ]
+ },
+ {
+  "a": "plaga",
+  "b": "enfermedad",
+  "diferencia": "Una plaga es un organismo, generalmente animal como insectos o ácaros, que daña al cultivo; una enfermedad es una alteración del funcionamiento de la planta causada por patógenos como hongos, bacterias o virus, o por factores abióticos.",
+  "bloques": [
+   "B34",
+   "B35"
+  ]
+ },
+ {
+  "a": "inocuidad",
+  "b": "calidad",
+  "diferencia": "La inocuidad garantiza que el alimento no cause daño a quien lo consume; la calidad abarca además atributos como sabor, apariencia, tamaño o vida útil.",
+  "bloques": [
+   "B52",
+   "B50"
+  ]
+ },
+ {
+  "a": "peso fresco",
+  "b": "peso seco",
+  "diferencia": "El peso fresco incluye el agua del tejido; el peso seco se mide tras secar la muestra hasta peso constante y permite comparar biomasa sin el efecto de la humedad.",
+  "bloques": [
+   "B09",
+   "B11",
+   "B68"
+  ]
+ },
+ {
+  "a": "plaguicida químico",
+  "b": "bioplaguicida",
+  "diferencia": "El plaguicida químico de síntesis actúa por una molécula fabricada industrialmente; el bioplaguicida se basa en organismos vivos o sustancias de origen natural, aunque también requiere registro y uso responsable.",
+  "bloques": [
+   "B34",
+   "B49"
+  ]
+ },
+ {
+  "a": "agricultura orgánica",
+  "b": "agroecología",
+  "diferencia": "La agricultura orgánica es un sistema productivo regulado y certificable con reglas sobre insumos; la agroecología es a la vez ciencia, práctica y movimiento que rediseña el sistema completo y no siempre implica certificación.",
+  "bloques": [
+   "B22",
+   "B17"
+  ]
+ },
+ {
+  "a": "ensayo",
+  "b": "experimento",
+  "diferencia": "En el habla técnica agronómica, ensayo suele designar una prueba de campo comparativa y aplicada; experimento es el término general para cualquier estudio con tratamientos controlados y diseño estadístico.",
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "a": "costo fijo",
+  "b": "costo variable",
+  "diferencia": "El costo fijo no cambia con el nivel de producción en el corto plazo, como un arriendo; el costo variable aumenta o disminuye según lo que se produce, como semillas o mano de obra de cosecha.",
+  "bloques": [
+   "B56"
+  ]
+ },
+ {
+  "a": "derecho de aprovechamiento de agua",
+  "b": "caudal",
+  "diferencia": "El derecho de aprovechamiento es el título jurídico que autoriza usar agua; el caudal es el volumen que efectivamente escurre por unidad de tiempo, que puede ser menor que lo asignado en años secos.",
+  "bloques": [
+   "B18",
+   "B60"
+  ]
+ },
+ {
+  "a": "tratamiento",
+  "b": "repetición",
+  "diferencia": "Un tratamiento es cada condición distinta que se compara en un experimento; una repetición es cada unidad experimental que recibe el mismo tratamiento.",
+  "bloques": [
+   "B68",
+   "B11"
+  ]
+ },
+ {
+  "a": "media",
+  "b": "mediana",
+  "diferencia": "La media es el promedio aritmético y se ve afectada por valores extremos; la mediana es el valor central de los datos ordenados y es más robusta frente a ellos.",
+  "bloques": [
+   "B11"
+  ]
+ },
+ {
+  "a": "correlación",
+  "b": "causalidad",
+  "diferencia": "La correlación indica que dos variables varían juntas; la causalidad exige demostrar que una provoca la otra, normalmente con un diseño experimental.",
+  "bloques": [
+   "B11",
+   "B68"
+  ]
+ },
+ {
+  "a": "precisión",
+  "b": "exactitud",
+  "diferencia": "La precisión es cuán parecidas son mediciones repetidas entre sí; la exactitud es cuán cerca están del valor verdadero.",
+  "bloques": [
+   "B11",
+   "B43"
+  ]
+ },
+ {
+  "a": "rendimiento",
+  "b": "producción",
+  "diferencia": "El rendimiento es la cantidad cosechada por unidad de superficie; la producción es el total obtenido en un predio, región o país.",
+  "bloques": [
+   "B11",
+   "B56"
+  ]
+ },
+ {
+  "a": "ingreso",
+  "b": "utilidad",
+  "diferencia": "El ingreso es el dinero que entra por ventas; la utilidad es lo que queda después de descontar los costos.",
+  "bloques": [
+   "B56"
+  ]
+ },
+ {
+  "a": "precio",
+  "b": "costo",
+  "diferencia": "El precio es lo que se cobra o paga en el mercado; el costo es lo que cuesta producir o adquirir el bien.",
+  "bloques": [
+   "B56",
+   "B54"
+  ]
+ },
+ {
+  "a": "margen bruto",
+  "b": "margen neto",
+  "diferencia": "El margen bruto descuenta solo costos directos de producción; el margen neto descuenta además costos indirectos, financieros e impuestos.",
+  "bloques": [
+   "B56"
+  ]
+ },
+ {
+  "a": "inversión",
+  "b": "gasto",
+  "diferencia": "La inversión genera capacidad productiva por varios años, como un sistema de riego; el gasto se consume dentro del ciclo productivo.",
+  "bloques": [
+   "B56",
+   "B58"
+  ]
+ },
+ {
+  "a": "crédito",
+  "b": "subsidio",
+  "diferencia": "El crédito es dinero prestado que debe devolverse con intereses; el subsidio es un aporte público que no se devuelve, condicionado a requisitos.",
+  "bloques": [
+   "B58",
+   "B67"
+  ]
+ },
+ {
+  "a": "seguro agrícola",
+  "b": "subsidio",
+  "diferencia": "El seguro agrícola compensa pérdidas a cambio de una prima según las condiciones de la póliza; el subsidio es un aporte que no depende de que ocurra un siniestro.",
+  "bloques": [
+   "B58"
+  ]
+ },
+ {
+  "a": "riesgo",
+  "b": "incertidumbre",
+  "diferencia": "Riesgo es una situación con resultados posibles cuyas probabilidades pueden estimarse; incertidumbre es cuando esas probabilidades no se conocen.",
+  "bloques": [
+   "B58",
+   "B63"
+  ]
+ },
+ {
+  "a": "cooperativa",
+  "b": "sociedad anónima",
+  "diferencia": "En la cooperativa cada socio tiene un voto y los excedentes se reparten según la participación en las operaciones; en la sociedad anónima el poder y las utilidades dependen de las acciones.",
+  "bloques": [
+   "B57"
+  ]
+ },
+ {
+  "a": "obligación legal",
+  "b": "recomendación técnica",
+  "diferencia": "La obligación legal es exigible y su incumplimiento tiene sanción; la recomendación técnica es una buena práctica sugerida que conviene seguir pero no es vinculante por sí misma.",
+  "bloques": [
+   "B59",
+   "B61"
+  ]
+ },
+ {
+  "a": "ley",
+  "b": "reglamento",
+  "diferencia": "La ley es aprobada por el Congreso; el reglamento es dictado por el Ejecutivo para aplicar la ley y no puede contradecirla.",
+  "bloques": [
+   "B59",
+   "B60"
+  ]
+ },
+ {
+  "a": "norma pública",
+  "b": "estándar privado",
+  "diferencia": "La norma pública es dictada por la autoridad y es obligatoria en su ámbito; el estándar privado lo exige un comprador o certificadora como condición comercial.",
+  "bloques": [
+   "B52",
+   "B62"
+  ]
+ },
+ {
+  "a": "trazabilidad",
+  "b": "rastreabilidad",
+  "diferencia": "Se usan como sinónimos; algunos textos llaman rastreabilidad al seguimiento hacia atrás, del producto a su origen, y trazabilidad al seguimiento completo en ambos sentidos.",
+  "bloques": [
+   "B52",
+   "B53"
+  ]
+ },
+ {
+  "a": "limpieza",
+  "b": "desinfección",
+  "diferencia": "La limpieza elimina suciedad visible y materia orgánica; la desinfección reduce microorganismos a niveles seguros y solo funciona bien sobre superficies ya limpias.",
+  "bloques": [
+   "B52",
+   "B51"
+  ]
+ },
+ {
+  "a": "peligro",
+  "b": "riesgo",
+  "diferencia": "El peligro es el agente o condición capaz de causar daño; el riesgo combina la probabilidad de que ese daño ocurra y su gravedad.",
+  "bloques": [
+   "B52",
+   "B61",
+   "B12"
+  ]
+ },
+ {
+  "a": "toxicidad",
+  "b": "exposición",
+  "diferencia": "La toxicidad es la capacidad intrínseca de una sustancia de causar daño; la exposición es cuánto contacto real tiene una persona u organismo con ella.",
+  "bloques": [
+   "B12",
+   "B34",
+   "B61"
+  ]
+ },
+ {
+  "a": "residuo de plaguicida",
+  "b": "contaminante",
+  "diferencia": "El residuo es lo que queda de un plaguicida usado intencionalmente; el contaminante es cualquier sustancia presente sin haberse agregado a propósito.",
+  "bloques": [
+   "B52",
+   "B20"
+  ]
+ },
+ {
+  "a": "fecha de vencimiento",
+  "b": "fecha de consumo preferente",
+  "diferencia": "La fecha de vencimiento indica el límite de seguridad del alimento; la de consumo preferente indica hasta cuándo conserva su mejor calidad.",
+  "bloques": [
+   "B52",
+   "B55",
+   "B04"
+  ]
+ },
+ {
+  "a": "conservación",
+  "b": "preservación",
+  "diferencia": "Conservación es mantener un recurso usándolo de forma sostenible; preservación es protegerlo evitando o limitando su uso.",
+  "bloques": [
+   "B64",
+   "B31"
+  ]
+ },
+ {
+  "a": "reciclaje",
+  "b": "reutilización",
+  "diferencia": "Reciclar es transformar un residuo en materia prima para otro producto; reutilizar es volver a usar el objeto tal como está.",
+  "bloques": [
+   "B64"
+  ]
+ },
+ {
+  "a": "biodegradable",
+  "b": "compostable",
+  "diferencia": "Biodegradable significa que se descompone por acción biológica en un plazo no especificado; compostable exige que lo haga en condiciones de compostaje y en un tiempo definido sin dejar residuos dañinos.",
+  "bloques": [
+   "B64",
+   "B17"
+  ]
+ },
+ {
+  "a": "contaminación",
+  "b": "degradación",
+  "diferencia": "La contaminación es la presencia de sustancias o agentes dañinos; la degradación es la pérdida de calidad o función de un recurso, que puede deberse o no a contaminación.",
+  "bloques": [
+   "B64",
+   "B20",
+   "B14"
+  ]
+ },
+ {
+  "a": "erosión",
+  "b": "sedimentación",
+  "diferencia": "La erosión es el desprendimiento y arrastre de suelo; la sedimentación es el depósito de ese material en otro lugar.",
+  "bloques": [
+   "B15",
+   "B18"
+  ]
+ },
+ {
+  "a": "infiltración",
+  "b": "percolación",
+  "diferencia": "La infiltración es la entrada del agua desde la superficie al suelo; la percolación es su movimiento descendente a través del perfil más allá de las raíces.",
+  "bloques": [
+   "B15",
+   "B18"
+  ]
+ },
+ {
+  "a": "escorrentía",
+  "b": "drenaje",
+  "diferencia": "La escorrentía es el agua que corre sobre la superficie sin infiltrarse; el drenaje es la evacuación, natural o artificial, del exceso de agua del suelo.",
+  "bloques": [
+   "B18",
+   "B19"
+  ]
+ },
+ {
+  "a": "napa freática",
+  "b": "acuífero",
+  "diferencia": "La napa freática es el nivel superior del agua subterránea; el acuífero es la formación geológica que almacena y transmite esa agua.",
+  "bloques": [
+   "B18"
+  ]
+ },
+ {
+  "a": "cuenca",
+  "b": "subcuenca",
+  "diferencia": "La cuenca es el territorio que drena a un río principal; la subcuenca es una parte de ella que drena a un afluente.",
+  "bloques": [
+   "B18",
+   "B13"
+  ]
+ },
+ {
+  "a": "riego por goteo",
+  "b": "microaspersión",
+  "diferencia": "El goteo entrega agua gota a gota cerca de cada planta; la microaspersión moja una superficie mayor con pequeños emisores que pulverizan el agua.",
+  "bloques": [
+   "B19"
+  ]
+ },
+ {
+  "a": "eficiencia de riego",
+  "b": "uniformidad de riego",
+  "diferencia": "La eficiencia mide qué parte del agua aplicada queda disponible para el cultivo; la uniformidad mide cuán pareja llega el agua a todo el sector.",
+  "bloques": [
+   "B19"
+  ]
+ },
+ {
+  "a": "agua potable",
+  "b": "agua de riego",
+  "diferencia": "El agua potable cumple requisitos sanitarios para consumo humano; el agua de riego tiene requisitos distintos, y no por servir para regar es segura para beber.",
+  "bloques": [
+   "B20",
+   "B19"
+  ]
+ },
+ {
+  "a": "agua clara",
+  "b": "agua segura",
+  "diferencia": "El agua clara solo se ve limpia; el agua segura está libre de microorganismos y sustancias dañinas en niveles de riesgo, algo que no se puede comprobar a simple vista.",
+  "bloques": [
+   "B20",
+   "B01"
+  ]
+ },
+ {
+  "a": "salinidad",
+  "b": "sodicidad",
+  "diferencia": "La salinidad es el exceso de sales solubles que dificulta la absorción de agua; la sodicidad es el exceso de sodio intercambiable que dispersa las arcillas y daña la estructura.",
+  "bloques": [
+   "B16",
+   "B20"
+  ]
+ },
+ {
+  "a": "acidez activa",
+  "b": "acidez potencial",
+  "diferencia": "La acidez activa es la de la solución del suelo y la mide el pH; la potencial incluye la acidez retenida en el complejo de intercambio, que determina la necesidad de enmienda.",
+  "bloques": [
+   "B16"
+  ]
+ },
+ {
+  "a": "enmienda",
+  "b": "fertilizante",
+  "diferencia": "La enmienda corrige propiedades del suelo como el pH o la estructura; el fertilizante aporta nutrientes a la planta.",
+  "bloques": [
+   "B16",
+   "B17"
+  ]
+ },
+ {
+  "a": "macronutriente",
+  "b": "micronutriente",
+  "diferencia": "Ambos son esenciales; la diferencia es la cantidad requerida: los macronutrientes se necesitan en mayor proporción y los micronutrientes en cantidades mínimas.",
+  "bloques": [
+   "B09",
+   "B16"
+  ]
+ },
+ {
+  "a": "nutriente móvil",
+  "b": "nutriente inmóvil",
+  "diferencia": "Un nutriente móvil en la planta se redistribuye desde hojas viejas a nuevas, por lo que su deficiencia aparece primero abajo; uno inmóvil no se traslada y su deficiencia aparece en brotes jóvenes.",
+  "bloques": [
+   "B09",
+   "B16"
+  ]
+ },
+ {
+  "a": "fotosíntesis",
+  "b": "respiración",
+  "diferencia": "La fotosíntesis captura energía de la luz y fija CO₂ para formar azúcares; la respiración consume esos azúcares para obtener energía y libera CO₂, de día y de noche.",
+  "bloques": [
+   "B09",
+   "B12"
+  ]
+ },
+ {
+  "a": "transpiración",
+  "b": "gutación",
+  "diferencia": "La transpiración es pérdida de vapor de agua por los estomas; la gutación es la salida de gotas de agua líquida por los bordes de las hojas cuando hay mucha presión radical.",
+  "bloques": [
+   "B09"
+  ]
+ },
+ {
+  "a": "fijación biológica de nitrógeno",
+  "b": "nitrificación",
+  "diferencia": "La fijación biológica transforma el nitrógeno del aire en formas aprovechables gracias a bacterias, a menudo asociadas a leguminosas; la nitrificación es la oxidación microbiana del amonio a nitrato en el suelo.",
+  "bloques": [
+   "B17",
+   "B16",
+   "B24"
+  ]
+ },
+ {
+  "a": "nitrificación",
+  "b": "desnitrificación",
+  "diferencia": "La nitrificación convierte amonio en nitrato en suelos aireados; la desnitrificación convierte nitrato en gases nitrogenados en suelos sin oxígeno, con pérdida de nitrógeno.",
+  "bloques": [
+   "B16",
+   "B17"
+  ]
+ },
+ {
+  "a": "oxidación",
+  "b": "reducción",
+  "diferencia": "La oxidación es la pérdida de electrones de una sustancia; la reducción es la ganancia; siempre ocurren juntas y regulan, por ejemplo, la disponibilidad de hierro o manganeso en suelos encharcados.",
+  "bloques": [
+   "B12",
+   "B16"
+  ]
+ },
+ {
+  "a": "ion",
+  "b": "molécula",
+  "diferencia": "Un ion es un átomo o grupo de átomos con carga eléctrica, como el nitrato que absorben las raíces; una molécula es un conjunto de átomos unidos y eléctricamente neutro.",
+  "bloques": [
+   "B12"
+  ]
+ },
+ {
+  "a": "ácido",
+  "b": "base",
+  "diferencia": "Un ácido libera iones hidrógeno y baja el pH; una base los acepta o libera hidroxilos y sube el pH.",
+  "bloques": [
+   "B12",
+   "B16"
+  ]
+ },
+ {
+  "a": "orgánico (química)",
+  "b": "orgánico (producción)",
+  "diferencia": "En química, orgánico designa compuestos basados en carbono; en producción, designa un sistema certificado con reglas sobre insumos y manejo.",
+  "bloques": [
+   "B12",
+   "B22"
+  ]
+ },
+ {
+  "a": "hongo",
+  "b": "bacteria",
+  "diferencia": "Los hongos son organismos eucariotas, muchos con hifas; las bacterias son procariotas unicelulares; ambos pueden ser benéficos o patógenos.",
+  "bloques": [
+   "B12",
+   "B35",
+   "B17"
+  ]
+ },
+ {
+  "a": "virus",
+  "b": "viroide",
+  "diferencia": "El virus tiene material genético protegido por una cápside proteica; el viroide es solo una pequeña molécula de ARN desnuda, también capaz de causar enfermedad.",
+  "bloques": [
+   "B35"
+  ]
+ },
+ {
+  "a": "síntoma",
+  "b": "signo",
+  "diferencia": "El síntoma es la reacción visible de la planta, como amarillez o marchitez; el signo es la estructura visible del propio patógeno, como micelio o esporas.",
+  "bloques": [
+   "B35"
+  ]
+ },
+ {
+  "a": "insecto",
+  "b": "ácaro",
+  "diferencia": "Los insectos tienen tres pares de patas y cuerpo en tres regiones; los ácaros, emparentados con arañas, suelen tener cuatro pares de patas en estado adulto y son muy pequeños.",
+  "bloques": [
+   "B34"
+  ]
+ },
+ {
+  "a": "depredador",
+  "b": "parasitoide",
+  "diferencia": "El depredador consume varias presas a lo largo de su vida; el parasitoide se desarrolla dentro o sobre un solo huésped y termina matándolo.",
+  "bloques": [
+   "B34",
+   "B22"
+  ]
+ },
+ {
+  "a": "umbral de daño económico",
+  "b": "nivel de daño económico",
+  "diferencia": "El nivel de daño económico es la densidad de plaga en que la pérdida iguala el costo de control; el umbral es una densidad menor en la que conviene actuar para no llegar a ese nivel.",
+  "bloques": [
+   "B34"
+  ]
+ },
+ {
+  "a": "maleza",
+  "b": "planta espontánea",
+  "diferencia": "Maleza designa a una planta que interfiere con el objetivo de manejo; planta espontánea es un término neutro para la que crece sin ser sembrada y que puede ser útil.",
+  "bloques": [
+   "B36",
+   "B22"
+  ]
+ },
+ {
+  "a": "herbicida selectivo",
+  "b": "herbicida no selectivo",
+  "diferencia": "El selectivo controla ciertas especies sin dañar el cultivo de forma importante; el no selectivo afecta a casi toda la vegetación que alcanza.",
+  "bloques": [
+   "B36"
+  ]
+ },
+ {
+  "a": "resistencia",
+  "b": "tolerancia",
+  "diferencia": "En plantas frente a patógenos, la resistencia limita el desarrollo del patógeno; la tolerancia permite producir pese a la infección. En plagas, resistencia es la pérdida de eficacia de un control por selección.",
+  "bloques": [
+   "B35",
+   "B34",
+   "B08"
+  ]
+ },
+ {
+  "a": "especie",
+  "b": "variedad",
+  "diferencia": "La especie es una unidad biológica natural; la variedad o cultivar es un grupo dentro de una especie seleccionado por el ser humano por rasgos estables.",
+  "bloques": [
+   "B07",
+   "B08"
+  ]
+ },
+ {
+  "a": "variedad",
+  "b": "híbrido",
+  "diferencia": "Una variedad de polinización abierta mantiene sus rasgos al guardar semilla; un híbrido F1 proviene de cruzar líneas parentales y su semilla no reproduce fielmente la planta madre.",
+  "bloques": [
+   "B08",
+   "B10"
+  ]
+ },
+ {
+  "a": "semilla",
+  "b": "plántula",
+  "diferencia": "La semilla es el órgano de reproducción con el embrión en reposo; la plántula es la planta joven que surge tras la germinación.",
+  "bloques": [
+   "B10",
+   "B02"
+  ]
+ },
+ {
+  "a": "germinación",
+  "b": "emergencia",
+  "diferencia": "La germinación es la reactivación del embrión y salida de la radícula; la emergencia es la aparición de la plántula sobre la superficie del suelo.",
+  "bloques": [
+   "B10"
+  ]
+ },
+ {
+  "a": "injerto",
+  "b": "esqueje",
+  "diferencia": "El injerto une dos plantas para que crezcan como una; el esqueje es un trozo de planta que se enraíza por sí mismo.",
+  "bloques": [
+   "B10",
+   "B26"
+  ]
+ },
+ {
+  "a": "patrón",
+  "b": "variedad injertada",
+  "diferencia": "El patrón o portainjerto aporta raíces y adaptación al suelo; la variedad injertada aporta la copa y el fruto.",
+  "bloques": [
+   "B10",
+   "B26"
+  ]
+ },
+ {
+  "a": "anual",
+  "b": "perenne",
+  "diferencia": "La planta anual completa su ciclo en una temporada; la perenne vive varios años.",
+  "bloques": [
+   "B07",
+   "B02"
+  ]
+ },
+ {
+  "a": "fruta",
+  "b": "hortaliza",
+  "diferencia": "En botánica, fruto es el órgano que procede de la flor y contiene semillas; en el uso comercial, el tomate o el zapallo se clasifican como hortalizas aunque botánicamente son frutos.",
+  "bloques": [
+   "B07",
+   "B25"
+  ]
+ },
+ {
+  "a": "dormancia",
+  "b": "latencia",
+  "diferencia": "Se usan como sinónimos en muchos textos; cuando se distinguen, latencia es el reposo impuesto por el ambiente y dormancia el reposo interno de la planta o la semilla.",
+  "bloques": [
+   "B09",
+   "B26",
+   "B10"
+  ]
+ },
+ {
+  "a": "helada radiativa",
+  "b": "helada advectiva",
+  "diferencia": "La radiativa ocurre en noches despejadas y calmas por pérdida de calor del suelo; la advectiva llega con masas de aire frío y viento, y es más difícil de controlar.",
+  "bloques": [
+   "B21"
+  ]
+ },
+ {
+  "a": "tiempo atmosférico",
+  "b": "clima",
+  "diferencia": "El tiempo es el estado de la atmósfera en un momento dado; el clima es el comportamiento típico del tiempo en un lugar durante muchos años.",
+  "bloques": [
+   "B21",
+   "B01"
+  ]
+ },
+ {
+  "a": "adaptación",
+  "b": "mitigación",
+  "diferencia": "La adaptación ajusta los sistemas para reducir los daños del cambio climático; la mitigación reduce las emisiones que lo provocan.",
+  "bloques": [
+   "B21",
+   "B64"
+  ]
+ },
+ {
+  "a": "sequía meteorológica",
+  "b": "sequía hidrológica",
+  "diferencia": "La meteorológica es un déficit de lluvia respecto a lo normal; la hidrológica es la reducción de caudales, embalses y acuíferos, que suele aparecer después.",
+  "bloques": [
+   "B21",
+   "B18",
+   "B63"
+  ]
+ },
+ {
+  "a": "emergencia",
+  "b": "desastre",
+  "diferencia": "La emergencia es un evento que puede atenderse con los recursos locales; el desastre supera la capacidad de respuesta de la comunidad afectada.",
+  "bloques": [
+   "B63"
+  ]
+ },
+ {
+  "a": "seguridad alimentaria",
+  "b": "soberanía alimentaria",
+  "diferencia": "La seguridad alimentaria es el acceso de todas las personas a alimentos suficientes, inocuos y nutritivos; la soberanía alimentaria es el derecho de los pueblos a definir sus propias políticas agrícolas y alimentarias.",
+  "bloques": [
+   "B65",
+   "B06"
+  ]
+ },
+ {
+  "a": "hambre",
+  "b": "malnutrición",
+  "diferencia": "El hambre es la ingesta insuficiente de energía; la malnutrición incluye tanto la desnutrición como el exceso y los desequilibrios de nutrientes.",
+  "bloques": [
+   "B55",
+   "B65"
+  ]
+ },
+ {
+  "a": "alimento",
+  "b": "nutriente",
+  "diferencia": "El alimento es lo que se come; el nutriente es la sustancia contenida en él que el cuerpo usa, como proteínas, vitaminas o minerales.",
+  "bloques": [
+   "B55",
+   "B04"
+  ]
+ },
+ {
+  "a": "procesado",
+  "b": "ultraprocesado",
+  "diferencia": "El alimento procesado se modifica con métodos simples como cocción o salado; el ultraprocesado es una formulación industrial con muchos ingredientes de uso industrial.",
+  "bloques": [
+   "B55",
+   "B51"
+  ]
+ },
+ {
+  "a": "pasteurización",
+  "b": "esterilización",
+  "diferencia": "La pasteurización reduce microorganismos patógenos con calor moderado y requiere frío posterior; la esterilización elimina prácticamente todos y permite conservar a temperatura ambiente si el envase está cerrado.",
+  "bloques": [
+   "B51",
+   "B52"
+  ]
+ },
+ {
+  "a": "congelación",
+  "b": "refrigeración",
+  "diferencia": "La refrigeración mantiene el alimento frío sobre su punto de congelación y ralentiza el deterioro; la congelación lo lleva bajo cero y detiene casi toda la actividad microbiana.",
+  "bloques": [
+   "B50",
+   "B04"
+  ]
+ },
+ {
+  "a": "madurez fisiológica",
+  "b": "madurez de cosecha",
+  "diferencia": "La madurez fisiológica es cuando el fruto o la semilla completa su desarrollo; la madurez de cosecha es el momento comercial óptimo, que puede ser antes en frutos climatéricos.",
+  "bloques": [
+   "B38",
+   "B50"
+  ]
+ },
+ {
+  "a": "fruto climatérico",
+  "b": "fruto no climatérico",
+  "diferencia": "El climatérico sigue madurando tras la cosecha con un aumento de respiración y etileno; el no climatérico prácticamente no mejora su madurez una vez cortado.",
+  "bloques": [
+   "B50",
+   "B38"
+  ]
+ },
+ {
+  "a": "cosecha",
+  "b": "poscosecha",
+  "diferencia": "La cosecha es la separación del producto de la planta; la poscosecha es todo el manejo posterior hasta el consumo.",
+  "bloques": [
+   "B38",
+   "B50"
+  ]
+ },
+ {
+  "a": "logística",
+  "b": "distribución",
+  "diferencia": "La logística planifica y coordina el flujo de bienes e información; la distribución es la parte que lleva el producto hasta los puntos de venta.",
+  "bloques": [
+   "B53"
+  ]
+ },
+ {
+  "a": "mayorista",
+  "b": "minorista",
+  "diferencia": "El mayorista compra y vende grandes volúmenes a otros comerciantes; el minorista vende al consumidor final.",
+  "bloques": [
+   "B54",
+   "B53"
+  ]
+ },
+ {
+  "a": "exportación",
+  "b": "comercio exterior",
+  "diferencia": "La exportación es la venta al extranjero; el comercio exterior incluye exportaciones, importaciones y las normas y trámites que las rigen.",
+  "bloques": [
+   "B62"
+  ]
+ },
+ {
+  "a": "arancel",
+  "b": "barrera no arancelaria",
+  "diferencia": "El arancel es un impuesto a la importación; la barrera no arancelaria es un requisito distinto, como normas sanitarias o cupos.",
+  "bloques": [
+   "B62"
+  ]
+ },
+ {
+  "a": "medida sanitaria",
+  "b": "medida fitosanitaria",
+  "diferencia": "La medida sanitaria protege la salud humana o animal; la fitosanitaria protege a las plantas de plagas y enfermedades.",
+  "bloques": [
+   "B62",
+   "B52"
+  ]
+ },
+ {
+  "a": "certificación",
+  "b": "acreditación",
+  "diferencia": "La certificación declara que un producto o proceso cumple una norma; la acreditación reconoce que el organismo certificador o laboratorio es competente para hacerlo.",
+  "bloques": [
+   "B52"
+  ]
+ },
+ {
+  "a": "monitoreo",
+  "b": "muestreo",
+  "diferencia": "El monitoreo es el seguimiento continuo o periódico de una variable; el muestreo es la toma de una parte representativa para analizarla.",
+  "bloques": [
+   "B11",
+   "B34",
+   "B20"
+  ]
+ },
+ {
+  "a": "dato",
+  "b": "información",
+  "diferencia": "El dato es un registro aislado; la información es el dato organizado e interpretado para tomar decisiones.",
+  "bloques": [
+   "B47",
+   "B11"
+  ]
+ },
+ {
+  "a": "sensor",
+  "b": "actuador",
+  "diferencia": "El sensor mide una variable física; el actuador ejecuta una acción, como abrir una válvula.",
+  "bloques": [
+   "B43",
+   "B45"
+  ]
+ },
+ {
+  "a": "automatización",
+  "b": "robótica",
+  "diferencia": "La automatización hace que un proceso funcione sin intervención humana constante; la robótica usa máquinas que perciben, deciden y se mueven físicamente.",
+  "bloques": [
+   "B45"
+  ]
+ },
+ {
+  "a": "inteligencia artificial",
+  "b": "aprendizaje automático",
+  "diferencia": "La inteligencia artificial es el campo amplio de sistemas que realizan tareas que requieren inteligencia; el aprendizaje automático es una de sus técnicas, que aprende patrones a partir de datos.",
+  "bloques": [
+   "B46"
+  ]
+ },
+ {
+  "a": "modelo predictivo",
+  "b": "modelo explicativo",
+  "diferencia": "El predictivo busca acertar resultados futuros; el explicativo busca entender por qué ocurre un fenómeno, aunque prediga peor.",
+  "bloques": [
+   "B46",
+   "B68"
+  ]
+ },
+ {
+  "a": "resolución espacial",
+  "b": "resolución espectral",
+  "diferencia": "La espacial es el tamaño del área que representa cada píxel; la espectral es el número y ancho de bandas de luz que registra el sensor.",
+  "bloques": [
+   "B44",
+   "B42"
+  ]
+ },
+ {
+  "a": "GPS",
+  "b": "GNSS",
+  "diferencia": "GPS es la constelación de satélites de Estados Unidos; GNSS es el término general que incluye GPS, Galileo, GLONASS, BeiDou y otras.",
+  "bloques": [
+   "B42"
+  ]
+ },
+ {
+  "a": "mapa",
+  "b": "plano",
+  "diferencia": "El mapa representa áreas extensas con proyección cartográfica; el plano representa áreas pequeñas a gran escala donde la curvatura terrestre es despreciable.",
+  "bloques": [
+   "B42",
+   "B13"
+  ]
+ },
+ {
+  "a": "invernadero",
+  "b": "túnel",
+  "diferencia": "El invernadero es una estructura alta y cerrada con control de clima; el túnel es una cubierta más baja y simple que protege del frío y la lluvia.",
+  "bloques": [
+   "B48",
+   "B25"
+  ]
+ },
+ {
+  "a": "hidroponía",
+  "b": "acuaponía",
+  "diferencia": "La hidroponía cultiva plantas sin suelo con solución nutritiva; la acuaponía integra peces, cuyos desechos transformados por bacterias nutren a las plantas.",
+  "bloques": [
+   "B48"
+  ]
+ },
+ {
+  "a": "biotecnología",
+  "b": "transgénesis",
+  "diferencia": "La biotecnología es el uso amplio de organismos o procesos biológicos, incluido el pan y el compost; la transgénesis es solo una técnica que introduce genes de otro organismo.",
+  "bloques": [
+   "B49",
+   "B08"
+  ]
+ },
+ {
+  "a": "transgénico",
+  "b": "editado genéticamente",
+  "diferencia": "El transgénico incorpora ADN de otra especie; la edición génica modifica secuencias propias del organismo, a veces sin dejar ADN foráneo.",
+  "bloques": [
+   "B49",
+   "B08"
+  ]
+ },
+ {
+  "a": "genotipo",
+  "b": "fenotipo",
+  "diferencia": "El genotipo es la información genética del individuo; el fenotipo es lo que se observa, resultado del genotipo y el ambiente.",
+  "bloques": [
+   "B08"
+  ]
+ },
+ {
+  "a": "dominante",
+  "b": "recesivo",
+  "diferencia": "El alelo dominante se expresa aunque esté en una sola copia; el recesivo solo se expresa cuando están las dos copias.",
+  "bloques": [
+   "B08"
+  ]
+ },
+ {
+  "a": "pradera natural",
+  "b": "pradera sembrada",
+  "diferencia": "La natural está formada por especies espontáneas del lugar; la sembrada se establece con especies forrajeras elegidas.",
+  "bloques": [
+   "B30"
+  ]
+ },
+ {
+  "a": "carga animal",
+  "b": "capacidad de carga",
+  "diferencia": "La carga animal es cuántos animales hay realmente por superficie; la capacidad de carga es cuántos puede sostener el campo sin degradarse.",
+  "bloques": [
+   "B30",
+   "B32"
+  ]
+ },
+ {
+  "a": "bosque nativo",
+  "b": "plantación forestal",
+  "diferencia": "El bosque nativo está formado por especies originarias que regeneran naturalmente; la plantación forestal se establece con especies elegidas, a menudo exóticas, para producir madera.",
+  "bloques": [
+   "B31"
+  ]
+ },
+ {
+  "a": "reforestación",
+  "b": "forestación",
+  "diferencia": "La reforestación replanta árboles donde hubo bosque; la forestación los planta donde no lo había en tiempos recientes.",
+  "bloques": [
+   "B31",
+   "B64"
+  ]
+ },
+ {
+  "a": "trabajo infantil",
+  "b": "actividad educativa",
+  "diferencia": "El trabajo infantil es una labor que priva a niñas y niños de su infancia o los expone a riesgos; la actividad educativa es breve, supervisada, segura y busca aprender.",
+  "bloques": [
+   "B01",
+   "B61"
+  ]
+ },
+ {
+  "a": "ética",
+  "b": "legalidad",
+  "diferencia": "La legalidad es cumplir lo que la ley exige; la ética exige además actuar bien con personas, animales y ambiente incluso donde la ley no llega.",
+  "bloques": [
+   "B59",
+   "B69"
+  ]
+ },
+ {
+  "a": "bienestar animal",
+  "b": "sanidad animal",
+  "diferencia": "La sanidad animal se enfoca en prevenir y controlar enfermedades; el bienestar animal considera además el estado físico y mental del animal y su posibilidad de expresar conducta natural.",
+  "bloques": [
+   "B33",
+   "B32"
+  ]
+ },
+ {
+  "a": "extensión",
+  "b": "investigación",
+  "diferencia": "La investigación genera conocimiento nuevo; la extensión lo pone en diálogo con productores para aplicarlo y recoge sus problemas.",
+  "bloques": [
+   "B69",
+   "B68",
+   "B70"
+  ]
+ },
+ {
+  "a": "innovación",
+  "b": "invención",
+  "diferencia": "La invención es la creación de algo nuevo; la innovación es su adopción efectiva con valor para usuarios o mercados.",
+  "bloques": [
+   "B70"
+  ]
+ },
+ {
+  "a": "hipótesis",
+  "b": "teoría",
+  "diferencia": "La hipótesis es una explicación provisoria que se pone a prueba; la teoría es un cuerpo explicativo amplio respaldado por mucha evidencia.",
+  "bloques": [
+   "B68"
+  ]
+ },
+ {
+  "a": "variable dependiente",
+  "b": "variable independiente",
+  "diferencia": "La independiente es la que se manipula o elige, como la fertilización; la dependiente es la que se mide como respuesta, como el rendimiento.",
+  "bloques": [
+   "B68",
+   "B11"
+  ]
+ },
+ {
+  "a": "hectárea",
+  "b": "cuadra",
+  "diferencia": "La hectárea es una unidad métrica oficial; la cuadra es una medida tradicional chilena de superficie cuyo valor varió según época y lugar.",
+  "bloques": [
+   "B11",
+   "B13"
+  ]
+ }
+]
