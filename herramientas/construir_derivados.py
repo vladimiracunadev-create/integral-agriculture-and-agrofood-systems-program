@@ -98,6 +98,10 @@ def bloque_md(b, ant, sig):
     return '\n'.join(m) + '\n'
 
 
+# Nombres cortos de área para la tabla del README (los mismos de las figuras).
+from generar_visuales import AREA_CORTA  # noqa: E402
+
+
 def readme(texto, bloques, por_area, rutas):
     total = sum(len(b['clases']) for b in bloques)
     cifras = (f"<!-- cifras:inicio -->\n## **{len(bloques)} bloques · {miles(total)} clases previstas · "
@@ -108,7 +112,7 @@ def readme(texto, bloques, por_area, rutas):
         bs = por_area[a]
         n = sum(len(b['clases']) for b in bs)
         for k, b in enumerate(bs):
-            celda = f"**{a}**<br>{len(bs)} bloques · {miles(n)} clases" if k == 0 else ''
+            celda = f"**{AREA_CORTA[a]}** ({miles(n)})" if k == 0 else ''
             out.append(f"| {celda} | {b['id']} | [{b['titulo']}](curriculo/bloques/{b['id']}.md) | {len(b['clases'])} |")
     out.append(f"| **Total** | **{len(bloques)}** | | **{miles(total)}** |")
     out.append('<!-- bloques:fin -->')
