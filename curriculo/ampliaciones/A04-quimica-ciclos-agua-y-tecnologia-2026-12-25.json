@@ -1,0 +1,205 @@
+{
+  "id": "A04",
+  "fecha": "2026-12-25",
+  "version_catalogo": "0.1.0",
+  "estado": "en revisión: pendiente de aprobación del contenido por el titular",
+  "nota_ids": "IDs expresados en la numeración consecutiva vigente (tras las migraciones de curriculo/migraciones/); al aplicarse se usó la numeración de ese momento.",
+  "motivo": "Consulta del titular sobre nutrientes, química de las plantas, oxígeno, hidrógeno, ciclos del agua y de los elementos, tratamiento de agua, tecnología y robótica. La auditoría mostró que estos temas ya estaban cubiertos en B09, B12, B15, B16, B18–B20, B41 y B43–B45 (incluidos macro y micronutrientes, química del agua y de gases, aireación del suelo, hidrógeno verde y 29 clases de robótica). Se añaden solo los eslabones que faltaban para que la progresión sea fluida: la composición química de la planta y el origen del carbono, hidrógeno y oxígeno antes de los nutrientes minerales; la movilidad de nutrientes antes de diagnosticar deficiencias; cada ciclo biogeoquímico por separado tras la clase general; la fabricación de fertilizantes nitrogenados a partir de hidrógeno; los fundamentos del tratamiento de agua antes de su aplicación al riego y la depuración de aguas residuales antes de su reúso; el oxígeno disuelto en hidroponía; los fundamentos de control automático antes de actuadores y control de movimiento, y puertas de entrada a la tecnología para niños y escolares, sin operar máquinas. A pedido del titular se suman compuestos dañinos, venenos y ética agrícola. Ya existían plantas tóxicas (B07, B30, B36), seguridad química (B12), residuos de plaguicidas y micotoxinas (B20, B52), uso legal de plaguicidas, deriva y etiquetas (B34, B36, B61), prohibición del trabajo infantil (B61) y ética de la producción, la investigación, la biotecnología, la automatización y la profesión (B06, B45, B49, B68, B69). Se añaden los fundamentos de toxicología, la clasificación toxicológica de plaguicidas, la protección personal y la respuesta ante intoxicaciones, la prevención en el hogar y en la infancia, las toxinas naturales de los alimentos, el efecto de los plaguicidas sobre polinizadores y fauna, y la ética del trabajo, del ambiente, de las declaraciones verdes y de los dilemas reales del agro.",
+  "reglas": [
+    "Cada clase nueva se inserta tras la clase que la prepara y antes de la que la usa.",
+    "Infancia: observar y conversar sobre máquinas y robots con un adulto; nunca operarlos ni manipular sustancias.",
+    "Tratamiento de agua: explicar procesos y límites; la potabilización y el reúso exigen autorización sanitaria y operadores competentes.",
+    "Compuestos dañinos y venenos: se enseña a reconocer, prevenir, almacenar con seguridad y avisar al centro de información toxicológica o a la autoridad; nunca dosis, mezclas, preparaciones ni tratamientos."
+  ],
+  "bloques": {
+    "B01": {
+      "justificacion": "Puerta de entrada a la tecnología para niños: reconocer máquinas y robots del campo como ayudas, desde la observación y con reglas de seguridad, después de recorrer el camino del campo a la mesa. Además, tras los hábitos de seguridad, enseñar que hay plantas y productos que no se tocan ni se prueban y que siempre se avisa a un adulto.",
+      "agregar": [
+        [
+          "B01-C013",
+          "Plantas y productos que no se tocan ni se prueban"
+        ],
+        [
+          "B01-C030",
+          "Máquinas y robots que ayudan en el campo: mirar y preguntar con un adulto"
+        ]
+      ]
+    },
+    "B02": {
+      "justificacion": "Tras prevenir plagas sin productos peligrosos, faltaba cómo guardar en casa los productos de jardín y limpieza y prevenir intoxicaciones de niños y mascotas.",
+      "agregar": [
+        [
+          "B02-C032",
+          "Almacenamiento seguro en casa y prevención de intoxicaciones en niños y mascotas"
+        ]
+      ]
+    },
+    "B03": {
+      "justificacion": "Los huertos escolares son el primer lugar donde se puede aprender tecnología con proyectos seguros; se ubica junto a la integración del huerto al currículo.",
+      "agregar": [
+        [
+          "B03-C012",
+          "Robótica educativa y sensores sencillos en el huerto escolar"
+        ]
+      ]
+    },
+    "B06": {
+      "justificacion": "La ética de la producción de alimentos se trataba en una sola clase general; se añaden la ética del trabajo agrícola, la responsabilidad ambiental con generaciones futuras y un taller de dilemas reales para cerrar el bloque.",
+      "agregar": [
+        [
+          "B06-C032",
+          "Ética del trabajo agrícola: condiciones dignas y respeto a temporeros y niños"
+        ],
+        [
+          "B06-C032",
+          "Ética ambiental y responsabilidad con las generaciones futuras"
+        ],
+        [
+          "B06-C032",
+          "Taller de dilemas éticos reales en el agro"
+        ]
+      ]
+    },
+    "B09": {
+      "justificacion": "Antes de estudiar macro y micronutrientes faltaba explicar de qué está hecha la planta y que carbono, hidrógeno y oxígeno —la mayor parte de su materia seca— provienen del aire y del agua; y antes de diagnosticar deficiencias, por qué unas aparecen en hojas viejas y otras en hojas nuevas.",
+      "agregar": [
+        [
+          "B09-C010",
+          "Composición química de la planta: agua, materia seca y elementos esenciales"
+        ],
+        [
+          "B09-C010",
+          "Carbono, hidrógeno y oxígeno: lo que la planta toma del aire y del agua"
+        ],
+        [
+          "B09-C014",
+          "Movilidad de los nutrientes dentro de la planta y dónde aparecen los síntomas"
+        ]
+      ]
+    },
+    "B12": {
+      "justificacion": "La química vegetal cubría carbohidratos, lípidos, proteínas y pigmentos; faltaban los metabolitos secundarios, responsables de aromas, sabores, defensas y propiedades de muchas plantas. Antes de la seguridad química en laboratorio y bodegas faltaban los conceptos básicos de toxicología que explican por qué un compuesto es dañino.",
+      "agregar": [
+        [
+          "B12-C016",
+          "Fundamentos de toxicología: peligro, exposición, vías de entrada y efectos agudos y crónicos"
+        ],
+        [
+          "B12-C013",
+          "Metabolitos secundarios: fenoles, terpenos y alcaloides de las plantas"
+        ]
+      ]
+    },
+    "B16": {
+      "justificacion": "Conecta la química del hidrógeno con la fertilización: cómo se produce el amoníaco y los fertilizantes nitrogenados, su costo energético y la alternativa del amoníaco verde.",
+      "agregar": [
+        [
+          "B16-C021",
+          "Cómo se fabrican los fertilizantes nitrogenados: hidrógeno, amoníaco y amoníaco verde"
+        ]
+      ]
+    },
+    "B17": {
+      "justificacion": "La clase de ciclos biogeoquímicos era general; cada ciclo tiene procesos, pérdidas y prácticas de manejo propios que conviene estudiar por separado antes de la materia orgánica y el compostaje.",
+      "agregar": [
+        [
+          "B17-C008",
+          "Ciclo del carbono en el agroecosistema"
+        ],
+        [
+          "B17-C008",
+          "Ciclo del nitrógeno: de la atmósfera a la proteína"
+        ],
+        [
+          "B17-C008",
+          "Ciclos del fósforo y del azufre"
+        ]
+      ]
+    },
+    "B20": {
+      "justificacion": "La clase de tratamiento para riego asumía conocer los procesos básicos; se añaden los fundamentos (coagulación, sedimentación, filtración, desinfección) inmediatamente antes.",
+      "agregar": [
+        [
+          "B20-C023",
+          "Fundamentos del tratamiento de agua: coagulación, sedimentación, filtración y desinfección"
+        ]
+      ]
+    },
+    "B22": {
+      "justificacion": "Después de conocer las abejas nativas, se estudia cómo los plaguicidas afectan a polinizadores y fauna silvestre y cómo prevenirlo, antes del hábitat de enemigos naturales.",
+      "agregar": [
+        [
+          "B22-C006",
+          "Plaguicidas, polinizadores y fauna silvestre: efectos y prevención"
+        ]
+      ]
+    },
+    "B34": {
+      "justificacion": "Antes del control químico conforme a etiqueta faltaba saber leer la clasificación toxicológica de un plaguicida y qué significa cada advertencia.",
+      "agregar": [
+        [
+          "B34-C024",
+          "Clasificación toxicológica de plaguicidas y lectura de etiquetas y hojas de seguridad"
+        ]
+      ]
+    },
+    "B45": {
+      "justificacion": "La robótica pasaba de la cinemática a actuadores y control sin presentar el lazo sensor–controlador–actuador y la realimentación, base de toda automatización.",
+      "agregar": [
+        [
+          "B45-C003",
+          "Fundamentos de control automático: realimentación, controladores y estabilidad"
+        ]
+      ]
+    },
+    "B48": {
+      "justificacion": "En hidroponía, el oxígeno disuelto en la solución determina la salud de las raíces; se ubica tras el monitoreo de pH y conductividad.",
+      "agregar": [
+        [
+          "B48-C013",
+          "Oxígeno disuelto y aireación de soluciones nutritivas"
+        ]
+      ]
+    },
+    "B52": {
+      "justificacion": "Junto a micotoxinas y metales faltaban las toxinas naturales de plantas y hongos que llegan a los alimentos (papas verdes, hongos silvestres, legumbres crudas), con prevención y no con recetas de eliminación.",
+      "agregar": [
+        [
+          "B52-C016",
+          "Toxinas naturales de plantas y hongos en los alimentos"
+        ]
+      ]
+    },
+    "B61": {
+      "justificacion": "Tras el registro y uso legal de plaguicidas faltaban la protección personal y el reingreso seguro a sectores aplicados, y cómo reconocer una intoxicación aguda, actuar sin improvisar y notificarla.",
+      "agregar": [
+        [
+          "B61-C020",
+          "Elementos de protección personal y reingreso seguro tras aplicaciones"
+        ],
+        [
+          "B61-C020",
+          "Intoxicaciones agudas por plaguicidas: reconocer, pedir ayuda y notificar"
+        ]
+      ]
+    },
+    "B64": {
+      "justificacion": "Antes de usar aguas tratadas faltaba cómo se depuran las aguas residuales de agroindustrias, planteles y viviendas rurales, incluidas las soluciones de depuración natural. Tras las certificaciones de sostenibilidad, cómo distinguir una declaración ambiental verificable del lavado de imagen verde.",
+      "agregar": [
+        [
+          "B64-C010",
+          "Tratamiento de aguas residuales de agroindustrias, planteles y viviendas rurales"
+        ],
+        [
+          "B64-C010",
+          "Humedales construidos y depuración natural de aguas"
+        ],
+        [
+          "B64-C023",
+          "Declaraciones ambientales honestas y lavado de imagen verde"
+        ]
+      ]
+    }
+  },
+  "bloques_nuevos": []
+}

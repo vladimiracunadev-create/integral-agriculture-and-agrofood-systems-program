@@ -3,7 +3,7 @@
   "fecha": "2026-12-25",
   "version_catalogo": "0.1.0",
   "estado": "en revisión: pendiente de aprobación del contenido por el titular",
-  "nota_ids": "IDs expresados en la numeración consecutiva vigente tras la migración M01 (curriculo/migraciones/); al aplicarse se usó la numeración anterior.",
+  "nota_ids": "IDs expresados en la numeración consecutiva vigente (tras las migraciones de curriculo/migraciones/); al aplicarse se usó la numeración de ese momento.",
   "motivo": "Solicitud del titular: reforzar el marco legal y estatal en cada etapa, del hogar a la exportación, e incorporar la crisis del río Mapocho de noviembre y diciembre de 2026. La auditoría mostró que el derecho estaba concentrado en B60–B62 y B67, con vacíos en el nivel doméstico y escolar, protección del consumidor, libre competencia, plazos de pago, procedimientos y recursos administrativos, transparencia, participación ciudadana, delitos ambientales, tribunales ambientales y derecho de emergencia. Las clases legales de una etapa concreta se insertan en el bloque de esa etapa; lo transversal forma el bloque B59, ubicado en el área de economía, asociatividad, leyes y comercio. Toda norma se citará en su texto consolidado vigente, con organismo competente y fecha de consulta; el programa no sustituye la asesoría jurídica.",
   "reglas": [
     "Distinguir obligación legal de recomendación y citar el texto consolidado vigente (BCN), organismo competente y fecha.",
@@ -28,7 +28,7 @@
           "Normas del hogar: copropiedad, arriendo y ordenanzas para cultivar"
         ],
         [
-          "B02-C039",
+          "B02-C040",
           "Venta de excedentes del huerto: qué permite la ley"
         ]
       ]
@@ -37,7 +37,7 @@
       "justificacion": "Los huertos escolares y comunitarios necesitan claridad sobre responsabilidad civil, seguros y deberes de cuidado de participantes, especialmente menores.",
       "agregar": [
         [
-          "B03-C021",
+          "B03-C022",
           "Responsabilidad legal y seguros en huertos escolares y comunitarios"
         ]
       ]
@@ -59,7 +59,7 @@
           "Marco legal de alertas sanitarias y suspensión de captaciones de riego"
         ],
         [
-          "B20-C032",
+          "B20-C033",
           "Caso río Mapocho 2026: cronología verificada y lecciones técnicas"
         ]
       ]

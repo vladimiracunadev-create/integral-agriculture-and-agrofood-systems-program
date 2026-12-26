@@ -1,6 +1,6 @@
 # Hoja de ruta
 
-El avance se mide en **unidades verificadas** sobre el total del catálogo vigente (hoy 2.115: 2.044 clases + 71 introducciones) y en palabras educativas netas revisadas, nunca en archivos creados.
+El avance se mide en **unidades verificadas** sobre el total del catálogo vigente (hoy 2.142: 2.071 clases + 71 introducciones) y en palabras educativas netas revisadas, nunca en archivos creados.
 
 | Fase | Alcance | Criterio de salida | Estado |
 |---|---|---|---|
@@ -8,6 +8,7 @@ El avance se mide en **unidades verificadas** sobre el total del catálogo vigen
 | 0b · Ampliación A01 | +5 bloques (B04/B05/B31/B33/B66), +469 clases, reordenamiento de seguridad | Aprobación del titular | ✅ Malla aprobada |
 | 0c · Ampliación A02 | B55 Nutrición humana, alimentos y salud (+32 clases) | Aprobación del titular | ✅ Malla aprobada |
 | 0d · Ampliación A03 | Marco legal por etapas: 21 clases en sus bloques y B59 (+22); caso río Mapocho 2026 | Aprobación del titular | 🔎 En revisión |
+| 0e · Ampliación A04 | Química de la planta, ciclos C-N-P-S, tratamiento y depuración de agua, control automático, toxicología y ética agrícola (+27) | Aprobación del titular | 🔎 En revisión |
 | 1 · Primera entrega prioritaria | B01 infancia, B02 autocultivo, B03 huertos, B20 calidad hídrica, B63 emergencias | Introducción y clases verificadas por bloque completo | ⏳ |
 | 2 · Fundamentos | B04–B22 y glosarios de base | Prerrequisitos disponibles para bloques técnicos | ⏳ |
 | 3 · Sistemas productivos | B23–B38 | Bloques completos con casos chilenos | ⏳ |

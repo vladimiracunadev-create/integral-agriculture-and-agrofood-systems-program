@@ -1,6 +1,6 @@
 # Prompt maestro integral — Programa de Agricultura, Ingeniería Agronómica y Sistemas Agroalimentarios
 
-> **Nota de alcance (25-12-2026):** por decisión del titular, las 1.500 clases y 64 bloques de la edición inicial son una referencia de partida, no un techo. Las ampliaciones [A01, A02 y A03](curriculo/ampliaciones/README.md) llevaron la malla a 71 bloques y 2.044 clases (incluidos B55, nutrición humana, y B59, marco jurídico por etapas) sin alterar ningún ID previo. La versión se mantiene en 0.1.0 hasta que el titular apruebe los contenidos; las cifras de este encargo se leen según el catálogo vigente.
+> **Nota de alcance (25-12-2026):** por decisión del titular, las 1.500 clases y 64 bloques de la edición inicial son una referencia de partida, no un techo. Las ampliaciones [A01 a A04](curriculo/ampliaciones/README.md) llevaron la malla a 71 bloques y 2.071 clases (incluidos B55, nutrición humana, y B59, marco jurídico por etapas), con numeración consecutiva y cada renumeración registrada en `curriculo/migraciones/`. La versión se mantiene en 0.1.0 hasta que el titular apruebe los contenidos; las cifras de este encargo se leen según el catálogo vigente.
 
 ## Rol y objetivo
 
@@ -45,7 +45,7 @@ Cada bloque tendrá navegación local, competencias, introducción, mapa concept
 
 - Redacta una introducción pedagógica original de **5.000 palabras netas como mínimo por bloque**, separada de las clases. No es válido contar el índice ni sumar lecciones.
 - Redacta **5.000 palabras netas como mínimo por cada clase**. No contar código, bibliografía, títulos, HTML, metadatos, navegación, tablas de relleno o repetición. Utilizar marcadores del estándar de unidad y herramientas para comprobar.
-- Total mínimo: 5.000 palabras netas por cada clase e introducción del catálogo vigente (con A01, A02 y A03: 10.575.000 palabras; la edición inicial exigía 7.820.000). Desarrolla por fases; no prometas completar millones de palabras en una única respuesta. Las introducciones y clases se validan por separado.
+- Total mínimo: 5.000 palabras netas por cada clase e introducción del catálogo vigente (con A01 a A04: 10.710.000 palabras; la edición inicial exigía 7.820.000). Desarrolla por fases; no prometas completar millones de palabras en una única respuesta. Las introducciones y clases se validan por separado.
 - Prioriza calidad: no rellenar, parafrasear repetidamente, duplicar secciones o producir contenido superficial. Evita explicaciones estereotipadas. Cada concepto se explica en lenguaje sencillo y formal, con ejemplos que realmente añadan complejidad.
 - Las clases infantiles estarán estructuradas por edades. El contenido directo al niño debe ser breve, visual, práctico y apropiado; completar profundidad del material con guía docente, actividades, variaciones, experimentación segura, observaciones, fundamentos y rúbricas. No exigir lectura de 5.000 palabras a niños ni incluir trabajos agrícolas peligrosos.
 - Diseña rutas de aprendizaje selectivas, no obligues a un horticultor doméstico a cursar todas las lecciones ni a dominar estadística avanzada. Permite empezar con los recursos disponibles.

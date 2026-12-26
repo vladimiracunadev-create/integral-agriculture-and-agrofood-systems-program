@@ -3,7 +3,7 @@
 [🏠 Inicio](../README.md) · [👋 Empieza aquí](EMPIEZA-AQUI.md) · [🧭 Rutas](RUTAS-FORMATIVAS.md)
 
 **¿Las clases ya están escritas?**
-No. En la versión 0.1.0 (en revisión) están diseñados 71 bloques y 2.044 títulos con su ID. Las clases se publicarán por bloques completos, empezando por B01–B03/B20 y B63. El estado real se ve en el [README](../README.md#-estado-honesto).
+No. En la versión 0.1.0 (en revisión) están diseñados 71 bloques y 2.071 títulos con su ID. Las clases se publicarán por bloques completos, empezando por B01–B03/B20 y B63. El estado real se ve en el [README](../README.md#-estado-honesto).
 
 **¿Tengo que cursar todo?**
 No. Las [31 rutas](RUTAS-FORMATIVAS.md) seleccionan solo los bloques necesarios para tu edad u objetivo.

@@ -3,7 +3,7 @@
   "fecha": "2026-12-25",
   "version_catalogo": "0.1.0",
   "estado": "malla aprobada por el titular el 2026-12-25; contenido de clases pendiente de redacción y revisión",
-  "nota_ids": "IDs expresados en la numeración consecutiva vigente tras la migración M01 (curriculo/migraciones/); al aplicarse se usó la numeración anterior.",
+  "nota_ids": "IDs expresados en la numeración consecutiva vigente (tras las migraciones de curriculo/migraciones/); al aplicarse se usó la numeración de ese momento.",
   "motivo": "Auditoría de brechas de la malla inicial. Las 1.500 clases eran una referencia de partida: se añaden clases por brechas temáticas reales, se crean cinco bloques para dominios ausentes o comprimidos y se reordenan clases de seguridad para que precedan a la práctica. Ningún ID existente cambia; las clases nuevas reciben el siguiente ID libre de su bloque y solo se ajusta el orden local.",
   "reglas": [
     "No se modifica ni elimina ninguna clase de la fotografía inicial (temario-base.txt).",
@@ -33,31 +33,31 @@
           "Plantas nativas de Chile para conocer y cuidar"
         ],
         [
-          "B01-C015",
+          "B01-C016",
           "Hongos y mohos que se observan sin tocar"
         ],
         [
-          "B01-C018",
+          "B01-C019",
           "El tiempo del día registrado con pictogramas"
         ],
         [
-          "B01-C020",
+          "B01-C021",
           "Aves y pequeños animales del patio escolar"
         ],
         [
-          "B01-C022",
+          "B01-C023",
           "Huerto sensorial de olores y texturas"
         ],
         [
-          "B01-C025",
+          "B01-C026",
           "Reutilizar envases para sembrar"
         ],
         [
-          "B01-C029",
+          "B01-C030",
           "Probar colores y sabores de la huerta con un adulto"
         ],
         [
-          "B01-C032",
+          "B01-C034",
           "Cuentos y saberes de la tierra de mi región"
         ]
       ]
@@ -108,19 +108,19 @@
           "Diagnóstico de problemas comunes del huerto"
         ],
         [
-          "B02-C034",
+          "B02-C035",
           "Lombricultura doméstica"
         ],
         [
-          "B02-C036",
+          "B02-C037",
           "Guardar semillas propias"
         ],
         [
-          "B02-C036",
+          "B02-C037",
           "Almacenamiento fresco de la cosecha en casa"
         ],
         [
-          "B02-C041",
+          "B02-C042",
           "Huerto en vacaciones y ausencias"
         ]
       ]
@@ -145,31 +145,31 @@
           "Integración del huerto escolar al currículo"
         ],
         [
-          "B03-C015",
+          "B03-C016",
           "Huertos para personas con discapacidad visual o cognitiva"
         ],
         [
-          "B03-C019",
+          "B03-C020",
           "Huertos en hospitales, cárceles y centros de rehabilitación con convenio institucional"
         ],
         [
-          "B03-C021",
+          "B03-C022",
           "Acceso a terrenos urbanos: comodatos y convenios municipales"
         ],
         [
-          "B03-C024",
+          "B03-C025",
           "Riego eficiente en huertos urbanos"
         ],
         [
-          "B03-C028",
+          "B03-C029",
           "Bancos comunitarios de herramientas"
         ],
         [
-          "B03-C030",
+          "B03-C031",
           "Voluntariado y gestión de personas en huertos"
         ],
         [
-          "B03-C032",
+          "B03-C033",
           "Huertos en barrios vulnerables y viviendas sociales"
         ]
       ]
@@ -297,27 +297,27 @@
           "Nutrición mineral en suelo frente a hidroponía"
         ],
         [
-          "B09-C014",
+          "B09-C017",
           "Germinación y establecimiento fisiológico"
         ],
         [
-          "B09-C018",
+          "B09-C021",
           "Dormancia de yemas en frutales y salida del receso"
         ],
         [
-          "B09-C022",
+          "B09-C025",
           "Estrés por anegamiento y falta de oxígeno"
         ],
         [
-          "B09-C022",
+          "B09-C025",
           "Estrés por frío y daño por heladas en tejidos"
         ],
         [
-          "B09-C026",
+          "B09-C029",
           "Fisiología de la maduración de frutos"
         ],
         [
-          "B09-C030",
+          "B09-C033",
           "Fenotipado fisiológico con sensores"
         ]
       ]
@@ -408,23 +408,23 @@
           "Vitaminas, pigmentos y compuestos bioactivos de vegetales"
         ],
         [
-          "B12-C015",
+          "B12-C016",
           "Seguridad química en laboratorio y bodegas"
         ],
         [
-          "B12-C019",
+          "B12-C021",
           "Protozoos y microfauna del suelo"
         ],
         [
-          "B12-C021",
+          "B12-C023",
           "Microbiología de alimentos frescos"
         ],
         [
-          "B12-C024",
+          "B12-C026",
           "Técnicas moleculares básicas: PCR y sus límites"
         ],
         [
-          "B12-C027",
+          "B12-C029",
           "Buenas prácticas de laboratorio y calidad analítica"
         ]
       ]
@@ -536,15 +536,15 @@
           "Fertilizantes de liberación controlada y estabilizados"
         ],
         [
-          "B16-C023",
+          "B16-C024",
           "Uso agrícola de lodos y biosólidos bajo normativa"
         ],
         [
-          "B16-C028",
+          "B16-C029",
           "Cálculo de dosis de fertilizantes paso a paso"
         ],
         [
-          "B16-C033",
+          "B16-C034",
           "Recomendaciones de fertilización para pequeños productores"
         ]
       ]
@@ -557,23 +557,23 @@
           "Nematodos de vida libre y protozoos del suelo"
         ],
         [
-          "B17-C009",
+          "B17-C012",
           "Biochar: evidencia, usos y límites"
         ],
         [
-          "B17-C013",
+          "B17-C016",
           "Bocashi y fermentados sólidos con evaluación de inocuidad"
         ],
         [
-          "B17-C016",
+          "B17-C019",
           "Té de compost y extractos: evidencia disponible"
         ],
         [
-          "B17-C020",
+          "B17-C023",
           "Agricultura de conservación en el secano chileno"
         ],
         [
-          "B17-C024",
+          "B17-C027",
           "Fitorremediación y sus límites"
         ]
       ]
@@ -702,27 +702,27 @@
           "Abejas nativas de Chile"
         ],
         [
-          "B22-C008",
+          "B22-C009",
           "Milpa, chacra y policultivos tradicionales"
         ],
         [
-          "B22-C011",
+          "B22-C012",
           "Bordes de campo y franjas florales"
         ],
         [
-          "B22-C016",
+          "B22-C017",
           "Humedales y agricultura"
         ],
         [
-          "B22-C020",
+          "B22-C021",
           "Sistemas participativos de garantía"
         ],
         [
-          "B22-C022",
+          "B22-C023",
           "Agricultura sintrópica y sistemas sucesionales: evaluación"
         ],
         [
-          "B22-C028",
+          "B22-C029",
           "Indicadores de sustentabilidad predial"
         ]
       ]
@@ -988,7 +988,7 @@
           "Crianza y liberación de enemigos naturales"
         ],
         [
-          "B34-C028",
+          "B34-C029",
           "Plagas de granos almacenados"
         ]
       ]
@@ -1253,19 +1253,19 @@
       "justificacion": "Faltaban controladores de riego, robótica pecuaria, ética y empleo, y robótica abierta de bajo costo.",
       "agregar": [
         [
-          "B45-C015",
+          "B45-C016",
           "Robótica en lechería y alimentación animal"
         ],
         [
-          "B45-C018",
+          "B45-C019",
           "Automatización de riego y fertirriego con controladores"
         ],
         [
-          "B45-C023",
+          "B45-C024",
           "Ética y empleo en la automatización agrícola"
         ],
         [
-          "B45-C028",
+          "B45-C029",
           "Robótica de bajo costo y código abierto"
         ]
       ]
@@ -1320,19 +1320,19 @@
           "Túneles, macrotúneles y protección de bajo costo"
         ],
         [
-          "B48-C015",
+          "B48-C016",
           "Control biológico en invernaderos"
         ],
         [
-          "B48-C017",
+          "B48-C018",
           "Cultivos de alto valor en ambiente controlado"
         ],
         [
-          "B48-C019",
+          "B48-C020",
           "Microvegetales comerciales"
         ],
         [
-          "B48-C022",
+          "B48-C023",
           "Acuaponía: calidad de agua y balance de nutrientes"
         ]
       ]
@@ -1408,11 +1408,11 @@
           "Contaminantes químicos: micotoxinas y metales"
         ],
         [
-          "B52-C022",
+          "B52-C023",
           "Inocuidad en ferias libres y venta directa"
         ],
         [
-          "B52-C029",
+          "B52-C030",
           "Cultura de inocuidad en organizaciones"
         ]
       ]
@@ -1575,7 +1575,7 @@
           "Resolución sanitaria de salas de proceso"
         ],
         [
-          "B61-C021",
+          "B61-C023",
           "Normativa de bienestar animal"
         ]
       ]
@@ -1634,15 +1634,15 @@
           "Plásticos agrícolas y su recuperación"
         ],
         [
-          "B64-C012",
+          "B64-C014",
           "Calidad del aire, quemas y material particulado"
         ],
         [
-          "B64-C018",
+          "B64-C020",
           "Ruido, olores y convivencia con vecinos"
         ],
         [
-          "B64-C023",
+          "B64-C026",
           "Reportes de sostenibilidad y verificación"
         ]
       ]

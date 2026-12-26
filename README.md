@@ -2,10 +2,10 @@
 
 # 🌱 Programa Integral de Agricultura, Ingeniería Agronómica y Sistemas Agroalimentarios
 
-![Portada: 71 bloques, 2.044 clases previstas, 8 áreas y 31 rutas formativas](assets/portada.svg)
+![Portada: 71 bloques, 2.071 clases previstas, 8 áreas y 31 rutas formativas](assets/portada.svg)
 
 <!-- cifras:inicio -->
-## **71 bloques · 2.044 clases previstas · 8 áreas · 31 rutas**
+## **71 bloques · 2.071 clases previstas · 8 áreas · 31 rutas**
 <!-- cifras:fin -->
 
 **Del huerto en el balcón a la ingeniería agronómica: un currículo abierto en español de Chile que recorre el sistema alimentario completo.**
@@ -14,7 +14,7 @@ Suelo, agua, cultivos, ganadería, maquinaria, AgTech, alimentos, mercados, leye
 [![Validación](https://github.com/vladimiracunadev-create/integral-agriculture-and-agrofood-systems-program/actions/workflows/validacion.yml/badge.svg)](https://github.com/vladimiracunadev-create/integral-agriculture-and-agrofood-systems-program/actions/workflows/validacion.yml)
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=for-the-badge)](CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-2.044%20·%2069%20bloques-15803d?style=for-the-badge)](curriculo/MALLA-CURRICULAR.md)
+[![Clases](https://img.shields.io/badge/clases-2.071%20·%2069%20bloques-15803d?style=for-the-badge)](curriculo/MALLA-CURRICULAR.md)
 [![Estado](https://img.shields.io/badge/estado-diseño%20curricular%20en%20revisión-a16207?style=for-the-badge)](#-estado-honesto)
 [![Idioma](https://img.shields.io/badge/idioma-español%20de%20Chile-7c3aed?style=for-the-badge)](documentacion/EMPIEZA-AQUI.md)
 [![Python](https://img.shields.io/badge/python-3.10%2B%20sin%20dependencias-3776ab?style=for-the-badge)](herramientas/)
@@ -40,7 +40,7 @@ Suelo, agua, cultivos, ganadería, maquinaria, AgTech, alimentos, mercados, leye
 > Es un programa de **aprendizaje y autoestudio**. No reemplaza una carrera acreditada, un título profesional, licencias de operación (maquinaria, drones, plaguicidas), autorizaciones sanitarias ni asesoría jurídica. Ver [seguridad y límites](documentacion/SEGURIDAD-Y-LIMITES.md).
 
 > [!NOTE]
-> **Estado honesto (25-12-2026):** la malla está diseñada —71 bloques y 2.044 títulos únicos, numerados de forma consecutiva— y **en revisión por el titular dentro de la versión 0.1.0**. Las 1.500 clases iniciales fueron una referencia: las [ampliaciones A01, A02 y A03](curriculo/ampliaciones/README.md) añadieron 544 clases y 7 bloques por brechas reales (entre ellos nutrición humana, producción animal, bosque nativo y marco jurídico por etapas, con el caso del río Mapocho 2026). **Todavía no hay clases ni introducciones redactadas**; el validador de publicación total falla a propósito hasta que las 2.115 unidades estén escritas y verificadas.
+> **Estado honesto (25-12-2026):** la malla está diseñada —71 bloques y 2.071 títulos únicos, numerados de forma consecutiva— y **en revisión por el titular dentro de la versión 0.1.0**. Las 1.500 clases iniciales fueron una referencia: las [ampliaciones A01 a A04](curriculo/ampliaciones/README.md) añadieron 571 clases y 7 bloques por brechas reales (entre ellos nutrición humana, producción animal, bosque nativo, marco jurídico por etapas con el caso del río Mapocho 2026, ciclos biogeoquímicos, tratamiento de agua, toxicología y ética agrícola). **Todavía no hay clases ni introducciones redactadas**; el validador de publicación total falla a propósito hasta que las 2.142 unidades estén escritas y verificadas.
 
 ## 🎯 Qué es
 
@@ -55,7 +55,7 @@ No se reduce a la ingeniería agronómica ni a la programación: sigue el **reco
 | 🌍 **Universal** | Rutas desde los 5 años hasta la especialización; sin exigir predio, título ni conectividad para empezar |
 | 🇨🇱 **Situado en Chile** | Diversidad climática, calendario del hemisferio sur, instituciones (MINAGRI, ODEPA, SAG, INDAP, INIA, DGA…) y normativa vigente; experiencias internacionales contextualizadas |
 | 🔗 **Sistémico** | Suelo, agua, plantas, ganado, maquinaria, datos, alimentos, nutrición y salud, distribución, mercado, derecho, seguridad y resiliencia |
-| 🧭 **Selectivo** | 31 rutas eligen bloques por edad u oficio: nadie necesita las 2.044 clases |
+| 🧭 **Selectivo** | 31 rutas eligen bloques por edad u oficio: nadie necesita las 2.071 clases |
 | 🔎 **Verificable** | Fuentes primarias fechadas, datos reales con licencia o sintéticos rotulados, nada inventado |
 | 📏 **Profundo** | Cada clase y cada introducción de bloque: mínimo 5.000 palabras educativas netas, sin relleno |
 
@@ -96,29 +96,29 @@ Cada enlace abre el índice del bloque con sus clases, estado y origen (base o a
 <!-- bloques:inicio -->
 | Área | Bloque | Tema | Clases |
 |---|---|---|:-:|
-| **Infancia y autocultivo** (155) | B01 | [Agricultura y naturaleza para niños](curriculo/bloques/B01.md) | 34 |
-|  | B02 | [Huertos familiares y autocultivo para principiantes](curriculo/bloques/B02.md) | 43 |
-|  | B03 | [Huertos urbanos, comunitarios, escolares e inclusivos](curriculo/bloques/B03.md) | 33 |
+| **Infancia y autocultivo** (159) | B01 | [Agricultura y naturaleza para niños](curriculo/bloques/B01.md) | 36 |
+|  | B02 | [Huertos familiares y autocultivo para principiantes](curriculo/bloques/B02.md) | 44 |
+|  | B03 | [Huertos urbanos, comunitarios, escolares e inclusivos](curriculo/bloques/B03.md) | 34 |
 |  | B04 | [Del huerto a la cocina: alimentación, conservación doméstica y cultura alimentaria](curriculo/bloques/B04.md) | 22 |
 |  | B05 | [Jardinería, paisajismo y arboricultura urbana](curriculo/bloques/B05.md) | 23 |
-| **Fundamentos científicos** (252) | B06 | [Sistemas agroalimentarios y fundamentos de la agricultura](curriculo/bloques/B06.md) | 32 |
+| **Fundamentos científicos** (260) | B06 | [Sistemas agroalimentarios y fundamentos de la agricultura](curriculo/bloques/B06.md) | 35 |
 |  | B07 | [Botánica general y diversidad vegetal](curriculo/bloques/B07.md) | 32 |
 |  | B08 | [Biología celular, genética y mejoramiento](curriculo/bloques/B08.md) | 32 |
-|  | B09 | [Fisiología, ecofisiología y nutrición de plantas](curriculo/bloques/B09.md) | 33 |
+|  | B09 | [Fisiología, ecofisiología y nutrición de plantas](curriculo/bloques/B09.md) | 36 |
 |  | B10 | [Semillas, reproducción, propagación y viveros](curriculo/bloques/B10.md) | 30 |
 |  | B11 | [Matemática, estadística y mediciones agronómicas](curriculo/bloques/B11.md) | 34 |
-|  | B12 | [Química, microbiología y ciencia aplicada](curriculo/bloques/B12.md) | 28 |
+|  | B12 | [Química, microbiología y ciencia aplicada](curriculo/bloques/B12.md) | 30 |
 |  | B13 | [Geografía agrícola de Chile y planificación territorial](curriculo/bloques/B13.md) | 31 |
-| **Suelo, agua y clima** (277) | B14 | [Pedología y formación de suelos](curriculo/bloques/B14.md) | 27 |
+| **Suelo, agua y clima** (283) | B14 | [Pedología y formación de suelos](curriculo/bloques/B14.md) | 27 |
 |  | B15 | [Física y conservación hídrica del suelo](curriculo/bloques/B15.md) | 26 |
-|  | B16 | [Química de suelos, fertilidad y fertilizantes](curriculo/bloques/B16.md) | 34 |
-|  | B17 | [Biología del suelo, manejo orgánico y restauración](curriculo/bloques/B17.md) | 30 |
+|  | B16 | [Química de suelos, fertilidad y fertilizantes](curriculo/bloques/B16.md) | 35 |
+|  | B17 | [Biología del suelo, manejo orgánico y restauración](curriculo/bloques/B17.md) | 33 |
 |  | B18 | [Hidrología, recursos hídricos y administración de cuencas](curriculo/bloques/B18.md) | 31 |
 |  | B19 | [Ingeniería de riego y drenaje agrícola](curriculo/bloques/B19.md) | 36 |
-|  | B20 | [Calidad del agua, contaminación y emergencia sanitaria](curriculo/bloques/B20.md) | 34 |
+|  | B20 | [Calidad del agua, contaminación y emergencia sanitaria](curriculo/bloques/B20.md) | 35 |
 |  | B21 | [Meteorología agrícola y cambio climático](curriculo/bloques/B21.md) | 29 |
-|  | B22 | [Agroecología, biodiversidad y agricultura sustentable](curriculo/bloques/B22.md) | 30 |
-| **Sistemas productivos** (453) | B23 | [Cereales, granos y pseudocereales](curriculo/bloques/B23.md) | 28 |
+|  | B22 | [Agroecología, biodiversidad y agricultura sustentable](curriculo/bloques/B22.md) | 31 |
+| **Sistemas productivos** (454) | B23 | [Cereales, granos y pseudocereales](curriculo/bloques/B23.md) | 28 |
 |  | B24 | [Leguminosas, oleaginosas y cultivos de rotación](curriculo/bloques/B24.md) | 25 |
 |  | B25 | [Horticultura intensiva y especies de huerta](curriculo/bloques/B25.md) | 36 |
 |  | B26 | [Fruticultura de hoja caduca y manejo de huertos](curriculo/bloques/B26.md) | 31 |
@@ -129,37 +129,37 @@ Cada enlace abre el índice del bloque con sus clases, estado y origen (base o a
 |  | B31 | [Bosque nativo, silvicultura y plantaciones](curriculo/bloques/B31.md) | 22 |
 |  | B32 | [Ganadería, apicultura y producción animal vinculada al agro](curriculo/bloques/B32.md) | 30 |
 |  | B33 | [Producción animal: anatomía, nutrición, reproducción y sanidad](curriculo/bloques/B33.md) | 27 |
-|  | B34 | [Entomología agrícola y manejo integrado de plagas](curriculo/bloques/B34.md) | 32 |
+|  | B34 | [Entomología agrícola y manejo integrado de plagas](curriculo/bloques/B34.md) | 33 |
 |  | B35 | [Fitopatología, enfermedades y diagnóstico vegetal](curriculo/bloques/B35.md) | 32 |
 |  | B36 | [Malezas, vegetación espontánea y manejo integrado](curriculo/bloques/B36.md) | 25 |
 |  | B37 | [Diseño predial, operaciones y gestión agronómica](curriculo/bloques/B37.md) | 29 |
 |  | B38 | [Cosecha, madurez y manejo de operaciones agrícolas](curriculo/bloques/B38.md) | 25 |
-| **Ingeniería y AgTech** (315) | B39 | [Maquinaria agrícola, vehículos e implementos](curriculo/bloques/B39.md) | 36 |
+| **Ingeniería y AgTech** (317) | B39 | [Maquinaria agrícola, vehículos e implementos](curriculo/bloques/B39.md) | 36 |
 |  | B40 | [Ingeniería mecánica, hidráulica y mantenimiento industrial](curriculo/bloques/B40.md) | 29 |
 |  | B41 | [Infraestructura rural, energía y electrificación](curriculo/bloques/B41.md) | 27 |
 |  | B42 | [Agricultura de precisión, geomática y sistemas geográficos](curriculo/bloques/B42.md) | 27 |
 |  | B43 | [Sensores, electrónica e internet de las cosas agrícola](curriculo/bloques/B43.md) | 27 |
 |  | B44 | [Drones, observación remota y fotogrametría](curriculo/bloques/B44.md) | 25 |
-|  | B45 | [Robótica agrícola, automatización y sistemas autónomos](curriculo/bloques/B45.md) | 29 |
+|  | B45 | [Robótica agrícola, automatización y sistemas autónomos](curriculo/bloques/B45.md) | 30 |
 |  | B46 | [Inteligencia artificial, modelos predictivos y agentes en agricultura](curriculo/bloques/B46.md) | 33 |
 |  | B47 | [Ingeniería de software, datos y ciberseguridad agroalimentaria](curriculo/bloques/B47.md) | 30 |
-|  | B48 | [Invernaderos, hidroponía, agricultura vertical y acuaponía](curriculo/bloques/B48.md) | 28 |
+|  | B48 | [Invernaderos, hidroponía, agricultura vertical y acuaponía](curriculo/bloques/B48.md) | 29 |
 |  | B49 | [Biotecnología vegetal, bioeconomía e innovación biológica](curriculo/bloques/B49.md) | 24 |
-| **Alimentos y mercados** (183) | B50 | [Poscosecha, conservación y cadena de frío](curriculo/bloques/B50.md) | 27 |
+| **Alimentos y mercados** (184) | B50 | [Poscosecha, conservación y cadena de frío](curriculo/bloques/B50.md) | 27 |
 |  | B51 | [Tecnología de alimentos, agroindustria y transformaciones](curriculo/bloques/B51.md) | 30 |
-|  | B52 | [Inocuidad, certificaciones y trazabilidad de alimentos](curriculo/bloques/B52.md) | 30 |
+|  | B52 | [Inocuidad, certificaciones y trazabilidad de alimentos](curriculo/bloques/B52.md) | 31 |
 |  | B53 | [Red de distribución, abastecimiento y logística alimentaria](curriculo/bloques/B53.md) | 30 |
 |  | B54 | [Mercados agrícolas, ventas, ferias y comercialización digital](curriculo/bloques/B54.md) | 33 |
 |  | B55 | [Nutrición humana, alimentos y salud](curriculo/bloques/B55.md) | 33 |
-| **Economía y derecho** (180) | B56 | [Economía agrícola, contabilidad y dirección empresarial](curriculo/bloques/B56.md) | 29 |
+| **Economía y derecho** (182) | B56 | [Economía agrícola, contabilidad y dirección empresarial](curriculo/bloques/B56.md) | 29 |
 |  | B57 | [Cooperativismo, asociatividad y emprendimiento rural](curriculo/bloques/B57.md) | 25 |
 |  | B58 | [Financiamiento agrícola, seguros y gestión del riesgo económico](curriculo/bloques/B58.md) | 24 |
 |  | B59 | [Marco jurídico del sistema agroalimentario por etapas](curriculo/bloques/B59.md) | 22 |
 |  | B60 | [Derecho agrario, aguas, ordenamiento territorial y ambiente](curriculo/bloques/B60.md) | 31 |
-|  | B61 | [Legislación laboral, tributaria, sanitaria y seguridad agrícola](curriculo/bloques/B61.md) | 25 |
+|  | B61 | [Legislación laboral, tributaria, sanitaria y seguridad agrícola](curriculo/bloques/B61.md) | 27 |
 |  | B62 | [Comercio internacional y exportación agroalimentaria](curriculo/bloques/B62.md) | 24 |
-| **Resiliencia y profesión** (229) | B63 | [Emergencias agroalimentarias, continuidad operativa y resiliencia](curriculo/bloques/B63.md) | 30 |
-|  | B64 | [Gestión ambiental, economía circular y recursos naturales](curriculo/bloques/B64.md) | 25 |
+| **Resiliencia y profesión** (232) | B63 | [Emergencias agroalimentarias, continuidad operativa y resiliencia](curriculo/bloques/B63.md) | 30 |
+|  | B64 | [Gestión ambiental, economía circular y recursos naturales](curriculo/bloques/B64.md) | 28 |
 |  | B65 | [Desarrollo rural, inclusión y seguridad alimentaria](curriculo/bloques/B65.md) | 24 |
 |  | B66 | [Agricultura patrimonial, indígena y campesina](curriculo/bloques/B66.md) | 22 |
 |  | B67 | [Institucionalidad, políticas públicas y servicios del agro chileno](curriculo/bloques/B67.md) | 27 |
@@ -167,7 +167,7 @@ Cada enlace abre el índice del bloque con sus clases, estado y origen (base o a
 |  | B69 | [Profesiones agrarias, ingeniería agronómica y extensión técnica](curriculo/bloques/B69.md) | 26 |
 |  | B70 | [Innovación, transferencia tecnológica y transformación digital rural](curriculo/bloques/B70.md) | 23 |
 |  | B71 | [Laboratorios, proyectos integradores y portafolios finales](curriculo/bloques/B71.md) | 28 |
-| **Total** | **71** | | **2.044** |
+| **Total** | **71** | | **2.071** |
 <!-- bloques:fin -->
 
 El listado plano está en la [malla curricular](curriculo/MALLA-CURRICULAR.md) y los datos estructurados en [catalogo.json](curriculo/catalogo.json) · [catalogo.csv](curriculo/catalogo.csv).
@@ -208,14 +208,15 @@ Cada clase seguirá el [estándar pedagógico](documentacion/ESTANDAR-PEDAGOGICO
 | Ampliación A01: +5 bloques y +469 clases | ✅ Malla aprobada por el titular |
 | Ampliación A02: bloque B55 de nutrición humana (+32 clases) | ✅ Malla aprobada por el titular |
 | Ampliación A03: marco legal por etapas (B59) y caso Mapocho 2026 (+43 clases) | 🔎 Aplicada · pendiente de aprobación del titular |
+| Ampliación A04: química de la planta, ciclos, tratamiento de agua, control automático, toxicología y ética (+27 clases) | 🔎 Aplicada · pendiente de aprobación del titular |
 | Catálogo JSON/CSV con numeración consecutiva | ✅ Publicado (fuente de verdad) |
 | 31 rutas formativas por bloques | ✅ Diseñadas · microitinerarios por ID pendientes |
 | Estándar, plantilla, fuentes iniciales | ✅ Definidos |
 | 71 introducciones de bloque (≥ 5.000 palabras c/u) | ⏳ Por redactar |
-| 2.044 clases (≥ 5.000 palabras c/u) | ⏳ Por redactar |
+| 2.071 clases (≥ 5.000 palabras c/u) | ⏳ Por redactar |
 | Revisión experta agronómica, jurídica y didáctica | ⏳ Pendiente; no se simula |
 
-Meta vigente: **más de 10.575.000 palabras educativas netas** (10.220.000 en clases + 355.000 en introducciones), además de material suplementario. La versión sigue en **0.1.0** hasta que el titular apruebe los contenidos. Prioridad de la primera entrega: B01–B03/B20 y B63 ([plan de ejecución](documentacion/PLAN-DE-EJECUCION.md)).
+Meta vigente: **más de 10.710.000 palabras educativas netas** (10.355.000 en clases + 355.000 en introducciones), además de material suplementario. La versión sigue en **0.1.0** hasta que el titular apruebe los contenidos. Prioridad de la primera entrega: B01–B03/B20 y B63 ([plan de ejecución](documentacion/PLAN-DE-EJECUCION.md)).
 
 ## ⚙️ Uso y validación
 
@@ -319,7 +320,7 @@ La integración continua ([validacion.yml](.github/workflows/validacion.yml)) ej
 | La IA como… | Aquí |
 |---|---|
 | 📘 Tema de estudio | [B46](curriculo/bloques/B46.md): modelos predictivos, visión, agentes y sus límites, con revisión humana |
-| ✍️ Ayuda en el diseño | La malla, las ampliaciones A01 a A03 y la documentación se elaboraron con asistencia de IA y **requieren revisión del titular y de especialistas** |
+| ✍️ Ayuda en el diseño | La malla, las ampliaciones A01 a A04 y la documentación se elaboraron con asistencia de IA y **requieren revisión del titular y de especialistas** |
 | 🔎 Fuente | **Nunca.** Puede inventar normas, dosis y datos con total seguridad; se cita la fuente primaria |
 | ⚙️ Software del repositorio | **No hay.** Las herramientas usan solo Python estándar y no llaman a servicios de IA |
 

@@ -3,7 +3,7 @@
   "fecha": "2026-12-25",
   "version_catalogo": "0.1.0",
   "estado": "malla aprobada por el titular el 2026-12-25; contenido de clases pendiente de redacción y revisión",
-  "nota_ids": "IDs expresados en la numeración consecutiva vigente tras la migración M01 (curriculo/migraciones/); al aplicarse se usó la numeración anterior.",
+  "nota_ids": "IDs expresados en la numeración consecutiva vigente (tras las migraciones de curriculo/migraciones/); al aplicarse se usó la numeración de ese momento.",
   "motivo": "Solicitud del titular: el programa recorría la cadena hasta la mesa, pero no explicaba qué aporta cada alimento a la salud humana. Se crea un bloque de nutrición humana con base en evidencia y guías alimentarias oficiales: nutrientes, alimentos de alto valor nutritivo (y el mito de los «superalimentos»), formas de cocinar y su efecto, y enfermedades asociadas a la alimentación como factores de riesgo poblacionales. El bloque educa; no prescribe dietas, dosis ni tratamientos, y cada unidad indica cuándo acudir a profesionales de nutrición y salud. La nutrición de los animales de granja se trata en B32 y B33.",
   "reglas": [
     "No diagnosticar, prescribir dietas individuales, dosis de suplementos ni tratamientos.",
