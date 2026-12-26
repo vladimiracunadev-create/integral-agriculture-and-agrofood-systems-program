@@ -15,6 +15,15 @@ Consultas web iniciales: 25 de diciembre de 2026. Los enlaces siguientes son pun
 | [BCN — Ley 21.435, reforma del Código de Aguas](https://www.bcn.cl/leychile/Navegar?idNorma=1174443) | B60, revisar Código de Aguas consolidado y cambios posteriores |
 | [BCN — Ley 18.450, fomento de obras de riego y drenaje](https://www.bcn.cl/leychile/Navegar?idNorma=29855) | B19/B58/B60: verificar texto vigente, requisitos y reglamentos |
 
+## Contraste curricular (ampliación A05, consulta 25-12-2026)
+
+| Fuente | Uso |
+|---|---|
+| [Universidad de Chile — Ingeniería Agronómica, plan de estudios](https://uchile.cl/carreras/4964/ingenieria-agronomica) | Asignaturas de los 10 semestres comparadas con la malla; origen de física, ecología, bioquímica metabólica, cervecería, modelación e inglés científico |
+| [Pontificia Universidad Católica — mallas de Agronomía](https://agronomia.uc.cl/pregrado/mallas-curriculares/268-major-agronomia) | Cursos obligatorios del major (Suelos y Fertilidad, Climatología, Agua y Riego), según resultados de búsqueda; la página no fue legible al consultarla |
+| [FAO eLearning Academy](https://elearning.fao.org/) | Temas de cursos (agricultura familiar, tenencia del agua, soluciones basadas en ecosistemas, ganadería en bioeconomía circular) |
+| Pendiente | Mallas de la Universidad Austral y la Universidad de O'Higgins: acceso denegado o PDF sin texto extraíble |
+
 ## Caso río Mapocho 2026: fuentes secundarias a contrastar (consulta 25-12-2026)
 
 Reportes de prensa usados solo para delimitar el caso; **ninguna cifra se publicará en una clase sin contrastarla con resoluciones oficiales** (MINAGRI, MINSAL y SEREMI de Salud RM, DGA, SMA, SAG). Las estimaciones de superficie y pérdidas difieren entre fuentes.

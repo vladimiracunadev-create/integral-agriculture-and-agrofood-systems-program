@@ -2,10 +2,10 @@
 
 [🏠 Inicio](../README.md) · [🗺️ Malla](../curriculo/MALLA-CURRICULAR.md) · [🧭 Rutas](RUTAS-FORMATIVAS.md) · [❓ FAQ](PREGUNTAS-FRECUENTES.md)
 
-Este programa es un **universo de aprendizaje**, no una carrera de 2.071 clases obligatorias. Elige según tu edad, tu espacio y tu objetivo.
+Este programa es un **universo de aprendizaje**, no una carrera de 2.084 clases obligatorias. Elige según tu edad, tu espacio y tu objetivo.
 
 > [!NOTE]
-> En la versión 0.1.0 (en revisión) están definidos los 71 bloques y los títulos de las 2.071 clases previstas; el contenido de cada clase se irá publicando por bloques completos. Ya puedes usar la malla para planificar tu recorrido.
+> En la versión 0.1.0 (en revisión) están definidos los 71 bloques y los títulos de las 2.084 clases previstas; el contenido de cada clase se irá publicando por bloques completos. Ya puedes usar la malla para planificar tu recorrido.
 
 ## 1. ¿Quién eres?
 

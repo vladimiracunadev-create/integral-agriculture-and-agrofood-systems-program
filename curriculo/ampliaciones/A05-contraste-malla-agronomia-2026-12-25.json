@@ -1,0 +1,92 @@
+{
+  "id": "A05",
+  "fecha": "2026-12-25",
+  "version_catalogo": "0.1.0",
+  "estado": "en revisión: pendiente de aprobación del contenido por el titular",
+  "nota_ids": "IDs expresados en la numeración consecutiva vigente (tras las migraciones de curriculo/migraciones/); al aplicarse se usó la numeración de ese momento.",
+  "motivo": "Solicitud del titular: contrastar la malla con una carrera de Ingeniería Agronómica y con catálogos de formación agrícola. Se comparó con el plan de estudios vigente de Ingeniería Agronómica de la Universidad de Chile (10 semestres, consultado el 25-12-2026 en uchile.cl/carreras/4964), el major de Agronomía de la Pontificia Universidad Católica (cursos obligatorios Suelos y Fertilidad, Climatología, Agua y Riego, según su página de mallas) y el catálogo de FAO eLearning Academy. Las mallas de la Universidad Austral, la Universidad de O'Higgins y el detalle de la UC no pudieron leerse (acceso denegado o PDF sin texto extraíble) y quedan pendientes. Casi todas las asignaturas tienen equivalente en el programa: matemáticas, química, botánica, bioclimatología, economía y desarrollo territorial, genética, edafología, fisiología, estadística, producción animal y vegetal, sanidad vegetal, conservación de alimentos, suelos, recursos hídricos, manejo integrado de plagas, cultivos, fruticultura, agronegocios, inocuidad, cambio global, enología, agricultura digital, política agraria, emprendimiento y práctica integrada. Faltaban dos fundamentos de primer año —física y ecología general—, la bioquímica metabólica, la cervecería, la modelación de sistemas agropecuarios y la lectura científica en inglés (la carrera exige cuatro niveles de inglés).",
+  "reglas": [
+    "Cada clase se inserta donde la progresión la necesita: la física antes de la química, la ecología general antes de la agroecología.",
+    "Elaboración de bebidas alcohólicas: solo en la ruta adulta, con requisitos sanitarios y legales; no apta para la ruta infantil."
+  ],
+  "bloques": {
+    "B11": {
+      "justificacion": "La carrera incluye análisis y modelación de sistemas agropecuarios; el programa tenía modelos por tema, pero no una clase que enseñe a representar el predio como sistema y simularlo.",
+      "agregar": [
+        [
+          "B11-C012",
+          "Modelación de sistemas agropecuarios: diagramas causales y simulación"
+        ]
+      ]
+    },
+    "B12": {
+      "justificacion": "Física es asignatura de primer año en Agronomía y el programa no la tenía como fundamento: se abre el bloque con la física que luego usan riego, suelos, clima, maquinaria y energía. Además, la bioquímica de la carrera exige ver las rutas metabólicas, no solo las moléculas.",
+      "agregar": [
+        [
+          "inicio",
+          "Física para la agricultura: magnitudes, unidades y medición"
+        ],
+        [
+          "inicio",
+          "Mecánica básica: fuerza, trabajo, energía y potencia"
+        ],
+        [
+          "inicio",
+          "Fluidos: presión, caudal y principio de Bernoulli"
+        ],
+        [
+          "inicio",
+          "Calor y temperatura: transferencia de energía en suelo, planta y aire"
+        ],
+        [
+          "inicio",
+          "Radiación y luz: el espectro electromagnético en la agricultura"
+        ],
+        [
+          "inicio",
+          "Electricidad básica: corriente, voltaje, potencia y seguridad"
+        ],
+        [
+          "B12-C018",
+          "Bioquímica metabólica: enzimas, glucólisis, respiración y síntesis"
+        ]
+      ]
+    },
+    "B22": {
+      "justificacion": "Ecología es asignatura básica de la carrera; el bloque empezaba directamente en agroecología. Se anteponen los fundamentos ecológicos que la agroecología aplica.",
+      "agregar": [
+        [
+          "inicio",
+          "Fundamentos de ecología: niveles de organización y ecosistemas"
+        ],
+        [
+          "inicio",
+          "Ecología de poblaciones y comunidades"
+        ],
+        [
+          "inicio",
+          "Sucesión ecológica y perturbaciones"
+        ]
+      ]
+    },
+    "B51": {
+      "justificacion": "La carrera dicta fundamentos de enología y cervecería; la enología está en el bloque de viticultura y el lúpulo en cultivos industriales, pero faltaba la elaboración de cerveza, junto a las demás bebidas fermentadas.",
+      "agregar": [
+        [
+          "B51-C015",
+          "Cerveza: malteado, lúpulo y fermentación a escala artesanal autorizada"
+        ]
+      ]
+    },
+    "B68": {
+      "justificacion": "La literatura agronómica de referencia está mayoritariamente en inglés y la carrera exige cuatro niveles de inglés; se añade una clase para leer artículos científicos en inglés, tras la búsqueda en bases de datos.",
+      "agregar": [
+        [
+          "B68-C003",
+          "Lectura de literatura científica agronómica en inglés"
+        ]
+      ]
+    }
+  },
+  "bloques_nuevos": []
+}

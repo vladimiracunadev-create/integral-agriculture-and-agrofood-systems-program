@@ -81,11 +81,11 @@
       "justificacion": "La química vegetal cubría carbohidratos, lípidos, proteínas y pigmentos; faltaban los metabolitos secundarios, responsables de aromas, sabores, defensas y propiedades de muchas plantas. Antes de la seguridad química en laboratorio y bodegas faltaban los conceptos básicos de toxicología que explican por qué un compuesto es dañino.",
       "agregar": [
         [
-          "B12-C016",
+          "B12-C023",
           "Fundamentos de toxicología: peligro, exposición, vías de entrada y efectos agudos y crónicos"
         ],
         [
-          "B12-C013",
+          "B12-C020",
           "Metabolitos secundarios: fenoles, terpenos y alcaloides de las plantas"
         ]
       ]
@@ -129,7 +129,7 @@
       "justificacion": "Después de conocer las abejas nativas, se estudia cómo los plaguicidas afectan a polinizadores y fauna silvestre y cómo prevenirlo, antes del hábitat de enemigos naturales.",
       "agregar": [
         [
-          "B22-C006",
+          "B22-C009",
           "Plaguicidas, polinizadores y fauna silvestre: efectos y prevención"
         ]
       ]

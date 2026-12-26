@@ -1,8 +1,8 @@
-# Malla curricular completa — 71 bloques y 2.071 clases
+# Malla curricular completa — 71 bloques y 2.084 clases
 
 > Diseño curricular: títulos y orden pedagógico, no lecciones redactadas. Bloques y clases se numeran de forma consecutiva en orden de estudio (`B19-C004` = bloque 19, clase 4); las renumeraciones quedan en [migraciones](migraciones/).
 
-> Versión 0.1.0 en revisión. Ampliaciones aplicadas: A01, A02, A03, A04 (+571 clases sobre las 1.500 de la fotografía inicial). Detalle en [ampliaciones](ampliaciones/README.md).
+> Versión 0.1.0 en revisión. Ampliaciones aplicadas: A01, A02, A03, A04, A05 (+584 clases sobre las 1.500 de la fotografía inicial). Detalle en [ampliaciones](ampliaciones/README.md).
 
 ## Acceso universal, infancia y autocultivo
 
@@ -18,7 +18,7 @@
 
 ## Fundamentos científicos y territoriales
 
-8 bloques · 260 clases
+8 bloques · 268 clases
 
 | Bloque | Tema | Clases | Nuevas |
 |---|---|---:|---:|
@@ -27,13 +27,13 @@
 | B08 | [Biología celular, genética y mejoramiento](bloques/B08.md) | 32 | 7 |
 | B09 | [Fisiología, ecofisiología y nutrición de plantas](bloques/B09.md) | 36 | 11 |
 | B10 | [Semillas, reproducción, propagación y viveros](bloques/B10.md) | 30 | 7 |
-| B11 | [Matemática, estadística y mediciones agronómicas](bloques/B11.md) | 34 | 9 |
-| B12 | [Química, microbiología y ciencia aplicada](bloques/B12.md) | 30 | 9 |
+| B11 | [Matemática, estadística y mediciones agronómicas](bloques/B11.md) | 35 | 10 |
+| B12 | [Química, microbiología y ciencia aplicada](bloques/B12.md) | 37 | 16 |
 | B13 | [Geografía agrícola de Chile y planificación territorial](bloques/B13.md) | 31 | 8 |
 
 ## Suelo, agua, clima y agroecología
 
-9 bloques · 283 clases
+9 bloques · 286 clases
 
 | Bloque | Tema | Clases | Nuevas |
 |---|---|---:|---:|
@@ -45,7 +45,7 @@
 | B19 | [Ingeniería de riego y drenaje agrícola](bloques/B19.md) | 36 | 7 |
 | B20 | [Calidad del agua, contaminación y emergencia sanitaria](bloques/B20.md) | 35 | 9 |
 | B21 | [Meteorología agrícola y cambio climático](bloques/B21.md) | 29 | 5 |
-| B22 | [Agroecología, biodiversidad y agricultura sustentable](bloques/B22.md) | 31 | 8 |
+| B22 | [Agroecología, biodiversidad y agricultura sustentable](bloques/B22.md) | 34 | 11 |
 
 ## Sistemas productivos y gestión agronómica
 
@@ -90,12 +90,12 @@
 
 ## Alimentos, abastecimiento y comercialización
 
-6 bloques · 184 clases
+6 bloques · 185 clases
 
 | Bloque | Tema | Clases | Nuevas |
 |---|---|---:|---:|
 | B50 | [Poscosecha, conservación y cadena de frío](bloques/B50.md) | 27 | 4 |
-| B51 | [Tecnología de alimentos, agroindustria y transformaciones](bloques/B51.md) | 30 | 4 |
+| B51 | [Tecnología de alimentos, agroindustria y transformaciones](bloques/B51.md) | 31 | 5 |
 | B52 | [Inocuidad, certificaciones y trazabilidad de alimentos](bloques/B52.md) | 31 | 6 |
 | B53 | [Red de distribución, abastecimiento y logística alimentaria](bloques/B53.md) | 30 | 4 |
 | B54 | [Mercados agrícolas, ventas, ferias y comercialización digital](bloques/B54.md) | 33 | 6 |
@@ -117,7 +117,7 @@
 
 ## Resiliencia, sociedad, investigación y ejercicio profesional
 
-9 bloques · 232 clases
+9 bloques · 233 clases
 
 | Bloque | Tema | Clases | Nuevas |
 |---|---|---:|---:|
@@ -126,9 +126,9 @@
 | B65 | [Desarrollo rural, inclusión y seguridad alimentaria](bloques/B65.md) | 24 | 4 |
 | B66 | [Agricultura patrimonial, indígena y campesina](bloques/B66.md) | 22 | 22 |
 | B67 | [Institucionalidad, políticas públicas y servicios del agro chileno](bloques/B67.md) | 27 | 5 |
-| B68 | [Investigación agronómica, metodología y experimentación](bloques/B68.md) | 24 | 4 |
+| B68 | [Investigación agronómica, metodología y experimentación](bloques/B68.md) | 25 | 5 |
 | B69 | [Profesiones agrarias, ingeniería agronómica y extensión técnica](bloques/B69.md) | 26 | 5 |
 | B70 | [Innovación, transferencia tecnológica y transformación digital rural](bloques/B70.md) | 23 | 4 |
 | B71 | [Laboratorios, proyectos integradores y portafolios finales](bloques/B71.md) | 28 | 5 |
 
-**Total: 71 bloques · 2.071 clases planificadas.**
+**Total: 71 bloques · 2.084 clases planificadas.**

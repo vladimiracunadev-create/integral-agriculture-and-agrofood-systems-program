@@ -174,3 +174,21 @@ Resultado: **+27 clases**, de ellas 0 en 0 bloques nuevos. Archivo fuente: [A04-
 | [B52](../bloques/B52.md) Inocuidad, certificaciones y trazabilidad de alimentos | 1 | — | Junto a micotoxinas y metales faltaban las toxinas naturales de plantas y hongos que llegan a los alimentos (papas verdes, hongos silvestres, legumbres crudas), con prevención y no con recetas de eliminación. |
 | [B61](../bloques/B61.md) Legislación laboral, tributaria, sanitaria y seguridad agrícola | 2 | — | Tras el registro y uso legal de plaguicidas faltaban la protección personal y el reingreso seguro a sectores aplicados, y cómo reconocer una intoxicación aguda, actuar sin improvisar y notificarla. |
 | [B64](../bloques/B64.md) Gestión ambiental, economía circular y recursos naturales | 3 | — | Antes de usar aguas tratadas faltaba cómo se depuran las aguas residuales de agroindustrias, planteles y viviendas rurales, incluidas las soluciones de depuración natural. Tras las certificaciones de sostenibilidad, cómo distinguir una declaración ambiental verificable del lavado de imagen verde. |
+
+## A05 · 2026-12-25
+
+**Estado:** en revisión: pendiente de aprobación del contenido por el titular.
+
+Solicitud del titular: contrastar la malla con una carrera de Ingeniería Agronómica y con catálogos de formación agrícola. Se comparó con el plan de estudios vigente de Ingeniería Agronómica de la Universidad de Chile (10 semestres, consultado el 25-12-2026 en uchile.cl/carreras/4964), el major de Agronomía de la Pontificia Universidad Católica (cursos obligatorios Suelos y Fertilidad, Climatología, Agua y Riego, según su página de mallas) y el catálogo de FAO eLearning Academy. Las mallas de la Universidad Austral, la Universidad de O'Higgins y el detalle de la UC no pudieron leerse (acceso denegado o PDF sin texto extraíble) y quedan pendientes. Casi todas las asignaturas tienen equivalente en el programa: matemáticas, química, botánica, bioclimatología, economía y desarrollo territorial, genética, edafología, fisiología, estadística, producción animal y vegetal, sanidad vegetal, conservación de alimentos, suelos, recursos hídricos, manejo integrado de plagas, cultivos, fruticultura, agronegocios, inocuidad, cambio global, enología, agricultura digital, política agraria, emprendimiento y práctica integrada. Faltaban dos fundamentos de primer año —física y ecología general—, la bioquímica metabólica, la cervecería, la modelación de sistemas agropecuarios y la lectura científica en inglés (la carrera exige cuatro niveles de inglés).
+
+Resultado: **+13 clases**, de ellas 0 en 0 bloques nuevos. Archivo fuente: [A05-contraste-malla-agronomia-2026-12-25.json](A05-contraste-malla-agronomia-2026-12-25.json).
+
+### Bloques existentes
+
+| Bloque | Nuevas | Reordenadas | Justificación |
+|---|:-:|---|---|
+| [B11](../bloques/B11.md) Matemática, estadística y mediciones agronómicas | 1 | — | La carrera incluye análisis y modelación de sistemas agropecuarios; el programa tenía modelos por tema, pero no una clase que enseñe a representar el predio como sistema y simularlo. |
+| [B12](../bloques/B12.md) Química, microbiología y ciencia aplicada | 7 | — | Física es asignatura de primer año en Agronomía y el programa no la tenía como fundamento: se abre el bloque con la física que luego usan riego, suelos, clima, maquinaria y energía. Además, la bioquímica de la carrera exige ver las rutas metabólicas, no solo las moléculas. |
+| [B22](../bloques/B22.md) Agroecología, biodiversidad y agricultura sustentable | 3 | — | Ecología es asignatura básica de la carrera; el bloque empezaba directamente en agroecología. Se anteponen los fundamentos ecológicos que la agroecología aplica. |
+| [B51](../bloques/B51.md) Tecnología de alimentos, agroindustria y transformaciones | 1 | — | La carrera dicta fundamentos de enología y cervecería; la enología está en el bloque de viticultura y el lúpulo en cultivos industriales, pero faltaba la elaboración de cerveza, junto a las demás bebidas fermentadas. |
+| [B68](../bloques/B68.md) Investigación agronómica, metodología y experimentación | 1 | — | La literatura agronómica de referencia está mayoritariamente en inglés y la carrera exige cuatro niveles de inglés; se añade una clase para leer artículos científicos en inglés, tras la búsqueda en bases de datos. |

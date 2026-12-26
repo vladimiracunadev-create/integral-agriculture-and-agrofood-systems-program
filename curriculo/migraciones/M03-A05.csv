@@ -1,0 +1,121 @@
+# Renumeración consecutiva tras aplicar A05.
+tipo,id_anterior,id_nuevo,titulo
+clase,B11-C013,B11-C014,Estadística descriptiva de rendimiento
+clase,B11-C014,B11-C015,Probabilidad de eventos climáticos
+clase,B11-C015,B11-C016,Probabilidad condicional y diagnóstico de plagas
+clase,B11-C016,B11-C017,Distribuciones y variabilidad agrícola
+clase,B11-C017,B11-C018,Muestreo aleatorio y estratificado
+clase,B11-C018,B11-C019,Intervalos de confianza
+clase,B11-C019,B11-C020,Pruebas de hipótesis
+clase,B11-C020,B11-C021,Diseños completamente aleatorizados
+clase,B11-C021,B11-C022,Bloques completos al azar
+clase,B11-C022,B11-C023,Experimentos factoriales
+clase,B11-C023,B11-C024,Regresión lineal y no lineal
+clase,B11-C024,B11-C025,Modelos lineales mixtos para ensayos agronómicos
+clase,B11-C025,B11-C026,Análisis de varianza
+clase,B11-C026,B11-C027,Series temporales agroclimáticas
+clase,B11-C027,B11-C028,Análisis multivariado de datos agronómicos
+clase,B11-C028,B11-C029,Estadística espacial introductoria
+clase,B11-C029,B11-C030,Incertidumbre y errores de medición
+clase,B11-C030,B11-C031,Visualización de datos de campo
+clase,B11-C031,B11-C032,Programación en Python para análisis agronómico
+clase,B11-C032,B11-C033,Hojas de cálculo para registros y cálculos agrícolas
+clase,B11-C033,B11-C034,Interpretación de ensayos comparativos
+clase,B11-C034,B11-C035,Comunicación de resultados numéricos para productores
+clase,B12-C001,B12-C007,Materia y enlaces químicos
+clase,B12-C002,B12-C008,Química del agua
+clase,B12-C003,B12-C009,Concentración y molaridad
+clase,B12-C004,B12-C010,Ácidos bases y pH
+clase,B12-C005,B12-C011,Reacciones ácido base y amortiguación
+clase,B12-C006,B12-C012,Equilibrios químicos en solución
+clase,B12-C007,B12-C013,Sales y conductividad
+clase,B12-C008,B12-C014,Oxidación reducción y disponibilidad de elementos
+clase,B12-C009,B12-C015,"Química de gases: oxígeno, dióxido de carbono y amoníaco"
+clase,B12-C010,B12-C016,Química orgánica básica
+clase,B12-C011,B12-C017,Carbohidratos del metabolismo vegetal
+clase,B12-C012,B12-C018,Lípidos y proteínas vegetales
+clase,B12-C013,B12-C020,"Vitaminas, pigmentos y compuestos bioactivos de vegetales"
+clase,B12-C014,B12-C021,"Metabolitos secundarios: fenoles, terpenos y alcaloides de las plantas"
+clase,B12-C015,B12-C022,Espectrofotometría y métodos analíticos
+clase,B12-C016,B12-C023,Nociones de cromatografía
+clase,B12-C017,B12-C024,"Fundamentos de toxicología: peligro, exposición, vías de entrada y efectos agudos y crónicos"
+clase,B12-C018,B12-C025,Seguridad química en laboratorio y bodegas
+clase,B12-C019,B12-C026,Microscopía introductoria
+clase,B12-C020,B12-C027,Bacterias y arqueas del agroecosistema
+clase,B12-C021,B12-C028,Hongos y levaduras
+clase,B12-C022,B12-C029,Protozoos y microfauna del suelo
+clase,B12-C023,B12-C030,Virus y viroides vegetales
+clase,B12-C024,B12-C031,Microbiología de alimentos frescos
+clase,B12-C025,B12-C032,Microbiología de fermentaciones
+clase,B12-C026,B12-C033,Cultivos microbianos en condiciones controladas
+clase,B12-C027,B12-C034,Técnicas moleculares básicas: PCR y sus límites
+clase,B12-C028,B12-C035,Prevención de contaminación en laboratorio
+clase,B12-C029,B12-C036,Interpretación de informes analíticos
+clase,B12-C030,B12-C037,Buenas prácticas de laboratorio y calidad analítica
+clase,B22-C001,B22-C004,Principios de agroecología
+clase,B22-C002,B22-C005,Flujos de energía agroecosistémicos
+clase,B22-C003,B22-C006,Redes tróficas del campo
+clase,B22-C004,B22-C007,Diversidad funcional y resiliencia
+clase,B22-C005,B22-C008,Polinizadores silvestres
+clase,B22-C006,B22-C009,Abejas nativas de Chile
+clase,B22-C007,B22-C010,"Plaguicidas, polinizadores y fauna silvestre: efectos y prevención"
+clase,B22-C008,B22-C011,Hábitat de enemigos naturales
+clase,B22-C009,B22-C012,Policultivos y asociaciones
+clase,B22-C010,B22-C013,"Milpa, chacra y policultivos tradicionales"
+clase,B22-C011,B22-C014,Agroforestería y sistemas multiestrato
+clase,B22-C012,B22-C015,Corredores y cercos vivos
+clase,B22-C013,B22-C016,Bordes de campo y franjas florales
+clase,B22-C014,B22-C017,Biodiversidad de semillas campesinas
+clase,B22-C015,B22-C018,Manejo de praderas biodiversas
+clase,B22-C016,B22-C019,Manejo integrado del paisaje
+clase,B22-C017,B22-C020,Conservación de flora nativa
+clase,B22-C018,B22-C021,Humedales y agricultura
+clase,B22-C019,B22-C022,Conservación de fauna beneficiosa
+clase,B22-C020,B22-C023,Agricultura orgánica y certificación
+clase,B22-C021,B22-C024,Transición regenerativa y métricas
+clase,B22-C022,B22-C025,Sistemas participativos de garantía
+clase,B22-C023,B22-C026,Permacultura y evaluación crítica
+clase,B22-C024,B22-C027,Agricultura sintrópica y sistemas sucesionales: evaluación
+clase,B22-C025,B22-C028,Diseño de baja dependencia de insumos
+clase,B22-C026,B22-C029,Evaluación de ciclo de vida
+clase,B22-C027,B22-C030,Huella de carbono y agua
+clase,B22-C028,B22-C031,Servicios ecosistémicos y valoración
+clase,B22-C029,B22-C032,Monitoreo de biodiversidad en predios
+clase,B22-C030,B22-C033,Indicadores de sustentabilidad predial
+clase,B22-C031,B22-C034,Proyecto de transición agroecológica
+clase,B51-C016,B51-C017,Elaboración segura de conservas industriales
+clase,B51-C017,B51-C018,Elaboración de mermeladas y dulces a escala artesanal autorizada
+clase,B51-C018,B51-C019,Productos lácteos y cadenas pecuarias
+clase,B51-C019,B51-C020,Procesamiento de cereales y harinas
+clase,B51-C020,B51-C021,Panificación y calidad de granos
+clase,B51-C021,B51-C022,Procesamiento de leguminosas
+clase,B51-C022,B51-C023,Procesamiento de miel y productos apícolas
+clase,B51-C023,B51-C024,Envasado y etiquetado
+clase,B51-C024,B51-C025,Control estadístico de procesos
+clase,B51-C025,B51-C026,Limpieza y desinfección de plantas
+clase,B51-C026,B51-C027,Diseño higiénico de instalaciones
+clase,B51-C027,B51-C028,Aprovechamiento de coproductos
+clase,B51-C028,B51-C029,Agroindustria rural y salas de proceso autorizadas
+clase,B51-C029,B51-C030,Costo y capacidad de producción
+clase,B51-C030,B51-C031,Desarrollo de productos con valor agregado
+clase,B68-C004,B68-C005,Hipótesis y variables
+clase,B68-C005,B68-C006,Protocolo experimental reproducible
+clase,B68-C006,B68-C007,Diseño de ensayos de laboratorio
+clase,B68-C007,B68-C008,Diseño de ensayos de campo
+clase,B68-C008,B68-C009,Ensayos multilocales y multitemporada
+clase,B68-C009,B68-C010,Muestreo de suelo y plantas para investigación
+clase,B68-C010,B68-C011,Calidad de datos y control de sesgos
+clase,B68-C011,B68-C012,Análisis estadístico reproducible en Python o R
+clase,B68-C012,B68-C013,Análisis de datos espaciales en investigación
+clase,B68-C013,B68-C014,Inferencia causal y limitaciones
+clase,B68-C014,B68-C015,Evaluación de adopción de tecnologías
+clase,B68-C015,B68-C016,Investigación participativa con agricultores
+clase,B68-C016,B68-C017,Ética de investigación y consentimiento
+clase,B68-C017,B68-C018,Gestión de datasets y licencias
+clase,B68-C018,B68-C019,Comunicación científica y reportes técnicos
+clase,B68-C019,B68-C020,Publicación científica y revisión por pares
+clase,B68-C020,B68-C021,Interpretación crítica de resultados
+clase,B68-C021,B68-C022,Metaanálisis y síntesis de evidencia
+clase,B68-C022,B68-C023,Ciencia abierta y datos FAIR
+clase,B68-C023,B68-C024,Ensayos de validación y transferencia
+clase,B68-C024,B68-C025,Proyecto de investigación agronómica

@@ -21,6 +21,8 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). V
 - **Migración M01 · numeración consecutiva** (a pedido del titular): los bloques se numeran B01–B71 en orden de estudio y las clases de cada bloque desde C001 sin saltos. Los bloques añadidos quedan en su lugar dentro del área: Del huerto a la cocina (B04) y Jardinería (B05) tras huertos; Bosque nativo (B31) tras praderas y agroforestería; Producción animal (B33) tras ganadería; Nutrición humana (B55) al cierre de alimentos y mercados; Marco jurídico por etapas (B59) antes de los bloques de leyes específicas; Agricultura patrimonial (B66) tras desarrollo rural. Equivalencias anterior → nueva en `curriculo/migraciones/M01-numeracion-consecutiva-2026-12-25.csv`; rutas, documentos y archivos de ampliación usan la numeración nueva. `aplicar_ampliacion.py` renumera y registra la migración automáticamente; el validador exige numeración sin saltos y sigue las migraciones para comprobar la fotografía inicial.
 - **Ampliación A04** (`curriculo/ampliaciones/A04-quimica-ciclos-agua-y-tecnologia-2026-12-25.json`), tras consulta del titular: 27 clases insertas donde la progresión lo pide, sin bloques nuevos. Composición química de la planta, carbono-hidrógeno-oxígeno y movilidad de nutrientes (B09); metabolitos secundarios y fundamentos de toxicología (B12); fabricación de fertilizantes nitrogenados y amoníaco verde (B16); ciclos del carbono, nitrógeno, fósforo y azufre (B17); fundamentos del tratamiento de agua (B20) y depuración de aguas residuales y humedales construidos (B64); oxígeno disuelto en hidroponía (B48); control automático (B45); clasificación toxicológica de plaguicidas (B34), protección personal e intoxicaciones agudas (B61), toxinas naturales en alimentos (B52), plaguicidas y polinizadores (B22); prevención en el hogar y en la infancia (B01, B02); robótica educativa (B03); ética del trabajo, ambiental, dilemas reales (B06) y declaraciones ambientales honestas (B64). Renumeración registrada en `curriculo/migraciones/M02-A04.csv`.
 - Total tras A01–A04: 71 bloques, 2.071 clases, 2.142 unidades; meta de más de 10.710.000 palabras educativas netas.
+- **Ampliación A05** (`curriculo/ampliaciones/A05-contraste-malla-agronomia-2026-12-25.json`), a pedido del titular: contraste con el plan vigente de Ingeniería Agronómica de la Universidad de Chile, el major de Agronomía UC y el catálogo FAO eLearning. Se añaden 13 clases: física para la agricultura (6) al inicio de B12, bioquímica metabólica (B12), fundamentos de ecología (3) al inicio de B22, modelación de sistemas agropecuarios (B11), cerveza artesanal autorizada (B51) y lectura científica en inglés (B68). Mallas UACh, UOH y el detalle UC no pudieron leerse y quedan pendientes de contraste. Renumeración en `curriculo/migraciones/M03-A05.csv`.
+- Total tras A01–A05: 71 bloques, 2.084 clases, 2.155 unidades; meta de más de 10.775.000 palabras educativas netas.
 - Los IDs citados en esta sección siguen la numeración vigente.
 
 ### Cambiado
@@ -30,7 +32,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). V
 - AGENTS (regla 2), nota de alcance en PROMPT-MAESTRO, plan, roadmap, FAQ, guías y CI alineados con el catálogo vigente.
 
 ### Estado
-- 0 de 2.142 unidades redactadas o verificadas. A01 y A02 aprobadas como malla; A03 pendiente de aprobación.
+- 0 de 2.155 unidades redactadas o verificadas. A01 y A02 aprobadas como malla; A03, A04 y A05 pendientes de aprobación.
 
 ## [0.1.0] — 2026-12-25 (primera publicación)
 

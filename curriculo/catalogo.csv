@@ -335,58 +335,66 @@ B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científic
 B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C010,10,Derivadas y optimización productiva,planificada,contenido/B11/B11-C010.md,5000,base
 B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C011,11,Integrales y acumulación de flujos,planificada,contenido/B11/B11-C011.md,5000,base
 B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C012,12,Modelos de optimización lineal en planificación agrícola,planificada,contenido/B11/B11-C012.md,5000,A01
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C013,13,Estadística descriptiva de rendimiento,planificada,contenido/B11/B11-C013.md,5000,base
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C014,14,Probabilidad de eventos climáticos,planificada,contenido/B11/B11-C014.md,5000,base
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C015,15,Probabilidad condicional y diagnóstico de plagas,planificada,contenido/B11/B11-C015.md,5000,A01
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C016,16,Distribuciones y variabilidad agrícola,planificada,contenido/B11/B11-C016.md,5000,base
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C017,17,Muestreo aleatorio y estratificado,planificada,contenido/B11/B11-C017.md,5000,base
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C018,18,Intervalos de confianza,planificada,contenido/B11/B11-C018.md,5000,base
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C019,19,Pruebas de hipótesis,planificada,contenido/B11/B11-C019.md,5000,base
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C020,20,Diseños completamente aleatorizados,planificada,contenido/B11/B11-C020.md,5000,base
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C021,21,Bloques completos al azar,planificada,contenido/B11/B11-C021.md,5000,base
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C022,22,Experimentos factoriales,planificada,contenido/B11/B11-C022.md,5000,base
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C023,23,Regresión lineal y no lineal,planificada,contenido/B11/B11-C023.md,5000,base
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C024,24,Modelos lineales mixtos para ensayos agronómicos,planificada,contenido/B11/B11-C024.md,5000,A01
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C025,25,Análisis de varianza,planificada,contenido/B11/B11-C025.md,5000,base
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C026,26,Series temporales agroclimáticas,planificada,contenido/B11/B11-C026.md,5000,base
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C027,27,Análisis multivariado de datos agronómicos,planificada,contenido/B11/B11-C027.md,5000,A01
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C028,28,Estadística espacial introductoria,planificada,contenido/B11/B11-C028.md,5000,base
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C029,29,Incertidumbre y errores de medición,planificada,contenido/B11/B11-C029.md,5000,base
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C030,30,Visualización de datos de campo,planificada,contenido/B11/B11-C030.md,5000,base
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C031,31,Programación en Python para análisis agronómico,planificada,contenido/B11/B11-C031.md,5000,A01
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C032,32,Hojas de cálculo para registros y cálculos agrícolas,planificada,contenido/B11/B11-C032.md,5000,A01
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C033,33,Interpretación de ensayos comparativos,planificada,contenido/B11/B11-C033.md,5000,base
-B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C034,34,Comunicación de resultados numéricos para productores,planificada,contenido/B11/B11-C034.md,5000,A01
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C001,1,Materia y enlaces químicos,planificada,contenido/B12/B12-C001.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C002,2,Química del agua,planificada,contenido/B12/B12-C002.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C003,3,Concentración y molaridad,planificada,contenido/B12/B12-C003.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C004,4,Ácidos bases y pH,planificada,contenido/B12/B12-C004.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C005,5,Reacciones ácido base y amortiguación,planificada,contenido/B12/B12-C005.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C006,6,Equilibrios químicos en solución,planificada,contenido/B12/B12-C006.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C007,7,Sales y conductividad,planificada,contenido/B12/B12-C007.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C008,8,Oxidación reducción y disponibilidad de elementos,planificada,contenido/B12/B12-C008.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C009,9,"Química de gases: oxígeno, dióxido de carbono y amoníaco",planificada,contenido/B12/B12-C009.md,5000,A01
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C010,10,Química orgánica básica,planificada,contenido/B12/B12-C010.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C011,11,Carbohidratos del metabolismo vegetal,planificada,contenido/B12/B12-C011.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C012,12,Lípidos y proteínas vegetales,planificada,contenido/B12/B12-C012.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C013,13,"Vitaminas, pigmentos y compuestos bioactivos de vegetales",planificada,contenido/B12/B12-C013.md,5000,A01
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C014,14,"Metabolitos secundarios: fenoles, terpenos y alcaloides de las plantas",planificada,contenido/B12/B12-C014.md,5000,A04
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C015,15,Espectrofotometría y métodos analíticos,planificada,contenido/B12/B12-C015.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C016,16,Nociones de cromatografía,planificada,contenido/B12/B12-C016.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C017,17,"Fundamentos de toxicología: peligro, exposición, vías de entrada y efectos agudos y crónicos",planificada,contenido/B12/B12-C017.md,5000,A04
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C018,18,Seguridad química en laboratorio y bodegas,planificada,contenido/B12/B12-C018.md,5000,A01
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C019,19,Microscopía introductoria,planificada,contenido/B12/B12-C019.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C020,20,Bacterias y arqueas del agroecosistema,planificada,contenido/B12/B12-C020.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C021,21,Hongos y levaduras,planificada,contenido/B12/B12-C021.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C022,22,Protozoos y microfauna del suelo,planificada,contenido/B12/B12-C022.md,5000,A01
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C023,23,Virus y viroides vegetales,planificada,contenido/B12/B12-C023.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C024,24,Microbiología de alimentos frescos,planificada,contenido/B12/B12-C024.md,5000,A01
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C025,25,Microbiología de fermentaciones,planificada,contenido/B12/B12-C025.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C026,26,Cultivos microbianos en condiciones controladas,planificada,contenido/B12/B12-C026.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C027,27,Técnicas moleculares básicas: PCR y sus límites,planificada,contenido/B12/B12-C027.md,5000,A01
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C028,28,Prevención de contaminación en laboratorio,planificada,contenido/B12/B12-C028.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C029,29,Interpretación de informes analíticos,planificada,contenido/B12/B12-C029.md,5000,base
-B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C030,30,Buenas prácticas de laboratorio y calidad analítica,planificada,contenido/B12/B12-C030.md,5000,A01
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C013,13,Modelación de sistemas agropecuarios: diagramas causales y simulación,planificada,contenido/B11/B11-C013.md,5000,A05
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C014,14,Estadística descriptiva de rendimiento,planificada,contenido/B11/B11-C014.md,5000,base
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C015,15,Probabilidad de eventos climáticos,planificada,contenido/B11/B11-C015.md,5000,base
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C016,16,Probabilidad condicional y diagnóstico de plagas,planificada,contenido/B11/B11-C016.md,5000,A01
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C017,17,Distribuciones y variabilidad agrícola,planificada,contenido/B11/B11-C017.md,5000,base
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C018,18,Muestreo aleatorio y estratificado,planificada,contenido/B11/B11-C018.md,5000,base
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C019,19,Intervalos de confianza,planificada,contenido/B11/B11-C019.md,5000,base
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C020,20,Pruebas de hipótesis,planificada,contenido/B11/B11-C020.md,5000,base
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C021,21,Diseños completamente aleatorizados,planificada,contenido/B11/B11-C021.md,5000,base
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C022,22,Bloques completos al azar,planificada,contenido/B11/B11-C022.md,5000,base
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C023,23,Experimentos factoriales,planificada,contenido/B11/B11-C023.md,5000,base
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C024,24,Regresión lineal y no lineal,planificada,contenido/B11/B11-C024.md,5000,base
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C025,25,Modelos lineales mixtos para ensayos agronómicos,planificada,contenido/B11/B11-C025.md,5000,A01
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C026,26,Análisis de varianza,planificada,contenido/B11/B11-C026.md,5000,base
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C027,27,Series temporales agroclimáticas,planificada,contenido/B11/B11-C027.md,5000,base
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C028,28,Análisis multivariado de datos agronómicos,planificada,contenido/B11/B11-C028.md,5000,A01
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C029,29,Estadística espacial introductoria,planificada,contenido/B11/B11-C029.md,5000,base
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C030,30,Incertidumbre y errores de medición,planificada,contenido/B11/B11-C030.md,5000,base
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C031,31,Visualización de datos de campo,planificada,contenido/B11/B11-C031.md,5000,base
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C032,32,Programación en Python para análisis agronómico,planificada,contenido/B11/B11-C032.md,5000,A01
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C033,33,Hojas de cálculo para registros y cálculos agrícolas,planificada,contenido/B11/B11-C033.md,5000,A01
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C034,34,Interpretación de ensayos comparativos,planificada,contenido/B11/B11-C034.md,5000,base
+B11,"Matemática, estadística y mediciones agronómicas",Fundamentos científicos y territoriales,B11-C035,35,Comunicación de resultados numéricos para productores,planificada,contenido/B11/B11-C035.md,5000,A01
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C001,1,"Física para la agricultura: magnitudes, unidades y medición",planificada,contenido/B12/B12-C001.md,5000,A05
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C002,2,"Mecánica básica: fuerza, trabajo, energía y potencia",planificada,contenido/B12/B12-C002.md,5000,A05
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C003,3,"Fluidos: presión, caudal y principio de Bernoulli",planificada,contenido/B12/B12-C003.md,5000,A05
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C004,4,"Calor y temperatura: transferencia de energía en suelo, planta y aire",planificada,contenido/B12/B12-C004.md,5000,A05
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C005,5,Radiación y luz: el espectro electromagnético en la agricultura,planificada,contenido/B12/B12-C005.md,5000,A05
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C006,6,"Electricidad básica: corriente, voltaje, potencia y seguridad",planificada,contenido/B12/B12-C006.md,5000,A05
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C007,7,Materia y enlaces químicos,planificada,contenido/B12/B12-C007.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C008,8,Química del agua,planificada,contenido/B12/B12-C008.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C009,9,Concentración y molaridad,planificada,contenido/B12/B12-C009.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C010,10,Ácidos bases y pH,planificada,contenido/B12/B12-C010.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C011,11,Reacciones ácido base y amortiguación,planificada,contenido/B12/B12-C011.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C012,12,Equilibrios químicos en solución,planificada,contenido/B12/B12-C012.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C013,13,Sales y conductividad,planificada,contenido/B12/B12-C013.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C014,14,Oxidación reducción y disponibilidad de elementos,planificada,contenido/B12/B12-C014.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C015,15,"Química de gases: oxígeno, dióxido de carbono y amoníaco",planificada,contenido/B12/B12-C015.md,5000,A01
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C016,16,Química orgánica básica,planificada,contenido/B12/B12-C016.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C017,17,Carbohidratos del metabolismo vegetal,planificada,contenido/B12/B12-C017.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C018,18,Lípidos y proteínas vegetales,planificada,contenido/B12/B12-C018.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C019,19,"Bioquímica metabólica: enzimas, glucólisis, respiración y síntesis",planificada,contenido/B12/B12-C019.md,5000,A05
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C020,20,"Vitaminas, pigmentos y compuestos bioactivos de vegetales",planificada,contenido/B12/B12-C020.md,5000,A01
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C021,21,"Metabolitos secundarios: fenoles, terpenos y alcaloides de las plantas",planificada,contenido/B12/B12-C021.md,5000,A04
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C022,22,Espectrofotometría y métodos analíticos,planificada,contenido/B12/B12-C022.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C023,23,Nociones de cromatografía,planificada,contenido/B12/B12-C023.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C024,24,"Fundamentos de toxicología: peligro, exposición, vías de entrada y efectos agudos y crónicos",planificada,contenido/B12/B12-C024.md,5000,A04
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C025,25,Seguridad química en laboratorio y bodegas,planificada,contenido/B12/B12-C025.md,5000,A01
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C026,26,Microscopía introductoria,planificada,contenido/B12/B12-C026.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C027,27,Bacterias y arqueas del agroecosistema,planificada,contenido/B12/B12-C027.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C028,28,Hongos y levaduras,planificada,contenido/B12/B12-C028.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C029,29,Protozoos y microfauna del suelo,planificada,contenido/B12/B12-C029.md,5000,A01
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C030,30,Virus y viroides vegetales,planificada,contenido/B12/B12-C030.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C031,31,Microbiología de alimentos frescos,planificada,contenido/B12/B12-C031.md,5000,A01
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C032,32,Microbiología de fermentaciones,planificada,contenido/B12/B12-C032.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C033,33,Cultivos microbianos en condiciones controladas,planificada,contenido/B12/B12-C033.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C034,34,Técnicas moleculares básicas: PCR y sus límites,planificada,contenido/B12/B12-C034.md,5000,A01
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C035,35,Prevención de contaminación en laboratorio,planificada,contenido/B12/B12-C035.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C036,36,Interpretación de informes analíticos,planificada,contenido/B12/B12-C036.md,5000,base
+B12,"Química, microbiología y ciencia aplicada",Fundamentos científicos y territoriales,B12-C037,37,Buenas prácticas de laboratorio y calidad analítica,planificada,contenido/B12/B12-C037.md,5000,A01
 B13,Geografía agrícola de Chile y planificación territorial,Fundamentos científicos y territoriales,B13-C001,1,Regiones agroclimáticas chilenas,planificada,contenido/B13/B13-C001.md,5000,base
 B13,Geografía agrícola de Chile y planificación territorial,Fundamentos científicos y territoriales,B13-C002,2,Desiertos y agricultura de oasis,planificada,contenido/B13/B13-C002.md,5000,base
 B13,Geografía agrícola de Chile y planificación territorial,Fundamentos científicos y territoriales,B13-C003,3,Agricultura altiplánica y bofedales,planificada,contenido/B13/B13-C003.md,5000,A01
@@ -670,37 +678,40 @@ B21,Meteorología agrícola y cambio climático,"Suelo, agua, clima y agroecolog
 B21,Meteorología agrícola y cambio climático,"Suelo, agua, clima y agroecología",B21-C027,27,Seguros y riesgo climático,planificada,contenido/B21/B21-C027.md,5000,base
 B21,Meteorología agrícola y cambio climático,"Suelo, agua, clima y agroecología",B21-C028,28,Alertas tempranas agroclimáticas,planificada,contenido/B21/B21-C028.md,5000,base
 B21,Meteorología agrícola y cambio climático,"Suelo, agua, clima y agroecología",B21-C029,29,Plan estacional de adaptación,planificada,contenido/B21/B21-C029.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C001,1,Principios de agroecología,planificada,contenido/B22/B22-C001.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C002,2,Flujos de energía agroecosistémicos,planificada,contenido/B22/B22-C002.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C003,3,Redes tróficas del campo,planificada,contenido/B22/B22-C003.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C004,4,Diversidad funcional y resiliencia,planificada,contenido/B22/B22-C004.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C005,5,Polinizadores silvestres,planificada,contenido/B22/B22-C005.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C006,6,Abejas nativas de Chile,planificada,contenido/B22/B22-C006.md,5000,A01
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C007,7,"Plaguicidas, polinizadores y fauna silvestre: efectos y prevención",planificada,contenido/B22/B22-C007.md,5000,A04
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C008,8,Hábitat de enemigos naturales,planificada,contenido/B22/B22-C008.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C009,9,Policultivos y asociaciones,planificada,contenido/B22/B22-C009.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C010,10,"Milpa, chacra y policultivos tradicionales",planificada,contenido/B22/B22-C010.md,5000,A01
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C011,11,Agroforestería y sistemas multiestrato,planificada,contenido/B22/B22-C011.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C012,12,Corredores y cercos vivos,planificada,contenido/B22/B22-C012.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C013,13,Bordes de campo y franjas florales,planificada,contenido/B22/B22-C013.md,5000,A01
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C014,14,Biodiversidad de semillas campesinas,planificada,contenido/B22/B22-C014.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C015,15,Manejo de praderas biodiversas,planificada,contenido/B22/B22-C015.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C016,16,Manejo integrado del paisaje,planificada,contenido/B22/B22-C016.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C017,17,Conservación de flora nativa,planificada,contenido/B22/B22-C017.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C018,18,Humedales y agricultura,planificada,contenido/B22/B22-C018.md,5000,A01
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C019,19,Conservación de fauna beneficiosa,planificada,contenido/B22/B22-C019.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C020,20,Agricultura orgánica y certificación,planificada,contenido/B22/B22-C020.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C021,21,Transición regenerativa y métricas,planificada,contenido/B22/B22-C021.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C022,22,Sistemas participativos de garantía,planificada,contenido/B22/B22-C022.md,5000,A01
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C023,23,Permacultura y evaluación crítica,planificada,contenido/B22/B22-C023.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C024,24,Agricultura sintrópica y sistemas sucesionales: evaluación,planificada,contenido/B22/B22-C024.md,5000,A01
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C025,25,Diseño de baja dependencia de insumos,planificada,contenido/B22/B22-C025.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C026,26,Evaluación de ciclo de vida,planificada,contenido/B22/B22-C026.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C027,27,Huella de carbono y agua,planificada,contenido/B22/B22-C027.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C028,28,Servicios ecosistémicos y valoración,planificada,contenido/B22/B22-C028.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C029,29,Monitoreo de biodiversidad en predios,planificada,contenido/B22/B22-C029.md,5000,base
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C030,30,Indicadores de sustentabilidad predial,planificada,contenido/B22/B22-C030.md,5000,A01
-B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C031,31,Proyecto de transición agroecológica,planificada,contenido/B22/B22-C031.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C001,1,Fundamentos de ecología: niveles de organización y ecosistemas,planificada,contenido/B22/B22-C001.md,5000,A05
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C002,2,Ecología de poblaciones y comunidades,planificada,contenido/B22/B22-C002.md,5000,A05
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C003,3,Sucesión ecológica y perturbaciones,planificada,contenido/B22/B22-C003.md,5000,A05
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C004,4,Principios de agroecología,planificada,contenido/B22/B22-C004.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C005,5,Flujos de energía agroecosistémicos,planificada,contenido/B22/B22-C005.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C006,6,Redes tróficas del campo,planificada,contenido/B22/B22-C006.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C007,7,Diversidad funcional y resiliencia,planificada,contenido/B22/B22-C007.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C008,8,Polinizadores silvestres,planificada,contenido/B22/B22-C008.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C009,9,Abejas nativas de Chile,planificada,contenido/B22/B22-C009.md,5000,A01
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C010,10,"Plaguicidas, polinizadores y fauna silvestre: efectos y prevención",planificada,contenido/B22/B22-C010.md,5000,A04
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C011,11,Hábitat de enemigos naturales,planificada,contenido/B22/B22-C011.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C012,12,Policultivos y asociaciones,planificada,contenido/B22/B22-C012.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C013,13,"Milpa, chacra y policultivos tradicionales",planificada,contenido/B22/B22-C013.md,5000,A01
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C014,14,Agroforestería y sistemas multiestrato,planificada,contenido/B22/B22-C014.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C015,15,Corredores y cercos vivos,planificada,contenido/B22/B22-C015.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C016,16,Bordes de campo y franjas florales,planificada,contenido/B22/B22-C016.md,5000,A01
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C017,17,Biodiversidad de semillas campesinas,planificada,contenido/B22/B22-C017.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C018,18,Manejo de praderas biodiversas,planificada,contenido/B22/B22-C018.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C019,19,Manejo integrado del paisaje,planificada,contenido/B22/B22-C019.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C020,20,Conservación de flora nativa,planificada,contenido/B22/B22-C020.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C021,21,Humedales y agricultura,planificada,contenido/B22/B22-C021.md,5000,A01
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C022,22,Conservación de fauna beneficiosa,planificada,contenido/B22/B22-C022.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C023,23,Agricultura orgánica y certificación,planificada,contenido/B22/B22-C023.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C024,24,Transición regenerativa y métricas,planificada,contenido/B22/B22-C024.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C025,25,Sistemas participativos de garantía,planificada,contenido/B22/B22-C025.md,5000,A01
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C026,26,Permacultura y evaluación crítica,planificada,contenido/B22/B22-C026.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C027,27,Agricultura sintrópica y sistemas sucesionales: evaluación,planificada,contenido/B22/B22-C027.md,5000,A01
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C028,28,Diseño de baja dependencia de insumos,planificada,contenido/B22/B22-C028.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C029,29,Evaluación de ciclo de vida,planificada,contenido/B22/B22-C029.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C030,30,Huella de carbono y agua,planificada,contenido/B22/B22-C030.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C031,31,Servicios ecosistémicos y valoración,planificada,contenido/B22/B22-C031.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C032,32,Monitoreo de biodiversidad en predios,planificada,contenido/B22/B22-C032.md,5000,base
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C033,33,Indicadores de sustentabilidad predial,planificada,contenido/B22/B22-C033.md,5000,A01
+B22,"Agroecología, biodiversidad y agricultura sustentable","Suelo, agua, clima y agroecología",B22-C034,34,Proyecto de transición agroecológica,planificada,contenido/B22/B22-C034.md,5000,base
 B23,"Cereales, granos y pseudocereales",Sistemas productivos y gestión agronómica,B23-C001,1,Sistemas cerealistas de Chile,planificada,contenido/B23/B23-C001.md,5000,base
 B23,"Cereales, granos y pseudocereales",Sistemas productivos y gestión agronómica,B23-C002,2,Trigo panadero y calidad de grano,planificada,contenido/B23/B23-C002.md,5000,base
 B23,"Cereales, granos y pseudocereales",Sistemas productivos y gestión agronómica,B23-C003,3,Trigo candeal y aptitud industrial,planificada,contenido/B23/B23-C003.md,5000,base
@@ -1514,21 +1525,22 @@ B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, aba
 B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C013,13,Pasteurización y esterilización profesional,planificada,contenido/B51/B51-C013.md,5000,base
 B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C014,14,Fermentación de productos vegetales,planificada,contenido/B51/B51-C014.md,5000,base
 B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C015,15,Vinagres y bebidas fermentadas,planificada,contenido/B51/B51-C015.md,5000,A01
-B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C016,16,Elaboración segura de conservas industriales,planificada,contenido/B51/B51-C016.md,5000,base
-B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C017,17,Elaboración de mermeladas y dulces a escala artesanal autorizada,planificada,contenido/B51/B51-C017.md,5000,A01
-B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C018,18,Productos lácteos y cadenas pecuarias,planificada,contenido/B51/B51-C018.md,5000,base
-B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C019,19,Procesamiento de cereales y harinas,planificada,contenido/B51/B51-C019.md,5000,base
-B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C020,20,Panificación y calidad de granos,planificada,contenido/B51/B51-C020.md,5000,base
-B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C021,21,Procesamiento de leguminosas,planificada,contenido/B51/B51-C021.md,5000,base
-B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C022,22,Procesamiento de miel y productos apícolas,planificada,contenido/B51/B51-C022.md,5000,A01
-B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C023,23,Envasado y etiquetado,planificada,contenido/B51/B51-C023.md,5000,base
-B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C024,24,Control estadístico de procesos,planificada,contenido/B51/B51-C024.md,5000,base
-B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C025,25,Limpieza y desinfección de plantas,planificada,contenido/B51/B51-C025.md,5000,base
-B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C026,26,Diseño higiénico de instalaciones,planificada,contenido/B51/B51-C026.md,5000,base
-B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C027,27,Aprovechamiento de coproductos,planificada,contenido/B51/B51-C027.md,5000,base
-B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C028,28,Agroindustria rural y salas de proceso autorizadas,planificada,contenido/B51/B51-C028.md,5000,A01
-B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C029,29,Costo y capacidad de producción,planificada,contenido/B51/B51-C029.md,5000,base
-B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C030,30,Desarrollo de productos con valor agregado,planificada,contenido/B51/B51-C030.md,5000,base
+B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C016,16,"Cerveza: malteado, lúpulo y fermentación a escala artesanal autorizada",planificada,contenido/B51/B51-C016.md,5000,A05
+B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C017,17,Elaboración segura de conservas industriales,planificada,contenido/B51/B51-C017.md,5000,base
+B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C018,18,Elaboración de mermeladas y dulces a escala artesanal autorizada,planificada,contenido/B51/B51-C018.md,5000,A01
+B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C019,19,Productos lácteos y cadenas pecuarias,planificada,contenido/B51/B51-C019.md,5000,base
+B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C020,20,Procesamiento de cereales y harinas,planificada,contenido/B51/B51-C020.md,5000,base
+B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C021,21,Panificación y calidad de granos,planificada,contenido/B51/B51-C021.md,5000,base
+B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C022,22,Procesamiento de leguminosas,planificada,contenido/B51/B51-C022.md,5000,base
+B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C023,23,Procesamiento de miel y productos apícolas,planificada,contenido/B51/B51-C023.md,5000,A01
+B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C024,24,Envasado y etiquetado,planificada,contenido/B51/B51-C024.md,5000,base
+B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C025,25,Control estadístico de procesos,planificada,contenido/B51/B51-C025.md,5000,base
+B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C026,26,Limpieza y desinfección de plantas,planificada,contenido/B51/B51-C026.md,5000,base
+B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C027,27,Diseño higiénico de instalaciones,planificada,contenido/B51/B51-C027.md,5000,base
+B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C028,28,Aprovechamiento de coproductos,planificada,contenido/B51/B51-C028.md,5000,base
+B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C029,29,Agroindustria rural y salas de proceso autorizadas,planificada,contenido/B51/B51-C029.md,5000,A01
+B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C030,30,Costo y capacidad de producción,planificada,contenido/B51/B51-C030.md,5000,base
+B51,"Tecnología de alimentos, agroindustria y transformaciones","Alimentos, abastecimiento y comercialización",B51-C031,31,Desarrollo de productos con valor agregado,planificada,contenido/B51/B51-C031.md,5000,base
 B52,"Inocuidad, certificaciones y trazabilidad de alimentos","Alimentos, abastecimiento y comercialización",B52-C001,1,Peligros biológicos químicos y físicos,planificada,contenido/B52/B52-C001.md,5000,base
 B52,"Inocuidad, certificaciones y trazabilidad de alimentos","Alimentos, abastecimiento y comercialización",B52-C002,2,Buenas prácticas agrícolas y de manufactura,planificada,contenido/B52/B52-C002.md,5000,base
 B52,"Inocuidad, certificaciones y trazabilidad de alimentos","Alimentos, abastecimiento y comercialización",B52-C003,3,Higiene en operaciones de campo,planificada,contenido/B52/B52-C003.md,5000,base
@@ -1972,27 +1984,28 @@ B67,"Institucionalidad, políticas públicas y servicios del agro chileno","Resi
 B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C001,1,Formulación de preguntas de investigación,planificada,contenido/B68/B68-C001.md,5000,base
 B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C002,2,Revisión bibliográfica científica,planificada,contenido/B68/B68-C002.md,5000,base
 B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C003,3,Búsqueda en bases de datos científicas,planificada,contenido/B68/B68-C003.md,5000,A01
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C004,4,Hipótesis y variables,planificada,contenido/B68/B68-C004.md,5000,base
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C005,5,Protocolo experimental reproducible,planificada,contenido/B68/B68-C005.md,5000,base
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C006,6,Diseño de ensayos de laboratorio,planificada,contenido/B68/B68-C006.md,5000,base
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C007,7,Diseño de ensayos de campo,planificada,contenido/B68/B68-C007.md,5000,base
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C008,8,Ensayos multilocales y multitemporada,planificada,contenido/B68/B68-C008.md,5000,base
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C009,9,Muestreo de suelo y plantas para investigación,planificada,contenido/B68/B68-C009.md,5000,base
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C010,10,Calidad de datos y control de sesgos,planificada,contenido/B68/B68-C010.md,5000,base
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C011,11,Análisis estadístico reproducible en Python o R,planificada,contenido/B68/B68-C011.md,5000,base
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C012,12,Análisis de datos espaciales en investigación,planificada,contenido/B68/B68-C012.md,5000,A01
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C013,13,Inferencia causal y limitaciones,planificada,contenido/B68/B68-C013.md,5000,base
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C014,14,Evaluación de adopción de tecnologías,planificada,contenido/B68/B68-C014.md,5000,base
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C015,15,Investigación participativa con agricultores,planificada,contenido/B68/B68-C015.md,5000,base
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C016,16,Ética de investigación y consentimiento,planificada,contenido/B68/B68-C016.md,5000,base
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C017,17,Gestión de datasets y licencias,planificada,contenido/B68/B68-C017.md,5000,base
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C018,18,Comunicación científica y reportes técnicos,planificada,contenido/B68/B68-C018.md,5000,base
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C019,19,Publicación científica y revisión por pares,planificada,contenido/B68/B68-C019.md,5000,A01
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C020,20,Interpretación crítica de resultados,planificada,contenido/B68/B68-C020.md,5000,base
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C021,21,Metaanálisis y síntesis de evidencia,planificada,contenido/B68/B68-C021.md,5000,base
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C022,22,Ciencia abierta y datos FAIR,planificada,contenido/B68/B68-C022.md,5000,A01
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C023,23,Ensayos de validación y transferencia,planificada,contenido/B68/B68-C023.md,5000,base
-B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C024,24,Proyecto de investigación agronómica,planificada,contenido/B68/B68-C024.md,5000,base
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C004,4,Lectura de literatura científica agronómica en inglés,planificada,contenido/B68/B68-C004.md,5000,A05
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C005,5,Hipótesis y variables,planificada,contenido/B68/B68-C005.md,5000,base
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C006,6,Protocolo experimental reproducible,planificada,contenido/B68/B68-C006.md,5000,base
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C007,7,Diseño de ensayos de laboratorio,planificada,contenido/B68/B68-C007.md,5000,base
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C008,8,Diseño de ensayos de campo,planificada,contenido/B68/B68-C008.md,5000,base
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C009,9,Ensayos multilocales y multitemporada,planificada,contenido/B68/B68-C009.md,5000,base
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C010,10,Muestreo de suelo y plantas para investigación,planificada,contenido/B68/B68-C010.md,5000,base
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C011,11,Calidad de datos y control de sesgos,planificada,contenido/B68/B68-C011.md,5000,base
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C012,12,Análisis estadístico reproducible en Python o R,planificada,contenido/B68/B68-C012.md,5000,base
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C013,13,Análisis de datos espaciales en investigación,planificada,contenido/B68/B68-C013.md,5000,A01
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C014,14,Inferencia causal y limitaciones,planificada,contenido/B68/B68-C014.md,5000,base
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C015,15,Evaluación de adopción de tecnologías,planificada,contenido/B68/B68-C015.md,5000,base
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C016,16,Investigación participativa con agricultores,planificada,contenido/B68/B68-C016.md,5000,base
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C017,17,Ética de investigación y consentimiento,planificada,contenido/B68/B68-C017.md,5000,base
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C018,18,Gestión de datasets y licencias,planificada,contenido/B68/B68-C018.md,5000,base
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C019,19,Comunicación científica y reportes técnicos,planificada,contenido/B68/B68-C019.md,5000,base
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C020,20,Publicación científica y revisión por pares,planificada,contenido/B68/B68-C020.md,5000,A01
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C021,21,Interpretación crítica de resultados,planificada,contenido/B68/B68-C021.md,5000,base
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C022,22,Metaanálisis y síntesis de evidencia,planificada,contenido/B68/B68-C022.md,5000,base
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C023,23,Ciencia abierta y datos FAIR,planificada,contenido/B68/B68-C023.md,5000,A01
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C024,24,Ensayos de validación y transferencia,planificada,contenido/B68/B68-C024.md,5000,base
+B68,"Investigación agronómica, metodología y experimentación","Resiliencia, sociedad, investigación y ejercicio profesional",B68-C025,25,Proyecto de investigación agronómica,planificada,contenido/B68/B68-C025.md,5000,base
 B69,"Profesiones agrarias, ingeniería agronómica y extensión técnica","Resiliencia, sociedad, investigación y ejercicio profesional",B69-C001,1,Competencias del ingeniero agrónomo,planificada,contenido/B69/B69-C001.md,5000,base
 B69,"Profesiones agrarias, ingeniería agronómica y extensión técnica","Resiliencia, sociedad, investigación y ejercicio profesional",B69-C002,2,Alcance del técnico agrícola,planificada,contenido/B69/B69-C002.md,5000,base
 B69,"Profesiones agrarias, ingeniería agronómica y extensión técnica","Resiliencia, sociedad, investigación y ejercicio profesional",B69-C003,3,Perfiles de ingeniería agrícola y mecanización,planificada,contenido/B69/B69-C003.md,5000,base
