@@ -4,16 +4,16 @@ Consultas web iniciales: 25 de diciembre de 2026. Los enlaces siguientes son pun
 
 | Fuente | Aplicación |
 |---|---|
-| [Ministerio de Agricultura — emergencia agrícola Región Metropolitana, 21-12-2026](https://minagri.gob.cl/noticia/ministerio-de-agricultura-declara-emergencia-agricola-en-toda-la-region-metropolitana-por-restricciones-preventivas-de-riego/) | B18, B57, B60: restricciones preventivas de riego derivadas de vertimientos en río San Francisco; evaluar información oficial posterior, no presumir daños o reapertura |
-| [ODEPA — agua en el sector agropecuario y forestal](https://www.odepa.gob.cl/sustentabilidad/agua-agropecuario-forestal) | B16–B19, B57 |
-| [FAO Chile — suelos y producción de alimentos, 05-12-2026](https://www.fao.org/chile/news-and-opinion/news/detail/un-suelo-sano-no-solo-sostiene-cultivos-y-praderas--sostiene-personas/es) | B12–B15, B20, B58 |
-| [INDAP — Estrategia 2026–2030](https://www.indap.gob.cl/sites/default/files/2026-10/estrategia%202026-2030.pdf) | B04, B52, B59, B60 |
-| [ODEPA — datos abiertos](https://www.odepa.gob.cl/publicaciones/noticias/agro-en-la-prensa/nuevo-portal-de-datos-abiertos-de-odepa) | B43, B49, B50, B51, B56, B61 |
-| [Datos abiertos ODEPA — precios mayoristas](https://datos.odepa.gob.cl/es/dataset/precios-mayoristas-de-frutas-y-hortalizas) | B49–B51: precios y volúmenes por periodo, mercado, origen y unidad |
-| [Datos abiertos ODEPA — precios al consumidor](https://datos.odepa.gob.cl/dataset/precios-consumidor) | B49–B51: comparación de canales, con ajustes de calidad y unidades |
-| [SAG — plaguicidas autorizados, prohibidos, restringidos y cancelados](https://www.sag.gob.cl/ambitos-de-accion/listado-de-plaguicidas-autorizados-prohibidos-restringidos-y-cancelados-etiquetas-y-hds) | B30–B32, B48, B55: verificar etiqueta y autorización actual; no prescribir aplicaciones inseguras |
-| [BCN — Ley 21.435, reforma del Código de Aguas](https://www.bcn.cl/leychile/Navegar?idNorma=1174443) | B54, revisar Código de Aguas consolidado y cambios posteriores |
-| [BCN — Ley 18.450, fomento de obras de riego y drenaje](https://www.bcn.cl/leychile/Navegar?idNorma=29855) | B17, B53, B54: verificar texto vigente, requisitos y reglamentos |
+| [Ministerio de Agricultura — emergencia agrícola Región Metropolitana, 21-12-2026](https://minagri.gob.cl/noticia/ministerio-de-agricultura-declara-emergencia-agricola-en-toda-la-region-metropolitana-por-restricciones-preventivas-de-riego/) | B20/B63/B67: restricciones preventivas de riego derivadas de vertimientos en río San Francisco; evaluar información oficial posterior, no presumir daños o reapertura |
+| [ODEPA — agua en el sector agropecuario y forestal](https://www.odepa.gob.cl/sustentabilidad/agua-agropecuario-forestal) | B18–B21/B63 |
+| [FAO Chile — suelos y producción de alimentos, 05-12-2026](https://www.fao.org/chile/news-and-opinion/news/detail/un-suelo-sano-no-solo-sostiene-cultivos-y-praderas--sostiene-personas/es) | B14–B17/B22/B64 |
+| [INDAP — Estrategia 2026–2030](https://www.indap.gob.cl/sites/default/files/2026-10/estrategia%202026-2030.pdf) | B06/B57/B65/B67 |
+| [ODEPA — datos abiertos](https://www.odepa.gob.cl/publicaciones/noticias/agro-en-la-prensa/nuevo-portal-de-datos-abiertos-de-odepa) | B47/B53/B54/B56/B62/B68 |
+| [Datos abiertos ODEPA — precios mayoristas](https://datos.odepa.gob.cl/es/dataset/precios-mayoristas-de-frutas-y-hortalizas) | B53/B54/B56: precios y volúmenes por periodo, mercado, origen y unidad |
+| [Datos abiertos ODEPA — precios al consumidor](https://datos.odepa.gob.cl/dataset/precios-consumidor) | B53/B54/B56: comparación de canales, con ajustes de calidad y unidades |
+| [SAG — plaguicidas autorizados, prohibidos, restringidos y cancelados](https://www.sag.gob.cl/ambitos-de-accion/listado-de-plaguicidas-autorizados-prohibidos-restringidos-y-cancelados-etiquetas-y-hds) | B34–B36/B52/B61: verificar etiqueta y autorización actual; no prescribir aplicaciones inseguras |
+| [BCN — Ley 21.435, reforma del Código de Aguas](https://www.bcn.cl/leychile/Navegar?idNorma=1174443) | B60, revisar Código de Aguas consolidado y cambios posteriores |
+| [BCN — Ley 18.450, fomento de obras de riego y drenaje](https://www.bcn.cl/leychile/Navegar?idNorma=29855) | B19/B58/B60: verificar texto vigente, requisitos y reglamentos |
 
 ## Caso río Mapocho 2026: fuentes secundarias a contrastar (consulta 25-12-2026)
 
@@ -21,12 +21,12 @@ Reportes de prensa usados solo para delimitar el caso; **ninguna cifra se public
 
 | Fuente | Qué reporta (pendiente de verificación oficial) | Clases |
 |---|---|---|
-| [Cooperativa, 19-12-2026: emergencia agrícola en la RM](https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-decreto-emergencia-agricola-en-la-region-metropolitana-por/2026-12-19/233842.html) | Emergencia agrícola y alerta sanitaria en todas las comunas de la RM, de carácter preventivo por restricciones al agua de riego | B18, B57, B71 |
-| [Cooperativa, 19-12-2026: alerta sanitaria y paralización](https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/alerta-sanitaria-y-paralizacion-de-los-bronces-por-10-dias-tras-nuevo/2026-12-19/125036.html) | Alerta sanitaria por 10 días y paralización temporal de la faena minera tras nuevo vertimiento | B18, B54, B71 |
-| [Duplos, 23-12-2026: sumarios sanitarios y bocatomas](https://duplos.cl/actualidad/crisis-mapocho-tres-sumarios-sanitarios-minsal-bocatomas-riego/297082/2026/12/23/) | Cierre de bocatomas de 19 canales el 19-12; sumarios sanitarios; criterio de no reapertura inmediata | B18, B54, B57 |
-| [Radio Agricultura, 24-12-2026: restricción de lechugas](https://www.radioagricultura.cl/noticias/nacional/minsal-restringe-venta-de-lechugas-regadas-con-agua-del-mapocho-tras-detectar-niveles-de-cobre-sobre-lo-esperado_20261224/) | Restricción de venta de lechugas regadas con agua del Mapocho y destrucción preventiva | B48, B70 |
-| [BioBioChile, 21-12-2026: impacto económico](https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/21/contaminacion-del-rio-mapocho-golpea-a-agricultores-podrian-perder-hasta-us350-millones.shtml) | Estimaciones privadas de superficie afectada y pérdidas (rango amplio) | B53, B57 |
-| [T13, 23-12-2026: qué es verdad y qué no](https://www.t13.cl/noticia/nacional/derrame-rio-mapocho-verdad-no-emergencia-ambiental-afecta-santiago-23-12-2026) | Desmentidos y aclaraciones; muertes de animales en investigación | B18, B65, B70 |
+| [Cooperativa, 19-12-2026: emergencia agrícola en la RM](https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-decreto-emergencia-agricola-en-la-region-metropolitana-por/2026-12-19/233842.html) | Emergencia agrícola y alerta sanitaria en todas las comunas de la RM, de carácter preventivo por restricciones al agua de riego | B20/B59/B63 |
+| [Cooperativa, 19-12-2026: alerta sanitaria y paralización](https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/alerta-sanitaria-y-paralizacion-de-los-bronces-por-10-dias-tras-nuevo/2026-12-19/125036.html) | Alerta sanitaria por 10 días y paralización temporal de la faena minera tras nuevo vertimiento | B20/B59/B60 |
+| [Duplos, 23-12-2026: sumarios sanitarios y bocatomas](https://duplos.cl/actualidad/crisis-mapocho-tres-sumarios-sanitarios-minsal-bocatomas-riego/297082/2026/12/23/) | Cierre de bocatomas de 19 canales el 19-12; sumarios sanitarios; criterio de no reapertura inmediata | B20/B60/B63 |
+| [Radio Agricultura, 24-12-2026: restricción de lechugas](https://www.radioagricultura.cl/noticias/nacional/minsal-restringe-venta-de-lechugas-regadas-con-agua-del-mapocho-tras-detectar-niveles-de-cobre-sobre-lo-esperado_20261224/) | Restricción de venta de lechugas regadas con agua del Mapocho y destrucción preventiva | B52/B55 |
+| [BioBioChile, 21-12-2026: impacto económico](https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/21/contaminacion-del-rio-mapocho-golpea-a-agricultores-podrian-perder-hasta-us350-millones.shtml) | Estimaciones privadas de superficie afectada y pérdidas (rango amplio) | B58/B63 |
+| [T13, 23-12-2026: qué es verdad y qué no](https://www.t13.cl/noticia/nacional/derrame-rio-mapocho-verdad-no-emergencia-ambiental-afecta-santiago-23-12-2026) | Desmentidos y aclaraciones; muertes de animales en investigación | B20/B33/B55 |
 
 Fechas de referencia según prensa: inicio de descargas el 25-11-2026 (manganeso en el río San Francisco, afluente del Mapocho); cierre de bocatomas y declaraciones el 19-12-2026. El enlace oficial de MINAGRI registrado arriba se fecha el 21-12-2026: conciliar fechas con el decreto o resolución publicada antes de redactar.
 

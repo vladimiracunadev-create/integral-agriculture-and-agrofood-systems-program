@@ -23,11 +23,11 @@
 |---|---|
 | Plaguicidas e insumos | Solo productos autorizados vigentes según el [SAG](https://www.sag.gob.cl/ambitos-de-accion/listado-de-plaguicidas-autorizados-prohibidos-restringidos-y-cancelados-etiquetas-y-hds); se enseña a leer etiqueta y hoja de seguridad, no se prescriben aplicaciones |
 | Agua para riego o consumo | No se recomienda usar agua posiblemente contaminada; se siguen avisos oficiales y evaluación competente |
-| Nutrición y salud (B70) | Se enseña con guías alimentarias oficiales y evidencia; no se prescriben dietas, suplementos ni tratamientos, y se deriva a profesionales de nutrición y salud |
+| Nutrición y salud (B55) | Se enseña con guías alimentarias oficiales y evidencia; no se prescriben dietas, suplementos ni tratamientos, y se deriva a profesionales de nutrición y salud |
 | Inocuidad alimentaria | Normas sanitarias vigentes y autoridad competente; principios, no improvisaciones |
 | Maquinaria, electricidad, drones | Principios, riesgos, supervisión y requisitos de habilitación; nada de instrucciones peligrosas |
 | Leyes y trámites | Texto consolidado, jurisdicción, organismo y fecha de consulta; obligación distinguida de recomendación |
-| Emergencias | Solo hechos confirmados por fuentes oficiales; sin atribuir causas no verificadas. Caso de estudio: crisis del río Mapocho 2026 (B18, B57, B71), tratada con avisos oficiales; no regar ni consumir con agua o alimentos bajo restricción |
+| Emergencias | Solo hechos confirmados por fuentes oficiales; sin atribuir causas no verificadas. Caso de estudio: crisis del río Mapocho 2026 (B20/B59/B63), tratada con avisos oficiales; no regar ni consumir con agua o alimentos bajo restricción |
 | IA y predicciones | Herramientas de apoyo, nunca diagnósticos concluyentes |
 
 ## Cuándo acudir a un profesional u organismo

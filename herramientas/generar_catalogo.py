@@ -48,7 +48,7 @@ def main():
         for b in blocks:
             for c in b['clases']: w.writerow([b['id'],b['titulo'],b['area'],c['id'],c['orden'],c['titulo'],c['estado'],c['archivo'],c['minimo_palabras']])
     md=['# Malla curricular completa — catálogo de 1.500 clases','',
-        '> Diseño inicial: títulos y orden pedagógico, no lecciones redactadas. La numeración visible es local a cada bloque. Los identificadores permanecen estables.','',
+        '> Diseño inicial: títulos y orden pedagógico, no lecciones redactadas. La numeración visible es local a cada bloque. Edición inicial; las renumeraciones posteriores se registran en curriculo/migraciones/.','',
         '| Bloque | Tema | Clases |','|---|---|---:|']
     for b in blocks: md.append(f"| {b['id']} | [{b['titulo']}](bloques/{b['id']}.md) | {len(b['clases'])} |")
     md.extend(['','**Total: 64 bloques · 1.500 clases planificadas.**',''])

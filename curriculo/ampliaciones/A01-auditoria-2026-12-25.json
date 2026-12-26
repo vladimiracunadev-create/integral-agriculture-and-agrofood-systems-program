@@ -3,6 +3,7 @@
   "fecha": "2026-12-25",
   "version_catalogo": "0.1.0",
   "estado": "malla aprobada por el titular el 2026-12-25; contenido de clases pendiente de redacción y revisión",
+  "nota_ids": "IDs expresados en la numeración consecutiva vigente tras la migración M01 (curriculo/migraciones/); al aplicarse se usó la numeración anterior.",
   "motivo": "Auditoría de brechas de la malla inicial. Las 1.500 clases eran una referencia de partida: se añaden clases por brechas temáticas reales, se crean cinco bloques para dominios ausentes o comprimidos y se reordenan clases de seguridad para que precedan a la práctica. Ningún ID existente cambia; las clases nuevas reciben el siguiente ID libre de su bloque y solo se ajusta el orden local.",
   "reglas": [
     "No se modifica ni elimina ninguna clase de la fotografía inicial (temario-base.txt).",
@@ -10,153 +11,1923 @@
     "Las anclas indican tras qué clase se inserta; 'inicio' la ubica primera."
   ],
   "bloques": {
-    "B01": {"justificacion": "Faltaban dispersión de semillas, fauna del suelo y del patio, flora nativa, registro del tiempo, experiencia sensorial y saberes locales. La seguridad se adelanta antes de las actividades prácticas.",
-      "mover": [["B01-C021", "B01-C009"]],
-      "agregar": [["B01-C002", "Semillas que viajan con el viento, el agua y los animales"], ["B01-C004", "Lombrices en un terrario de observación"], ["B01-C006", "Plantas nativas de Chile para conocer y cuidar"], ["B01-C010", "Hongos y mohos que se observan sin tocar"], ["B01-C012", "El tiempo del día registrado con pictogramas"], ["B01-C013", "Aves y pequeños animales del patio escolar"], ["B01-C014", "Huerto sensorial de olores y texturas"], ["B01-C016", "Reutilizar envases para sembrar"], ["B01-C019", "Probar colores y sabores de la huerta con un adulto"], ["B01-C022", "Cuentos y saberes de la tierra de mi región"]]},
-    "B02": {"justificacion": "Faltaban tiempo disponible, clima y heladas, lectura de semillas, riego casero, especies clave (legumbres, cucurbitáceas, aliáceas), diagnóstico de problemas, lombricultura, semillas propias, polinizadores y ausencias. Asociación y rotación se adelanta a la planificación.",
-      "mover": [["B02-C028", "B02-C003"]],
-      "agregar": [["B02-C001", "Tiempo disponible y rutina semanal de cuidados"], ["B02-C004", "Clima local, zona y heladas para principiantes"], ["B02-C008", "Lectura de sobres de semillas y elección de variedades"], ["B02-C010", "Riego por goteo casero de bajo costo"], ["B02-C015", "Cultivo de porotos y arvejas"], ["B02-C015", "Cultivo de zapallos y zapallitos en espacio limitado"], ["B02-C016", "Cultivo de ajos y cebollas"], ["B02-C020", "Flores comestibles y plantas atractivas para polinizadores"], ["B02-C022", "Diagnóstico de problemas comunes del huerto"], ["B02-C023", "Lombricultura doméstica"], ["B02-C024", "Guardar semillas propias"], ["B02-C024", "Almacenamiento fresco de la cosecha en casa"], ["B02-C026", "Huerto en vacaciones y ausencias"]]},
-    "B03": {"justificacion": "Faltaban azoteas, cultivo interior con luz artificial, acuerdos de convivencia, integración curricular, inclusión de discapacidad sensorial y cognitiva, huertos institucionales, acceso a terrenos, riego urbano, bancos de herramientas, voluntariado y barrios vulnerables.",
-      "agregar": [["B03-C005", "Huertos en techos y azoteas"], ["B03-C006", "Cultivo de interior con luz artificial doméstica"], ["B03-C007", "Reglamentos internos y acuerdos de convivencia del huerto comunitario"], ["B03-C008", "Integración del huerto escolar al currículo"], ["B03-C011", "Huertos para personas con discapacidad visual o cognitiva"], ["B03-C014", "Huertos en hospitales, cárceles y centros de rehabilitación con convenio institucional"], ["B03-C015", "Acceso a terrenos urbanos: comodatos y convenios municipales"], ["B03-C016", "Riego eficiente en huertos urbanos"], ["B03-C019", "Bancos comunitarios de herramientas"], ["B03-C020", "Voluntariado y gestión de personas en huertos"], ["B03-C021", "Huertos en barrios vulnerables y viviendas sociales"]]},
-    "B04": {"justificacion": "La historia chilena saltaba de la modernización colonial al presente sin reforma agraria ni modelo agroexportador. Faltaban pensamiento sistémico, derecho a la alimentación, límites planetarios, cifras del agro chileno, pérdida y desperdicio, Una Salud y evaluación crítica de escuelas alternativas.",
-      "agregar": [["B04-C004", "Reforma agraria y transformaciones del siglo XX en Chile"], ["B04-C004", "Contrarreforma y modelo agroexportador chileno"], ["B04-C005", "Pensamiento sistémico aplicado a la agricultura"], ["B04-C010", "Escuelas alternativas de agricultura y evaluación de evidencia"], ["B04-C014", "Derecho a la alimentación y marcos internacionales"], ["B04-C016", "Límites planetarios y agricultura"], ["B04-C017", "Estructura productiva del agro chileno en cifras"], ["B04-C018", "Pérdida y desperdicio de alimentos en la cadena"], ["B04-C021", "Agricultura y salud: enfoque Una Salud"]]},
-    "B05": {"justificacion": "Faltaban familias botánicas aplicadas a hortalizas y frutales, biología floral, especies invasoras, flora amenazada, plantas tóxicas, etnobotánica y registro fotográfico.",
-      "agregar": [["B05-C005", "Familias botánicas de hortalizas"], ["B05-C005", "Familias botánicas de frutales"], ["B05-C011", "Polinización y biología floral comparada"], ["B05-C016", "Especies exóticas invasoras en Chile"], ["B05-C017", "Etnobotánica y usos tradicionales de plantas"], ["B05-C019", "Flora endémica y amenazada de zonas agrícolas"], ["B05-C019", "Plantas tóxicas en predios, huertos y jardines"], ["B05-C024", "Fotografía botánica y registro de ejemplares"]]},
-    "B06": {"justificacion": "Faltaban división celular, androesterilidad para híbridos, tratados de recursos fitogenéticos, regulación de transgénicos, fenotipado, calidad nutricional y mejoramiento participativo.",
-      "agregar": [["B06-C002", "División celular: mitosis y meiosis"], ["B06-C011", "Esterilidad masculina y producción de híbridos"], ["B06-C015", "Tratados internacionales sobre recursos fitogenéticos"], ["B06-C018", "Organismos genéticamente modificados: regulación y evaluación de riesgo"], ["B06-C019", "Fenotipado de alto rendimiento"], ["B06-C023", "Mejoramiento para calidad nutricional"], ["B06-C025", "Mejoramiento participativo con agricultores"]]},
-    "B07": {"justificacion": "Faltaban pigmentos y eficiencia fotosintética, contraste suelo-hidroponía, germinación, dormancia de yemas, anegamiento, frío, maduración de frutos y fenotipado con sensores.",
-      "agregar": [["B07-C001", "Luz, pigmentos y eficiencia fotosintética"], ["B07-C008", "Nutrición mineral en suelo frente a hidroponía"], ["B07-C012", "Germinación y establecimiento fisiológico"], ["B07-C015", "Dormancia de yemas en frutales y salida del receso"], ["B07-C018", "Estrés por anegamiento y falta de oxígeno"], ["B07-C018", "Estrés por frío y daño por heladas en tejidos"], ["B07-C020", "Fisiología de la maduración de frutos"], ["B07-C023", "Fenotipado fisiológico con sensores"]]},
-    "B08": {"justificacion": "Faltaban tipos de semillas según conservación, legislación de semillas, híbridos frente a polinización abierta, injerto hortícola, plantines comerciales, sanidad de vivero y viveros nativos.",
-      "agregar": [["B08-C004", "Semillas recalcitrantes y ortodoxas"], ["B08-C008", "Legislación de semillas y certificación en Chile"], ["B08-C009", "Semillas híbridas, polinización abierta y autoconservación"], ["B08-C013", "Injertos de hortalizas"], ["B08-C016", "Producción de plantines hortícolas comerciales"], ["B08-C018", "Control de plagas y enfermedades en viveros"], ["B08-C021", "Viveros de plantas nativas para restauración"]]},
-    "B09": {"justificacion": "El bloque comenzaba sin nivelación aritmética y sin herramientas de cálculo. Faltaban trigonometría de pendientes, optimización lineal, probabilidad condicional, modelos mixtos, multivariado, Python, hojas de cálculo y comunicación de resultados.",
-      "agregar": [["inicio", "Aritmética práctica para el huerto y el predio"], ["B09-C004", "Trigonometría y pendientes en terreno"], ["B09-C009", "Modelos de optimización lineal en planificación agrícola"], ["B09-C011", "Probabilidad condicional y diagnóstico de plagas"], ["B09-C019", "Modelos lineales mixtos para ensayos agronómicos"], ["B09-C021", "Análisis multivariado de datos agronómicos"], ["B09-C024", "Programación en Python para análisis agronómico"], ["B09-C024", "Hojas de cálculo para registros y cálculos agrícolas"], ["B09-C025", "Comunicación de resultados numéricos para productores"]]},
-    "B10": {"justificacion": "Faltaban gases relevantes, compuestos bioactivos, seguridad química, microfauna, microbiología de alimentos frescos, PCR y buenas prácticas de laboratorio.",
-      "agregar": [["B10-C008", "Química de gases: oxígeno, dióxido de carbono y amoníaco"], ["B10-C011", "Vitaminas, pigmentos y compuestos bioactivos de vegetales"], ["B10-C013", "Seguridad química en laboratorio y bodegas"], ["B10-C016", "Protozoos y microfauna del suelo"], ["B10-C017", "Microbiología de alimentos frescos"], ["B10-C019", "Técnicas moleculares básicas: PCR y sus límites"], ["B10-C021", "Buenas prácticas de laboratorio y calidad analítica"]]},
-    "B11": {"justificacion": "Faltaban el altiplano, Chiloé, el desplazamiento de zonas de cultivo, la pérdida de suelo por parcelaciones, la coexistencia con minería y energía, los paisajes patrimoniales y el uso del censo agropecuario.",
-      "agregar": [["B11-C002", "Agricultura altiplánica y bofedales"], ["B11-C009", "Agricultura de Chiloé y sistemas archipelágicos"], ["B11-C013", "Zonificación climática actualizada y desplazamiento de cultivos"], ["B11-C015", "Pérdida de suelo agrícola por urbanización y parcelaciones"], ["B11-C016", "Agricultura y minería: coexistencia y conflictos"], ["B11-C016", "Agricultura y energía: parques solares en suelo agrícola"], ["B11-C019", "Paisajes agrícolas patrimoniales"], ["B11-C022", "Uso de datos censales agropecuarios"]]},
-    "B12": {"justificacion": "Faltaban técnica de muestreo en terreno, mineralogía de arcillas, suelos graníticos y patagónicos, degradación y desertificación, y mapeo digital.",
-      "agregar": [["B12-C007", "Muestreo de suelos con barreno y técnicas de terreno"], ["B12-C010", "Mineralogía de arcillas"], ["B12-C016", "Suelos graníticos de la cordillera de la Costa"], ["B12-C016", "Suelos de Patagonia y zonas frías"], ["B12-C017", "Suelos degradados y desertificación en Chile"], ["B12-C019", "Sensores proximales y mapeo digital de suelos"]]},
-    "B13": {"justificacion": "Faltaban modelos físicos de flujo, encostramiento, estimación cuantitativa de erosión, salinización secundaria y obras de conservación.",
-      "agregar": [["B13-C006", "Modelos físicos de flujo de agua en el suelo"], ["B13-C011", "Encostramiento superficial y sellado"], ["B13-C015", "Ecuación universal de pérdida de suelo"], ["B13-C018", "Salinización secundaria por riego y drenaje"], ["B13-C020", "Obras de conservación: zanjas de infiltración y diques"]]},
-    "B14": {"justificacion": "Faltaban elementos benéficos, metales pesados, fertilizantes de eficiencia mejorada, biosólidos, cálculo de dosis paso a paso y recomendaciones para pequeños productores.",
-      "agregar": [["B14-C011", "Silicio y elementos benéficos"], ["B14-C013", "Metales pesados en suelos agrícolas"], ["B14-C019", "Fertilizantes de liberación controlada y estabilizados"], ["B14-C020", "Uso agrícola de lodos y biosólidos bajo normativa"], ["B14-C024", "Cálculo de dosis de fertilizantes paso a paso"], ["B14-C028", "Recomendaciones de fertilización para pequeños productores"]]},
-    "B15": {"justificacion": "Faltaban microfauna, biocarbón, fermentados sólidos, extractos de compost, conservación en secano y fitorremediación, todos con evaluación de evidencia.",
-      "agregar": [["B15-C002", "Nematodos de vida libre y protozoos del suelo"], ["B15-C008", "Biochar: evidencia, usos y límites"], ["B15-C011", "Bocashi y fermentados sólidos con evaluación de inocuidad"], ["B15-C013", "Té de compost y extractos: evidencia disponible"], ["B15-C016", "Agricultura de conservación en el secano chileno"], ["B15-C019", "Fitorremediación y sus límites"]]},
-    "B16": {"justificacion": "Faltaban la megasequía, la gestión colectiva de acuíferos, modelación, recarga artificial, el rol de bosques y humedales y los conflictos por el agua.",
-      "agregar": [["B16-C010", "Megasequía en Chile central: evidencia y lecciones"], ["B16-C016", "Gestión de acuíferos y comunidades de aguas subterráneas"], ["B16-C017", "Modelación hidrológica básica"], ["B16-C019", "Recarga artificial de acuíferos"], ["B16-C022", "Bosques, humedales y regulación hídrica"], ["B16-C023", "Conflictos por el agua y mecanismos de diálogo"]]},
-    "B17": {"justificacion": "Faltaban pivote central, microrriego familiar, gravedad tecnificada, tratamiento de agua para goteo, telemetría, manejo de sales y postulación a concursos.",
-      "agregar": [["B17-C007", "Pivote central y avance frontal"], ["B17-C010", "Microrriego para huertos familiares y pequeña agricultura"], ["B17-C014", "Mangas y tuberías de compuertas en riego por gravedad"], ["B17-C015", "Calidad de agua y tratamiento para riego localizado"], ["B17-C020", "Telemetría y control remoto del riego"], ["B17-C022", "Riego en suelos salinos y lavado de sales"], ["B17-C027", "Postulación técnica a concursos de riego"]]},
-    "B18": {"justificacion": "Faltaban nitratos y contaminación difusa, arsénico y boro del norte, contaminantes emergentes, límites de kits de terreno, agua potable rural y tratamiento autorizado de agua de riego.",
-      "agregar": [["B18-C003", "Nitratos y contaminación difusa agrícola"], ["B18-C006", "Arsénico y boro en aguas del norte de Chile"], ["B18-C008", "Microplásticos y contaminantes emergentes"], ["B18-C010", "Kits de terreno: utilidad y límites"], ["B18-C015", "Agua para consumo en zonas rurales y sistemas de agua potable rural"], ["B18-C017", "Tratamiento de agua para riego: filtración y desinfección autorizadas"]]},
-    "B19": {"justificacion": "Faltaban viento extremo, índices de sequía, datos climáticos abiertos, modelos de plagas según clima y captura de carbono.",
-      "agregar": [["B19-C009", "Vientos fuertes, tormentas y daños"], ["B19-C010", "Sequía agrícola y monitoreo con índices"], ["B19-C014", "Datos climáticos abiertos y reanálisis"], ["B19-C016", "Modelos de pronóstico de plagas según clima"], ["B19-C020", "Agricultura y captura de carbono: evidencia y mercados"]]},
-    "B20": {"justificacion": "Faltaban abejas nativas, policultivos tradicionales, franjas florales, humedales, sistemas sucesionales, garantía participativa e indicadores de sustentabilidad.",
-      "agregar": [["B20-C005", "Abejas nativas de Chile"], ["B20-C007", "Milpa, chacra y policultivos tradicionales"], ["B20-C009", "Bordes de campo y franjas florales"], ["B20-C013", "Humedales y agricultura"], ["B20-C016", "Sistemas participativos de garantía"], ["B20-C017", "Agricultura sintrópica y sistemas sucesionales: evaluación"], ["B20-C022", "Indicadores de sustentabilidad predial"]]},
-    "B21": {"justificacion": "Faltaban granos andinos, cereales de secano, conservación, plagas de campo y márgenes.",
-      "agregar": [["B21-C013", "Granos andinos y cultivos de altura"], ["B21-C014", "Cereales de invierno en el secano"], ["B21-C015", "Agricultura de conservación en cereales"], ["B21-C018", "Plagas de cereales en campo"], ["B21-C023", "Costos y márgenes de producción de cereales"]]},
-    "B22": {"justificacion": "Faltaban poroto verde y granado, oleaginosas alternativas, plagas y malezas de leguminosas y mercado de legumbres.",
-      "agregar": [["B22-C001", "Poroto granado y verde"], ["B22-C012", "Camelina y oleaginosas alternativas"], ["B22-C016", "Plagas de leguminosas de grano"], ["B22-C017", "Manejo de malezas en leguminosas"], ["B22-C020", "Mercado de legumbres y sustitución de importaciones"]]},
-    "B23": {"justificacion": "Faltaban leguminosas de consumo fresco, papa semilla, aromáticas frescas, producción orgánica, primores y márgenes por especie.",
-      "agregar": [["B23-C020", "Poroto verde y arveja verde para mercado fresco"], ["B23-C021", "Papa semilla y sanidad"], ["B23-C023", "Hierbas aromáticas frescas para mercado"], ["B23-C026", "Producción hortícola orgánica certificada"], ["B23-C028", "Cultivos de primor y producción temprana"], ["B23-C030", "Costos y márgenes por especie hortícola"]]},
-    "B24": {"justificacion": "Faltaban mejoramiento frutal nacional, frutales menores, alta densidad, cubiertas y mallas, y plagas clave.",
-      "agregar": [["B24-C002", "Variedades y programas de mejoramiento frutal nacional"], ["B24-C013", "Caqui y frutales menores de hoja caduca"], ["B24-C016", "Plantaciones de alta densidad"], ["B24-C021", "Cubiertas plásticas y mallas en frutales"], ["B24-C023", "Plagas clave de frutales de hoja caduca"]]},
-    "B25": {"justificacion": "Faltaban frutales subtropicales andinos y tropicales del norte, berries en sustrato, frutos nativos patagónicos y procesamiento de frutos secos.",
-      "agregar": [["B25-C001", "Chirimoyo y lúcumo"], ["B25-C001", "Mango, maracuyá y frutales tropicales en el norte"], ["B25-C012", "Berries en sustrato y bajo túnel"], ["B25-C017", "Calafate y frutos nativos patagónicos"], ["B25-C022", "Secado y procesamiento de nueces y almendras"]]},
-    "B26": {"justificacion": "Faltaban cepas patrimoniales de secano, enfermedades de la madera, pasas, pisco y adaptación climática.",
-      "agregar": [["B26-C004", "Viticultura de secano y cepas patrimoniales"], ["B26-C011", "Enfermedades de la madera de la vid"], ["B26-C014", "Pasas y uva deshidratada"], ["B26-C016", "Pisco y destilados de uva: marco productivo"], ["B26-C017", "Viticultura y cambio climático"]]},
-    "B27": {"justificacion": "Faltaban endulzantes vegetales, lúpulo, especias de alto valor, viveros ornamentales, plantas medicinales con regulación y hongos micorrícicos.",
-      "agregar": [["B27-C004", "Stevia y endulzantes vegetales"], ["B27-C005", "Lúpulo y cultivos para bebidas"], ["B27-C010", "Azafrán y especias de alto valor"], ["B27-C014", "Viveros ornamentales y plantas en maceta"], ["B27-C016", "Plantas medicinales: calidad, inocuidad y regulación"], ["B27-C019", "Trufas y hongos micorrícicos cultivados"]]},
-    "B28": {"justificacion": "Faltaban praderas naturales, secano mediterráneo, riego de praderas, plantas tóxicas para el ganado y carbono del suelo. La silvicultura se profundiza en el nuevo bloque B69.",
-      "agregar": [["B28-C009", "Praderas naturales y manejo del matorral"], ["B28-C010", "Praderas de secano mediterráneo"], ["B28-C014", "Riego de praderas"], ["B28-C017", "Plantas tóxicas para el ganado en praderas"], ["B28-C022", "Praderas y carbono del suelo"]]},
-    "B29": {"justificacion": "La apicultura tenía cuatro clases sin biología ni sanidad de la abeja; faltaban traspatio, producciones alternativas y emisiones. La producción animal por especie se profundiza en el nuevo bloque B65.",
-      "agregar": [["B29-C010", "Avicultura familiar de traspatio"], ["B29-C011", "Helicicultura y producciones animales alternativas"], ["B29-C016", "Gases de efecto invernadero en ganadería"], ["B29-C017", "Biología de la abeja melífera"], ["B29-C018", "Sanidad apícola: varroa y enfermedades"], ["B29-C019", "Trashumancia apícola y flora melífera"]]},
-    "B30": {"justificacion": "Faltaban hemípteros, plagas no insectiles, programas oficiales de mosca de la fruta y polilla del racimo, crianza de enemigos naturales y plagas de almacenaje.",
-      "agregar": [["B30-C011", "Chinches y hemípteros fitófagos"], ["B30-C011", "Caracoles, babosas y plagas no insectiles"], ["B30-C013", "Moscas de la fruta y vigilancia oficial"], ["B30-C013", "Polilla del racimo de la vid y programas oficiales"], ["B30-C016", "Crianza y liberación de enemigos naturales"], ["B30-C023", "Plagas de granos almacenados"]]},
-    "B31": {"justificacion": "Faltaban fitoplasmas, royas y carbones, poscosecha, fisiopatías, inducción de resistencia y manejo seguro en huertos familiares.",
-      "agregar": [["B31-C004", "Fitoplasmas y organismos poco comunes"], ["B31-C011", "Royas y carbones"], ["B31-C013", "Enfermedades de poscosecha"], ["B31-C015", "Fisiopatías nutricionales y climáticas"], ["B31-C022", "Inductores de resistencia y bioestimulación defensiva"], ["B31-C026", "Enfermedades del huerto familiar y manejo sin riesgos"]]},
-    "B32": {"justificacion": "Faltaban malezas acuáticas, tóxicas, alelopatía, lectura de etiquetas y leñosas invasoras.",
-      "agregar": [["B32-C003", "Malezas acuáticas y de canales"], ["B32-C005", "Malezas tóxicas para animales y personas"], ["B32-C012", "Alelopatía y cultivos supresores"], ["B32-C014", "Lectura de etiquetas de herbicidas y periodos de carencia"], ["B32-C016", "Manejo de zarzamora, aromo y especies invasoras leñosas"]]},
-    "B33": {"justificacion": "Faltaban contratistas, gestión digital, prevención de riesgos en labores y diseños integrales hortícola y frutícola, además del mixto.",
-      "agregar": [["B33-C008", "Contratistas y servicios de terceros"], ["B33-C017", "Software de gestión predial y cuadernos de campo digitales"], ["B33-C019", "Seguridad y prevención de riesgos en labores"], ["B33-C024", "Diseño integral de un predio hortícola familiar"], ["B33-C024", "Diseño integral de un predio frutícola"]]},
-    "B34": {"justificacion": "Faltaban capacitación y seguridad de cosecheros, cosecha de forrajes y trazabilidad desde el cuartel.",
-      "agregar": [["B34-C007", "Capacitación y seguridad de cosecheros"], ["B34-C012", "Cosecha de forrajes y momento óptimo"], ["B34-C017", "Trazabilidad desde el cuartel de cosecha"]]},
-    "B35": {"justificacion": "La seguridad de operación y la inspección previa aparecían al final: se adelantan antes de los implementos. Faltaban motor diésel, calibración, pulverizadores frutícolas, cosechadoras de fruta, mantenimiento diario y uso compartido.",
-      "mover": [["B35-C026", "B35-C006"], ["B35-C030", "B35-C026"]],
-      "agregar": [["B35-C005", "Motores diésel y sistemas del tractor"], ["B35-C012", "Calibración de sembradoras y abonadoras"], ["B35-C014", "Pulverizadores hidroneumáticos para frutales"], ["B35-C020", "Cosechadoras de fruta y vibradores"], ["B35-C028", "Arriendo, contratistas y uso compartido de maquinaria"], ["B35-C029", "Mantenimiento diario del tractor"]]},
-    "B36": {"justificacion": "Faltaban diagnóstico de motores, sistemas eléctricos, soldadura segura, fabricación digital y gestión de residuos de taller.",
-      "agregar": [["B36-C005", "Diagnóstico de motores y sistemas de combustible"], ["B36-C007", "Electricidad automotriz y sistemas eléctricos de máquinas"], ["B36-C011", "Soldadura y fabricación con seguridad"], ["B36-C021", "Fabricación digital: impresión 3D de repuestos"], ["B36-C024", "Gestión de lubricantes y residuos de taller"]]},
-    "B37": {"justificacion": "Faltaban habitabilidad de trabajadores, cercos y corrales, agua potable y saneamiento predial, combustibles alternativos y conectividad.",
-      "agregar": [["B37-C001", "Vivienda rural y condiciones de habitabilidad de trabajadores"], ["B37-C005", "Cercos, mangas y corrales"], ["B37-C008", "Sistemas de agua potable predial y saneamiento"], ["B37-C013", "Hidrógeno verde y combustibles alternativos en el agro"], ["B37-C017", "Conectividad rural y telecomunicaciones"]]},
-    "B38": {"justificacion": "Faltaban topografía con GNSS, datos espaciales abiertos, fuentes satelitales abiertas, guiado automático y teledetección radar y térmica.",
-      "agregar": [["B38-C003", "Topografía y levantamientos con GNSS RTK"], ["B38-C008", "Bases de datos espaciales y formatos abiertos"], ["B38-C013", "Fuentes de imágenes satelitales abiertas"], ["B38-C015", "Guiado automático y control de secciones"], ["B38-C018", "Teledetección radar y térmica"]]},
-    "B39": {"justificacion": "Faltaban sensores de planta y de ganado, programación de microcontroladores, computación en el borde y redes comunitarias.",
-      "agregar": [["B39-C006", "Sensores de planta: dendrómetros y flujo de savia"], ["B39-C007", "Sensores en ganadería y bienestar animal"], ["B39-C008", "Programación de microcontroladores para sensores"], ["B39-C014", "Computación en el borde para el predio"], ["B39-C022", "Red comunitaria de sensores agrícolas"]]},
-    "B40": {"justificacion": "Faltaban formación de pilotos, LiDAR, biomasa y detección de fugas de riego.",
-      "agregar": [["B40-C002", "Formación y certificación de pilotos según normativa vigente"], ["B40-C005", "Sensores LiDAR"], ["B40-C011", "Estimación de biomasa y altura de cultivos"], ["B40-C015", "Detección de fugas y eficiencia de riego por imágenes"]]},
-    "B41": {"justificacion": "Faltaban controladores de riego, robótica pecuaria, ética y empleo, y robótica abierta de bajo costo.",
-      "agregar": [["B41-C015", "Robótica en lechería y alimentación animal"], ["B41-C017", "Automatización de riego y fertirriego con controladores"], ["B41-C021", "Ética y empleo en la automatización agrícola"], ["B41-C025", "Robótica de bajo costo y código abierto"]]},
-    "B42": {"justificacion": "El bloque empezaba sin fundamentos de aprendizaje automático. Faltaban modelos de lenguaje en extensión, privacidad de datos y gobernanza de la IA.",
-      "agregar": [["B42-C001", "Fundamentos de aprendizaje automático para agronomía"], ["B42-C018", "Modelos de lenguaje en extensión agrícola: usos y riesgos"], ["B42-C024", "Privacidad y propiedad de los datos en IA agrícola"], ["B42-C029", "Gobernanza y regulación de la IA en el agro"]]},
-    "B43": {"justificacion": "Faltaban diseño participativo, estándares abiertos de identificación, datos abiertos chilenos y software libre.",
-      "agregar": [["B43-C001", "Requisitos y diseño participativo con usuarios rurales"], ["B43-C011", "Estándares abiertos de identificación y trazabilidad"], ["B43-C014", "Datos abiertos agrícolas de Chile"], ["B43-C024", "Software libre para el agro"]]},
-    "B44": {"justificacion": "Faltaban protección de bajo costo, control biológico en invernadero, cultivos de alto valor, microvegetales comerciales y balance de la acuaponía.",
-      "agregar": [["B44-C002", "Túneles, macrotúneles y protección de bajo costo"], ["B44-C014", "Control biológico en invernaderos"], ["B44-C015", "Cultivos de alto valor en ambiente controlado"], ["B44-C016", "Microvegetales comerciales"], ["B44-C018", "Acuaponía: calidad de agua y balance de nutrientes"]]},
-    "B45": {"justificacion": "Faltaban acceso y distribución de beneficios, proteínas alternativas y comunicación pública de la biotecnología.",
-      "agregar": [["B45-C009", "Recursos genéticos y acceso con distribución de beneficios"], ["B45-C016", "Proteínas alternativas y fermentación de precisión"], ["B45-C018", "Percepción pública y comunicación de la biotecnología"]]},
-    "B46": {"justificacion": "Faltaban tratamientos cuarentenarios, flores de corte, poscosecha de pequeña escala y productos mínimamente procesados.",
-      "agregar": [["B46-C011", "Tratamientos cuarentenarios de poscosecha"], ["B46-C013", "Poscosecha de flores de corte"], ["B46-C017", "Poscosecha en pequeña escala y cámaras de bajo costo"], ["B46-C020", "Poscosecha de hortalizas de hoja y mínimamente procesadas"]]},
-    "B47": {"justificacion": "Faltaban vinagres y bebidas fermentadas, mermeladas artesanales autorizadas, miel y salas de proceso rurales.",
-      "agregar": [["B47-C014", "Vinagres y bebidas fermentadas"], ["B47-C015", "Elaboración de mermeladas y dulces a escala artesanal autorizada"], ["B47-C019", "Procesamiento de miel y productos apícolas"], ["B47-C024", "Agroindustria rural y salas de proceso autorizadas"]]},
-    "B48": {"justificacion": "Faltaban patógenos clave de productos frescos, micotoxinas y metales, inocuidad en venta directa y cultura de inocuidad.",
-      "agregar": [["B48-C006", "Listeria, Salmonella y E. coli en productos frescos"], ["B48-C013", "Contaminantes químicos: micotoxinas y metales"], ["B48-C019", "Inocuidad en ferias libres y venta directa"], ["B48-C025", "Cultura de inocuidad en organizaciones"]]},
-    "B49": {"justificacion": "Faltaban bancos de alimentos, logística de insumos, corredores y puertos, y abastecimiento de localidades aisladas.",
-      "agregar": [["B49-C009", "Bancos de alimentos y redistribución"], ["B49-C016", "Logística de insumos agrícolas"], ["B49-C020", "Puertos, corredores y conectividad territorial"], ["B49-C023", "Abastecimiento de islas y localidades aisladas"]]},
-    "B50": {"justificacion": "Faltaban comportamiento del consumidor, canastas por suscripción, sellos de origen, redes sociales y fijación de precios en venta directa.",
-      "agregar": [["B50-C005", "Comportamiento del consumidor de alimentos"], ["B50-C014", "Canastas y suscripciones de productores"], ["B50-C020", "Sellos de origen, indicaciones geográficas y denominaciones"], ["B50-C021", "Redes sociales para pequeños productores"], ["B50-C022", "Fijación de precios en venta directa"]]},
-    "B51": {"justificacion": "Faltaban contabilidad simplificada, economías de escala, empresa familiar y sucesión, costos laborales y planificación estratégica.",
-      "agregar": [["B51-C010", "Contabilidad simplificada para pequeños productores"], ["B51-C015", "Economía de escala y tamaño óptimo"], ["B51-C016", "Gestión de empresas familiares y sucesión"], ["B51-C021", "Remuneraciones y costos laborales"], ["B51-C024", "Planificación estratégica de una empresa agrícola"]]},
-    "B52": {"justificacion": "Faltaban historia cooperativa chilena, servicios agrícolas, economía social, agroturismo y formación de dirigentes.",
-      "agregar": [["B52-C001", "Historia del cooperativismo agrícola en Chile"], ["B52-C011", "Empresas de economía social y comercio justo"], ["B52-C012", "Emprendimiento de servicios agrícolas"], ["B52-C014", "Agroturismo y turismo rural"], ["B52-C017", "Educación cooperativa y formación de dirigentes"]]},
-    "B53": {"justificacion": "Faltaban educación financiera, coberturas de precio y salida de crisis de endeudamiento.",
-      "agregar": [["B53-C004", "Educación financiera para productores"], ["B53-C010", "Mercados de futuros y coberturas de precios"], ["B53-C014", "Morosidad, renegociación y salida de crisis financieras"]]},
-    "B54": {"justificacion": "Faltaban sucesiones, medierías, normativa forestal, uso del fuego, ley indígena y acceso a la justicia.",
-      "agregar": [["B54-C002", "Sucesiones y herencia de predios"], ["B54-C004", "Medierías y aparcerías"], ["B54-C017", "Normativa forestal y bosque nativo"], ["B54-C018", "Regulación de quemas y uso del fuego"], ["B54-C019", "Ley indígena, tierras y aguas indígenas"], ["B54-C020", "Acceso a la justicia y defensa de pequeños agricultores"]]},
-    "B55": {"justificacion": "Faltaban condiciones sanitarias de faenas, regímenes tributarios agrícolas, resolución sanitaria de salas de proceso y bienestar animal.",
-      "agregar": [["B55-C006", "Bienestar e higiene en campamentos y faenas"], ["B55-C014", "Regímenes tributarios aplicables a la agricultura"], ["B55-C016", "Resolución sanitaria de salas de proceso"], ["B55-C018", "Normativa de bienestar animal"]]},
-    "B56": {"justificacion": "Faltaban importaciones y dependencia, promoción de exportaciones e inteligencia de mercados.",
-      "agregar": [["B56-C002", "Importaciones agroalimentarias y dependencia"], ["B56-C011", "Promoción de exportaciones e instituciones de apoyo"], ["B56-C019", "Inteligencia de mercados internacionales"]]},
-    "B57": {"justificacion": "Faltaban interfaz rural-urbana, emergencias zoosanitarias, sismos y aluviones, pandemias, planes familiares y reactivación de afectados.",
-      "agregar": [["B57-C007", "Prevención de incendios en la interfaz rural urbana"], ["B57-C008", "Emergencias zoosanitarias y bioseguridad"], ["B57-C011", "Terremotos, tsunamis y aluviones en zonas agrícolas"], ["B57-C013", "Pandemias y continuidad del abastecimiento"], ["B57-C017", "Planes familiares y comunitarios de emergencia rural"], ["B57-C019", "Ayuda humanitaria y reactivación de agricultores afectados"]]},
-    "B58": {"justificacion": "Faltaban plásticos agrícolas, calidad del aire y quemas, convivencia con vecinos y reportes de sostenibilidad.",
-      "agregar": [["B58-C005", "Plásticos agrícolas y su recuperación"], ["B58-C011", "Calidad del aire, quemas y material particulado"], ["B58-C016", "Ruido, olores y convivencia con vecinos"], ["B58-C020", "Reportes de sostenibilidad y verificación"]]},
-    "B59": {"justificacion": "Faltaban migración, bienestar de comunidades rurales y liderazgo comunitario. Los saberes indígenas y patrimoniales se profundizan en el nuevo bloque B66.",
-      "agregar": [["B59-C012", "Migración y agricultura"], ["B59-C014", "Bienestar y salud de comunidades rurales"], ["B59-C017", "Liderazgo y organización comunitaria"]]},
-    "B60": {"justificacion": "Faltaban investigación forestal, incentivos agroambientales de suelos, estadísticas oficiales y cooperación internacional.",
-      "agregar": [["B60-C011", "INFOR e investigación forestal"], ["B60-C013", "Sistema de incentivos para la sustentabilidad agroambiental de suelos"], ["B60-C016", "Censo agropecuario y estadísticas oficiales"], ["B60-C020", "Organismos internacionales: FAO, IICA y cooperación"]]},
-    "B61": {"justificacion": "Faltaban búsqueda en bases científicas, análisis espacial, publicación y revisión por pares, y ciencia abierta.",
-      "agregar": [["B61-C002", "Búsqueda en bases de datos científicas"], ["B61-C010", "Análisis de datos espaciales en investigación"], ["B61-C016", "Publicación científica y revisión por pares"], ["B61-C018", "Ciencia abierta y datos FAIR"]]},
-    "B62": {"justificacion": "Faltaban comunicación técnica, docencia técnico-profesional, ética profesional y certificación de competencias laborales.",
-      "agregar": [["B62-C013", "Comunicación técnica con productores"], ["B62-C017", "Docencia agrícola en liceos técnico-profesionales"], ["B62-C020", "Ética profesional y conflictos de interés"], ["B62-C021", "Formación continua y certificación de competencias laborales"]]},
-    "B63": {"justificacion": "Faltaban alfabetización digital, financiamiento de la innovación, vigilancia tecnológica y laboratorios vivos.",
-      "agregar": [["B63-C007", "Conectividad y alfabetización digital rural"], ["B63-C014", "Financiamiento de la innovación y capital de riesgo"], ["B63-C016", "Vigilancia tecnológica"], ["B63-C019", "Laboratorios vivos y redes de innovación"]]},
-    "B64": {"justificacion": "Faltaban proyectos integradores para huerto comunitario, viñedo, ganadería, agroindustria rural e incendios.",
-      "agregar": [["B64-C003", "Huerto comunitario con gobernanza y presupuesto"], ["B64-C008", "Plan de manejo de un viñedo"], ["B64-C011", "Plan ganadero integrado con bienestar animal"], ["B64-C017", "Emprendimiento agroindustrial rural"], ["B64-C019", "Plan de acción ante incendio rural"]]}
+    "B01": {
+      "justificacion": "Faltaban dispersión de semillas, fauna del suelo y del patio, flora nativa, registro del tiempo, experiencia sensorial y saberes locales. La seguridad se adelanta antes de las actividades prácticas.",
+      "mover": [
+        [
+          "B01-C013",
+          "B01-C012"
+        ]
+      ],
+      "agregar": [
+        [
+          "B01-C002",
+          "Semillas que viajan con el viento, el agua y los animales"
+        ],
+        [
+          "B01-C005",
+          "Lombrices en un terrario de observación"
+        ],
+        [
+          "B01-C008",
+          "Plantas nativas de Chile para conocer y cuidar"
+        ],
+        [
+          "B01-C015",
+          "Hongos y mohos que se observan sin tocar"
+        ],
+        [
+          "B01-C018",
+          "El tiempo del día registrado con pictogramas"
+        ],
+        [
+          "B01-C020",
+          "Aves y pequeños animales del patio escolar"
+        ],
+        [
+          "B01-C022",
+          "Huerto sensorial de olores y texturas"
+        ],
+        [
+          "B01-C025",
+          "Reutilizar envases para sembrar"
+        ],
+        [
+          "B01-C029",
+          "Probar colores y sabores de la huerta con un adulto"
+        ],
+        [
+          "B01-C032",
+          "Cuentos y saberes de la tierra de mi región"
+        ]
+      ]
+    },
+    "B02": {
+      "justificacion": "Faltaban tiempo disponible, clima y heladas, lectura de semillas, riego casero, especies clave (legumbres, cucurbitáceas, aliáceas), diagnóstico de problemas, lombricultura, semillas propias, polinizadores y ausencias. Asociación y rotación se adelanta a la planificación.",
+      "mover": [
+        [
+          "B02-C006",
+          "B02-C005"
+        ]
+      ],
+      "agregar": [
+        [
+          "B02-C001",
+          "Tiempo disponible y rutina semanal de cuidados"
+        ],
+        [
+          "B02-C007",
+          "Clima local, zona y heladas para principiantes"
+        ],
+        [
+          "B02-C012",
+          "Lectura de sobres de semillas y elección de variedades"
+        ],
+        [
+          "B02-C015",
+          "Riego por goteo casero de bajo costo"
+        ],
+        [
+          "B02-C021",
+          "Cultivo de porotos y arvejas"
+        ],
+        [
+          "B02-C021",
+          "Cultivo de zapallos y zapallitos en espacio limitado"
+        ],
+        [
+          "B02-C024",
+          "Cultivo de ajos y cebollas"
+        ],
+        [
+          "B02-C029",
+          "Flores comestibles y plantas atractivas para polinizadores"
+        ],
+        [
+          "B02-C032",
+          "Diagnóstico de problemas comunes del huerto"
+        ],
+        [
+          "B02-C034",
+          "Lombricultura doméstica"
+        ],
+        [
+          "B02-C036",
+          "Guardar semillas propias"
+        ],
+        [
+          "B02-C036",
+          "Almacenamiento fresco de la cosecha en casa"
+        ],
+        [
+          "B02-C041",
+          "Huerto en vacaciones y ausencias"
+        ]
+      ]
+    },
+    "B03": {
+      "justificacion": "Faltaban azoteas, cultivo interior con luz artificial, acuerdos de convivencia, integración curricular, inclusión de discapacidad sensorial y cognitiva, huertos institucionales, acceso a terrenos, riego urbano, bancos de herramientas, voluntariado y barrios vulnerables.",
+      "agregar": [
+        [
+          "B03-C005",
+          "Huertos en techos y azoteas"
+        ],
+        [
+          "B03-C007",
+          "Cultivo de interior con luz artificial doméstica"
+        ],
+        [
+          "B03-C009",
+          "Reglamentos internos y acuerdos de convivencia del huerto comunitario"
+        ],
+        [
+          "B03-C011",
+          "Integración del huerto escolar al currículo"
+        ],
+        [
+          "B03-C015",
+          "Huertos para personas con discapacidad visual o cognitiva"
+        ],
+        [
+          "B03-C019",
+          "Huertos en hospitales, cárceles y centros de rehabilitación con convenio institucional"
+        ],
+        [
+          "B03-C021",
+          "Acceso a terrenos urbanos: comodatos y convenios municipales"
+        ],
+        [
+          "B03-C024",
+          "Riego eficiente en huertos urbanos"
+        ],
+        [
+          "B03-C028",
+          "Bancos comunitarios de herramientas"
+        ],
+        [
+          "B03-C030",
+          "Voluntariado y gestión de personas en huertos"
+        ],
+        [
+          "B03-C032",
+          "Huertos en barrios vulnerables y viviendas sociales"
+        ]
+      ]
+    },
+    "B06": {
+      "justificacion": "La historia chilena saltaba de la modernización colonial al presente sin reforma agraria ni modelo agroexportador. Faltaban pensamiento sistémico, derecho a la alimentación, límites planetarios, cifras del agro chileno, pérdida y desperdicio, Una Salud y evaluación crítica de escuelas alternativas.",
+      "agregar": [
+        [
+          "B06-C004",
+          "Reforma agraria y transformaciones del siglo XX en Chile"
+        ],
+        [
+          "B06-C004",
+          "Contrarreforma y modelo agroexportador chileno"
+        ],
+        [
+          "B06-C007",
+          "Pensamiento sistémico aplicado a la agricultura"
+        ],
+        [
+          "B06-C013",
+          "Escuelas alternativas de agricultura y evaluación de evidencia"
+        ],
+        [
+          "B06-C018",
+          "Derecho a la alimentación y marcos internacionales"
+        ],
+        [
+          "B06-C021",
+          "Límites planetarios y agricultura"
+        ],
+        [
+          "B06-C023",
+          "Estructura productiva del agro chileno en cifras"
+        ],
+        [
+          "B06-C025",
+          "Pérdida y desperdicio de alimentos en la cadena"
+        ],
+        [
+          "B06-C029",
+          "Agricultura y salud: enfoque Una Salud"
+        ]
+      ]
+    },
+    "B07": {
+      "justificacion": "Faltaban familias botánicas aplicadas a hortalizas y frutales, biología floral, especies invasoras, flora amenazada, plantas tóxicas, etnobotánica y registro fotográfico.",
+      "agregar": [
+        [
+          "B07-C005",
+          "Familias botánicas de hortalizas"
+        ],
+        [
+          "B07-C005",
+          "Familias botánicas de frutales"
+        ],
+        [
+          "B07-C013",
+          "Polinización y biología floral comparada"
+        ],
+        [
+          "B07-C019",
+          "Especies exóticas invasoras en Chile"
+        ],
+        [
+          "B07-C021",
+          "Etnobotánica y usos tradicionales de plantas"
+        ],
+        [
+          "B07-C024",
+          "Flora endémica y amenazada de zonas agrícolas"
+        ],
+        [
+          "B07-C024",
+          "Plantas tóxicas en predios, huertos y jardines"
+        ],
+        [
+          "B07-C031",
+          "Fotografía botánica y registro de ejemplares"
+        ]
+      ]
+    },
+    "B08": {
+      "justificacion": "Faltaban división celular, androesterilidad para híbridos, tratados de recursos fitogenéticos, regulación de transgénicos, fenotipado, calidad nutricional y mejoramiento participativo.",
+      "agregar": [
+        [
+          "B08-C002",
+          "División celular: mitosis y meiosis"
+        ],
+        [
+          "B08-C012",
+          "Esterilidad masculina y producción de híbridos"
+        ],
+        [
+          "B08-C017",
+          "Tratados internacionales sobre recursos fitogenéticos"
+        ],
+        [
+          "B08-C021",
+          "Organismos genéticamente modificados: regulación y evaluación de riesgo"
+        ],
+        [
+          "B08-C023",
+          "Fenotipado de alto rendimiento"
+        ],
+        [
+          "B08-C028",
+          "Mejoramiento para calidad nutricional"
+        ],
+        [
+          "B08-C031",
+          "Mejoramiento participativo con agricultores"
+        ]
+      ]
+    },
+    "B09": {
+      "justificacion": "Faltaban pigmentos y eficiencia fotosintética, contraste suelo-hidroponía, germinación, dormancia de yemas, anegamiento, frío, maduración de frutos y fenotipado con sensores.",
+      "agregar": [
+        [
+          "B09-C001",
+          "Luz, pigmentos y eficiencia fotosintética"
+        ],
+        [
+          "B09-C009",
+          "Nutrición mineral en suelo frente a hidroponía"
+        ],
+        [
+          "B09-C014",
+          "Germinación y establecimiento fisiológico"
+        ],
+        [
+          "B09-C018",
+          "Dormancia de yemas en frutales y salida del receso"
+        ],
+        [
+          "B09-C022",
+          "Estrés por anegamiento y falta de oxígeno"
+        ],
+        [
+          "B09-C022",
+          "Estrés por frío y daño por heladas en tejidos"
+        ],
+        [
+          "B09-C026",
+          "Fisiología de la maduración de frutos"
+        ],
+        [
+          "B09-C030",
+          "Fenotipado fisiológico con sensores"
+        ]
+      ]
+    },
+    "B10": {
+      "justificacion": "Faltaban tipos de semillas según conservación, legislación de semillas, híbridos frente a polinización abierta, injerto hortícola, plantines comerciales, sanidad de vivero y viveros nativos.",
+      "agregar": [
+        [
+          "B10-C004",
+          "Semillas recalcitrantes y ortodoxas"
+        ],
+        [
+          "B10-C009",
+          "Legislación de semillas y certificación en Chile"
+        ],
+        [
+          "B10-C011",
+          "Semillas híbridas, polinización abierta y autoconservación"
+        ],
+        [
+          "B10-C016",
+          "Injertos de hortalizas"
+        ],
+        [
+          "B10-C020",
+          "Producción de plantines hortícolas comerciales"
+        ],
+        [
+          "B10-C023",
+          "Control de plagas y enfermedades en viveros"
+        ],
+        [
+          "B10-C027",
+          "Viveros de plantas nativas para restauración"
+        ]
+      ]
+    },
+    "B11": {
+      "justificacion": "El bloque comenzaba sin nivelación aritmética y sin herramientas de cálculo. Faltaban trigonometría de pendientes, optimización lineal, probabilidad condicional, modelos mixtos, multivariado, Python, hojas de cálculo y comunicación de resultados.",
+      "agregar": [
+        [
+          "inicio",
+          "Aritmética práctica para el huerto y el predio"
+        ],
+        [
+          "B11-C005",
+          "Trigonometría y pendientes en terreno"
+        ],
+        [
+          "B11-C011",
+          "Modelos de optimización lineal en planificación agrícola"
+        ],
+        [
+          "B11-C014",
+          "Probabilidad condicional y diagnóstico de plagas"
+        ],
+        [
+          "B11-C023",
+          "Modelos lineales mixtos para ensayos agronómicos"
+        ],
+        [
+          "B11-C026",
+          "Análisis multivariado de datos agronómicos"
+        ],
+        [
+          "B11-C030",
+          "Programación en Python para análisis agronómico"
+        ],
+        [
+          "B11-C030",
+          "Hojas de cálculo para registros y cálculos agrícolas"
+        ],
+        [
+          "B11-C033",
+          "Comunicación de resultados numéricos para productores"
+        ]
+      ]
+    },
+    "B12": {
+      "justificacion": "Faltaban gases relevantes, compuestos bioactivos, seguridad química, microfauna, microbiología de alimentos frescos, PCR y buenas prácticas de laboratorio.",
+      "agregar": [
+        [
+          "B12-C008",
+          "Química de gases: oxígeno, dióxido de carbono y amoníaco"
+        ],
+        [
+          "B12-C012",
+          "Vitaminas, pigmentos y compuestos bioactivos de vegetales"
+        ],
+        [
+          "B12-C015",
+          "Seguridad química en laboratorio y bodegas"
+        ],
+        [
+          "B12-C019",
+          "Protozoos y microfauna del suelo"
+        ],
+        [
+          "B12-C021",
+          "Microbiología de alimentos frescos"
+        ],
+        [
+          "B12-C024",
+          "Técnicas moleculares básicas: PCR y sus límites"
+        ],
+        [
+          "B12-C027",
+          "Buenas prácticas de laboratorio y calidad analítica"
+        ]
+      ]
+    },
+    "B13": {
+      "justificacion": "Faltaban el altiplano, Chiloé, el desplazamiento de zonas de cultivo, la pérdida de suelo por parcelaciones, la coexistencia con minería y energía, los paisajes patrimoniales y el uso del censo agropecuario.",
+      "agregar": [
+        [
+          "B13-C002",
+          "Agricultura altiplánica y bofedales"
+        ],
+        [
+          "B13-C010",
+          "Agricultura de Chiloé y sistemas archipelágicos"
+        ],
+        [
+          "B13-C015",
+          "Zonificación climática actualizada y desplazamiento de cultivos"
+        ],
+        [
+          "B13-C018",
+          "Pérdida de suelo agrícola por urbanización y parcelaciones"
+        ],
+        [
+          "B13-C020",
+          "Agricultura y minería: coexistencia y conflictos"
+        ],
+        [
+          "B13-C020",
+          "Agricultura y energía: parques solares en suelo agrícola"
+        ],
+        [
+          "B13-C025",
+          "Paisajes agrícolas patrimoniales"
+        ],
+        [
+          "B13-C029",
+          "Uso de datos censales agropecuarios"
+        ]
+      ]
+    },
+    "B14": {
+      "justificacion": "Faltaban técnica de muestreo en terreno, mineralogía de arcillas, suelos graníticos y patagónicos, degradación y desertificación, y mapeo digital.",
+      "agregar": [
+        [
+          "B14-C007",
+          "Muestreo de suelos con barreno y técnicas de terreno"
+        ],
+        [
+          "B14-C011",
+          "Mineralogía de arcillas"
+        ],
+        [
+          "B14-C018",
+          "Suelos graníticos de la cordillera de la Costa"
+        ],
+        [
+          "B14-C018",
+          "Suelos de Patagonia y zonas frías"
+        ],
+        [
+          "B14-C021",
+          "Suelos degradados y desertificación en Chile"
+        ],
+        [
+          "B14-C024",
+          "Sensores proximales y mapeo digital de suelos"
+        ]
+      ]
+    },
+    "B15": {
+      "justificacion": "Faltaban modelos físicos de flujo, encostramiento, estimación cuantitativa de erosión, salinización secundaria y obras de conservación.",
+      "agregar": [
+        [
+          "B15-C006",
+          "Modelos físicos de flujo de agua en el suelo"
+        ],
+        [
+          "B15-C012",
+          "Encostramiento superficial y sellado"
+        ],
+        [
+          "B15-C017",
+          "Ecuación universal de pérdida de suelo"
+        ],
+        [
+          "B15-C021",
+          "Salinización secundaria por riego y drenaje"
+        ],
+        [
+          "B15-C024",
+          "Obras de conservación: zanjas de infiltración y diques"
+        ]
+      ]
+    },
+    "B16": {
+      "justificacion": "Faltaban elementos benéficos, metales pesados, fertilizantes de eficiencia mejorada, biosólidos, cálculo de dosis paso a paso y recomendaciones para pequeños productores.",
+      "agregar": [
+        [
+          "B16-C011",
+          "Silicio y elementos benéficos"
+        ],
+        [
+          "B16-C014",
+          "Metales pesados en suelos agrícolas"
+        ],
+        [
+          "B16-C021",
+          "Fertilizantes de liberación controlada y estabilizados"
+        ],
+        [
+          "B16-C023",
+          "Uso agrícola de lodos y biosólidos bajo normativa"
+        ],
+        [
+          "B16-C028",
+          "Cálculo de dosis de fertilizantes paso a paso"
+        ],
+        [
+          "B16-C033",
+          "Recomendaciones de fertilización para pequeños productores"
+        ]
+      ]
+    },
+    "B17": {
+      "justificacion": "Faltaban microfauna, biocarbón, fermentados sólidos, extractos de compost, conservación en secano y fitorremediación, todos con evaluación de evidencia.",
+      "agregar": [
+        [
+          "B17-C002",
+          "Nematodos de vida libre y protozoos del suelo"
+        ],
+        [
+          "B17-C009",
+          "Biochar: evidencia, usos y límites"
+        ],
+        [
+          "B17-C013",
+          "Bocashi y fermentados sólidos con evaluación de inocuidad"
+        ],
+        [
+          "B17-C016",
+          "Té de compost y extractos: evidencia disponible"
+        ],
+        [
+          "B17-C020",
+          "Agricultura de conservación en el secano chileno"
+        ],
+        [
+          "B17-C024",
+          "Fitorremediación y sus límites"
+        ]
+      ]
+    },
+    "B18": {
+      "justificacion": "Faltaban la megasequía, la gestión colectiva de acuíferos, modelación, recarga artificial, el rol de bosques y humedales y los conflictos por el agua.",
+      "agregar": [
+        [
+          "B18-C011",
+          "Megasequía en Chile central: evidencia y lecciones"
+        ],
+        [
+          "B18-C018",
+          "Gestión de acuíferos y comunidades de aguas subterráneas"
+        ],
+        [
+          "B18-C020",
+          "Modelación hidrológica básica"
+        ],
+        [
+          "B18-C023",
+          "Recarga artificial de acuíferos"
+        ],
+        [
+          "B18-C027",
+          "Bosques, humedales y regulación hídrica"
+        ],
+        [
+          "B18-C029",
+          "Conflictos por el agua y mecanismos de diálogo"
+        ]
+      ]
+    },
+    "B19": {
+      "justificacion": "Faltaban pivote central, microrriego familiar, gravedad tecnificada, tratamiento de agua para goteo, telemetría, manejo de sales y postulación a concursos.",
+      "agregar": [
+        [
+          "B19-C007",
+          "Pivote central y avance frontal"
+        ],
+        [
+          "B19-C011",
+          "Microrriego para huertos familiares y pequeña agricultura"
+        ],
+        [
+          "B19-C016",
+          "Mangas y tuberías de compuertas en riego por gravedad"
+        ],
+        [
+          "B19-C018",
+          "Calidad de agua y tratamiento para riego localizado"
+        ],
+        [
+          "B19-C024",
+          "Telemetría y control remoto del riego"
+        ],
+        [
+          "B19-C027",
+          "Riego en suelos salinos y lavado de sales"
+        ],
+        [
+          "B19-C033",
+          "Postulación técnica a concursos de riego"
+        ]
+      ]
+    },
+    "B20": {
+      "justificacion": "Faltaban nitratos y contaminación difusa, arsénico y boro del norte, contaminantes emergentes, límites de kits de terreno, agua potable rural y tratamiento autorizado de agua de riego.",
+      "agregar": [
+        [
+          "B20-C003",
+          "Nitratos y contaminación difusa agrícola"
+        ],
+        [
+          "B20-C007",
+          "Arsénico y boro en aguas del norte de Chile"
+        ],
+        [
+          "B20-C010",
+          "Microplásticos y contaminantes emergentes"
+        ],
+        [
+          "B20-C013",
+          "Kits de terreno: utilidad y límites"
+        ],
+        [
+          "B20-C019",
+          "Agua para consumo en zonas rurales y sistemas de agua potable rural"
+        ],
+        [
+          "B20-C023",
+          "Tratamiento de agua para riego: filtración y desinfección autorizadas"
+        ]
+      ]
+    },
+    "B21": {
+      "justificacion": "Faltaban viento extremo, índices de sequía, datos climáticos abiertos, modelos de plagas según clima y captura de carbono.",
+      "agregar": [
+        [
+          "B21-C009",
+          "Vientos fuertes, tormentas y daños"
+        ],
+        [
+          "B21-C011",
+          "Sequía agrícola y monitoreo con índices"
+        ],
+        [
+          "B21-C016",
+          "Datos climáticos abiertos y reanálisis"
+        ],
+        [
+          "B21-C019",
+          "Modelos de pronóstico de plagas según clima"
+        ],
+        [
+          "B21-C024",
+          "Agricultura y captura de carbono: evidencia y mercados"
+        ]
+      ]
+    },
+    "B22": {
+      "justificacion": "Faltaban abejas nativas, policultivos tradicionales, franjas florales, humedales, sistemas sucesionales, garantía participativa e indicadores de sustentabilidad.",
+      "agregar": [
+        [
+          "B22-C005",
+          "Abejas nativas de Chile"
+        ],
+        [
+          "B22-C008",
+          "Milpa, chacra y policultivos tradicionales"
+        ],
+        [
+          "B22-C011",
+          "Bordes de campo y franjas florales"
+        ],
+        [
+          "B22-C016",
+          "Humedales y agricultura"
+        ],
+        [
+          "B22-C020",
+          "Sistemas participativos de garantía"
+        ],
+        [
+          "B22-C022",
+          "Agricultura sintrópica y sistemas sucesionales: evaluación"
+        ],
+        [
+          "B22-C028",
+          "Indicadores de sustentabilidad predial"
+        ]
+      ]
+    },
+    "B23": {
+      "justificacion": "Faltaban granos andinos, cereales de secano, conservación, plagas de campo y márgenes.",
+      "agregar": [
+        [
+          "B23-C013",
+          "Granos andinos y cultivos de altura"
+        ],
+        [
+          "B23-C015",
+          "Cereales de invierno en el secano"
+        ],
+        [
+          "B23-C017",
+          "Agricultura de conservación en cereales"
+        ],
+        [
+          "B23-C021",
+          "Plagas de cereales en campo"
+        ],
+        [
+          "B23-C027",
+          "Costos y márgenes de producción de cereales"
+        ]
+      ]
+    },
+    "B24": {
+      "justificacion": "Faltaban poroto verde y granado, oleaginosas alternativas, plagas y malezas de leguminosas y mercado de legumbres.",
+      "agregar": [
+        [
+          "B24-C001",
+          "Poroto granado y verde"
+        ],
+        [
+          "B24-C013",
+          "Camelina y oleaginosas alternativas"
+        ],
+        [
+          "B24-C018",
+          "Plagas de leguminosas de grano"
+        ],
+        [
+          "B24-C020",
+          "Manejo de malezas en leguminosas"
+        ],
+        [
+          "B24-C024",
+          "Mercado de legumbres y sustitución de importaciones"
+        ]
+      ]
+    },
+    "B25": {
+      "justificacion": "Faltaban leguminosas de consumo fresco, papa semilla, aromáticas frescas, producción orgánica, primores y márgenes por especie.",
+      "agregar": [
+        [
+          "B25-C020",
+          "Poroto verde y arveja verde para mercado fresco"
+        ],
+        [
+          "B25-C022",
+          "Papa semilla y sanidad"
+        ],
+        [
+          "B25-C025",
+          "Hierbas aromáticas frescas para mercado"
+        ],
+        [
+          "B25-C029",
+          "Producción hortícola orgánica certificada"
+        ],
+        [
+          "B25-C032",
+          "Cultivos de primor y producción temprana"
+        ],
+        [
+          "B25-C035",
+          "Costos y márgenes por especie hortícola"
+        ]
+      ]
+    },
+    "B26": {
+      "justificacion": "Faltaban mejoramiento frutal nacional, frutales menores, alta densidad, cubiertas y mallas, y plagas clave.",
+      "agregar": [
+        [
+          "B26-C002",
+          "Variedades y programas de mejoramiento frutal nacional"
+        ],
+        [
+          "B26-C014",
+          "Caqui y frutales menores de hoja caduca"
+        ],
+        [
+          "B26-C018",
+          "Plantaciones de alta densidad"
+        ],
+        [
+          "B26-C024",
+          "Cubiertas plásticas y mallas en frutales"
+        ],
+        [
+          "B26-C027",
+          "Plagas clave de frutales de hoja caduca"
+        ]
+      ]
+    },
+    "B27": {
+      "justificacion": "Faltaban frutales subtropicales andinos y tropicales del norte, berries en sustrato, frutos nativos patagónicos y procesamiento de frutos secos.",
+      "agregar": [
+        [
+          "B27-C001",
+          "Chirimoyo y lúcumo"
+        ],
+        [
+          "B27-C001",
+          "Mango, maracuyá y frutales tropicales en el norte"
+        ],
+        [
+          "B27-C014",
+          "Berries en sustrato y bajo túnel"
+        ],
+        [
+          "B27-C020",
+          "Calafate y frutos nativos patagónicos"
+        ],
+        [
+          "B27-C026",
+          "Secado y procesamiento de nueces y almendras"
+        ]
+      ]
+    },
+    "B28": {
+      "justificacion": "Faltaban cepas patrimoniales de secano, enfermedades de la madera, pasas, pisco y adaptación climática.",
+      "agregar": [
+        [
+          "B28-C004",
+          "Viticultura de secano y cepas patrimoniales"
+        ],
+        [
+          "B28-C012",
+          "Enfermedades de la madera de la vid"
+        ],
+        [
+          "B28-C016",
+          "Pasas y uva deshidratada"
+        ],
+        [
+          "B28-C019",
+          "Pisco y destilados de uva: marco productivo"
+        ],
+        [
+          "B28-C021",
+          "Viticultura y cambio climático"
+        ]
+      ]
+    },
+    "B29": {
+      "justificacion": "Faltaban endulzantes vegetales, lúpulo, especias de alto valor, viveros ornamentales, plantas medicinales con regulación y hongos micorrícicos.",
+      "agregar": [
+        [
+          "B29-C004",
+          "Stevia y endulzantes vegetales"
+        ],
+        [
+          "B29-C006",
+          "Lúpulo y cultivos para bebidas"
+        ],
+        [
+          "B29-C012",
+          "Azafrán y especias de alto valor"
+        ],
+        [
+          "B29-C017",
+          "Viveros ornamentales y plantas en maceta"
+        ],
+        [
+          "B29-C020",
+          "Plantas medicinales: calidad, inocuidad y regulación"
+        ],
+        [
+          "B29-C024",
+          "Trufas y hongos micorrícicos cultivados"
+        ]
+      ]
+    },
+    "B30": {
+      "justificacion": "Faltaban praderas naturales, secano mediterráneo, riego de praderas, plantas tóxicas para el ganado y carbono del suelo. La silvicultura se profundiza en el nuevo bloque B31.",
+      "agregar": [
+        [
+          "B30-C009",
+          "Praderas naturales y manejo del matorral"
+        ],
+        [
+          "B30-C011",
+          "Praderas de secano mediterráneo"
+        ],
+        [
+          "B30-C016",
+          "Riego de praderas"
+        ],
+        [
+          "B30-C020",
+          "Plantas tóxicas para el ganado en praderas"
+        ],
+        [
+          "B30-C026",
+          "Praderas y carbono del suelo"
+        ]
+      ]
+    },
+    "B32": {
+      "justificacion": "La apicultura tenía cuatro clases sin biología ni sanidad de la abeja; faltaban traspatio, producciones alternativas y emisiones. La producción animal por especie se profundiza en el nuevo bloque B33.",
+      "agregar": [
+        [
+          "B32-C010",
+          "Avicultura familiar de traspatio"
+        ],
+        [
+          "B32-C012",
+          "Helicicultura y producciones animales alternativas"
+        ],
+        [
+          "B32-C018",
+          "Gases de efecto invernadero en ganadería"
+        ],
+        [
+          "B32-C020",
+          "Biología de la abeja melífera"
+        ],
+        [
+          "B32-C022",
+          "Sanidad apícola: varroa y enfermedades"
+        ],
+        [
+          "B32-C024",
+          "Trashumancia apícola y flora melífera"
+        ]
+      ]
+    },
+    "B34": {
+      "justificacion": "Faltaban hemípteros, plagas no insectiles, programas oficiales de mosca de la fruta y polilla del racimo, crianza de enemigos naturales y plagas de almacenaje.",
+      "agregar": [
+        [
+          "B34-C011",
+          "Chinches y hemípteros fitófagos"
+        ],
+        [
+          "B34-C011",
+          "Caracoles, babosas y plagas no insectiles"
+        ],
+        [
+          "B34-C015",
+          "Moscas de la fruta y vigilancia oficial"
+        ],
+        [
+          "B34-C015",
+          "Polilla del racimo de la vid y programas oficiales"
+        ],
+        [
+          "B34-C020",
+          "Crianza y liberación de enemigos naturales"
+        ],
+        [
+          "B34-C028",
+          "Plagas de granos almacenados"
+        ]
+      ]
+    },
+    "B35": {
+      "justificacion": "Faltaban fitoplasmas, royas y carbones, poscosecha, fisiopatías, inducción de resistencia y manejo seguro en huertos familiares.",
+      "agregar": [
+        [
+          "B35-C004",
+          "Fitoplasmas y organismos poco comunes"
+        ],
+        [
+          "B35-C012",
+          "Royas y carbones"
+        ],
+        [
+          "B35-C015",
+          "Enfermedades de poscosecha"
+        ],
+        [
+          "B35-C018",
+          "Fisiopatías nutricionales y climáticas"
+        ],
+        [
+          "B35-C026",
+          "Inductores de resistencia y bioestimulación defensiva"
+        ],
+        [
+          "B35-C031",
+          "Enfermedades del huerto familiar y manejo sin riesgos"
+        ]
+      ]
+    },
+    "B36": {
+      "justificacion": "Faltaban malezas acuáticas, tóxicas, alelopatía, lectura de etiquetas y leñosas invasoras.",
+      "agregar": [
+        [
+          "B36-C003",
+          "Malezas acuáticas y de canales"
+        ],
+        [
+          "B36-C006",
+          "Malezas tóxicas para animales y personas"
+        ],
+        [
+          "B36-C014",
+          "Alelopatía y cultivos supresores"
+        ],
+        [
+          "B36-C017",
+          "Lectura de etiquetas de herbicidas y periodos de carencia"
+        ],
+        [
+          "B36-C020",
+          "Manejo de zarzamora, aromo y especies invasoras leñosas"
+        ]
+      ]
+    },
+    "B37": {
+      "justificacion": "Faltaban contratistas, gestión digital, prevención de riesgos en labores y diseños integrales hortícola y frutícola, además del mixto.",
+      "agregar": [
+        [
+          "B37-C008",
+          "Contratistas y servicios de terceros"
+        ],
+        [
+          "B37-C018",
+          "Software de gestión predial y cuadernos de campo digitales"
+        ],
+        [
+          "B37-C021",
+          "Seguridad y prevención de riesgos en labores"
+        ],
+        [
+          "B37-C027",
+          "Diseño integral de un predio hortícola familiar"
+        ],
+        [
+          "B37-C027",
+          "Diseño integral de un predio frutícola"
+        ]
+      ]
+    },
+    "B38": {
+      "justificacion": "Faltaban capacitación y seguridad de cosecheros, cosecha de forrajes y trazabilidad desde el cuartel.",
+      "agregar": [
+        [
+          "B38-C007",
+          "Capacitación y seguridad de cosecheros"
+        ],
+        [
+          "B38-C013",
+          "Cosecha de forrajes y momento óptimo"
+        ],
+        [
+          "B38-C019",
+          "Trazabilidad desde el cuartel de cosecha"
+        ]
+      ]
+    },
+    "B39": {
+      "justificacion": "La seguridad de operación y la inspección previa aparecían al final: se adelantan antes de los implementos. Faltaban motor diésel, calibración, pulverizadores frutícolas, cosechadoras de fruta, mantenimiento diario y uso compartido.",
+      "mover": [
+        [
+          "B39-C008",
+          "B39-C007"
+        ],
+        [
+          "B39-C009",
+          "B39-C008"
+        ]
+      ],
+      "agregar": [
+        [
+          "B39-C005",
+          "Motores diésel y sistemas del tractor"
+        ],
+        [
+          "B39-C015",
+          "Calibración de sembradoras y abonadoras"
+        ],
+        [
+          "B39-C018",
+          "Pulverizadores hidroneumáticos para frutales"
+        ],
+        [
+          "B39-C025",
+          "Cosechadoras de fruta y vibradores"
+        ],
+        [
+          "B39-C033",
+          "Arriendo, contratistas y uso compartido de maquinaria"
+        ],
+        [
+          "B39-C035",
+          "Mantenimiento diario del tractor"
+        ]
+      ]
+    },
+    "B40": {
+      "justificacion": "Faltaban diagnóstico de motores, sistemas eléctricos, soldadura segura, fabricación digital y gestión de residuos de taller.",
+      "agregar": [
+        [
+          "B40-C005",
+          "Diagnóstico de motores y sistemas de combustible"
+        ],
+        [
+          "B40-C008",
+          "Electricidad automotriz y sistemas eléctricos de máquinas"
+        ],
+        [
+          "B40-C013",
+          "Soldadura y fabricación con seguridad"
+        ],
+        [
+          "B40-C024",
+          "Fabricación digital: impresión 3D de repuestos"
+        ],
+        [
+          "B40-C028",
+          "Gestión de lubricantes y residuos de taller"
+        ]
+      ]
+    },
+    "B41": {
+      "justificacion": "Faltaban habitabilidad de trabajadores, cercos y corrales, agua potable y saneamiento predial, combustibles alternativos y conectividad.",
+      "agregar": [
+        [
+          "B41-C001",
+          "Vivienda rural y condiciones de habitabilidad de trabajadores"
+        ],
+        [
+          "B41-C006",
+          "Cercos, mangas y corrales"
+        ],
+        [
+          "B41-C010",
+          "Sistemas de agua potable predial y saneamiento"
+        ],
+        [
+          "B41-C016",
+          "Hidrógeno verde y combustibles alternativos en el agro"
+        ],
+        [
+          "B41-C021",
+          "Conectividad rural y telecomunicaciones"
+        ]
+      ]
+    },
+    "B42": {
+      "justificacion": "Faltaban topografía con GNSS, datos espaciales abiertos, fuentes satelitales abiertas, guiado automático y teledetección radar y térmica.",
+      "agregar": [
+        [
+          "B42-C003",
+          "Topografía y levantamientos con GNSS RTK"
+        ],
+        [
+          "B42-C009",
+          "Bases de datos espaciales y formatos abiertos"
+        ],
+        [
+          "B42-C015",
+          "Fuentes de imágenes satelitales abiertas"
+        ],
+        [
+          "B42-C018",
+          "Guiado automático y control de secciones"
+        ],
+        [
+          "B42-C022",
+          "Teledetección radar y térmica"
+        ]
+      ]
+    },
+    "B43": {
+      "justificacion": "Faltaban sensores de planta y de ganado, programación de microcontroladores, computación en el borde y redes comunitarias.",
+      "agregar": [
+        [
+          "B43-C006",
+          "Sensores de planta: dendrómetros y flujo de savia"
+        ],
+        [
+          "B43-C008",
+          "Sensores en ganadería y bienestar animal"
+        ],
+        [
+          "B43-C010",
+          "Programación de microcontroladores para sensores"
+        ],
+        [
+          "B43-C017",
+          "Computación en el borde para el predio"
+        ],
+        [
+          "B43-C026",
+          "Red comunitaria de sensores agrícolas"
+        ]
+      ]
+    },
+    "B44": {
+      "justificacion": "Faltaban formación de pilotos, LiDAR, biomasa y detección de fugas de riego.",
+      "agregar": [
+        [
+          "B44-C002",
+          "Formación y certificación de pilotos según normativa vigente"
+        ],
+        [
+          "B44-C006",
+          "Sensores LiDAR"
+        ],
+        [
+          "B44-C013",
+          "Estimación de biomasa y altura de cultivos"
+        ],
+        [
+          "B44-C018",
+          "Detección de fugas y eficiencia de riego por imágenes"
+        ]
+      ]
+    },
+    "B45": {
+      "justificacion": "Faltaban controladores de riego, robótica pecuaria, ética y empleo, y robótica abierta de bajo costo.",
+      "agregar": [
+        [
+          "B45-C015",
+          "Robótica en lechería y alimentación animal"
+        ],
+        [
+          "B45-C018",
+          "Automatización de riego y fertirriego con controladores"
+        ],
+        [
+          "B45-C023",
+          "Ética y empleo en la automatización agrícola"
+        ],
+        [
+          "B45-C028",
+          "Robótica de bajo costo y código abierto"
+        ]
+      ]
+    },
+    "B46": {
+      "justificacion": "El bloque empezaba sin fundamentos de aprendizaje automático. Faltaban modelos de lenguaje en extensión, privacidad de datos y gobernanza de la IA.",
+      "agregar": [
+        [
+          "B46-C001",
+          "Fundamentos de aprendizaje automático para agronomía"
+        ],
+        [
+          "B46-C019",
+          "Modelos de lenguaje en extensión agrícola: usos y riesgos"
+        ],
+        [
+          "B46-C026",
+          "Privacidad y propiedad de los datos en IA agrícola"
+        ],
+        [
+          "B46-C032",
+          "Gobernanza y regulación de la IA en el agro"
+        ]
+      ]
+    },
+    "B47": {
+      "justificacion": "Faltaban diseño participativo, estándares abiertos de identificación, datos abiertos chilenos y software libre.",
+      "agregar": [
+        [
+          "B47-C001",
+          "Requisitos y diseño participativo con usuarios rurales"
+        ],
+        [
+          "B47-C012",
+          "Estándares abiertos de identificación y trazabilidad"
+        ],
+        [
+          "B47-C016",
+          "Datos abiertos agrícolas de Chile"
+        ],
+        [
+          "B47-C028",
+          "Software libre para el agro"
+        ]
+      ]
+    },
+    "B48": {
+      "justificacion": "Faltaban protección de bajo costo, control biológico en invernadero, cultivos de alto valor, microvegetales comerciales y balance de la acuaponía.",
+      "agregar": [
+        [
+          "B48-C002",
+          "Túneles, macrotúneles y protección de bajo costo"
+        ],
+        [
+          "B48-C015",
+          "Control biológico en invernaderos"
+        ],
+        [
+          "B48-C017",
+          "Cultivos de alto valor en ambiente controlado"
+        ],
+        [
+          "B48-C019",
+          "Microvegetales comerciales"
+        ],
+        [
+          "B48-C022",
+          "Acuaponía: calidad de agua y balance de nutrientes"
+        ]
+      ]
+    },
+    "B49": {
+      "justificacion": "Faltaban acceso y distribución de beneficios, proteínas alternativas y comunicación pública de la biotecnología.",
+      "agregar": [
+        [
+          "B49-C009",
+          "Recursos genéticos y acceso con distribución de beneficios"
+        ],
+        [
+          "B49-C017",
+          "Proteínas alternativas y fermentación de precisión"
+        ],
+        [
+          "B49-C020",
+          "Percepción pública y comunicación de la biotecnología"
+        ]
+      ]
+    },
+    "B50": {
+      "justificacion": "Faltaban tratamientos cuarentenarios, flores de corte, poscosecha de pequeña escala y productos mínimamente procesados.",
+      "agregar": [
+        [
+          "B50-C011",
+          "Tratamientos cuarentenarios de poscosecha"
+        ],
+        [
+          "B50-C014",
+          "Poscosecha de flores de corte"
+        ],
+        [
+          "B50-C019",
+          "Poscosecha en pequeña escala y cámaras de bajo costo"
+        ],
+        [
+          "B50-C023",
+          "Poscosecha de hortalizas de hoja y mínimamente procesadas"
+        ]
+      ]
+    },
+    "B51": {
+      "justificacion": "Faltaban vinagres y bebidas fermentadas, mermeladas artesanales autorizadas, miel y salas de proceso rurales.",
+      "agregar": [
+        [
+          "B51-C014",
+          "Vinagres y bebidas fermentadas"
+        ],
+        [
+          "B51-C016",
+          "Elaboración de mermeladas y dulces a escala artesanal autorizada"
+        ],
+        [
+          "B51-C021",
+          "Procesamiento de miel y productos apícolas"
+        ],
+        [
+          "B51-C027",
+          "Agroindustria rural y salas de proceso autorizadas"
+        ]
+      ]
+    },
+    "B52": {
+      "justificacion": "Faltaban patógenos clave de productos frescos, micotoxinas y metales, inocuidad en venta directa y cultura de inocuidad.",
+      "agregar": [
+        [
+          "B52-C006",
+          "Listeria, Salmonella y E. coli en productos frescos"
+        ],
+        [
+          "B52-C015",
+          "Contaminantes químicos: micotoxinas y metales"
+        ],
+        [
+          "B52-C022",
+          "Inocuidad en ferias libres y venta directa"
+        ],
+        [
+          "B52-C029",
+          "Cultura de inocuidad en organizaciones"
+        ]
+      ]
+    },
+    "B53": {
+      "justificacion": "Faltaban bancos de alimentos, logística de insumos, corredores y puertos, y abastecimiento de localidades aisladas.",
+      "agregar": [
+        [
+          "B53-C009",
+          "Bancos de alimentos y redistribución"
+        ],
+        [
+          "B53-C017",
+          "Logística de insumos agrícolas"
+        ],
+        [
+          "B53-C022",
+          "Puertos, corredores y conectividad territorial"
+        ],
+        [
+          "B53-C026",
+          "Abastecimiento de islas y localidades aisladas"
+        ]
+      ]
+    },
+    "B54": {
+      "justificacion": "Faltaban comportamiento del consumidor, canastas por suscripción, sellos de origen, redes sociales y fijación de precios en venta directa.",
+      "agregar": [
+        [
+          "B54-C005",
+          "Comportamiento del consumidor de alimentos"
+        ],
+        [
+          "B54-C015",
+          "Canastas y suscripciones de productores"
+        ],
+        [
+          "B54-C023",
+          "Sellos de origen, indicaciones geográficas y denominaciones"
+        ],
+        [
+          "B54-C025",
+          "Redes sociales para pequeños productores"
+        ],
+        [
+          "B54-C027",
+          "Fijación de precios en venta directa"
+        ]
+      ]
+    },
+    "B56": {
+      "justificacion": "Faltaban contabilidad simplificada, economías de escala, empresa familiar y sucesión, costos laborales y planificación estratégica.",
+      "agregar": [
+        [
+          "B56-C010",
+          "Contabilidad simplificada para pequeños productores"
+        ],
+        [
+          "B56-C016",
+          "Economía de escala y tamaño óptimo"
+        ],
+        [
+          "B56-C018",
+          "Gestión de empresas familiares y sucesión"
+        ],
+        [
+          "B56-C024",
+          "Remuneraciones y costos laborales"
+        ],
+        [
+          "B56-C028",
+          "Planificación estratégica de una empresa agrícola"
+        ]
+      ]
+    },
+    "B57": {
+      "justificacion": "Faltaban historia cooperativa chilena, servicios agrícolas, economía social, agroturismo y formación de dirigentes.",
+      "agregar": [
+        [
+          "B57-C001",
+          "Historia del cooperativismo agrícola en Chile"
+        ],
+        [
+          "B57-C012",
+          "Empresas de economía social y comercio justo"
+        ],
+        [
+          "B57-C014",
+          "Emprendimiento de servicios agrícolas"
+        ],
+        [
+          "B57-C017",
+          "Agroturismo y turismo rural"
+        ],
+        [
+          "B57-C021",
+          "Educación cooperativa y formación de dirigentes"
+        ]
+      ]
+    },
+    "B58": {
+      "justificacion": "Faltaban educación financiera, coberturas de precio y salida de crisis de endeudamiento.",
+      "agregar": [
+        [
+          "B58-C004",
+          "Educación financiera para productores"
+        ],
+        [
+          "B58-C011",
+          "Mercados de futuros y coberturas de precios"
+        ],
+        [
+          "B58-C016",
+          "Morosidad, renegociación y salida de crisis financieras"
+        ]
+      ]
+    },
+    "B60": {
+      "justificacion": "Faltaban sucesiones, medierías, normativa forestal, uso del fuego, ley indígena y acceso a la justicia.",
+      "agregar": [
+        [
+          "B60-C002",
+          "Sucesiones y herencia de predios"
+        ],
+        [
+          "B60-C005",
+          "Medierías y aparcerías"
+        ],
+        [
+          "B60-C021",
+          "Normativa forestal y bosque nativo"
+        ],
+        [
+          "B60-C023",
+          "Regulación de quemas y uso del fuego"
+        ],
+        [
+          "B60-C025",
+          "Ley indígena, tierras y aguas indígenas"
+        ],
+        [
+          "B60-C027",
+          "Acceso a la justicia y defensa de pequeños agricultores"
+        ]
+      ]
+    },
+    "B61": {
+      "justificacion": "Faltaban condiciones sanitarias de faenas, regímenes tributarios agrícolas, resolución sanitaria de salas de proceso y bienestar animal.",
+      "agregar": [
+        [
+          "B61-C006",
+          "Bienestar e higiene en campamentos y faenas"
+        ],
+        [
+          "B61-C015",
+          "Regímenes tributarios aplicables a la agricultura"
+        ],
+        [
+          "B61-C018",
+          "Resolución sanitaria de salas de proceso"
+        ],
+        [
+          "B61-C021",
+          "Normativa de bienestar animal"
+        ]
+      ]
+    },
+    "B62": {
+      "justificacion": "Faltaban importaciones y dependencia, promoción de exportaciones e inteligencia de mercados.",
+      "agregar": [
+        [
+          "B62-C002",
+          "Importaciones agroalimentarias y dependencia"
+        ],
+        [
+          "B62-C012",
+          "Promoción de exportaciones e instituciones de apoyo"
+        ],
+        [
+          "B62-C021",
+          "Inteligencia de mercados internacionales"
+        ]
+      ]
+    },
+    "B63": {
+      "justificacion": "Faltaban interfaz rural-urbana, emergencias zoosanitarias, sismos y aluviones, pandemias, planes familiares y reactivación de afectados.",
+      "agregar": [
+        [
+          "B63-C008",
+          "Prevención de incendios en la interfaz rural urbana"
+        ],
+        [
+          "B63-C010",
+          "Emergencias zoosanitarias y bioseguridad"
+        ],
+        [
+          "B63-C014",
+          "Terremotos, tsunamis y aluviones en zonas agrícolas"
+        ],
+        [
+          "B63-C017",
+          "Pandemias y continuidad del abastecimiento"
+        ],
+        [
+          "B63-C022",
+          "Planes familiares y comunitarios de emergencia rural"
+        ],
+        [
+          "B63-C025",
+          "Ayuda humanitaria y reactivación de agricultores afectados"
+        ]
+      ]
+    },
+    "B64": {
+      "justificacion": "Faltaban plásticos agrícolas, calidad del aire y quemas, convivencia con vecinos y reportes de sostenibilidad.",
+      "agregar": [
+        [
+          "B64-C005",
+          "Plásticos agrícolas y su recuperación"
+        ],
+        [
+          "B64-C012",
+          "Calidad del aire, quemas y material particulado"
+        ],
+        [
+          "B64-C018",
+          "Ruido, olores y convivencia con vecinos"
+        ],
+        [
+          "B64-C023",
+          "Reportes de sostenibilidad y verificación"
+        ]
+      ]
+    },
+    "B65": {
+      "justificacion": "Faltaban migración, bienestar de comunidades rurales y liderazgo comunitario. Los saberes indígenas y patrimoniales se profundizan en el nuevo bloque B66.",
+      "agregar": [
+        [
+          "B65-C012",
+          "Migración y agricultura"
+        ],
+        [
+          "B65-C016",
+          "Bienestar y salud de comunidades rurales"
+        ],
+        [
+          "B65-C020",
+          "Liderazgo y organización comunitaria"
+        ]
+      ]
+    },
+    "B67": {
+      "justificacion": "Faltaban investigación forestal, incentivos agroambientales de suelos, estadísticas oficiales y cooperación internacional.",
+      "agregar": [
+        [
+          "B67-C011",
+          "INFOR e investigación forestal"
+        ],
+        [
+          "B67-C015",
+          "Sistema de incentivos para la sustentabilidad agroambiental de suelos"
+        ],
+        [
+          "B67-C019",
+          "Censo agropecuario y estadísticas oficiales"
+        ],
+        [
+          "B67-C024",
+          "Organismos internacionales: FAO, IICA y cooperación"
+        ]
+      ]
+    },
+    "B68": {
+      "justificacion": "Faltaban búsqueda en bases científicas, análisis espacial, publicación y revisión por pares, y ciencia abierta.",
+      "agregar": [
+        [
+          "B68-C002",
+          "Búsqueda en bases de datos científicas"
+        ],
+        [
+          "B68-C011",
+          "Análisis de datos espaciales en investigación"
+        ],
+        [
+          "B68-C018",
+          "Publicación científica y revisión por pares"
+        ],
+        [
+          "B68-C021",
+          "Ciencia abierta y datos FAIR"
+        ]
+      ]
+    },
+    "B69": {
+      "justificacion": "Faltaban comunicación técnica, docencia técnico-profesional, ética profesional y certificación de competencias laborales.",
+      "agregar": [
+        [
+          "B69-C013",
+          "Comunicación técnica con productores"
+        ],
+        [
+          "B69-C018",
+          "Docencia agrícola en liceos técnico-profesionales"
+        ],
+        [
+          "B69-C022",
+          "Ética profesional y conflictos de interés"
+        ],
+        [
+          "B69-C025",
+          "Formación continua y certificación de competencias laborales"
+        ]
+      ]
+    },
+    "B70": {
+      "justificacion": "Faltaban alfabetización digital, financiamiento de la innovación, vigilancia tecnológica y laboratorios vivos.",
+      "agregar": [
+        [
+          "B70-C007",
+          "Conectividad y alfabetización digital rural"
+        ],
+        [
+          "B70-C015",
+          "Financiamiento de la innovación y capital de riesgo"
+        ],
+        [
+          "B70-C018",
+          "Vigilancia tecnológica"
+        ],
+        [
+          "B70-C022",
+          "Laboratorios vivos y redes de innovación"
+        ]
+      ]
+    },
+    "B71": {
+      "justificacion": "Faltaban proyectos integradores para huerto comunitario, viñedo, ganadería, agroindustria rural e incendios.",
+      "agregar": [
+        [
+          "B71-C003",
+          "Huerto comunitario con gobernanza y presupuesto"
+        ],
+        [
+          "B71-C009",
+          "Plan de manejo de un viñedo"
+        ],
+        [
+          "B71-C013",
+          "Plan ganadero integrado con bienestar animal"
+        ],
+        [
+          "B71-C020",
+          "Emprendimiento agroindustrial rural"
+        ],
+        [
+          "B71-C023",
+          "Plan de acción ante incendio rural"
+        ]
+      ]
+    }
   },
   "bloques_nuevos": [
-    {"id": "B65", "titulo": "Producción animal: anatomía, nutrición, reproducción y sanidad", "area": "Sistemas productivos y gestión agronómica",
-      "justificacion": "B29 resumía toda la ganadería en 24 clases sin fisiología, reproducción, sanidad por especie ni uso responsable de medicamentos. La ganadería es central en la agricultura familiar del centro sur y la Patagonia.",
-      "clases": ["Anatomía y fisiología de animales de granja", "Sistema digestivo de rumiantes y monogástricos", "Nutrientes y alimentos para animales", "Requerimientos nutricionales por etapa productiva", "Agua de bebida y su calidad para el ganado", "Fisiología reproductiva de bovinos", "Inseminación artificial y biotecnologías reproductivas: principios", "Manejo del parto y cuidado del recién nacido", "Crianza de terneros", "Calidad de leche y ordeña higiénica", "Producción de carne y calidad de canal", "Manejo de ovinos en pastoreo y esquila", "Lana, fibra y su comercialización", "Producción caprina de leche y quesos", "Sanidad del rebaño y calendario sanitario", "Parasitosis internas y externas del ganado", "Enfermedades animales de declaración obligatoria", "Uso responsable de medicamentos veterinarios y resistencia antimicrobiana", "Mejoramiento genético animal", "Identificación individual y registros sanitarios", "Transporte de animales y bienestar", "Faena y normativa de mataderos", "Ganadería en zonas áridas y trashumancia", "Ganadería y adaptación al cambio climático", "Bioseguridad en avicultura y porcinocultura intensivas", "Plan de manejo de una unidad ganadera familiar"]},
-    {"id": "B66", "titulo": "Agricultura patrimonial, indígena y campesina", "area": "Resiliencia, sociedad, investigación y ejercicio profesional",
+    {
+      "id": "B33",
+      "titulo": "Producción animal: anatomía, nutrición, reproducción y sanidad",
+      "area": "Sistemas productivos y gestión agronómica",
+      "justificacion": "B32 resumía toda la ganadería en 24 clases sin fisiología, reproducción, sanidad por especie ni uso responsable de medicamentos. La ganadería es central en la agricultura familiar del centro sur y la Patagonia.",
+      "clases": [
+        "Anatomía y fisiología de animales de granja",
+        "Sistema digestivo de rumiantes y monogástricos",
+        "Nutrientes y alimentos para animales",
+        "Requerimientos nutricionales por etapa productiva",
+        "Agua de bebida y su calidad para el ganado",
+        "Fisiología reproductiva de bovinos",
+        "Inseminación artificial y biotecnologías reproductivas: principios",
+        "Manejo del parto y cuidado del recién nacido",
+        "Crianza de terneros",
+        "Calidad de leche y ordeña higiénica",
+        "Producción de carne y calidad de canal",
+        "Manejo de ovinos en pastoreo y esquila",
+        "Lana, fibra y su comercialización",
+        "Producción caprina de leche y quesos",
+        "Sanidad del rebaño y calendario sanitario",
+        "Parasitosis internas y externas del ganado",
+        "Enfermedades animales de declaración obligatoria",
+        "Uso responsable de medicamentos veterinarios y resistencia antimicrobiana",
+        "Mejoramiento genético animal",
+        "Identificación individual y registros sanitarios",
+        "Transporte de animales y bienestar",
+        "Faena y normativa de mataderos",
+        "Ganadería en zonas áridas y trashumancia",
+        "Ganadería y adaptación al cambio climático",
+        "Bioseguridad en avicultura y porcinocultura intensivas",
+        "Plan de manejo de una unidad ganadera familiar"
+      ]
+    },
+    {
+      "id": "B66",
+      "titulo": "Agricultura patrimonial, indígena y campesina",
+      "area": "Resiliencia, sociedad, investigación y ejercicio profesional",
       "justificacion": "Los saberes agrícolas de pueblos originarios y campesinos aparecían en una o dos clases. Se requiere tratarlos con profundidad, territorio por territorio, con respeto, consentimiento y protección del conocimiento tradicional.",
-      "clases": ["Saberes agrícolas tradicionales y su valor", "Agricultura andina: terrazas, andenes y chacras", "Bofedales y pastoreo altoandino de camélidos", "Agricultura atacameña de oasis y quebradas", "Huerta y agricultura mapuche", "Sistema agrícola de Chiloé y papas nativas", "Agricultura tradicional de Rapa Nui", "Agricultura campesina del secano central", "Semillas patrimoniales y guardianes de semillas", "Calendarios agrícolas tradicionales y observación del entorno", "Herramientas y técnicas agrícolas tradicionales", "Trigo, molinos y patrimonio cerealero", "Frutales antiguos y variedades criollas", "Gastronomía patrimonial y productos de la tierra", "Ferias, trueque y economía campesina", "Sistemas importantes del patrimonio agrícola mundial", "Consentimiento libre, previo e informado en proyectos agrícolas", "Protección de conocimientos tradicionales y propiedad intelectual", "Diálogo de saberes entre ciencia y tradición", "Turismo patrimonial agrícola con respeto comunitario", "Documentación participativa de prácticas campesinas", "Proyecto de rescate patrimonial agrícola local"]},
-    {"id": "B67", "titulo": "Del huerto a la cocina: alimentación, conservación doméstica y cultura alimentaria", "area": "Acceso universal, infancia y autocultivo",
+      "clases": [
+        "Saberes agrícolas tradicionales y su valor",
+        "Agricultura andina: terrazas, andenes y chacras",
+        "Bofedales y pastoreo altoandino de camélidos",
+        "Agricultura atacameña de oasis y quebradas",
+        "Huerta y agricultura mapuche",
+        "Sistema agrícola de Chiloé y papas nativas",
+        "Agricultura tradicional de Rapa Nui",
+        "Agricultura campesina del secano central",
+        "Semillas patrimoniales y guardianes de semillas",
+        "Calendarios agrícolas tradicionales y observación del entorno",
+        "Herramientas y técnicas agrícolas tradicionales",
+        "Trigo, molinos y patrimonio cerealero",
+        "Frutales antiguos y variedades criollas",
+        "Gastronomía patrimonial y productos de la tierra",
+        "Ferias, trueque y economía campesina",
+        "Sistemas importantes del patrimonio agrícola mundial",
+        "Consentimiento libre, previo e informado en proyectos agrícolas",
+        "Protección de conocimientos tradicionales y propiedad intelectual",
+        "Diálogo de saberes entre ciencia y tradición",
+        "Turismo patrimonial agrícola con respeto comunitario",
+        "Documentación participativa de prácticas campesinas",
+        "Proyecto de rescate patrimonial agrícola local"
+      ]
+    },
+    {
+      "id": "B04",
+      "titulo": "Del huerto a la cocina: alimentación, conservación doméstica y cultura alimentaria",
+      "area": "Acceso universal, infancia y autocultivo",
       "justificacion": "Las rutas de autocultivo terminaban en la cosecha. Faltaba qué hacer con ella en casa: higiene, almacenamiento, conservación doméstica segura, cocina sin desperdicio y cultura alimentaria, sin prescripciones clínicas.",
-      "clases": ["Diversidad del plato y producción propia", "Nutrientes de frutas, verduras y legumbres", "Lavado y desinfección doméstica de vegetales", "Higiene en la cocina familiar", "Temporadas y calendario de consumo", "Planificación del huerto según la dieta familiar", "Almacenamiento en frío y despensa", "Secado solar y deshidratado doméstico seguro", "Congelado de cosechas", "Encurtidos y fermentados caseros con seguridad", "Conservas caseras: riesgos y buenas prácticas", "Mermeladas y dulces caseros", "Aprovechamiento integral y cocina sin desperdicio", "Hierbas y condimentos del huerto en la cocina", "Pan, cereales y legumbres en la mesa", "Cocina con niños: actividades seguras", "Recetas tradicionales chilenas de la huerta", "Alimentación de personas mayores y huerto", "Comprar mejor: temporada, feria y precio", "Etiquetas de alimentos para consumidores", "Emprendimiento casero de alimentos y permisos", "Recetario familiar del huerto como proyecto"]},
-    {"id": "B68", "titulo": "Jardinería, paisajismo y arboricultura urbana", "area": "Acceso universal, infancia y autocultivo",
+      "clases": [
+        "Diversidad del plato y producción propia",
+        "Nutrientes de frutas, verduras y legumbres",
+        "Lavado y desinfección doméstica de vegetales",
+        "Higiene en la cocina familiar",
+        "Temporadas y calendario de consumo",
+        "Planificación del huerto según la dieta familiar",
+        "Almacenamiento en frío y despensa",
+        "Secado solar y deshidratado doméstico seguro",
+        "Congelado de cosechas",
+        "Encurtidos y fermentados caseros con seguridad",
+        "Conservas caseras: riesgos y buenas prácticas",
+        "Mermeladas y dulces caseros",
+        "Aprovechamiento integral y cocina sin desperdicio",
+        "Hierbas y condimentos del huerto en la cocina",
+        "Pan, cereales y legumbres en la mesa",
+        "Cocina con niños: actividades seguras",
+        "Recetas tradicionales chilenas de la huerta",
+        "Alimentación de personas mayores y huerto",
+        "Comprar mejor: temporada, feria y precio",
+        "Etiquetas de alimentos para consumidores",
+        "Emprendimiento casero de alimentos y permisos",
+        "Recetario familiar del huerto como proyecto"
+      ]
+    },
+    {
+      "id": "B05",
+      "titulo": "Jardinería, paisajismo y arboricultura urbana",
+      "area": "Acceso universal, infancia y autocultivo",
       "justificacion": "La jardinería ornamental y el arbolado urbano no tenían bloque, aunque son la primera puerta de entrada al cultivo para muchas personas y un oficio con demanda municipal, con desafíos de sequía en Chile central.",
-      "clases": ["Principios de diseño de jardines", "Jardines de bajo consumo hídrico y xerojardinería", "Plantas nativas para jardines chilenos", "Céspedes y alternativas al pasto", "Arbustos, trepadoras y cubresuelos", "Árboles urbanos: selección y plantación", "Poda de árboles ornamentales y seguridad", "Evaluación del riesgo de arbolado", "Riego de jardines y áreas verdes", "Jardines de lluvia y drenaje urbano sostenible", "Techos y muros verdes", "Jardines para polinizadores y fauna", "Plagas y enfermedades de plantas ornamentales", "Plantas de interior", "Bonsái y cultivo de plantas en contenedor", "Jardines comestibles en espacios públicos", "Parques y áreas verdes municipales", "Jardines accesibles e inclusivos", "Mantenimiento estacional del jardín", "Herramientas de jardinería y seguridad", "Presupuesto y emprendimiento de jardinería", "Proyecto de jardín sostenible"]},
-    {"id": "B69", "titulo": "Bosque nativo, silvicultura y plantaciones", "area": "Sistemas productivos y gestión agronómica",
-      "justificacion": "La silvicultura tenía dos clases dentro de B28. Muchos predios rurales chilenos incluyen bosque nativo o plantaciones, con obligaciones legales, riesgo de incendio y servicios ecosistémicos que requieren formación propia.",
-      "clases": ["Bosques de Chile y tipos forestales", "Ecología del bosque nativo", "Dendrología de especies nativas", "Inventario forestal y medición de árboles", "Silvicultura del bosque nativo", "Plantaciones forestales y manejo", "Establecimiento y cuidado de plantaciones jóvenes", "Raleos, podas y manejo forestal", "Cosecha forestal y seguridad", "Leña seca y uso eficiente", "Recolección sustentable de frutos, hongos y hierbas del bosque", "Plagas y enfermedades forestales", "Incendios forestales: prevención y combate profesional", "Restauración de bosques degradados", "Bosque y agua: cuencas forestales", "Planes de manejo forestal y normativa", "Incentivos y programas forestales", "Agroforestería con especies nativas", "Certificación forestal y mercados", "Bosque y comunidades rurales", "Carbono forestal y servicios ecosistémicos", "Plan de manejo de un bosque predial"]}
+      "clases": [
+        "Principios de diseño de jardines",
+        "Jardines de bajo consumo hídrico y xerojardinería",
+        "Plantas nativas para jardines chilenos",
+        "Céspedes y alternativas al pasto",
+        "Arbustos, trepadoras y cubresuelos",
+        "Árboles urbanos: selección y plantación",
+        "Poda de árboles ornamentales y seguridad",
+        "Evaluación del riesgo de arbolado",
+        "Riego de jardines y áreas verdes",
+        "Jardines de lluvia y drenaje urbano sostenible",
+        "Techos y muros verdes",
+        "Jardines para polinizadores y fauna",
+        "Plagas y enfermedades de plantas ornamentales",
+        "Plantas de interior",
+        "Bonsái y cultivo de plantas en contenedor",
+        "Jardines comestibles en espacios públicos",
+        "Parques y áreas verdes municipales",
+        "Jardines accesibles e inclusivos",
+        "Mantenimiento estacional del jardín",
+        "Herramientas de jardinería y seguridad",
+        "Presupuesto y emprendimiento de jardinería",
+        "Proyecto de jardín sostenible"
+      ]
+    },
+    {
+      "id": "B31",
+      "titulo": "Bosque nativo, silvicultura y plantaciones",
+      "area": "Sistemas productivos y gestión agronómica",
+      "justificacion": "La silvicultura tenía dos clases dentro de B30. Muchos predios rurales chilenos incluyen bosque nativo o plantaciones, con obligaciones legales, riesgo de incendio y servicios ecosistémicos que requieren formación propia.",
+      "clases": [
+        "Bosques de Chile y tipos forestales",
+        "Ecología del bosque nativo",
+        "Dendrología de especies nativas",
+        "Inventario forestal y medición de árboles",
+        "Silvicultura del bosque nativo",
+        "Plantaciones forestales y manejo",
+        "Establecimiento y cuidado de plantaciones jóvenes",
+        "Raleos, podas y manejo forestal",
+        "Cosecha forestal y seguridad",
+        "Leña seca y uso eficiente",
+        "Recolección sustentable de frutos, hongos y hierbas del bosque",
+        "Plagas y enfermedades forestales",
+        "Incendios forestales: prevención y combate profesional",
+        "Restauración de bosques degradados",
+        "Bosque y agua: cuencas forestales",
+        "Planes de manejo forestal y normativa",
+        "Incentivos y programas forestales",
+        "Agroforestería con especies nativas",
+        "Certificación forestal y mercados",
+        "Bosque y comunidades rurales",
+        "Carbono forestal y servicios ecosistémicos",
+        "Plan de manejo de un bosque predial"
+      ]
+    }
   ]
 }

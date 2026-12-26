@@ -73,7 +73,7 @@ def malla(cat, bloques, por_area):
     total = sum(len(b['clases']) for b in bloques)
     nuevas = sum(1 for b in bloques for c in b['clases'] if c.get('origen', 'base') != 'base')
     m = [f'# Malla curricular completa — {miles(len(bloques))} bloques y {miles(total)} clases', '',
-         '> Diseño curricular: títulos y orden pedagógico, no lecciones redactadas. La numeración visible es local a cada bloque y los identificadores `Bxx-Cnnn` permanecen estables.', '',
+         '> Diseño curricular: títulos y orden pedagógico, no lecciones redactadas. Bloques y clases se numeran de forma consecutiva en orden de estudio (`B19-C004` = bloque 19, clase 4); las renumeraciones quedan en [migraciones](migraciones/).', '',
          f"> Versión {cat['version']} en revisión. Ampliaciones aplicadas: {', '.join(cat.get('ampliaciones', [])) or 'ninguna'} "
          f"(+{miles(nuevas)} clases sobre las 1.500 de la fotografía inicial). Detalle en [ampliaciones](ampliaciones/README.md).", '']
     for a in AREAS:
@@ -93,7 +93,7 @@ def bloque_md(b, ant, sig):
                                  f'[{sig["id"]} →]({sig["id"]}.md)' if sig else ''] if x)
     m = [f"# {b['id']} — {b['titulo']}", '', f"Área: {b['area']}.", '',
          f"Clases: {len(b['clases'])}. Introducción: 5.000 palabras educativas mínimas, por redactar.", '', nav, '',
-         '| Orden local | ID estable | Clase | Estado | Origen |', '|---:|---|---|---|---|']
+         '| N.º | ID | Clase | Estado | Origen |', '|---:|---|---|---|---|']
     m += [f"| {c['orden']} | {c['id']} | {c['titulo']} | {ESTADO.get(c['estado'], c['estado'])} | {origen(c)} |" for c in b['clases']]
     return '\n'.join(m) + '\n'
 
@@ -128,8 +128,9 @@ def ampliaciones_md(bloques):
     m = ['# Ampliaciones curriculares', '', '[🏠 Inicio](../../README.md) · [🗺️ Malla](../MALLA-CURRICULAR.md)', '',
          'La malla inicial (64 bloques, 1.500 clases, `temario-base.txt`) es una referencia de partida. Cada ampliación se '
          'registra en un archivo `Axx-*.json` con la justificación curricular de cada bloque, se aplica con '
-         '`herramientas/aplicar_ampliacion.py` y nunca cambia IDs existentes: las clases nuevas toman el siguiente ID libre '
-         'de su bloque y solo se ajusta el orden local.', '']
+         '`herramientas/aplicar_ampliacion.py`, que inserta cada clase o bloque en su lugar y renumera de forma consecutiva lo que sigue. '
+         'Los IDs citados en cada ampliación están expresados en la numeración vigente; la equivalencia con números anteriores está en '
+         '[migraciones](../migraciones/).', '']
     for f in sorted((CUR / 'ampliaciones').glob('A*.json')):
         a = json.loads(f.read_text(encoding='utf-8'))
         nuevas = [c for b in bloques for c in b['clases'] if c.get('origen') == a['id']]

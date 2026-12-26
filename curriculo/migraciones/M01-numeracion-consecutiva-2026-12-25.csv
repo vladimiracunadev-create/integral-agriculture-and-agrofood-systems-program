@@ -1,0 +1,2081 @@
+# M01 (25-12-2026): numeración consecutiva de bloques y clases por orden de estudio, a pedido del titular. IDs anteriores = numeración tras A01–A03.
+tipo,id_anterior,id_nuevo,titulo
+clase,B01-C024,B01-C003,"Semillas que viajan con el viento, el agua y los animales"
+clase,B01-C003,B01-C004,Partes de una planta con dibujos
+clase,B01-C004,B01-C005,Raíces y exploración bajo tierra
+clase,B01-C025,B01-C006,Lombrices en un terrario de observación
+clase,B01-C005,B01-C007,Hojas y captación de luz
+clase,B01-C006,B01-C008,Flores y visitantes polinizadores
+clase,B01-C026,B01-C009,Plantas nativas de Chile para conocer y cuidar
+clase,B01-C007,B01-C010,Germinación en algodón y tierra
+clase,B01-C008,B01-C011,Diario ilustrado de una semilla
+clase,B01-C009,B01-C012,Necesidades básicas de una planta
+clase,B01-C021,B01-C013,Hábitos de seguridad y herramientas a escala infantil
+clase,B01-C034,B01-C014,Mis derechos y las reglas para cuidar la naturaleza
+clase,B01-C010,B01-C015,"Tierra, arena y compost en frascos"
+clase,B01-C027,B01-C016,Hongos y mohos que se observan sin tocar
+clase,B01-C011,B01-C017,El ciclo del agua en una maceta
+clase,B01-C012,B01-C018,Estaciones del año en el huerto
+clase,B01-C028,B01-C019,El tiempo del día registrado con pictogramas
+clase,B01-C013,B01-C020,Insectos amigos y respeto a la fauna
+clase,B01-C029,B01-C021,Aves y pequeños animales del patio escolar
+clase,B01-C014,B01-C022,Jardín de hierbas aromáticas
+clase,B01-C030,B01-C023,Huerto sensorial de olores y texturas
+clase,B01-C015,B01-C024,Siembra guiada de rabanitos
+clase,B01-C016,B01-C025,Huerto de aula y turnos de cuidado
+clase,B01-C031,B01-C026,Reutilizar envases para sembrar
+clase,B01-C017,B01-C027,Medición del crecimiento con regla
+clase,B01-C018,B01-C028,Clasificación de frutas y verduras
+clase,B01-C019,B01-C029,Del campo a la mesa familiar
+clase,B01-C032,B01-C030,Probar colores y sabores de la huerta con un adulto
+clase,B01-C020,B01-C031,Cosecha y lavado supervisados
+clase,B01-C022,B01-C032,Feria escolar de cultivo y aprendizaje
+clase,B01-C023,B01-C034,Cuaderno de experimentos comparativos con semillas
+clase,B02-C029,B02-C002,Tiempo disponible y rutina semanal de cuidados
+clase,B02-C042,B02-C003,"Normas del hogar: copropiedad, arriendo y ordenanzas para cultivar"
+clase,B02-C002,B02-C004,Elección de vegetales según presupuesto
+clase,B02-C003,B02-C005,Plan mensual y estacional de siembra
+clase,B02-C028,B02-C006,"Asociación, rotación y sucesión de cultivos en espacios pequeños"
+clase,B02-C004,B02-C007,Mapeo de luz y sombras del hogar
+clase,B02-C030,B02-C008,"Clima local, zona y heladas para principiantes"
+clase,B02-C005,B02-C009,Macetas y recipientes seguros
+clase,B02-C006,B02-C010,Selección de sustratos comerciales
+clase,B02-C007,B02-C011,Preparación de bancales pequeños
+clase,B02-C008,B02-C012,Semilleros caseros y repique
+clase,B02-C031,B02-C013,Lectura de sobres de semillas y elección de variedades
+clase,B02-C009,B02-C014,Trasplante y aclimatación
+clase,B02-C010,B02-C015,Riego manual según humedad real
+clase,B02-C032,B02-C016,Riego por goteo casero de bajo costo
+clase,B02-C011,B02-C017,Acolchado doméstico
+clase,B02-C012,B02-C018,Fertilización responsable a pequeña escala
+clase,B02-C013,B02-C019,Cultivo de lechugas y acelgas
+clase,B02-C014,B02-C020,Cultivo doméstico de tomates
+clase,B02-C015,B02-C021,Cultivo de ajíes y pimientos
+clase,B02-C033,B02-C022,Cultivo de porotos y arvejas
+clase,B02-C034,B02-C023,Cultivo de zapallos y zapallitos en espacio limitado
+clase,B02-C016,B02-C024,Cultivo de zanahorias y betarragas
+clase,B02-C035,B02-C025,Cultivo de ajos y cebollas
+clase,B02-C017,B02-C026,Cultivo de papas en recipientes
+clase,B02-C018,B02-C027,Cultivo de frutillas
+clase,B02-C019,B02-C028,Arándanos y otros frutos en macetas
+clase,B02-C020,B02-C029,Hierbas culinarias perennes
+clase,B02-C036,B02-C030,Flores comestibles y plantas atractivas para polinizadores
+clase,B02-C021,B02-C031,Árboles frutales compactos
+clase,B02-C022,B02-C032,Prevención de plagas sin productos peligrosos
+clase,B02-C037,B02-C033,Diagnóstico de problemas comunes del huerto
+clase,B02-C023,B02-C034,Compostaje de restos vegetales
+clase,B02-C038,B02-C035,Lombricultura doméstica
+clase,B02-C024,B02-C036,Cosecha escalonada para consumo familiar
+clase,B02-C039,B02-C037,Guardar semillas propias
+clase,B02-C040,B02-C038,Almacenamiento fresco de la cosecha en casa
+clase,B02-C025,B02-C039,Presupuesto y ahorro potencial del huerto
+clase,B02-C043,B02-C040,Venta de excedentes del huerto: qué permite la ley
+clase,B02-C026,B02-C041,Registro de rendimientos y errores
+clase,B02-C041,B02-C042,Huerto en vacaciones y ausencias
+clase,B02-C027,B02-C043,Plan anual de autocultivo familiar
+clase,B03-C022,B03-C006,Huertos en techos y azoteas
+clase,B03-C006,B03-C007,Microvegetales y brotes con higiene
+clase,B03-C023,B03-C008,Cultivo de interior con luz artificial doméstica
+clase,B03-C007,B03-C009,Huertos comunitarios y gobernanza
+clase,B03-C024,B03-C010,Reglamentos internos y acuerdos de convivencia del huerto comunitario
+clase,B03-C008,B03-C011,Diseño de huertos escolares
+clase,B03-C025,B03-C012,Integración del huerto escolar al currículo
+clase,B03-C009,B03-C013,Huertos accesibles y bancales elevados
+clase,B03-C010,B03-C014,Herramientas adaptadas y movilidad
+clase,B03-C011,B03-C015,Cultivo para adultos mayores
+clase,B03-C026,B03-C016,Huertos para personas con discapacidad visual o cognitiva
+clase,B03-C012,B03-C017,Huertos intergeneracionales
+clase,B03-C013,B03-C018,Planificación participativa de cultivos
+clase,B03-C014,B03-C019,Huertos terapéuticos como espacios de bienestar
+clase,B03-C027,B03-C020,"Huertos en hospitales, cárceles y centros de rehabilitación con convenio institucional"
+clase,B03-C015,B03-C021,Suelo urbano y evaluación de contaminantes
+clase,B03-C033,B03-C022,Responsabilidad legal y seguros en huertos escolares y comunitarios
+clase,B03-C028,B03-C023,Acceso a terrenos urbanos: comodatos y convenios municipales
+clase,B03-C016,B03-C024,Captación doméstica de agua autorizada
+clase,B03-C029,B03-C025,Riego eficiente en huertos urbanos
+clase,B03-C017,B03-C026,Presupuesto de proyectos barriales
+clase,B03-C018,B03-C027,Gestión de residuos del huerto
+clase,B03-C019,B03-C028,Ferias vecinales e intercambio de semillas
+clase,B03-C030,B03-C029,Bancos comunitarios de herramientas
+clase,B03-C020,B03-C030,Evaluación educativa del huerto
+clase,B03-C021,B03-C032,Escalamiento de iniciativas municipales
+clase,B03-C032,B03-C033,Huertos en barrios vulnerables y viviendas sociales
+bloque,B67,B04,"Del huerto a la cocina: alimentación, conservación doméstica y cultura alimentaria"
+clase,B67-C001,B04-C001,Diversidad del plato y producción propia
+clase,B67-C002,B04-C002,"Nutrientes de frutas, verduras y legumbres"
+clase,B67-C003,B04-C003,Lavado y desinfección doméstica de vegetales
+clase,B67-C004,B04-C004,Higiene en la cocina familiar
+clase,B67-C005,B04-C005,Temporadas y calendario de consumo
+clase,B67-C006,B04-C006,Planificación del huerto según la dieta familiar
+clase,B67-C007,B04-C007,Almacenamiento en frío y despensa
+clase,B67-C008,B04-C008,Secado solar y deshidratado doméstico seguro
+clase,B67-C009,B04-C009,Congelado de cosechas
+clase,B67-C010,B04-C010,Encurtidos y fermentados caseros con seguridad
+clase,B67-C011,B04-C011,Conservas caseras: riesgos y buenas prácticas
+clase,B67-C012,B04-C012,Mermeladas y dulces caseros
+clase,B67-C013,B04-C013,Aprovechamiento integral y cocina sin desperdicio
+clase,B67-C014,B04-C014,Hierbas y condimentos del huerto en la cocina
+clase,B67-C015,B04-C015,"Pan, cereales y legumbres en la mesa"
+clase,B67-C016,B04-C016,Cocina con niños: actividades seguras
+clase,B67-C017,B04-C017,Recetas tradicionales chilenas de la huerta
+clase,B67-C018,B04-C018,Alimentación de personas mayores y huerto
+clase,B67-C019,B04-C019,"Comprar mejor: temporada, feria y precio"
+clase,B67-C020,B04-C020,Etiquetas de alimentos para consumidores
+clase,B67-C021,B04-C021,Emprendimiento casero de alimentos y permisos
+clase,B67-C022,B04-C022,Recetario familiar del huerto como proyecto
+bloque,B68,B05,"Jardinería, paisajismo y arboricultura urbana"
+clase,B68-C001,B05-C001,Principios de diseño de jardines
+clase,B68-C002,B05-C002,Jardines de bajo consumo hídrico y xerojardinería
+clase,B68-C003,B05-C003,Plantas nativas para jardines chilenos
+clase,B68-C004,B05-C004,Céspedes y alternativas al pasto
+clase,B68-C005,B05-C005,"Arbustos, trepadoras y cubresuelos"
+clase,B68-C006,B05-C006,Árboles urbanos: selección y plantación
+clase,B68-C007,B05-C007,Poda de árboles ornamentales y seguridad
+clase,B68-C008,B05-C008,Evaluación del riesgo de arbolado
+clase,B68-C009,B05-C009,Riego de jardines y áreas verdes
+clase,B68-C010,B05-C010,Jardines de lluvia y drenaje urbano sostenible
+clase,B68-C011,B05-C011,Techos y muros verdes
+clase,B68-C012,B05-C012,Jardines para polinizadores y fauna
+clase,B68-C013,B05-C013,Plagas y enfermedades de plantas ornamentales
+clase,B68-C014,B05-C014,Plantas de interior
+clase,B68-C015,B05-C015,Bonsái y cultivo de plantas en contenedor
+clase,B68-C016,B05-C016,Jardines comestibles en espacios públicos
+clase,B68-C017,B05-C017,Parques y áreas verdes municipales
+clase,B68-C023,B05-C018,Ordenanzas municipales de arbolado y áreas verdes
+clase,B68-C018,B05-C019,Jardines accesibles e inclusivos
+clase,B68-C019,B05-C020,Mantenimiento estacional del jardín
+clase,B68-C020,B05-C021,Herramientas de jardinería y seguridad
+clase,B68-C021,B05-C022,Presupuesto y emprendimiento de jardinería
+clase,B68-C022,B05-C023,Proyecto de jardín sostenible
+bloque,B04,B06,Sistemas agroalimentarios y fundamentos de la agricultura
+clase,B04-C001,B06-C001,Historia de la domesticación
+clase,B04-C002,B06-C002,Transiciones agrícolas en el mundo
+clase,B04-C003,B06-C003,Agriculturas prehispánicas de Chile
+clase,B04-C004,B06-C004,Agricultura colonial y modernización
+clase,B04-C024,B06-C005,Reforma agraria y transformaciones del siglo XX en Chile
+clase,B04-C025,B06-C006,Contrarreforma y modelo agroexportador chileno
+clase,B04-C005,B06-C007,Concepto de sistema agroalimentario
+clase,B04-C026,B06-C008,Pensamiento sistémico aplicado a la agricultura
+clase,B04-C006,B06-C009,Producción primaria y servicios asociados
+clase,B04-C007,B06-C010,Cadenas de valor y actores
+clase,B04-C008,B06-C011,Agricultura familiar campesina
+clase,B04-C009,B06-C012,Agricultura mediana y empresarial
+clase,B04-C010,B06-C013,Agricultura orgánica y convencional
+clase,B04-C027,B06-C014,Escuelas alternativas de agricultura y evaluación de evidencia
+clase,B04-C011,B06-C015,Agricultura regenerativa y de conservación
+clase,B04-C012,B06-C016,Agricultura intensiva y extensiva
+clase,B04-C013,B06-C017,Producción para autoconsumo
+clase,B04-C014,B06-C018,Seguridad y soberanía alimentaria
+clase,B04-C028,B06-C019,Derecho a la alimentación y marcos internacionales
+clase,B04-C015,B06-C020,Interdependencia entre campo y ciudad
+clase,B04-C016,B06-C021,Capital natural y servicios ecosistémicos
+clase,B04-C029,B06-C022,Límites planetarios y agricultura
+clase,B04-C017,B06-C023,Balance alimentario nacional
+clase,B04-C030,B06-C024,Estructura productiva del agro chileno en cifras
+clase,B04-C018,B06-C025,Estrategias de resiliencia agroalimentaria
+clase,B04-C031,B06-C026,Pérdida y desperdicio de alimentos en la cadena
+clase,B04-C019,B06-C027,Cadena desde insumos hasta residuos
+clase,B04-C020,B06-C028,Innovación agrícola y transformación histórica
+clase,B04-C021,B06-C029,Tendencias de consumo y producción
+clase,B04-C032,B06-C030,Agricultura y salud: enfoque Una Salud
+clase,B04-C022,B06-C031,Diagnóstico multidimensional de un territorio
+clase,B04-C023,B06-C032,Ética en la producción de alimentos
+bloque,B05,B07,Botánica general y diversidad vegetal
+clase,B05-C001,B07-C001,Taxonomía y nomenclatura botánica
+clase,B05-C002,B07-C002,Evolución de las plantas terrestres
+clase,B05-C003,B07-C003,Briofitas y pteridofitas
+clase,B05-C004,B07-C004,Gimnospermas relevantes para agricultura
+clase,B05-C005,B07-C005,Angiospermas y familias productivas
+clase,B05-C025,B07-C006,Familias botánicas de hortalizas
+clase,B05-C026,B07-C007,Familias botánicas de frutales
+clase,B05-C006,B07-C008,Anatomía de tejidos vegetales
+clase,B05-C007,B07-C009,Meristemos y diferenciación
+clase,B05-C008,B07-C010,Raíces y tipos de sistemas radicales
+clase,B05-C009,B07-C011,Tallos y arquitectura vegetal
+clase,B05-C010,B07-C012,Hojas y adaptaciones morfológicas
+clase,B05-C011,B07-C013,Flores e inflorescencias
+clase,B05-C027,B07-C014,Polinización y biología floral comparada
+clase,B05-C012,B07-C015,Frutos secos y carnosos
+clase,B05-C013,B07-C016,Semillas y estructuras protectoras
+clase,B05-C014,B07-C017,Claves de identificación de plantas
+clase,B05-C015,B07-C018,Herbarios y colecta responsable
+clase,B05-C016,B07-C019,Malezas y especies espontáneas
+clase,B05-C028,B07-C020,Especies exóticas invasoras en Chile
+clase,B05-C017,B07-C021,Plantas medicinales y aromáticas
+clase,B05-C029,B07-C022,Etnobotánica y usos tradicionales de plantas
+clase,B05-C018,B07-C023,Monocotiledóneas y dicotiledóneas
+clase,B05-C019,B07-C024,Botánica de especies nativas chilenas
+clase,B05-C030,B07-C025,Flora endémica y amenazada de zonas agrícolas
+clase,B05-C031,B07-C026,"Plantas tóxicas en predios, huertos y jardines"
+clase,B05-C020,B07-C027,Diversidad genética de cultivos
+clase,B05-C021,B07-C028,Fenología descriptiva
+clase,B05-C022,B07-C029,Identificación de cultivos en terreno
+clase,B05-C023,B07-C030,Clasificación botánica aplicada al huerto
+clase,B05-C024,B07-C031,Atlas botánico digital
+clase,B05-C032,B07-C032,Fotografía botánica y registro de ejemplares
+bloque,B06,B08,"Biología celular, genética y mejoramiento"
+clase,B06-C001,B08-C001,Células vegetales y organelos
+clase,B06-C002,B08-C002,Membranas y transporte celular
+clase,B06-C026,B08-C003,División celular: mitosis y meiosis
+clase,B06-C003,B08-C004,ADN y cromosomas
+clase,B06-C004,B08-C005,Replicación y expresión génica
+clase,B06-C005,B08-C006,Proteínas y enzimas vegetales
+clase,B06-C006,B08-C007,Herencia mendeliana
+clase,B06-C007,B08-C008,Segregación y cruzamientos
+clase,B06-C008,B08-C009,Genética cuantitativa
+clase,B06-C009,B08-C010,Mutación y variabilidad genética
+clase,B06-C010,B08-C011,Hibridación y heterosis
+clase,B06-C011,B08-C012,Poliploidía y cultivares
+clase,B06-C027,B08-C013,Esterilidad masculina y producción de híbridos
+clase,B06-C012,B08-C014,Selección masal y pedigree
+clase,B06-C013,B08-C015,Marcadores moleculares
+clase,B06-C014,B08-C016,Genómica vegetal aplicada
+clase,B06-C015,B08-C017,Recursos fitogenéticos y bancos de germoplasma
+clase,B06-C028,B08-C018,Tratados internacionales sobre recursos fitogenéticos
+clase,B06-C016,B08-C019,Domesticación y cuellos de botella
+clase,B06-C017,B08-C020,Epigenética vegetal
+clase,B06-C018,B08-C021,Edición genética y evaluación crítica
+clase,B06-C029,B08-C022,Organismos genéticamente modificados: regulación y evaluación de riesgo
+clase,B06-C019,B08-C023,Mejoramiento asistido por datos
+clase,B06-C030,B08-C024,Fenotipado de alto rendimiento
+clase,B06-C020,B08-C025,Ensayos de variedades
+clase,B06-C021,B08-C026,Interacción genotipo ambiente
+clase,B06-C022,B08-C027,Resistencia genética a enfermedades
+clase,B06-C023,B08-C028,Mejoramiento para tolerancia hídrica
+clase,B06-C031,B08-C029,Mejoramiento para calidad nutricional
+clase,B06-C024,B08-C030,Propiedad intelectual de variedades
+clase,B06-C025,B08-C031,Conservación de variedades tradicionales
+clase,B06-C032,B08-C032,Mejoramiento participativo con agricultores
+bloque,B07,B09,"Fisiología, ecofisiología y nutrición de plantas"
+clase,B07-C001,B09-C001,Fotosíntesis y fijación de carbono
+clase,B07-C026,B09-C002,"Luz, pigmentos y eficiencia fotosintética"
+clase,B07-C002,B09-C003,Respiración y metabolismo energético
+clase,B07-C003,B09-C004,Ciclos C3 C4 y CAM
+clase,B07-C004,B09-C005,Transpiración y estomas
+clase,B07-C005,B09-C006,Potencial hídrico y turgencia
+clase,B07-C006,B09-C007,Ascenso de savia
+clase,B07-C007,B09-C008,Transporte de fotoasimilados
+clase,B07-C008,B09-C009,Absorción radicular de minerales
+clase,B07-C027,B09-C010,Nutrición mineral en suelo frente a hidroponía
+clase,B07-C009,B09-C011,Macronutrientes esenciales
+clase,B07-C010,B09-C012,Micronutrientes esenciales
+clase,B07-C011,B09-C013,Deficiencias y toxicidades vegetales
+clase,B07-C012,B09-C014,Hormonas y reguladores del crecimiento
+clase,B07-C028,B09-C015,Germinación y establecimiento fisiológico
+clase,B07-C013,B09-C016,Tropismos y respuestas a estímulos
+clase,B07-C014,B09-C017,Fotoperiodo y floración
+clase,B07-C015,B09-C018,Vernalización y dormancia
+clase,B07-C029,B09-C019,Dormancia de yemas en frutales y salida del receso
+clase,B07-C016,B09-C020,Temperatura y tasas metabólicas
+clase,B07-C017,B09-C021,Estrés salino y osmótico
+clase,B07-C018,B09-C022,Estrés térmico y lumínico
+clase,B07-C030,B09-C023,Estrés por anegamiento y falta de oxígeno
+clase,B07-C031,B09-C024,Estrés por frío y daño por heladas en tejidos
+clase,B07-C019,B09-C025,Estrés biótico y respuestas defensivas
+clase,B07-C020,B09-C026,Senescencia y abscisión
+clase,B07-C032,B09-C027,Fisiología de la maduración de frutos
+clase,B07-C021,B09-C028,Cuaja y crecimiento del fruto
+clase,B07-C022,B09-C029,Relación fuente sumidero
+clase,B07-C023,B09-C030,Manejo de curvas de crecimiento
+clase,B07-C033,B09-C031,Fenotipado fisiológico con sensores
+clase,B07-C024,B09-C032,Diagnóstico fisiológico de campo
+clase,B07-C025,B09-C033,Modelos de productividad vegetal
+bloque,B08,B10,"Semillas, reproducción, propagación y viveros"
+clase,B08-C001,B10-C001,Reproducción sexual vegetal
+clase,B08-C002,B10-C002,Polinización y fecundación
+clase,B08-C003,B10-C003,Formación y maduración de semillas
+clase,B08-C004,B10-C004,Latencia y tratamientos pregerminativos
+clase,B08-C024,B10-C005,Semillas recalcitrantes y ortodoxas
+clase,B08-C005,B10-C006,Pruebas de germinación
+clase,B08-C006,B10-C007,Vigor y calidad de semillas
+clase,B08-C007,B10-C008,Almacenamiento y conservación
+clase,B08-C008,B10-C009,Producción de semillas certificadas
+clase,B08-C025,B10-C010,Legislación de semillas y certificación en Chile
+clase,B08-C009,B10-C011,Selección de semillas locales
+clase,B08-C026,B10-C012,"Semillas híbridas, polinización abierta y autoconservación"
+clase,B08-C010,B10-C013,Propagación por esquejes
+clase,B08-C011,B10-C014,Acodos y división de plantas
+clase,B08-C012,B10-C015,Injertos de frutales
+clase,B08-C013,B10-C016,Patrones y compatibilidad
+clase,B08-C027,B10-C017,Injertos de hortalizas
+clase,B08-C014,B10-C018,Micropropagación y cultivo de tejidos
+clase,B08-C015,B10-C019,Diseño operativo de viveros
+clase,B08-C016,B10-C020,Sustratos de propagación
+clase,B08-C028,B10-C021,Producción de plantines hortícolas comerciales
+clase,B08-C017,B10-C022,Riego y humedad en viveros
+clase,B08-C018,B10-C023,Sanidad del material vegetal
+clase,B08-C029,B10-C024,Control de plagas y enfermedades en viveros
+clase,B08-C019,B10-C025,Etiquetado y trazabilidad varietal
+clase,B08-C020,B10-C026,Aclimatación de plántulas
+clase,B08-C021,B10-C027,Producción forestal de plantas
+clase,B08-C030,B10-C028,Viveros de plantas nativas para restauración
+clase,B08-C022,B10-C029,Bancos comunitarios de semillas
+clase,B08-C023,B10-C030,Costos y planificación de viveros
+bloque,B09,B11,"Matemática, estadística y mediciones agronómicas"
+clase,B09-C026,B11-C001,Aritmética práctica para el huerto y el predio
+clase,B09-C001,B11-C002,Unidades de superficie y volumen agrícola
+clase,B09-C002,B11-C003,Conversión de unidades de aplicación
+clase,B09-C003,B11-C004,"Proporciones, porcentajes y concentración"
+clase,B09-C004,B11-C005,Geometría de predios y densidad de siembra
+clase,B09-C027,B11-C006,Trigonometría y pendientes en terreno
+clase,B09-C005,B11-C007,Balances de masa
+clase,B09-C006,B11-C008,Álgebra de dosis y mezclas
+clase,B09-C007,B11-C009,Funciones de crecimiento
+clase,B09-C008,B11-C010,Derivadas y optimización productiva
+clase,B09-C009,B11-C011,Integrales y acumulación de flujos
+clase,B09-C028,B11-C012,Modelos de optimización lineal en planificación agrícola
+clase,B09-C010,B11-C013,Estadística descriptiva de rendimiento
+clase,B09-C011,B11-C014,Probabilidad de eventos climáticos
+clase,B09-C029,B11-C015,Probabilidad condicional y diagnóstico de plagas
+clase,B09-C012,B11-C016,Distribuciones y variabilidad agrícola
+clase,B09-C013,B11-C017,Muestreo aleatorio y estratificado
+clase,B09-C014,B11-C018,Intervalos de confianza
+clase,B09-C015,B11-C019,Pruebas de hipótesis
+clase,B09-C016,B11-C020,Diseños completamente aleatorizados
+clase,B09-C017,B11-C021,Bloques completos al azar
+clase,B09-C018,B11-C022,Experimentos factoriales
+clase,B09-C019,B11-C023,Regresión lineal y no lineal
+clase,B09-C030,B11-C024,Modelos lineales mixtos para ensayos agronómicos
+clase,B09-C020,B11-C025,Análisis de varianza
+clase,B09-C021,B11-C026,Series temporales agroclimáticas
+clase,B09-C031,B11-C027,Análisis multivariado de datos agronómicos
+clase,B09-C022,B11-C028,Estadística espacial introductoria
+clase,B09-C023,B11-C029,Incertidumbre y errores de medición
+clase,B09-C024,B11-C030,Visualización de datos de campo
+clase,B09-C032,B11-C031,Programación en Python para análisis agronómico
+clase,B09-C033,B11-C032,Hojas de cálculo para registros y cálculos agrícolas
+clase,B09-C025,B11-C033,Interpretación de ensayos comparativos
+clase,B09-C034,B11-C034,Comunicación de resultados numéricos para productores
+bloque,B10,B12,"Química, microbiología y ciencia aplicada"
+clase,B10-C001,B12-C001,Materia y enlaces químicos
+clase,B10-C002,B12-C002,Química del agua
+clase,B10-C003,B12-C003,Concentración y molaridad
+clase,B10-C004,B12-C004,Ácidos bases y pH
+clase,B10-C005,B12-C005,Reacciones ácido base y amortiguación
+clase,B10-C006,B12-C006,Equilibrios químicos en solución
+clase,B10-C007,B12-C007,Sales y conductividad
+clase,B10-C008,B12-C008,Oxidación reducción y disponibilidad de elementos
+clase,B10-C022,B12-C009,"Química de gases: oxígeno, dióxido de carbono y amoníaco"
+clase,B10-C009,B12-C010,Química orgánica básica
+clase,B10-C010,B12-C011,Carbohidratos del metabolismo vegetal
+clase,B10-C011,B12-C012,Lípidos y proteínas vegetales
+clase,B10-C023,B12-C013,"Vitaminas, pigmentos y compuestos bioactivos de vegetales"
+clase,B10-C012,B12-C014,Espectrofotometría y métodos analíticos
+clase,B10-C013,B12-C015,Nociones de cromatografía
+clase,B10-C024,B12-C016,Seguridad química en laboratorio y bodegas
+clase,B10-C014,B12-C017,Microscopía introductoria
+clase,B10-C015,B12-C018,Bacterias y arqueas del agroecosistema
+clase,B10-C016,B12-C019,Hongos y levaduras
+clase,B10-C025,B12-C020,Protozoos y microfauna del suelo
+clase,B10-C017,B12-C021,Virus y viroides vegetales
+clase,B10-C026,B12-C022,Microbiología de alimentos frescos
+clase,B10-C018,B12-C023,Microbiología de fermentaciones
+clase,B10-C019,B12-C024,Cultivos microbianos en condiciones controladas
+clase,B10-C027,B12-C025,Técnicas moleculares básicas: PCR y sus límites
+clase,B10-C020,B12-C026,Prevención de contaminación en laboratorio
+clase,B10-C021,B12-C027,Interpretación de informes analíticos
+clase,B10-C028,B12-C028,Buenas prácticas de laboratorio y calidad analítica
+bloque,B11,B13,Geografía agrícola de Chile y planificación territorial
+clase,B11-C001,B13-C001,Regiones agroclimáticas chilenas
+clase,B11-C002,B13-C002,Desiertos y agricultura de oasis
+clase,B11-C024,B13-C003,Agricultura altiplánica y bofedales
+clase,B11-C003,B13-C004,Valles del Norte Chico
+clase,B11-C004,B13-C005,Agricultura mediterránea de la zona central
+clase,B11-C005,B13-C006,Fruticultura de valles interiores
+clase,B11-C006,B13-C007,Cultivos del secano costero
+clase,B11-C007,B13-C008,Secano interior y erosión histórica
+clase,B11-C008,B13-C009,Agricultura del centro sur
+clase,B11-C009,B13-C010,Ganadería y praderas del sur
+clase,B11-C025,B13-C011,Agricultura de Chiloé y sistemas archipelágicos
+clase,B11-C010,B13-C012,Agricultura patagónica y extrema
+clase,B11-C011,B13-C013,Sistemas insulares y costeros
+clase,B11-C012,B13-C014,Cartografía de límites productivos
+clase,B11-C013,B13-C015,Altitud exposición y microclimas
+clase,B11-C026,B13-C016,Zonificación climática actualizada y desplazamiento de cultivos
+clase,B11-C014,B13-C017,Aptitud agroecológica territorial
+clase,B11-C015,B13-C018,Uso de suelo y expansión urbana
+clase,B11-C027,B13-C019,Pérdida de suelo agrícola por urbanización y parcelaciones
+clase,B11-C016,B13-C020,Conflictos territoriales y usos compatibles
+clase,B11-C028,B13-C021,Agricultura y minería: coexistencia y conflictos
+clase,B11-C029,B13-C022,Agricultura y energía: parques solares en suelo agrícola
+clase,B11-C017,B13-C023,Tenencia y estructura predial
+clase,B11-C018,B13-C024,Planificación predial basada en mapas
+clase,B11-C019,B13-C025,Agricultura periurbana
+clase,B11-C030,B13-C026,Paisajes agrícolas patrimoniales
+clase,B11-C020,B13-C027,Corredores biológicos y paisaje
+clase,B11-C021,B13-C028,Economías rurales regionales
+clase,B11-C022,B13-C029,Diagnóstico comunal agroalimentario
+clase,B11-C031,B13-C030,Uso de datos censales agropecuarios
+clase,B11-C023,B13-C031,Portafolio de mapas regionales
+bloque,B12,B14,Pedología y formación de suelos
+clase,B12-C001,B14-C001,Material parental y meteorización
+clase,B12-C002,B14-C002,Clima y formación del suelo
+clase,B12-C003,B14-C003,Relieve como factor pedogenético
+clase,B12-C004,B14-C004,Organismos y evolución del perfil
+clase,B12-C005,B14-C005,Tiempo y desarrollo edáfico
+clase,B12-C006,B14-C006,Horizontes diagnósticos
+clase,B12-C007,B14-C007,Descripción de calicatas
+clase,B12-C022,B14-C008,Muestreo de suelos con barreno y técnicas de terreno
+clase,B12-C008,B14-C009,Textura y clasificación granulométrica
+clase,B12-C009,B14-C010,Estructura y agregados
+clase,B12-C010,B14-C011,Color y rasgos morfológicos
+clase,B12-C023,B14-C012,Mineralogía de arcillas
+clase,B12-C011,B14-C013,Clasificaciones de suelo internacionales
+clase,B12-C012,B14-C014,Cartografía edafológica
+clase,B12-C013,B14-C015,Suelos volcánicos chilenos
+clase,B12-C014,B14-C016,Suelos aluviales de valles
+clase,B12-C015,B14-C017,Suelos áridos y salinos
+clase,B12-C016,B14-C018,Suelos orgánicos y humedales
+clase,B12-C024,B14-C019,Suelos graníticos de la cordillera de la Costa
+clase,B12-C025,B14-C020,Suelos de Patagonia y zonas frías
+clase,B12-C017,B14-C021,Suelo somero y pedregosidad
+clase,B12-C026,B14-C022,Suelos degradados y desertificación en Chile
+clase,B12-C018,B14-C023,Capacidad de uso y limitantes
+clase,B12-C019,B14-C024,Levantamiento de suelos prediales
+clase,B12-C027,B14-C025,Sensores proximales y mapeo digital de suelos
+clase,B12-C020,B14-C026,Lectura de estudios agrológicos
+clase,B12-C021,B14-C027,Inventario de recursos edáficos
+bloque,B13,B15,Física y conservación hídrica del suelo
+clase,B13-C001,B15-C001,Densidad aparente y porosidad
+clase,B13-C002,B15-C002,Retención y curvas de humedad
+clase,B13-C003,B15-C003,Capacidad de campo
+clase,B13-C004,B15-C004,Punto de marchitez y agua disponible
+clase,B13-C005,B15-C005,Infiltración de agua
+clase,B13-C006,B15-C006,Conductividad hidráulica
+clase,B13-C022,B15-C007,Modelos físicos de flujo de agua en el suelo
+clase,B13-C007,B15-C008,Movimiento de agua en zona no saturada
+clase,B13-C008,B15-C009,Capilaridad y ascenso de sales
+clase,B13-C009,B15-C010,Aireación y difusión gaseosa
+clase,B13-C010,B15-C011,Compactación y resistencia a penetración
+clase,B13-C011,B15-C012,Estabilidad de agregados
+clase,B13-C023,B15-C013,Encostramiento superficial y sellado
+clase,B13-C012,B15-C014,Temperatura del suelo
+clase,B13-C013,B15-C015,Erosión eólica
+clase,B13-C014,B15-C016,Erosión hídrica laminar y surcos
+clase,B13-C015,B15-C017,Sedimentación y pérdida de suelo
+clase,B13-C024,B15-C018,Ecuación universal de pérdida de suelo
+clase,B13-C016,B15-C019,Escorrentía y cubierta vegetal
+clase,B13-C017,B15-C020,Medición de humedad en terreno
+clase,B13-C018,B15-C021,Drenaje natural y anegamiento
+clase,B13-C025,B15-C022,Salinización secundaria por riego y drenaje
+clase,B13-C019,B15-C023,Modelación simple del balance de agua
+clase,B13-C020,B15-C024,Prácticas físicas de conservación
+clase,B13-C026,B15-C025,Obras de conservación: zanjas de infiltración y diques
+clase,B13-C021,B15-C026,Diseño de monitoreo edáfico
+bloque,B14,B16,"Química de suelos, fertilidad y fertilizantes"
+clase,B14-C001,B16-C001,pH del suelo y acidez intercambiable
+clase,B14-C002,B16-C002,Capacidad de intercambio catiónico
+clase,B14-C003,B16-C003,Saturación de bases
+clase,B14-C004,B16-C004,Materia orgánica y carbono
+clase,B14-C005,B16-C005,Nitrógeno y mineralización
+clase,B14-C006,B16-C006,Fósforo y fijación edáfica
+clase,B14-C007,B16-C007,Potasio disponible y reserva
+clase,B14-C008,B16-C008,Calcio y magnesio intercambiables
+clase,B14-C009,B16-C009,Azufre en el suelo
+clase,B14-C010,B16-C010,Hierro manganeso zinc y cobre
+clase,B14-C011,B16-C011,Boro y molibdeno
+clase,B14-C029,B16-C012,Silicio y elementos benéficos
+clase,B14-C012,B16-C013,Salinidad y sodicidad
+clase,B14-C013,B16-C014,Conductividad eléctrica de extractos
+clase,B14-C030,B16-C015,Metales pesados en suelos agrícolas
+clase,B14-C014,B16-C016,Encalado y corrección de acidez
+clase,B14-C015,B16-C017,Yeso agrícola y sodicidad
+clase,B14-C016,B16-C018,Muestreo representativo de fertilidad
+clase,B14-C017,B16-C019,Análisis de laboratorio e interpretación
+clase,B14-C018,B16-C020,Análisis foliar complementario
+clase,B14-C019,B16-C021,Fertilizantes minerales
+clase,B14-C031,B16-C022,Fertilizantes de liberación controlada y estabilizados
+clase,B14-C020,B16-C023,Enmiendas orgánicas
+clase,B14-C032,B16-C024,Uso agrícola de lodos y biosólidos bajo normativa
+clase,B14-C021,B16-C025,Fertilización localizada
+clase,B14-C022,B16-C026,Fertirriego y compatibilidad química
+clase,B14-C023,B16-C027,Planes de nutrientes por cultivo
+clase,B14-C024,B16-C028,Balance de nutrientes y pérdidas
+clase,B14-C033,B16-C029,Cálculo de dosis de fertilizantes paso a paso
+clase,B14-C025,B16-C030,Eficiencia de fertilización
+clase,B14-C026,B16-C031,Impactos ambientales de exceso de nutrientes
+clase,B14-C027,B16-C032,Ensayos de fertilización y rentabilidad
+clase,B14-C028,B16-C033,Diagnóstico integral de fertilidad
+clase,B14-C034,B16-C034,Recomendaciones de fertilización para pequeños productores
+bloque,B15,B17,"Biología del suelo, manejo orgánico y restauración"
+clase,B15-C001,B17-C001,Rizosfera y exudados radicales
+clase,B15-C002,B17-C002,Microbioma edáfico
+clase,B15-C025,B17-C003,Nematodos de vida libre y protozoos del suelo
+clase,B15-C003,B17-C004,Micorrizas y simbiosis
+clase,B15-C004,B17-C005,Fijación biológica de nitrógeno
+clase,B15-C005,B17-C006,Descomponedores y mesofauna
+clase,B15-C006,B17-C007,Lombrices e indicadores biológicos
+clase,B15-C007,B17-C008,Ciclos biogeoquímicos
+clase,B15-C008,B17-C009,Materia orgánica particulada y estable
+clase,B15-C026,B17-C010,"Biochar: evidencia, usos y límites"
+clase,B15-C009,B17-C011,Compostaje a escala predial
+clase,B15-C010,B17-C012,Calidad e inocuidad de compost
+clase,B15-C011,B17-C013,Vermicompostaje
+clase,B15-C027,B17-C014,Bocashi y fermentados sólidos con evaluación de inocuidad
+clase,B15-C012,B17-C015,Abonos verdes
+clase,B15-C013,B17-C016,Bioinsumos y evaluación de evidencia
+clase,B15-C028,B17-C017,Té de compost y extractos: evidencia disponible
+clase,B15-C014,B17-C018,Rotaciones y policultivos
+clase,B15-C015,B17-C019,Cultivos de cobertura
+clase,B15-C016,B17-C020,Labranza reducida y siembra directa
+clase,B15-C029,B17-C021,Agricultura de conservación en el secano chileno
+clase,B15-C017,B17-C022,Recuperación de suelos compactados
+clase,B15-C018,B17-C023,Terrazas y barreras vegetales
+clase,B15-C019,B17-C024,Restauración de suelos erosionados
+clase,B15-C030,B17-C025,Fitorremediación y sus límites
+clase,B15-C020,B17-C026,Manejo de terrenos contaminados con evaluación profesional
+clase,B15-C021,B17-C027,Indicadores de salud del suelo
+clase,B15-C022,B17-C028,Carbono orgánico y secuestro
+clase,B15-C023,B17-C029,Plan de regeneración por etapas
+clase,B15-C024,B17-C030,Verificación de cambios a largo plazo
+bloque,B16,B18,"Hidrología, recursos hídricos y administración de cuencas"
+clase,B16-C001,B18-C001,Ciclo hidrológico y balances
+clase,B16-C002,B18-C002,Precipitación y escorrentía
+clase,B16-C003,B18-C003,Cuencas y subcuencas
+clase,B16-C004,B18-C004,Caudales superficiales y aforos
+clase,B16-C005,B18-C005,Acuíferos y recarga
+clase,B16-C006,B18-C006,Interacción río acuífero
+clase,B16-C007,B18-C007,Niveles piezométricos
+clase,B16-C008,B18-C008,Fuentes de agua agrícola
+clase,B16-C031,B18-C009,Minería en cabeceras de cuenca y riesgo para el agua de riego
+clase,B16-C009,B18-C010,Glaciares nieve y aportes estacionales
+clase,B16-C010,B18-C011,Sequía meteorológica hidrológica y agrícola
+clase,B16-C025,B18-C012,Megasequía en Chile central: evidencia y lecciones
+clase,B16-C011,B18-C013,Demandas competidoras de agua
+clase,B16-C012,B18-C014,Reservorios y almacenamiento predial
+clase,B16-C013,B18-C015,Canales y redes de conducción
+clase,B16-C014,B18-C016,Pérdidas en transporte
+clase,B16-C015,B18-C017,Organizaciones de usuarios de aguas
+clase,B16-C016,B18-C018,Gestión integrada de recursos hídricos
+clase,B16-C026,B18-C019,Gestión de acuíferos y comunidades de aguas subterráneas
+clase,B16-C017,B18-C020,Monitoreo y datos públicos de caudales
+clase,B16-C027,B18-C021,Modelación hidrológica básica
+clase,B16-C018,B18-C022,Balances de cuenca bajo incertidumbre
+clase,B16-C019,B18-C023,Reúso de agua con controles sanitarios
+clase,B16-C028,B18-C024,Recarga artificial de acuíferos
+clase,B16-C020,B18-C025,Desalinización y viabilidad agrícola
+clase,B16-C021,B18-C026,Cosecha de aguas lluvia
+clase,B16-C022,B18-C027,Soluciones basadas en la naturaleza
+clase,B16-C029,B18-C028,"Bosques, humedales y regulación hídrica"
+clase,B16-C023,B18-C029,Equidad y acceso hídrico rural
+clase,B16-C030,B18-C030,Conflictos por el agua y mecanismos de diálogo
+clase,B16-C024,B18-C031,Plan hídrico territorial
+bloque,B17,B19,Ingeniería de riego y drenaje agrícola
+clase,B17-C001,B19-C001,Necesidades hídricas de cultivos
+clase,B17-C002,B19-C002,Evapotranspiración de referencia
+clase,B17-C003,B19-C003,Coeficientes de cultivo y ajustes locales
+clase,B17-C004,B19-C004,Programación de frecuencia y duración
+clase,B17-C005,B19-C005,Riego por surcos
+clase,B17-C006,B19-C006,Riego por inundación controlada
+clase,B17-C007,B19-C007,Aspersión y microaspersión
+clase,B17-C030,B19-C008,Pivote central y avance frontal
+clase,B17-C008,B19-C009,Riego por goteo
+clase,B17-C009,B19-C010,Riego localizado subterráneo
+clase,B17-C010,B19-C011,Selección de emisores
+clase,B17-C031,B19-C012,Microrriego para huertos familiares y pequeña agricultura
+clase,B17-C011,B19-C013,Presión y pérdidas de carga
+clase,B17-C012,B19-C014,Dimensionamiento de tuberías
+clase,B17-C013,B19-C015,Curvas características de bombas
+clase,B17-C014,B19-C016,Cálculo de potencia y energía
+clase,B17-C032,B19-C017,Mangas y tuberías de compuertas en riego por gravedad
+clase,B17-C015,B19-C018,Filtración y prevención de obstrucciones
+clase,B17-C033,B19-C019,Calidad de agua y tratamiento para riego localizado
+clase,B17-C016,B19-C020,Válvulas y automatización
+clase,B17-C017,B19-C021,Fertirriego seguro
+clase,B17-C018,B19-C022,Uniformidad de distribución
+clase,B17-C019,B19-C023,Medidores de caudal y presión
+clase,B17-C020,B19-C024,Sensores de humedad para programación
+clase,B17-C034,B19-C025,Telemetría y control remoto del riego
+clase,B17-C021,B19-C026,Riego deficitario controlado
+clase,B17-C022,B19-C027,Balance agua suelo planta
+clase,B17-C035,B19-C028,Riego en suelos salinos y lavado de sales
+clase,B17-C023,B19-C029,Drenaje superficial
+clase,B17-C024,B19-C030,Drenaje subsuperficial
+clase,B17-C025,B19-C031,Mantenimiento de instalaciones
+clase,B17-C026,B19-C032,Auditoría de eficiencia hídrica
+clase,B17-C027,B19-C033,Diseño de riego para un predio
+clase,B17-C036,B19-C034,Postulación técnica a concursos de riego
+clase,B17-C028,B19-C035,Evaluación económica de tecnificación
+clase,B17-C029,B19-C036,Plan de contingencia de riego
+bloque,B18,B20,"Calidad del agua, contaminación y emergencia sanitaria"
+clase,B18-C001,B20-C001,Parámetros físicos del agua
+clase,B18-C002,B20-C002,Parámetros químicos del agua
+clase,B18-C003,B20-C003,Indicadores microbiológicos
+clase,B18-C027,B20-C004,Nitratos y contaminación difusa agrícola
+clase,B18-C004,B20-C005,Salinidad del agua de riego
+clase,B18-C005,B20-C006,Metales y elementos traza
+clase,B18-C006,B20-C007,Contaminantes industriales y mineros
+clase,B18-C028,B20-C008,Arsénico y boro en aguas del norte de Chile
+clase,B18-C007,B20-C009,Residuos de plaguicidas en aguas
+clase,B18-C008,B20-C010,Contaminación por aguas servidas
+clase,B18-C029,B20-C011,Microplásticos y contaminantes emergentes
+clase,B18-C009,B20-C012,Muestreo de agua con cadena de custodia
+clase,B18-C010,B20-C013,Laboratorios competentes y límites analíticos
+clase,B18-C030,B20-C014,Kits de terreno: utilidad y límites
+clase,B18-C011,B20-C015,Lectura de resultados según uso y normativa aplicable
+clase,B18-C012,B20-C016,Mapeo de fuentes y rutas de exposición
+clase,B18-C013,B20-C017,Vigilancia de calidad de fuentes hídricas
+clase,B18-C014,B20-C018,Contaminación de suelos por riego
+clase,B18-C015,B20-C019,Riesgos a cultivos e inocuidad alimentaria
+clase,B18-C031,B20-C020,Agua para consumo en zonas rurales y sistemas de agua potable rural
+clase,B18-C016,B20-C021,Restricciones preventivas y comunicación oficial
+clase,B18-C033,B20-C022,Marco legal de alertas sanitarias y suspensión de captaciones de riego
+clase,B18-C017,B20-C023,Alternativas autorizadas de abastecimiento
+clase,B18-C032,B20-C024,Tratamiento de agua para riego: filtración y desinfección autorizadas
+clase,B18-C018,B20-C025,Aislamiento y trazabilidad de lotes
+clase,B18-C019,B20-C026,Respuesta coordinada ante derrames
+clase,B18-C020,B20-C027,Priorización de predios vulnerables
+clase,B18-C021,B20-C028,Fichas de afectación productiva
+clase,B18-C022,B20-C029,Evaluación de daños y costos
+clase,B18-C023,B20-C030,Remediación bajo supervisión especializada
+clase,B18-C024,B20-C031,Criterios oficiales de reapertura y seguimiento
+clase,B18-C025,B20-C032,Caso chileno de emergencia agrícola de diciembre de 2026
+clase,B18-C034,B20-C033,Caso río Mapocho 2026: cronología verificada y lecciones técnicas
+clase,B18-C026,B20-C034,Diseño de un sistema digital de alertas hídricas
+bloque,B19,B21,Meteorología agrícola y cambio climático
+clase,B19-C001,B21-C001,Variables meteorológicas esenciales
+clase,B19-C002,B21-C002,Radiación solar y balance energético
+clase,B19-C003,B21-C003,Temperatura y grados día
+clase,B19-C004,B21-C004,Humedad relativa y déficit de presión de vapor
+clase,B19-C005,B21-C005,Viento y exposición de cultivos
+clase,B19-C006,B21-C006,Precipitación efectiva
+clase,B19-C007,B21-C007,Horas frío y requerimientos
+clase,B19-C008,B21-C008,Heladas radiativas y advectivas
+clase,B19-C009,B21-C009,Granizo y daños mecánicos
+clase,B19-C025,B21-C010,"Vientos fuertes, tormentas y daños"
+clase,B19-C010,B21-C011,Olas de calor y estrés térmico
+clase,B19-C026,B21-C012,Sequía agrícola y monitoreo con índices
+clase,B19-C011,B21-C013,Pronósticos y zonas climáticas
+clase,B19-C012,B21-C014,Redes agrometeorológicas
+clase,B19-C013,B21-C015,Instalación correcta de estaciones
+clase,B19-C014,B21-C016,Control de calidad de observaciones
+clase,B19-C027,B21-C017,Datos climáticos abiertos y reanálisis
+clase,B19-C015,B21-C018,Modelos de crecimiento climático
+clase,B19-C016,B21-C019,Fenología y calendario productivo
+clase,B19-C028,B21-C020,Modelos de pronóstico de plagas según clima
+clase,B19-C017,B21-C021,Teleconexiones y variabilidad interanual
+clase,B19-C018,B21-C022,Escenarios de cambio climático
+clase,B19-C019,B21-C023,Vulnerabilidad y adaptación por cultivo
+clase,B19-C020,B21-C024,Mitigación de emisiones agrícolas
+clase,B19-C029,B21-C025,Agricultura y captura de carbono: evidencia y mercados
+clase,B19-C021,B21-C026,Protección de cultivos ante extremos
+clase,B19-C022,B21-C027,Seguros y riesgo climático
+clase,B19-C023,B21-C028,Alertas tempranas agroclimáticas
+clase,B19-C024,B21-C029,Plan estacional de adaptación
+bloque,B20,B22,"Agroecología, biodiversidad y agricultura sustentable"
+clase,B20-C001,B22-C001,Principios de agroecología
+clase,B20-C002,B22-C002,Flujos de energía agroecosistémicos
+clase,B20-C003,B22-C003,Redes tróficas del campo
+clase,B20-C004,B22-C004,Diversidad funcional y resiliencia
+clase,B20-C005,B22-C005,Polinizadores silvestres
+clase,B20-C024,B22-C006,Abejas nativas de Chile
+clase,B20-C006,B22-C007,Hábitat de enemigos naturales
+clase,B20-C007,B22-C008,Policultivos y asociaciones
+clase,B20-C025,B22-C009,"Milpa, chacra y policultivos tradicionales"
+clase,B20-C008,B22-C010,Agroforestería y sistemas multiestrato
+clase,B20-C009,B22-C011,Corredores y cercos vivos
+clase,B20-C026,B22-C012,Bordes de campo y franjas florales
+clase,B20-C010,B22-C013,Biodiversidad de semillas campesinas
+clase,B20-C011,B22-C014,Manejo de praderas biodiversas
+clase,B20-C012,B22-C015,Manejo integrado del paisaje
+clase,B20-C013,B22-C016,Conservación de flora nativa
+clase,B20-C027,B22-C017,Humedales y agricultura
+clase,B20-C014,B22-C018,Conservación de fauna beneficiosa
+clase,B20-C015,B22-C019,Agricultura orgánica y certificación
+clase,B20-C016,B22-C020,Transición regenerativa y métricas
+clase,B20-C028,B22-C021,Sistemas participativos de garantía
+clase,B20-C017,B22-C022,Permacultura y evaluación crítica
+clase,B20-C029,B22-C023,Agricultura sintrópica y sistemas sucesionales: evaluación
+clase,B20-C018,B22-C024,Diseño de baja dependencia de insumos
+clase,B20-C019,B22-C025,Evaluación de ciclo de vida
+clase,B20-C020,B22-C026,Huella de carbono y agua
+clase,B20-C021,B22-C027,Servicios ecosistémicos y valoración
+clase,B20-C022,B22-C028,Monitoreo de biodiversidad en predios
+clase,B20-C030,B22-C029,Indicadores de sustentabilidad predial
+clase,B20-C023,B22-C030,Proyecto de transición agroecológica
+bloque,B21,B23,"Cereales, granos y pseudocereales"
+clase,B21-C001,B23-C001,Sistemas cerealistas de Chile
+clase,B21-C002,B23-C002,Trigo panadero y calidad de grano
+clase,B21-C003,B23-C003,Trigo candeal y aptitud industrial
+clase,B21-C004,B23-C004,Cebada para grano y maltería
+clase,B21-C005,B23-C005,Avena de consumo humano y animal
+clase,B21-C006,B23-C006,Centeno y condiciones marginales
+clase,B21-C007,B23-C007,Triticale y alternativas de rotación
+clase,B21-C008,B23-C008,Maíz grano y maíz dulce
+clase,B21-C009,B23-C009,Maíz para ensilaje
+clase,B21-C010,B23-C010,Arroz y gestión de agua
+clase,B21-C011,B23-C011,Sorgo y tolerancia a sequía
+clase,B21-C012,B23-C012,Quinoa y variedades locales
+clase,B21-C013,B23-C013,Amaranto y otros pseudocereales
+clase,B21-C024,B23-C014,Granos andinos y cultivos de altura
+clase,B21-C014,B23-C015,Calendarios de siembra de cereales
+clase,B21-C025,B23-C016,Cereales de invierno en el secano
+clase,B21-C015,B23-C017,Densidad y establecimiento de plantas
+clase,B21-C026,B23-C018,Agricultura de conservación en cereales
+clase,B21-C016,B23-C019,Nutrición y rendimiento de granos
+clase,B21-C017,B23-C020,Manejo de malezas cerealistas
+clase,B21-C018,B23-C021,Enfermedades de espigas y hojas
+clase,B21-C027,B23-C022,Plagas de cereales en campo
+clase,B21-C019,B23-C023,Control de acame
+clase,B21-C020,B23-C024,Cosecha mecanizada de granos
+clase,B21-C021,B23-C025,Secado y almacenamiento seguro
+clase,B21-C022,B23-C026,Clasificación comercial de granos
+clase,B21-C023,B23-C027,Planificación de rotaciones extensivas
+clase,B21-C028,B23-C028,Costos y márgenes de producción de cereales
+bloque,B22,B24,"Leguminosas, oleaginosas y cultivos de rotación"
+clase,B22-C001,B24-C001,Porotos y diversidad chilena
+clase,B22-C021,B24-C002,Poroto granado y verde
+clase,B22-C002,B24-C003,Lentejas y producción de secano
+clase,B22-C003,B24-C004,Garbanzos y calidad comercial
+clase,B22-C004,B24-C005,Arvejas frescas y secas
+clase,B22-C005,B24-C006,Habas y aprovechamiento alimentario
+clase,B22-C006,B24-C007,Lupino y aplicaciones productivas
+clase,B22-C007,B24-C008,Soya y sistemas compatibles
+clase,B22-C008,B24-C009,Maní y requerimientos del suelo
+clase,B22-C009,B24-C010,Raps y canola
+clase,B22-C010,B24-C011,Girasol y extracción de aceite
+clase,B22-C011,B24-C012,Linaza y usos alimentarios
+clase,B22-C012,B24-C013,Sésamo y cultivos emergentes
+clase,B22-C022,B24-C014,Camelina y oleaginosas alternativas
+clase,B22-C013,B24-C015,Fijación nitrogenada en leguminosas
+clase,B22-C014,B24-C016,Inoculación simbiótica con insumos autorizados
+clase,B22-C015,B24-C017,Rotación leguminosa cereal
+clase,B22-C016,B24-C018,Manejo de enfermedades de raíces
+clase,B22-C023,B24-C019,Plagas de leguminosas de grano
+clase,B22-C017,B24-C020,Mecanización de leguminosas
+clase,B22-C024,B24-C021,Manejo de malezas en leguminosas
+clase,B22-C018,B24-C022,Cosecha y clasificación de semillas
+clase,B22-C019,B24-C023,Valor nutricional y transformación
+clase,B22-C020,B24-C024,Márgenes económicos comparados
+clase,B22-C025,B24-C025,Mercado de legumbres y sustitución de importaciones
+bloque,B23,B25,Horticultura intensiva y especies de huerta
+clase,B23-C001,B25-C001,Clasificación comercial de hortalizas
+clase,B23-C002,B25-C002,Hortalizas de hoja y ciclos cortos
+clase,B23-C003,B25-C003,Lechuga y producción escalonada
+clase,B23-C004,B25-C004,Acelga espinaca y hojas especiales
+clase,B23-C005,B25-C005,Brócoli y coliflor
+clase,B23-C006,B25-C006,Repollo y otras brassicas
+clase,B23-C007,B25-C007,Tomate industrial y fresco
+clase,B23-C008,B25-C008,Pimiento y ají
+clase,B23-C009,B25-C009,Berenjena
+clase,B23-C010,B25-C010,Pepino y zapallito
+clase,B23-C011,B25-C011,Zapallo de guarda
+clase,B23-C012,B25-C012,Melón y sandía
+clase,B23-C013,B25-C013,Cebolla de guarda y temprana
+clase,B23-C014,B25-C014,Ajo comercial
+clase,B23-C015,B25-C015,Puerro y cebollín
+clase,B23-C016,B25-C016,Zanahoria y betarraga
+clase,B23-C017,B25-C017,Rábano y nabo
+clase,B23-C018,B25-C018,Apio y perejil
+clase,B23-C019,B25-C019,Espárrago y alcachofa
+clase,B23-C020,B25-C020,Maíz choclero
+clase,B23-C031,B25-C021,Poroto verde y arveja verde para mercado fresco
+clase,B23-C021,B25-C022,Papa y tubérculos
+clase,B23-C032,B25-C023,Papa semilla y sanidad
+clase,B23-C022,B25-C024,Camote y raíces alternativas
+clase,B23-C023,B25-C025,Hortalizas de especialidad
+clase,B23-C033,B25-C026,Hierbas aromáticas frescas para mercado
+clase,B23-C024,B25-C027,Manejo de almácigos intensivos
+clase,B23-C025,B25-C028,Riego y nutrición hortícola
+clase,B23-C026,B25-C029,Calendario de cosecha por mercado
+clase,B23-C034,B25-C030,Producción hortícola orgánica certificada
+clase,B23-C027,B25-C031,Protección de cultivos hortícolas
+clase,B23-C028,B25-C032,Producción de hortalizas de invierno
+clase,B23-C035,B25-C033,Cultivos de primor y producción temprana
+clase,B23-C029,B25-C034,Optimización de huerto comercial
+clase,B23-C030,B25-C035,Evaluación de calidad y rendimiento
+clase,B23-C036,B25-C036,Costos y márgenes por especie hortícola
+bloque,B24,B26,Fruticultura de hoja caduca y manejo de huertos
+clase,B24-C001,B26-C001,Diseño de un huerto frutal
+clase,B24-C002,B26-C002,Selección de especie y portainjerto
+clase,B24-C027,B26-C003,Variedades y programas de mejoramiento frutal nacional
+clase,B24-C003,B26-C004,Requerimientos de frío y calor
+clase,B24-C004,B26-C005,Polinización y compatibilidad varietal
+clase,B24-C005,B26-C006,Manzano y calidad de fruta
+clase,B24-C006,B26-C007,Peral y gestión del huerto
+clase,B24-C007,B26-C008,Cerezo y manejo de fenología
+clase,B24-C008,B26-C009,Duraznero y nectarino
+clase,B24-C009,B26-C010,Ciruelo y damasco
+clase,B24-C010,B26-C011,Membrillo y frutales tradicionales
+clase,B24-C011,B26-C012,Kiwi y estructuras productivas
+clase,B24-C012,B26-C013,Higuera y adaptación climática
+clase,B24-C013,B26-C014,Granado y oportunidades productivas
+clase,B24-C028,B26-C015,Caqui y frutales menores de hoja caduca
+clase,B24-C014,B26-C016,Poda formativa
+clase,B24-C015,B26-C017,Poda de producción y renovación
+clase,B24-C016,B26-C018,Sistemas de conducción y espalderas
+clase,B24-C029,B26-C019,Plantaciones de alta densidad
+clase,B24-C017,B26-C020,Raleo y regulación de carga
+clase,B24-C018,B26-C021,Inducción floral y manejo del vigor
+clase,B24-C019,B26-C022,Nutrición de huertos permanentes
+clase,B24-C020,B26-C023,Programación hídrica frutícola
+clase,B24-C021,B26-C024,Protección de floración y cuaja
+clase,B24-C030,B26-C025,Cubiertas plásticas y mallas en frutales
+clase,B24-C022,B26-C026,Manejo de enfermedades frutales
+clase,B24-C023,B26-C027,Índices de madurez de fruta
+clase,B24-C031,B26-C028,Plagas clave de frutales de hoja caduca
+clase,B24-C024,B26-C029,Estimación de cosecha y calibre
+clase,B24-C025,B26-C030,Costo de establecimiento y retorno
+clase,B24-C026,B26-C031,Renovación y reconversión de huertos
+bloque,B25,B27,"Frutos subtropicales, berries y frutos secos"
+clase,B25-C001,B27-C001,Palto y sensibilidad hídrica
+clase,B25-C024,B27-C002,Chirimoyo y lúcumo
+clase,B25-C025,B27-C003,"Mango, maracuyá y frutales tropicales en el norte"
+clase,B25-C002,B27-C004,Naranjo y variedades comerciales
+clase,B25-C003,B27-C005,Mandarino y clementinas
+clase,B25-C004,B27-C006,Limonero y producción estacional
+clase,B25-C005,B27-C007,Pomelo y otros cítricos
+clase,B25-C006,B27-C008,Olivo y aceites
+clase,B25-C007,B27-C009,Nogal y calidad de nuez
+clase,B25-C008,B27-C010,Almendro y polinización
+clase,B25-C009,B27-C011,Avellano europeo
+clase,B25-C010,B27-C012,Pistacho y evaluación de aptitud
+clase,B25-C011,B27-C013,Castaño y mercados locales
+clase,B25-C012,B27-C014,Frutilla y sistemas de plantación
+clase,B25-C026,B27-C015,Berries en sustrato y bajo túnel
+clase,B25-C013,B27-C016,Arándano y manejo de pH
+clase,B25-C014,B27-C017,Frambuesa y conducción
+clase,B25-C015,B27-C018,Mora y berries nativos
+clase,B25-C016,B27-C019,Grosellas y otros berries
+clase,B25-C017,B27-C020,Murta y maqui
+clase,B25-C027,B27-C021,Calafate y frutos nativos patagónicos
+clase,B25-C018,B27-C022,Manejo sanitario en frutos secos
+clase,B25-C019,B27-C023,Nutrición de frutales subtropicales
+clase,B25-C020,B27-C024,Protección de frutos delicados
+clase,B25-C021,B27-C025,Cosecha y frío de berries
+clase,B25-C022,B27-C026,Calidad de frutos secos y almacenamiento
+clase,B25-C028,B27-C027,Secado y procesamiento de nueces y almendras
+clase,B25-C023,B27-C028,Comparación económica y climática de especies
+bloque,B26,B28,"Viticultura, enología y uva de mesa"
+clase,B26-C001,B28-C001,Historia y territorios vitivinícolas
+clase,B26-C002,B28-C002,Botánica y fenología de la vid
+clase,B26-C003,B28-C003,Variedades y portainjertos
+clase,B26-C004,B28-C004,Establecimiento de viñedos
+clase,B26-C022,B28-C005,Viticultura de secano y cepas patrimoniales
+clase,B26-C005,B28-C006,Conducción en espaldera y parrón
+clase,B26-C006,B28-C007,Poda seca y poda en verde
+clase,B26-C007,B28-C008,Manejo de canopia y exposición
+clase,B26-C008,B28-C009,Regulación de carga frutal
+clase,B26-C009,B28-C010,Riego vitícola y estrés regulado
+clase,B26-C010,B28-C011,Nutrición y diagnóstico foliar de vid
+clase,B26-C011,B28-C012,Sanidad y plagas de viñedo
+clase,B26-C023,B28-C013,Enfermedades de la madera de la vid
+clase,B26-C012,B28-C014,Madurez tecnológica y fenólica
+clase,B26-C013,B28-C015,Uva de mesa y calidad exportable
+clase,B26-C014,B28-C016,Cosecha y poscosecha de uva
+clase,B26-C024,B28-C017,Pasas y uva deshidratada
+clase,B26-C015,B28-C018,Fermentación alcohólica desde perspectiva productiva
+clase,B26-C016,B28-C019,Control de calidad en bodega
+clase,B26-C025,B28-C020,Pisco y destilados de uva: marco productivo
+clase,B26-C017,B28-C021,Terroir y gestión del suelo
+clase,B26-C026,B28-C022,Viticultura y cambio climático
+clase,B26-C018,B28-C023,Normativas y denominaciones aplicables
+clase,B26-C019,B28-C024,Mercados de uva y vinos
+clase,B26-C020,B28-C025,Turismo y diversificación vitivinícola
+clase,B26-C021,B28-C026,Plan de producción de un viñedo
+bloque,B27,B29,"Cultivos industriales, aromáticos, florales y no tradicionales"
+clase,B27-C001,B29-C001,Remolacha y cadenas azucareras
+clase,B27-C002,B29-C002,Papas para transformación industrial
+clase,B27-C003,B29-C003,Tomate para pasta y conserva
+clase,B27-C004,B29-C004,Achicoria y fibras funcionales
+clase,B27-C023,B29-C005,Stevia y endulzantes vegetales
+clase,B27-C005,B29-C006,Cáñamo industrial dentro del marco autorizado
+clase,B27-C024,B29-C007,Lúpulo y cultivos para bebidas
+clase,B27-C006,B29-C008,Fibras vegetales y lino
+clase,B27-C007,B29-C009,Lavanda y aceites esenciales
+clase,B27-C008,B29-C010,Romero y tomillo
+clase,B27-C009,B29-C011,Menta y melisa
+clase,B27-C010,B29-C012,Orégano y condimentos
+clase,B27-C025,B29-C013,Azafrán y especias de alto valor
+clase,B27-C011,B29-C014,Caléndula y flores útiles
+clase,B27-C012,B29-C015,Manzanilla y cosecha
+clase,B27-C013,B29-C016,Rosas y flores de corte
+clase,B27-C014,B29-C017,Bulbos ornamentales
+clase,B27-C026,B29-C018,Viveros ornamentales y plantas en maceta
+clase,B27-C015,B29-C019,Plantas de follaje
+clase,B27-C016,B29-C020,Producción de especies nativas ornamentales
+clase,B27-C027,B29-C021,"Plantas medicinales: calidad, inocuidad y regulación"
+clase,B27-C017,B29-C022,Paisajismo productivo
+clase,B27-C018,B29-C023,Hongos comestibles y sustratos
+clase,B27-C019,B29-C024,Setas cultivadas y mercados
+clase,B27-C028,B29-C025,Trufas y hongos micorrícicos cultivados
+clase,B27-C020,B29-C026,Semillas especializadas y contratos
+clase,B27-C021,B29-C027,Evaluación de cultivos emergentes
+clase,B27-C022,B29-C028,Plan comercial de diversificación
+bloque,B28,B30,"Praderas, forrajes, sistemas silvopastoriles y agroforestales"
+clase,B28-C001,B30-C001,Bases de producción de forrajes
+clase,B28-C002,B30-C002,Clasificación de gramíneas forrajeras
+clase,B28-C003,B30-C003,Leguminosas de praderas
+clase,B28-C004,B30-C004,Ballicas y establecimiento
+clase,B28-C005,B30-C005,Alfalfa y persistencia
+clase,B28-C006,B30-C006,Tréboles y asociaciones
+clase,B28-C007,B30-C007,Festuca y adaptación
+clase,B28-C008,B30-C008,Avena y verdeos
+clase,B28-C009,B30-C009,Maíz y sorgo forrajero
+clase,B28-C025,B30-C010,Praderas naturales y manejo del matorral
+clase,B28-C010,B30-C011,Mezclas y resiembra de praderas
+clase,B28-C026,B30-C012,Praderas de secano mediterráneo
+clase,B28-C011,B30-C013,Capacidad de carga y oferta de forraje
+clase,B28-C012,B30-C014,Pastoreo rotativo
+clase,B28-C013,B30-C015,Manejo de recuperación de praderas
+clase,B28-C014,B30-C016,Fertilización de praderas
+clase,B28-C027,B30-C017,Riego de praderas
+clase,B28-C015,B30-C018,Henificación y almacenamiento
+clase,B28-C016,B30-C019,Ensilaje y conservación
+clase,B28-C017,B30-C020,Calidad nutritiva de forraje
+clase,B28-C028,B30-C021,Plantas tóxicas para el ganado en praderas
+clase,B28-C018,B30-C022,Sistemas silvopastoriles
+clase,B28-C019,B30-C023,Cortinas cortaviento con árboles
+clase,B28-C020,B30-C024,Árboles multipropósito y servicios
+clase,B28-C021,B30-C025,Plan predial de alimentación forrajera
+clase,B28-C022,B30-C026,Economía de sistemas pastoriles
+clase,B28-C029,B30-C027,Praderas y carbono del suelo
+clase,B28-C023,B30-C028,Silvicultura productiva y selección de especies forestales
+clase,B28-C024,B30-C029,Productos forestales no madereros y manejo sostenible
+bloque,B69,B31,"Bosque nativo, silvicultura y plantaciones"
+clase,B69-C001,B31-C001,Bosques de Chile y tipos forestales
+clase,B69-C002,B31-C002,Ecología del bosque nativo
+clase,B69-C003,B31-C003,Dendrología de especies nativas
+clase,B69-C004,B31-C004,Inventario forestal y medición de árboles
+clase,B69-C005,B31-C005,Silvicultura del bosque nativo
+clase,B69-C006,B31-C006,Plantaciones forestales y manejo
+clase,B69-C007,B31-C007,Establecimiento y cuidado de plantaciones jóvenes
+clase,B69-C008,B31-C008,"Raleos, podas y manejo forestal"
+clase,B69-C009,B31-C009,Cosecha forestal y seguridad
+clase,B69-C010,B31-C010,Leña seca y uso eficiente
+clase,B69-C011,B31-C011,"Recolección sustentable de frutos, hongos y hierbas del bosque"
+clase,B69-C012,B31-C012,Plagas y enfermedades forestales
+clase,B69-C013,B31-C013,Incendios forestales: prevención y combate profesional
+clase,B69-C014,B31-C014,Restauración de bosques degradados
+clase,B69-C015,B31-C015,Bosque y agua: cuencas forestales
+clase,B69-C016,B31-C016,Planes de manejo forestal y normativa
+clase,B69-C017,B31-C017,Incentivos y programas forestales
+clase,B69-C018,B31-C018,Agroforestería con especies nativas
+clase,B69-C019,B31-C019,Certificación forestal y mercados
+clase,B69-C020,B31-C020,Bosque y comunidades rurales
+clase,B69-C021,B31-C021,Carbono forestal y servicios ecosistémicos
+clase,B69-C022,B31-C022,Plan de manejo de un bosque predial
+bloque,B29,B32,"Ganadería, apicultura y producción animal vinculada al agro"
+clase,B29-C001,B32-C001,Sistemas pecuarios chilenos
+clase,B29-C002,B32-C002,Bienestar animal y manejo responsable
+clase,B29-C003,B32-C003,Bioseguridad pecuaria
+clase,B29-C004,B32-C004,Bovinos de leche y sistemas productivos
+clase,B29-C005,B32-C005,Bovinos de carne y manejo de recursos
+clase,B29-C006,B32-C006,Ovinos y sistemas de secano
+clase,B29-C007,B32-C007,Caprinos y producción familiar
+clase,B29-C008,B32-C008,Porcinos y gestión ambiental
+clase,B29-C009,B32-C009,Avicultura y producción de huevos
+clase,B29-C010,B32-C010,Cunicultura y sistemas pequeños
+clase,B29-C025,B32-C011,Avicultura familiar de traspatio
+clase,B29-C011,B32-C012,Camélidos sudamericanos
+clase,B29-C026,B32-C013,Helicicultura y producciones animales alternativas
+clase,B29-C012,B32-C014,Nutrición y balance de raciones con profesionales
+clase,B29-C013,B32-C015,Comportamiento animal y alojamiento
+clase,B29-C014,B32-C016,Reproducción y registros productivos
+clase,B29-C015,B32-C017,Sanidad ganadera y función veterinaria
+clase,B29-C016,B32-C018,Residuos y manejo de estiércol
+clase,B29-C027,B32-C019,Gases de efecto invernadero en ganadería
+clase,B29-C017,B32-C020,Apicultura y polinización agrícola
+clase,B29-C028,B32-C021,Biología de la abeja melífera
+clase,B29-C018,B32-C022,Instalación y cuidado profesional de apiarios
+clase,B29-C029,B32-C023,Sanidad apícola: varroa y enfermedades
+clase,B29-C019,B32-C024,Productos apícolas y calidad
+clase,B29-C030,B32-C025,Trashumancia apícola y flora melífera
+clase,B29-C020,B32-C026,Servicios de polinización y contratos
+clase,B29-C021,B32-C027,Integración cultivo ganadería
+clase,B29-C022,B32-C028,Trazabilidad de productos pecuarios
+clase,B29-C023,B32-C029,Economía de unidades pecuarias
+clase,B29-C024,B32-C030,Plan de prevención de zoonosis y emergencias
+bloque,B65,B33,"Producción animal: anatomía, nutrición, reproducción y sanidad"
+clase,B65-C001,B33-C001,Anatomía y fisiología de animales de granja
+clase,B65-C002,B33-C002,Sistema digestivo de rumiantes y monogástricos
+clase,B65-C003,B33-C003,Nutrientes y alimentos para animales
+clase,B65-C004,B33-C004,Requerimientos nutricionales por etapa productiva
+clase,B65-C005,B33-C005,Agua de bebida y su calidad para el ganado
+clase,B65-C006,B33-C006,Fisiología reproductiva de bovinos
+clase,B65-C007,B33-C007,Inseminación artificial y biotecnologías reproductivas: principios
+clase,B65-C008,B33-C008,Manejo del parto y cuidado del recién nacido
+clase,B65-C009,B33-C009,Crianza de terneros
+clase,B65-C010,B33-C010,Calidad de leche y ordeña higiénica
+clase,B65-C011,B33-C011,Producción de carne y calidad de canal
+clase,B65-C012,B33-C012,Manejo de ovinos en pastoreo y esquila
+clase,B65-C013,B33-C013,"Lana, fibra y su comercialización"
+clase,B65-C014,B33-C014,Producción caprina de leche y quesos
+clase,B65-C015,B33-C015,Sanidad del rebaño y calendario sanitario
+clase,B65-C016,B33-C016,Parasitosis internas y externas del ganado
+clase,B65-C017,B33-C017,Enfermedades animales de declaración obligatoria
+clase,B65-C027,B33-C018,Notificación y peritaje ante muerte de animales por posible contaminación
+clase,B65-C018,B33-C019,Uso responsable de medicamentos veterinarios y resistencia antimicrobiana
+clase,B65-C019,B33-C020,Mejoramiento genético animal
+clase,B65-C020,B33-C021,Identificación individual y registros sanitarios
+clase,B65-C021,B33-C022,Transporte de animales y bienestar
+clase,B65-C022,B33-C023,Faena y normativa de mataderos
+clase,B65-C023,B33-C024,Ganadería en zonas áridas y trashumancia
+clase,B65-C024,B33-C025,Ganadería y adaptación al cambio climático
+clase,B65-C025,B33-C026,Bioseguridad en avicultura y porcinocultura intensivas
+clase,B65-C026,B33-C027,Plan de manejo de una unidad ganadera familiar
+bloque,B30,B34,Entomología agrícola y manejo integrado de plagas
+clase,B30-C001,B34-C001,Anatomía y clasificación de insectos
+clase,B30-C002,B34-C002,Ciclos biológicos de insectos
+clase,B30-C003,B34-C003,Ácaros de relevancia agrícola
+clase,B30-C004,B34-C004,Daños directos y vectores
+clase,B30-C005,B34-C005,Monitoreo de plagas y muestreo
+clase,B30-C006,B34-C006,Umbral económico de intervención
+clase,B30-C007,B34-C007,Trampas y registros de capturas
+clase,B30-C008,B34-C008,Pulgones y mosquitas blancas
+clase,B30-C009,B34-C009,Trips y daño de flores
+clase,B30-C010,B34-C010,Lepidópteros y daño de frutos
+clase,B30-C011,B34-C011,Coleópteros y larvas del suelo
+clase,B30-C027,B34-C012,Chinches y hemípteros fitófagos
+clase,B30-C028,B34-C013,"Caracoles, babosas y plagas no insectiles"
+clase,B30-C012,B34-C014,Cochinillas y escamas
+clase,B30-C013,B34-C015,Ácaros fitófagos
+clase,B30-C029,B34-C016,Moscas de la fruta y vigilancia oficial
+clase,B30-C030,B34-C017,Polilla del racimo de la vid y programas oficiales
+clase,B30-C014,B34-C018,Plagas cuarentenarias y notificación
+clase,B30-C015,B34-C019,Manejo cultural preventivo
+clase,B30-C016,B34-C020,Control biológico y enemigos naturales
+clase,B30-C031,B34-C021,Crianza y liberación de enemigos naturales
+clase,B30-C017,B34-C022,Conservación de fauna auxiliar
+clase,B30-C018,B34-C023,Feromonas y confusión sexual
+clase,B30-C019,B34-C024,Manejo físico y barreras
+clase,B30-C020,B34-C025,Control químico exclusivamente conforme a etiqueta y normativa
+clase,B30-C021,B34-C026,Rotación de modos de acción y resistencia
+clase,B30-C022,B34-C027,Equipos de protección y evaluación de riesgo
+clase,B30-C023,B34-C028,Protección de polinizadores
+clase,B30-C032,B34-C029,Plagas de granos almacenados
+clase,B30-C024,B34-C030,Registros de tratamientos
+clase,B30-C025,B34-C031,Manejo integrado por cultivo
+clase,B30-C026,B34-C032,Plan de monitoreo de una temporada
+bloque,B31,B35,"Fitopatología, enfermedades y diagnóstico vegetal"
+clase,B31-C001,B35-C001,Triángulo de la enfermedad
+clase,B31-C002,B35-C002,Síntomas y signos
+clase,B31-C003,B35-C003,Hongos de importancia vegetal
+clase,B31-C004,B35-C004,Oomicetos y humedad
+clase,B31-C027,B35-C005,Fitoplasmas y organismos poco comunes
+clase,B31-C005,B35-C006,Bacterias fitopatógenas
+clase,B31-C006,B35-C007,Diagnóstico y manejo de virosis y viroides de cultivos
+clase,B31-C007,B35-C008,Nematodos fitoparásitos
+clase,B31-C008,B35-C009,Enfermedades vasculares
+clase,B31-C009,B35-C010,Pudriciones de raíz y cuello
+clase,B31-C010,B35-C011,Manchas foliares y tizones
+clase,B31-C011,B35-C012,Oídios y mildius
+clase,B31-C028,B35-C013,Royas y carbones
+clase,B31-C012,B35-C014,Botritis y pudriciones de fruto
+clase,B31-C013,B35-C015,Cancros y enfermedades de madera
+clase,B31-C029,B35-C016,Enfermedades de poscosecha
+clase,B31-C014,B35-C017,Complejos de enfermedades en semilleros
+clase,B31-C015,B35-C018,Diagnóstico diferencial de daños abióticos
+clase,B31-C030,B35-C019,Fisiopatías nutricionales y climáticas
+clase,B31-C016,B35-C020,Toma y envío de muestras
+clase,B31-C017,B35-C021,Diagnóstico microbiológico y molecular
+clase,B31-C018,B35-C022,Modelos epidemiológicos
+clase,B31-C019,B35-C023,Prevención por manejo del ambiente
+clase,B31-C020,B35-C024,Rotaciones y sanitización
+clase,B31-C021,B35-C025,Variedades resistentes
+clase,B31-C022,B35-C026,Control biológico evaluado
+clase,B31-C031,B35-C027,Inductores de resistencia y bioestimulación defensiva
+clase,B31-C023,B35-C028,Fungicidas autorizados y resistencia
+clase,B31-C024,B35-C029,Medidas cuarentenarias oficiales
+clase,B31-C025,B35-C030,Protocolos de vigilancia predial
+clase,B31-C026,B35-C031,Gestión sanitaria de brotes
+clase,B31-C032,B35-C032,Enfermedades del huerto familiar y manejo sin riesgos
+bloque,B32,B36,"Malezas, vegetación espontánea y manejo integrado"
+clase,B32-C001,B36-C001,Ecología y bancos de semillas
+clase,B32-C002,B36-C002,Identificación de malezas anuales
+clase,B32-C003,B36-C003,Malezas perennes y propagación vegetativa
+clase,B32-C021,B36-C004,Malezas acuáticas y de canales
+clase,B32-C004,B36-C005,Malezas gramíneas y ciperáceas
+clase,B32-C005,B36-C006,Malezas de hoja ancha
+clase,B32-C022,B36-C007,Malezas tóxicas para animales y personas
+clase,B32-C006,B36-C008,Competencia por recursos
+clase,B32-C007,B36-C009,Períodos críticos de competencia
+clase,B32-C008,B36-C010,Muestreo y mapas de infestación
+clase,B32-C009,B36-C011,Prevención y limpieza de maquinaria
+clase,B32-C010,B36-C012,Control manual y mecánico
+clase,B32-C011,B36-C013,Acolchado y cobertura viva
+clase,B32-C012,B36-C014,Rotaciones y manejo de densidad
+clase,B32-C023,B36-C015,Alelopatía y cultivos supresores
+clase,B32-C013,B36-C016,Control térmico con evaluación de seguridad
+clase,B32-C014,B36-C017,Herbicidas autorizados y selección profesional
+clase,B32-C024,B36-C018,Lectura de etiquetas de herbicidas y periodos de carencia
+clase,B32-C015,B36-C019,Deriva y protección de cultivos vecinos
+clase,B32-C016,B36-C020,Resistencia a herbicidas
+clase,B32-C025,B36-C021,"Manejo de zarzamora, aromo y especies invasoras leñosas"
+clase,B32-C017,B36-C022,Rehabilitación tras invasiones
+clase,B32-C018,B36-C023,Vegetación espontánea y biodiversidad
+clase,B32-C019,B36-C024,Gestión integrada en huertos
+clase,B32-C020,B36-C025,Plan de monitoreo de malezas
+bloque,B33,B37,"Diseño predial, operaciones y gestión agronómica"
+clase,B33-C001,B37-C001,Diagnóstico de recursos del predio
+clase,B33-C002,B37-C002,Objetivos productivos y restricciones
+clase,B33-C003,B37-C003,Zonificación interna de parcelas
+clase,B33-C004,B37-C004,Infraestructura y accesos
+clase,B33-C005,B37-C005,Selección de cultivos según aptitud
+clase,B33-C006,B37-C006,Calendario agrícola anual
+clase,B33-C007,B37-C007,Rotaciones plurianuales
+clase,B33-C008,B37-C008,Planificación de mano de obra
+clase,B33-C025,B37-C009,Contratistas y servicios de terceros
+clase,B33-C009,B37-C010,Gestión de compras e inventario
+clase,B33-C010,B37-C011,Programación de labores agrícolas
+clase,B33-C011,B37-C012,Preparación de terreno
+clase,B33-C012,B37-C013,Labranza convencional y reducida
+clase,B33-C013,B37-C014,Densidades y arreglos espaciales
+clase,B33-C014,B37-C015,Monitoreo de fenología
+clase,B33-C015,B37-C016,Protocolos de inspección de cultivos
+clase,B33-C016,B37-C017,Gestión de costos por labor
+clase,B33-C017,B37-C018,Bitácoras y registros
+clase,B33-C026,B37-C019,Software de gestión predial y cuadernos de campo digitales
+clase,B33-C018,B37-C020,Control de calidad del trabajo
+clase,B33-C019,B37-C021,Procedimientos operativos estandarizados
+clase,B33-C027,B37-C022,Seguridad y prevención de riesgos en labores
+clase,B33-C020,B37-C023,Gestión del riesgo predial
+clase,B33-C021,B37-C024,Buenas prácticas agrícolas
+clase,B33-C022,B37-C025,Plan de contingencia por interrupciones
+clase,B33-C023,B37-C026,Indicadores de desempeño agrícola
+clase,B33-C024,B37-C027,Diseño integral de un predio mixto
+clase,B33-C028,B37-C028,Diseño integral de un predio hortícola familiar
+clase,B33-C029,B37-C029,Diseño integral de un predio frutícola
+bloque,B34,B38,"Cosecha, madurez y manejo de operaciones agrícolas"
+clase,B34-C001,B38-C001,Índices fisiológicos de madurez
+clase,B34-C002,B38-C002,Muestreo de madurez comercial
+clase,B34-C003,B38-C003,"Calibre, firmeza y color"
+clase,B34-C004,B38-C004,Sólidos solubles y acidez
+clase,B34-C005,B38-C005,Estimación de ventanas de cosecha
+clase,B34-C006,B38-C006,Planificación de cuadrillas
+clase,B34-C007,B38-C007,Ergonomía y bienestar de trabajadores
+clase,B34-C023,B38-C008,Capacitación y seguridad de cosecheros
+clase,B34-C008,B38-C009,Cosecha manual de hortalizas
+clase,B34-C009,B38-C010,Cosecha manual de fruta delicada
+clase,B34-C010,B38-C011,Cosecha mecanizada de cereales
+clase,B34-C011,B38-C012,Cosecha de tubérculos
+clase,B34-C012,B38-C013,Cosecha de frutos secos
+clase,B34-C024,B38-C014,Cosecha de forrajes y momento óptimo
+clase,B34-C013,B38-C015,Daños mecánicos y prevención
+clase,B34-C014,B38-C016,Selección de envases de campo
+clase,B34-C015,B38-C017,Gestión de lotes en cosecha
+clase,B34-C016,B38-C018,Control de mermas y rechazos
+clase,B34-C017,B38-C019,Transporte interno de productos
+clase,B34-C025,B38-C020,Trazabilidad desde el cuartel de cosecha
+clase,B34-C018,B38-C021,Acondicionamiento inicial e higiene
+clase,B34-C019,B38-C022,Preenfriamiento y tiempo de campo
+clase,B34-C020,B38-C023,Evaluación de rendimiento por parcela
+clase,B34-C021,B38-C024,Pronóstico de volumen cosechable
+clase,B34-C022,B38-C025,Auditoría de la campaña de cosecha
+bloque,B35,B39,"Maquinaria agrícola, vehículos e implementos"
+clase,B35-C001,B39-C001,Principios de mecanización agrícola
+clase,B35-C002,B39-C002,Clasificación de tractores
+clase,B35-C003,B39-C003,Selección de potencia según labor
+clase,B35-C004,B39-C004,Tracción y patinaje
+clase,B35-C005,B39-C005,Nociones de toma de fuerza
+clase,B35-C031,B39-C006,Motores diésel y sistemas del tractor
+clase,B35-C006,B39-C007,Acoples e implementos compatibles
+clase,B35-C026,B39-C008,Seguridad de operación y resguardos
+clase,B35-C030,B39-C009,Protocolo de inspección antes de operar
+clase,B35-C007,B39-C010,Arados y subsoladores
+clase,B35-C008,B39-C011,Rastras y cultivadores
+clase,B35-C009,B39-C012,Sembradoras de grano fino
+clase,B35-C010,B39-C013,Sembradoras de precisión
+clase,B35-C011,B39-C014,Trasplantadoras de hortalizas
+clase,B35-C012,B39-C015,Abonadoras y distribución uniforme
+clase,B35-C032,B39-C016,Calibración de sembradoras y abonadoras
+clase,B35-C013,B39-C017,Pulverizadores y calibración profesional
+clase,B35-C014,B39-C018,Equipos de aplicación localizada
+clase,B35-C033,B39-C019,Pulverizadores hidroneumáticos para frutales
+clase,B35-C015,B39-C020,Segadoras y acondicionadoras
+clase,B35-C016,B39-C021,Rastrillos y empacadoras
+clase,B35-C017,B39-C022,Picadoras de forraje
+clase,B35-C018,B39-C023,Cosechadoras de cereales
+clase,B35-C019,B39-C024,Cosechadoras y arrancadoras de raíces
+clase,B35-C020,B39-C025,Plataformas frutícolas
+clase,B35-C034,B39-C026,Cosechadoras de fruta y vibradores
+clase,B35-C021,B39-C027,Equipos de transporte predial
+clase,B35-C022,B39-C028,Maquinaria para poda y triturado
+clase,B35-C023,B39-C029,Pequeña maquinaria para horticultura
+clase,B35-C024,B39-C030,Equipos de viveros
+clase,B35-C025,B39-C031,Maquinaria autónoma emergente
+clase,B35-C027,B39-C032,Costos horarios de maquinaria
+clase,B35-C028,B39-C033,Selección y renovación de flota
+clase,B35-C035,B39-C034,"Arriendo, contratistas y uso compartido de maquinaria"
+clase,B35-C029,B39-C035,Gestión de repuestos y garantías
+clase,B35-C036,B39-C036,Mantenimiento diario del tractor
+bloque,B36,B40,"Ingeniería mecánica, hidráulica y mantenimiento industrial"
+clase,B36-C001,B40-C001,Fuerzas y momentos en equipos agrícolas
+clase,B36-C002,B40-C002,Trabajo potencia y eficiencia
+clase,B36-C003,B40-C003,Transmisiones y reductores
+clase,B36-C004,B40-C004,Motores de combustión y eléctricos
+clase,B36-C005,B40-C005,Sistemas hidráulicos y componentes
+clase,B36-C025,B40-C006,Diagnóstico de motores y sistemas de combustible
+clase,B36-C006,B40-C007,Bombas hidráulicas y diagnóstico
+clase,B36-C007,B40-C008,Neumática industrial básica
+clase,B36-C026,B40-C009,Electricidad automotriz y sistemas eléctricos de máquinas
+clase,B36-C008,B40-C010,Rodamientos y lubricación
+clase,B36-C009,B40-C011,Corrosión y materiales agrícolas
+clase,B36-C010,B40-C012,Elementos de unión y fatiga
+clase,B36-C011,B40-C013,Lectura de planos mecánicos
+clase,B36-C027,B40-C014,Soldadura y fabricación con seguridad
+clase,B36-C012,B40-C015,Modelado CAD de componentes
+clase,B36-C013,B40-C016,Tolerancias y manufactura
+clase,B36-C014,B40-C017,Sensores para diagnóstico mecánico
+clase,B36-C015,B40-C018,Mantenimiento preventivo
+clase,B36-C016,B40-C019,Mantenimiento predictivo
+clase,B36-C017,B40-C020,Análisis de vibraciones y temperaturas
+clase,B36-C018,B40-C021,Gestión de taller y herramientas
+clase,B36-C019,B40-C022,Bloqueo y etiquetado seguro por personal competente
+clase,B36-C020,B40-C023,Gestión de fallas y confiabilidad
+clase,B36-C021,B40-C024,Reparaciones con procedimientos del fabricante
+clase,B36-C028,B40-C025,Fabricación digital: impresión 3D de repuestos
+clase,B36-C022,B40-C026,Cálculo de disponibilidad de equipos
+clase,B36-C023,B40-C027,Presupuesto de mantenimiento
+clase,B36-C024,B40-C028,Diseño conceptual de un implemento
+clase,B36-C029,B40-C029,Gestión de lubricantes y residuos de taller
+bloque,B37,B41,"Infraestructura rural, energía y electrificación"
+clase,B37-C001,B41-C001,Diseño de edificaciones agrícolas
+clase,B37-C023,B41-C002,Vivienda rural y condiciones de habitabilidad de trabajadores
+clase,B37-C002,B41-C003,Bodegas y almacenamiento de insumos
+clase,B37-C003,B41-C004,Talleres y áreas de mantenimiento
+clase,B37-C004,B41-C005,Galpones y ventilación
+clase,B37-C005,B41-C006,Caminos internos y drenaje
+clase,B37-C024,B41-C007,"Cercos, mangas y corrales"
+clase,B37-C006,B41-C008,Silos y seguridad operacional
+clase,B37-C007,B41-C009,Infraestructura de cosecha y selección
+clase,B37-C008,B41-C010,Estanques y obras menores
+clase,B37-C025,B41-C011,Sistemas de agua potable predial y saneamiento
+clase,B37-C009,B41-C012,Bombeo eléctrico y protecciones
+clase,B37-C010,B41-C013,Fuentes de energía en predios
+clase,B37-C011,B41-C014,Sistemas solares fotovoltaicos
+clase,B37-C012,B41-C015,Bombeo solar y almacenamiento
+clase,B37-C013,B41-C016,Energía eólica de pequeña escala
+clase,B37-C026,B41-C017,Hidrógeno verde y combustibles alternativos en el agro
+clase,B37-C014,B41-C018,Biogás y aprovechamiento de residuos
+clase,B37-C015,B41-C019,Eficiencia energética de motores
+clase,B37-C016,B41-C020,Microredes y respaldo energético
+clase,B37-C017,B41-C021,Calidad de suministro eléctrico
+clase,B37-C027,B41-C022,Conectividad rural y telecomunicaciones
+clase,B37-C018,B41-C023,Automatización de climatización
+clase,B37-C019,B41-C024,Sistemas de respaldo de cadena de frío
+clase,B37-C020,B41-C025,Seguridad eléctrica con profesionales autorizados
+clase,B37-C021,B41-C026,Evaluación de inversión energética
+clase,B37-C022,B41-C027,Plan de continuidad de infraestructura
+bloque,B38,B42,"Agricultura de precisión, geomática y sistemas geográficos"
+clase,B38-C001,B42-C001,Concepto y ciclo de agricultura de precisión
+clase,B38-C002,B42-C002,Cartografía y coordenadas geográficas
+clase,B38-C003,B42-C003,Sistemas GNSS y correcciones
+clase,B38-C023,B42-C004,Topografía y levantamientos con GNSS RTK
+clase,B38-C004,B42-C005,Mapas de rendimiento
+clase,B38-C005,B42-C006,Muestreo georreferenciado de suelos
+clase,B38-C006,B42-C007,Sistemas de información geográfica
+clase,B38-C007,B42-C008,QGIS y capas prediales
+clase,B38-C008,B42-C009,Datos vectoriales y raster
+clase,B38-C024,B42-C010,Bases de datos espaciales y formatos abiertos
+clase,B38-C009,B42-C011,Interpolación espacial
+clase,B38-C010,B42-C012,Mapas de pendientes y elevación
+clase,B38-C011,B42-C013,Teledetección multiespectral
+clase,B38-C012,B42-C014,Índices NDVI y otros indicadores
+clase,B38-C013,B42-C015,Interpretación de imágenes satelitales
+clase,B38-C025,B42-C016,Fuentes de imágenes satelitales abiertas
+clase,B38-C014,B42-C017,Zonas de manejo diferencial
+clase,B38-C015,B42-C018,Prescripciones de tasa variable
+clase,B38-C026,B42-C019,Guiado automático y control de secciones
+clase,B38-C016,B42-C020,Monitoreo de vigor y estrés
+clase,B38-C017,B42-C021,Análisis de heterogeneidad predial
+clase,B38-C018,B42-C022,Integración de series espaciales
+clase,B38-C027,B42-C023,Teledetección radar y térmica
+clase,B38-C019,B42-C024,Validación de mapas en terreno
+clase,B38-C020,B42-C025,Economía de agricultura de precisión
+clase,B38-C021,B42-C026,Gestión de errores posicionales
+clase,B38-C022,B42-C027,Plan de implementación geoespacial
+bloque,B39,B43,"Sensores, electrónica e internet de las cosas agrícola"
+clase,B39-C001,B43-C001,Magnitudes y tipos de sensores
+clase,B39-C002,B43-C002,Sensores de humedad y temperatura edáfica
+clase,B39-C003,B43-C003,Sensores de calidad de agua
+clase,B39-C004,B43-C004,Medidores de presión y caudal
+clase,B39-C005,B43-C005,Sensores meteorológicos
+clase,B39-C006,B43-C006,Sensores de radiación y luz
+clase,B39-C023,B43-C007,Sensores de planta: dendrómetros y flujo de savia
+clase,B39-C007,B43-C008,Sensores de conductividad y pH
+clase,B39-C024,B43-C009,Sensores en ganadería y bienestar animal
+clase,B39-C008,B43-C010,Microcontroladores y adquisición de datos
+clase,B39-C025,B43-C011,Programación de microcontroladores para sensores
+clase,B39-C009,B43-C012,Calibración y trazabilidad metrológica
+clase,B39-C010,B43-C013,Comunicaciones LoRaWAN y redes rurales
+clase,B39-C011,B43-C014,MQTT e intercambio de mensajes
+clase,B39-C012,B43-C015,Sensores alimentados por energía solar
+clase,B39-C013,B43-C016,Diseño de nodos de bajo consumo
+clase,B39-C014,B43-C017,Pasarelas y conectividad intermitente
+clase,B39-C026,B43-C018,Computación en el borde para el predio
+clase,B39-C015,B43-C019,Firmware y gestión de actualizaciones
+clase,B39-C016,B43-C020,Almacenamiento de series temporales
+clase,B39-C017,B43-C021,Paneles de monitoreo y alertas
+clase,B39-C018,B43-C022,Detección de fallas de sensores
+clase,B39-C019,B43-C023,Protección ambiental de equipos
+clase,B39-C020,B43-C024,Pruebas de campo y mantenimiento
+clase,B39-C021,B43-C025,Privacidad y seguridad de dispositivos
+clase,B39-C022,B43-C026,Proyecto de estación agrícola conectada
+clase,B39-C027,B43-C027,Red comunitaria de sensores agrícolas
+bloque,B40,B44,"Drones, observación remota y fotogrametría"
+clase,B40-C001,B44-C001,Clasificación de aeronaves no tripuladas
+clase,B40-C002,B44-C002,Marco aeronáutico aplicable en Chile
+clase,B40-C022,B44-C003,Formación y certificación de pilotos según normativa vigente
+clase,B40-C003,B44-C004,Planificación segura de misiones
+clase,B40-C004,B44-C005,Sensores RGB y multiespectrales
+clase,B40-C005,B44-C006,Cámaras térmicas
+clase,B40-C023,B44-C007,Sensores LiDAR
+clase,B40-C006,B44-C008,Resolución espacial y altura de captura
+clase,B40-C007,B44-C009,Georreferenciación de imágenes
+clase,B40-C008,B44-C010,Fotogrametría y ortomosaicos
+clase,B40-C009,B44-C011,Modelos digitales de terreno
+clase,B40-C010,B44-C012,Reconocimiento de estrés vegetal
+clase,B40-C011,B44-C013,Conteo de plantas y análisis de filas
+clase,B40-C024,B44-C014,Estimación de biomasa y altura de cultivos
+clase,B40-C012,B44-C015,Inspección de canales e infraestructura
+clase,B40-C013,B44-C016,Monitoreo de ganado con criterios de bienestar
+clase,B40-C014,B44-C017,Evaluación de daños tras eventos climáticos
+clase,B40-C015,B44-C018,Mapeo de malezas
+clase,B40-C025,B44-C019,Detección de fugas y eficiencia de riego por imágenes
+clase,B40-C016,B44-C020,Vigilancia de huertos y frutales
+clase,B40-C017,B44-C021,Procesamiento reproducible de vuelos
+clase,B40-C018,B44-C022,Comparación entre drones y satélites
+clase,B40-C019,B44-C023,Operaciones de aplicación sujetas a autorizaciones
+clase,B40-C020,B44-C024,Gestión responsable de datos aéreos
+clase,B40-C021,B44-C025,Costos y retorno de servicios aéreos
+bloque,B41,B45,"Robótica agrícola, automatización y sistemas autónomos"
+clase,B41-C001,B45-C001,Fundamentos de robótica de campo
+clase,B41-C002,B45-C002,Sensores de percepción robótica
+clase,B41-C003,B45-C003,Cinemática de robots móviles
+clase,B41-C004,B45-C004,Actuadores y control de movimiento
+clase,B41-C005,B45-C005,Geolocalización y navegación
+clase,B41-C006,B45-C006,Planificación de trayectorias
+clase,B41-C007,B45-C007,Visión por computador para filas
+clase,B41-C008,B45-C008,Fusión sensorial
+clase,B41-C009,B45-C009,Detección de obstáculos y seguridad
+clase,B41-C010,B45-C010,Manipuladores y efectores de cosecha
+clase,B41-C011,B45-C011,Robots de siembra
+clase,B41-C012,B45-C012,Robots de desmalezado
+clase,B41-C013,B45-C013,Robots de inspección fitosanitaria
+clase,B41-C014,B45-C014,Robots recolectores de frutos
+clase,B41-C015,B45-C015,Clasificación automatizada de alimentos
+clase,B41-C026,B45-C016,Robótica en lechería y alimentación animal
+clase,B41-C016,B45-C017,Vehículos autónomos en predios
+clase,B41-C017,B45-C018,Control de invernaderos mediante PLC
+clase,B41-C027,B45-C019,Automatización de riego y fertirriego con controladores
+clase,B41-C018,B45-C020,SCADA y supervisión de procesos
+clase,B41-C019,B45-C021,Simulación robótica
+clase,B41-C020,B45-C022,Diseño tolerante a fallos
+clase,B41-C021,B45-C023,Interacción humano robot
+clase,B41-C028,B45-C024,Ética y empleo en la automatización agrícola
+clase,B41-C022,B45-C025,Mantenimiento y escalabilidad de flotas
+clase,B41-C023,B45-C026,Validación antes de operar en campo
+clase,B41-C024,B45-C027,Evaluación costo beneficio de automatización
+clase,B41-C025,B45-C028,Prototipo robótico agrícola en simulación
+clase,B41-C029,B45-C029,Robótica de bajo costo y código abierto
+bloque,B42,B46,"Inteligencia artificial, modelos predictivos y agentes en agricultura"
+clase,B42-C001,B46-C001,Problemas agrícolas adecuados para IA
+clase,B42-C030,B46-C002,Fundamentos de aprendizaje automático para agronomía
+clase,B42-C002,B46-C003,Datos de entrenamiento y representatividad
+clase,B42-C003,B46-C004,Aprendizaje supervisado con rendimientos
+clase,B42-C004,B46-C005,Clasificación de imágenes de plantas
+clase,B42-C005,B46-C006,Detección de enfermedades por visión artificial
+clase,B42-C006,B46-C007,Segmentación de cultivos y malezas
+clase,B42-C007,B46-C008,Predicción de evapotranspiración
+clase,B42-C008,B46-C009,Modelos de demanda de riego
+clase,B42-C009,B46-C010,Pronóstico de cosechas
+clase,B42-C010,B46-C011,Predicción de precios con incertidumbre
+clase,B42-C011,B46-C012,Optimización de calendarios de siembra
+clase,B42-C012,B46-C013,Sistemas de recomendación de cultivos
+clase,B42-C013,B46-C014,Estimación de riesgo fitosanitario
+clase,B42-C014,B46-C015,Detección de anomalías en sensores
+clase,B42-C015,B46-C016,Modelos de series temporales
+clase,B42-C016,B46-C017,Aprendizaje no supervisado geoespacial
+clase,B42-C017,B46-C018,Aprendizaje profundo en teledetección
+clase,B42-C018,B46-C019,Modelos multimodales agroalimentarios
+clase,B42-C031,B46-C020,Modelos de lenguaje en extensión agrícola: usos y riesgos
+clase,B42-C019,B46-C021,Asistentes de diagnóstico con límites explícitos
+clase,B42-C020,B46-C022,RAG con literatura agronómica verificada
+clase,B42-C021,B46-C023,Agentes de monitoreo predial
+clase,B42-C022,B46-C024,Sistemas de decisión con revisión humana
+clase,B42-C023,B46-C025,Explicabilidad y calibración de modelos
+clase,B42-C024,B46-C026,Sesgos territoriales y por tipo de productor
+clase,B42-C032,B46-C027,Privacidad y propiedad de los datos en IA agrícola
+clase,B42-C025,B46-C028,Validación externa de modelos
+clase,B42-C026,B46-C029,MLOps y drift en producción
+clase,B42-C027,B46-C030,IA local y offline para baja conectividad
+clase,B42-C028,B46-C031,Evaluación de impacto económico y ambiental
+clase,B42-C029,B46-C032,Proyecto de IA con datos reales o sintéticos diferenciados
+clase,B42-C033,B46-C033,Gobernanza y regulación de la IA en el agro
+bloque,B43,B47,"Ingeniería de software, datos y ciberseguridad agroalimentaria"
+clase,B43-C001,B47-C001,Modelado de dominios agroalimentarios
+clase,B43-C026,B47-C002,Requisitos y diseño participativo con usuarios rurales
+clase,B43-C002,B47-C003,Sistemas de información predial
+clase,B43-C003,B47-C004,Bases relacionales de lotes y cultivos
+clase,B43-C004,B47-C005,Datos geoespaciales con PostGIS
+clase,B43-C005,B47-C006,APIs e interoperabilidad agrícola
+clase,B43-C006,B47-C007,Aplicaciones móviles offline-first
+clase,B43-C007,B47-C008,Sincronización y resolución de conflictos
+clase,B43-C008,B47-C009,Formularios de inspección en terreno
+clase,B43-C009,B47-C010,Sistemas ERP para productores
+clase,B43-C010,B47-C011,CRM y plataformas de venta
+clase,B43-C011,B47-C012,Sistemas de trazabilidad por eventos
+clase,B43-C027,B47-C013,Estándares abiertos de identificación y trazabilidad
+clase,B43-C012,B47-C014,Series temporales y data lakes
+clase,B43-C013,B47-C015,ETL de fuentes públicas
+clase,B43-C014,B47-C016,Metadatos y calidad de datos
+clase,B43-C028,B47-C017,Datos abiertos agrícolas de Chile
+clase,B43-C015,B47-C018,Gobernanza de datos agrícolas
+clase,B43-C030,B47-C019,Ley de protección de datos personales aplicada al agro
+clase,B43-C016,B47-C020,Control de acceso y autenticación
+clase,B43-C017,B47-C021,Seguridad de dispositivos IoT
+clase,B43-C018,B47-C022,Protección de sistemas industriales
+clase,B43-C019,B47-C023,Respaldo y recuperación de datos
+clase,B43-C020,B47-C024,Gestión de incidentes cibernéticos
+clase,B43-C021,B47-C025,Arquitecturas de bajo costo para cooperativas
+clase,B43-C022,B47-C026,Visualización e indicadores de gestión
+clase,B43-C023,B47-C027,Pruebas automatizadas y accesibilidad
+clase,B43-C024,B47-C028,Despliegue y observabilidad
+clase,B43-C029,B47-C029,Software libre para el agro
+clase,B43-C025,B47-C030,Proyecto full-stack para gestión de un predio
+bloque,B44,B48,"Invernaderos, hidroponía, agricultura vertical y acuaponía"
+clase,B44-C001,B48-C001,Principios de agricultura protegida
+clase,B44-C002,B48-C002,Tipologías de invernaderos
+clase,B44-C024,B48-C003,"Túneles, macrotúneles y protección de bajo costo"
+clase,B44-C003,B48-C004,Cubiertas y transmisión de luz
+clase,B44-C004,B48-C005,Ventilación y control térmico
+clase,B44-C005,B48-C006,Pantallas y manejo de radiación
+clase,B44-C006,B48-C007,Climatización y humedad
+clase,B44-C007,B48-C008,Sustratos inertes y orgánicos
+clase,B44-C008,B48-C009,Hidroponía de flujo laminar
+clase,B44-C009,B48-C010,Cultivo en raíz flotante
+clase,B44-C010,B48-C011,Riego por goteo en sustrato
+clase,B44-C011,B48-C012,Preparación profesional de soluciones nutritivas
+clase,B44-C012,B48-C013,Monitoreo de pH y conductividad
+clase,B44-C013,B48-C014,Recirculación y tratamiento de soluciones
+clase,B44-C014,B48-C015,Higiene y bioseguridad de instalaciones
+clase,B44-C025,B48-C016,Control biológico en invernaderos
+clase,B44-C015,B48-C017,Iluminación artificial y fotoperiodo
+clase,B44-C026,B48-C018,Cultivos de alto valor en ambiente controlado
+clase,B44-C016,B48-C019,Cultivo vertical en ambientes controlados
+clase,B44-C027,B48-C020,Microvegetales comerciales
+clase,B44-C017,B48-C021,Aeroponía y gestión de raíces
+clase,B44-C018,B48-C022,Principios de acuaponía y bienestar de peces
+clase,B44-C028,B48-C023,Acuaponía: calidad de agua y balance de nutrientes
+clase,B44-C019,B48-C024,Microclimas y control automatizado
+clase,B44-C020,B48-C025,Estimación de consumo energético
+clase,B44-C021,B48-C026,Economía de producción protegida
+clase,B44-C022,B48-C027,Diseño de módulo hidropónico familiar
+clase,B44-C023,B48-C028,Proyecto comercial de ambiente controlado
+bloque,B45,B49,"Biotecnología vegetal, bioeconomía e innovación biológica"
+clase,B45-C001,B49-C001,Cultivo in vitro de plantas
+clase,B45-C002,B49-C002,Medios de cultivo y asepsia de laboratorio
+clase,B45-C003,B49-C003,Micropropagación comercial
+clase,B45-C004,B49-C004,Conservación de germoplasma in vitro
+clase,B45-C005,B49-C005,Diagnóstico molecular de patógenos
+clase,B45-C006,B49-C006,Métodos de secuenciación y análisis
+clase,B45-C007,B49-C007,Biología molecular aplicada a selección
+clase,B45-C008,B49-C008,Biotecnología de fermentaciones
+clase,B45-C009,B49-C009,Bioprospección y biodiversidad
+clase,B45-C022,B49-C010,Recursos genéticos y acceso con distribución de beneficios
+clase,B45-C010,B49-C011,Bioestimulantes y evaluación científica
+clase,B45-C011,B49-C012,Biofertilizantes y evidencia de eficacia
+clase,B45-C012,B49-C013,Biocontrol microbiano
+clase,B45-C013,B49-C014,Producción y registro de bioinsumos
+clase,B45-C014,B49-C015,Biomateriales de residuos agrícolas
+clase,B45-C015,B49-C016,Biorefinerías y coproductos
+clase,B45-C016,B49-C017,Bioenergía a partir de biomasa
+clase,B45-C023,B49-C018,Proteínas alternativas y fermentación de precisión
+clase,B45-C017,B49-C019,Evaluación de riesgos biotecnológicos
+clase,B45-C018,B49-C020,Aspectos regulatorios y bioéticos
+clase,B45-C024,B49-C021,Percepción pública y comunicación de la biotecnología
+clase,B45-C019,B49-C022,Bioinformática vegetal básica
+clase,B45-C020,B49-C023,Transferencia tecnológica de bioprocesos
+clase,B45-C021,B49-C024,Evaluación de impacto y escalamiento
+bloque,B46,B50,"Poscosecha, conservación y cadena de frío"
+clase,B46-C001,B50-C001,Fisiología de productos cosechados
+clase,B46-C002,B50-C002,Respiración y producción de calor
+clase,B46-C003,B50-C003,Etileno y maduración
+clase,B46-C004,B50-C004,Pérdida de agua y calidad
+clase,B46-C005,B50-C005,Daños fisiológicos y almacenamiento
+clase,B46-C006,B50-C006,Enfriamiento por aire forzado
+clase,B46-C007,B50-C007,Hidroenfriamiento e higiene
+clase,B46-C008,B50-C008,Refrigeración y cámaras de frío
+clase,B46-C009,B50-C009,Diseño de temperaturas por producto
+clase,B46-C010,B50-C010,Humedad relativa y condensación
+clase,B46-C011,B50-C011,Atmósferas controladas y modificadas
+clase,B46-C024,B50-C012,Tratamientos cuarentenarios de poscosecha
+clase,B46-C012,B50-C013,Envases y materiales aptos
+clase,B46-C013,B50-C014,Embalaje y paletización
+clase,B46-C025,B50-C015,Poscosecha de flores de corte
+clase,B46-C014,B50-C016,Clasificación por calidad y calibre
+clase,B46-C015,B50-C017,Selección óptica y automática
+clase,B46-C016,B50-C018,Monitoreo térmico en transporte
+clase,B46-C017,B50-C019,Manejo de interrupciones de frío
+clase,B46-C026,B50-C020,Poscosecha en pequeña escala y cámaras de bajo costo
+clase,B46-C018,B50-C021,Vida útil y validación de conservación
+clase,B46-C019,B50-C022,Almacenamiento de granos y plagas
+clase,B46-C020,B50-C023,Estabilidad de semillas y frutos secos
+clase,B46-C027,B50-C024,Poscosecha de hortalizas de hoja y mínimamente procesadas
+clase,B46-C021,B50-C025,Control de pérdidas poscosecha
+clase,B46-C022,B50-C026,Economía de almacenamiento y frío
+clase,B46-C023,B50-C027,Optimización de un centro de acondicionamiento
+bloque,B47,B51,"Tecnología de alimentos, agroindustria y transformaciones"
+clase,B47-C001,B51-C001,Composición y propiedades de alimentos
+clase,B47-C002,B51-C002,Operaciones unitarias y balances
+clase,B47-C003,B51-C003,Recepción y selección de materias primas
+clase,B47-C004,B51-C004,Lavado y preparación industrial
+clase,B47-C005,B51-C005,Pelado y corte con seguridad
+clase,B47-C006,B51-C006,Molienda y separación
+clase,B47-C007,B51-C007,Extracción de jugos y pulpas
+clase,B47-C008,B51-C008,Extracción y refinado de aceites
+clase,B47-C009,B51-C009,Deshidratación y secado
+clase,B47-C010,B51-C010,Congelación de alimentos
+clase,B47-C011,B51-C011,Concentración y evaporación
+clase,B47-C012,B51-C012,Procesamiento térmico validado
+clase,B47-C013,B51-C013,Pasteurización y esterilización profesional
+clase,B47-C014,B51-C014,Fermentación de productos vegetales
+clase,B47-C027,B51-C015,Vinagres y bebidas fermentadas
+clase,B47-C015,B51-C016,Elaboración segura de conservas industriales
+clase,B47-C028,B51-C017,Elaboración de mermeladas y dulces a escala artesanal autorizada
+clase,B47-C016,B51-C018,Productos lácteos y cadenas pecuarias
+clase,B47-C017,B51-C019,Procesamiento de cereales y harinas
+clase,B47-C018,B51-C020,Panificación y calidad de granos
+clase,B47-C019,B51-C021,Procesamiento de leguminosas
+clase,B47-C029,B51-C022,Procesamiento de miel y productos apícolas
+clase,B47-C020,B51-C023,Envasado y etiquetado
+clase,B47-C021,B51-C024,Control estadístico de procesos
+clase,B47-C022,B51-C025,Limpieza y desinfección de plantas
+clase,B47-C023,B51-C026,Diseño higiénico de instalaciones
+clase,B47-C024,B51-C027,Aprovechamiento de coproductos
+clase,B47-C030,B51-C028,Agroindustria rural y salas de proceso autorizadas
+clase,B47-C025,B51-C029,Costo y capacidad de producción
+clase,B47-C026,B51-C030,Desarrollo de productos con valor agregado
+bloque,B48,B52,"Inocuidad, certificaciones y trazabilidad de alimentos"
+clase,B48-C001,B52-C001,Peligros biológicos químicos y físicos
+clase,B48-C002,B52-C002,Buenas prácticas agrícolas y de manufactura
+clase,B48-C003,B52-C003,Higiene en operaciones de campo
+clase,B48-C004,B52-C004,Calidad sanitaria del agua usada en alimentos
+clase,B48-C005,B52-C005,Contaminación cruzada
+clase,B48-C006,B52-C006,Enfermedades transmitidas por alimentos
+clase,B48-C026,B52-C007,"Listeria, Salmonella y E. coli en productos frescos"
+clase,B48-C007,B52-C008,Manejo de alérgenos
+clase,B48-C008,B52-C009,Análisis de peligros y puntos críticos de control
+clase,B48-C009,B52-C010,Trazabilidad desde el predio
+clase,B48-C010,B52-C011,Registros de lotes y transformaciones
+clase,B48-C011,B52-C012,Identificación mediante códigos y etiquetas
+clase,B48-C012,B52-C013,Retiro y recuperación de productos
+clase,B48-C030,B52-C014,Destrucción preventiva de cultivos y alimentos ante contaminación del riego
+clase,B48-C013,B52-C015,Gestión de no conformidades
+clase,B48-C027,B52-C016,Contaminantes químicos: micotoxinas y metales
+clase,B48-C014,B52-C017,Residuos de plaguicidas y límites vigentes
+clase,B48-C015,B52-C018,Inspección y muestreo oficial
+clase,B48-C016,B52-C019,Auditorías internas y externas
+clase,B48-C017,B52-C020,Normas de sistemas de gestión alimentaria
+clase,B48-C018,B52-C021,Certificaciones privadas de buenas prácticas
+clase,B48-C019,B52-C022,Certificación orgánica y cadena de custodia
+clase,B48-C028,B52-C023,Inocuidad en ferias libres y venta directa
+clase,B48-C020,B52-C024,Gestión de proveedores y homologación
+clase,B48-C021,B52-C025,Fraude alimentario y autenticidad
+clase,B48-C022,B52-C026,Defensa alimentaria y prevención
+clase,B48-C023,B52-C027,Comunicación de riesgos al consumidor
+clase,B48-C024,B52-C028,Simulación de retiro de lote
+clase,B48-C025,B52-C029,Diseño de sistema de trazabilidad verificable
+clase,B48-C029,B52-C030,Cultura de inocuidad en organizaciones
+bloque,B49,B53,"Red de distribución, abastecimiento y logística alimentaria"
+clase,B49-C001,B53-C001,Mapa de la red alimentaria chilena
+clase,B49-C002,B53-C002,Flujos de productores a consumidores
+clase,B49-C003,B53-C003,Centros de acopio y consolidación
+clase,B49-C004,B53-C004,Mercados mayoristas y su función
+clase,B49-C005,B53-C005,"Intermediarios, corredores y compradores"
+clase,B49-C006,B53-C006,Ferias libres y mercados tradicionales
+clase,B49-C007,B53-C007,Abastecimiento del comercio minorista
+clase,B49-C008,B53-C008,Supermercados y contratos de suministro
+clase,B49-C009,B53-C009,Canales HORECA
+clase,B49-C027,B53-C010,Bancos de alimentos y redistribución
+clase,B49-C010,B53-C011,Programas de compras institucionales
+clase,B49-C011,B53-C012,Centros de distribución y almacenamiento
+clase,B49-C012,B53-C013,Logística refrigerada
+clase,B49-C013,B53-C014,Planificación de rutas y vehículos
+clase,B49-C014,B53-C015,Optimización de carga y volumen
+clase,B49-C015,B53-C016,Gestión de inventarios perecibles
+clase,B49-C016,B53-C017,Rotación FEFO y fechas de consumo
+clase,B49-C028,B53-C018,Logística de insumos agrícolas
+clase,B49-C017,B53-C019,Previsión de demanda por canal
+clase,B49-C018,B53-C020,Logística inversa y devoluciones
+clase,B49-C019,B53-C021,Trazabilidad del transporte
+clase,B49-C020,B53-C022,Última milla rural y urbana
+clase,B49-C029,B53-C023,"Puertos, corredores y conectividad territorial"
+clase,B49-C021,B53-C024,Compras directas y circuitos cortos
+clase,B49-C022,B53-C025,E-commerce de alimentos frescos
+clase,B49-C023,B53-C026,Redes alternativas frente a interrupciones
+clase,B49-C030,B53-C027,Abastecimiento de islas y localidades aisladas
+clase,B49-C024,B53-C028,Supervisión de indicadores logísticos
+clase,B49-C025,B53-C029,Mapa digital nacional de abastecimiento
+clase,B49-C026,B53-C030,Diseño de una red regional resiliente
+bloque,B50,B54,"Mercados agrícolas, ventas, ferias y comercialización digital"
+clase,B50-C001,B54-C001,Formación de precios agrícolas
+clase,B50-C002,B54-C002,Oferta demanda y estacionalidad
+clase,B50-C003,B54-C003,Lectura de precios mayoristas y minoristas
+clase,B50-C004,B54-C004,Análisis de competencia y sustitutos
+clase,B50-C005,B54-C005,Segmentación de clientes
+clase,B50-C028,B54-C006,Comportamiento del consumidor de alimentos
+clase,B50-C006,B54-C007,Propuesta de valor del agricultor
+clase,B50-C007,B54-C008,Venta directa desde el predio
+clase,B50-C008,B54-C009,Ferias libres y permisos locales
+clase,B50-C009,B54-C010,Ferias campesinas y mercados de proximidad
+clase,B50-C010,B54-C011,Diseño y operación de un puesto de feria
+clase,B50-C011,B54-C012,Costos reales de traslado y venta
+clase,B50-C012,B54-C013,Negociación con compradores
+clase,B50-C013,B54-C014,Contratos de compra y agricultura por contrato
+clase,B50-C014,B54-C015,Venta a restaurantes y comercio local
+clase,B50-C029,B54-C016,Canastas y suscripciones de productores
+clase,B50-C015,B54-C017,Venta a grandes cadenas
+clase,B50-C016,B54-C018,Compras públicas y licitaciones aplicables
+clase,B50-C017,B54-C019,Canales digitales de venta
+clase,B50-C018,B54-C020,Catálogo y fotografía de productos
+clase,B50-C019,B54-C021,Pedidos y pagos electrónicos
+clase,B50-C033,B54-C022,Obligaciones legales del comercio electrónico de alimentos
+clase,B50-C020,B54-C023,Marketing territorial y marca de origen
+clase,B50-C030,B54-C024,"Sellos de origen, indicaciones geográficas y denominaciones"
+clase,B50-C021,B54-C025,Empaque comercial y comunicación
+clase,B50-C031,B54-C026,Redes sociales para pequeños productores
+clase,B50-C022,B54-C027,Servicio al cliente y posventa
+clase,B50-C032,B54-C028,Fijación de precios en venta directa
+clase,B50-C023,B54-C029,Prevención de pérdidas y manejo de sobrantes
+clase,B50-C024,B54-C030,Comparación de márgenes por canal
+clase,B50-C025,B54-C031,Análisis de demanda con datos abiertos
+clase,B50-C026,B54-C032,Modelo de negocio para comercialización directa
+clase,B50-C027,B54-C033,Estudio de canales de abastecimiento en mercados mayoristas de Santiago
+bloque,B70,B55,"Nutrición humana, alimentos y salud"
+clase,B70-C001,B55-C001,Qué es la nutrición y cómo se estudia
+clase,B70-C002,B55-C002,"Energía, calorías y balance energético"
+clase,B70-C003,B55-C003,"Carbohidratos, fibra y azúcares"
+clase,B70-C004,B55-C004,Proteínas de origen vegetal y animal
+clase,B70-C005,B55-C005,Grasas y calidad de los lípidos
+clase,B70-C006,B55-C006,Vitaminas y sus funciones
+clase,B70-C007,B55-C007,Minerales y oligoelementos
+clase,B70-C008,B55-C008,Agua e hidratación
+clase,B70-C009,B55-C009,Compuestos bioactivos y fitoquímicos de los alimentos
+clase,B70-C010,B55-C010,Densidad nutricional y alimentos de alto valor nutritivo
+clase,B70-C011,B55-C011,El mito de los superalimentos y la publicidad alimentaria
+clase,B70-C012,B55-C012,Guías alimentarias oficiales para la población chilena
+clase,B70-C013,B55-C013,Patrones alimentarios: dieta mediterránea y tradiciones locales
+clase,B70-C014,B55-C014,Alimentación a lo largo de la vida
+clase,B70-C015,B55-C015,Alimentos ultraprocesados y su clasificación
+clase,B70-C016,B55-C016,"Sal, azúcar y grasas en la dieta cotidiana"
+clase,B70-C017,B55-C017,Métodos de cocción y conservación de nutrientes
+clase,B70-C018,B55-C018,Cocción segura y temperaturas internas
+clase,B70-C019,B55-C019,Compuestos que se forman al cocinar a altas temperaturas
+clase,B70-C020,B55-C020,Granos integrales y legumbres: valor nutritivo y digestibilidad
+clase,B70-C021,B55-C021,Sobrepeso y obesidad: determinantes y prevención poblacional
+clase,B70-C022,B55-C022,Diabetes tipo 2 y alimentación: factores de riesgo
+clase,B70-C023,B55-C023,Hipertensión y enfermedad cardiovascular ligadas a la dieta
+clase,B70-C024,B55-C024,"Anemia, deficiencias y malnutrición por carencia"
+clase,B70-C025,B55-C025,Alergias e intolerancias alimentarias: reconocer y derivar
+clase,B70-C026,B55-C026,"Alcohol, bebidas azucaradas y salud"
+clase,B70-C027,B55-C027,Suplementos alimentarios: evidencia y riesgos
+clase,B70-C028,B55-C028,Desinformación nutricional y cómo evaluar afirmaciones
+clase,B70-C033,B55-C029,Publicidad de alimentos y regulación de advertencias nutricionales
+clase,B70-C029,B55-C030,Ambientes alimentarios y políticas públicas de nutrición
+clase,B70-C030,B55-C031,Dietas sostenibles: salud humana y planeta
+clase,B70-C031,B55-C032,Cuándo consultar a profesionales de nutrición y salud
+clase,B70-C032,B55-C033,Proyecto de diagnóstico alimentario familiar sin prescripción
+bloque,B51,B56,"Economía agrícola, contabilidad y dirección empresarial"
+clase,B51-C001,B56-C001,Economía agraria introductoria
+clase,B51-C002,B56-C002,Costos fijos y variables
+clase,B51-C003,B56-C003,Costo unitario por kilo y hectárea
+clase,B51-C004,B56-C004,Margen bruto por cultivo
+clase,B51-C005,B56-C005,Contribución marginal por canal
+clase,B51-C006,B56-C006,Punto de equilibrio agrícola
+clase,B51-C007,B56-C007,Flujo de caja estacional
+clase,B51-C008,B56-C008,Presupuesto de inversión
+clase,B51-C009,B56-C009,Capital de trabajo y ciclo de cobro
+clase,B51-C010,B56-C010,Contabilidad y registros de una explotación
+clase,B51-C025,B56-C011,Contabilidad simplificada para pequeños productores
+clase,B51-C011,B56-C012,Inventarios y costos de productos
+clase,B51-C012,B56-C013,Depreciación de activos agrícolas
+clase,B51-C013,B56-C014,Valor presente neto y tasa interna de retorno
+clase,B51-C014,B56-C015,Análisis de sensibilidad
+clase,B51-C015,B56-C016,Rentabilidad por recurso limitante
+clase,B51-C026,B56-C017,Economía de escala y tamaño óptimo
+clase,B51-C016,B56-C018,Estrategias de diversificación
+clase,B51-C027,B56-C019,Gestión de empresas familiares y sucesión
+clase,B51-C017,B56-C020,Compras y selección de proveedores
+clase,B51-C018,B56-C021,Indicadores productivos y financieros
+clase,B51-C019,B56-C022,Control de inventarios y mermas
+clase,B51-C020,B56-C023,Análisis de competencia territorial
+clase,B51-C021,B56-C024,Gestión de personal y operaciones
+clase,B51-C028,B56-C025,Remuneraciones y costos laborales
+clase,B51-C022,B56-C026,Tablero de control de una empresa agrícola
+clase,B51-C023,B56-C027,Plan financiero plurianual
+clase,B51-C024,B56-C028,Evaluación de reconversión productiva
+clase,B51-C029,B56-C029,Planificación estratégica de una empresa agrícola
+bloque,B52,B57,"Cooperativismo, asociatividad y emprendimiento rural"
+clase,B52-C001,B57-C001,Principios y modelos cooperativos
+clase,B52-C021,B57-C002,Historia del cooperativismo agrícola en Chile
+clase,B52-C002,B57-C003,Asociaciones de productores
+clase,B52-C003,B57-C004,Gobernanza democrática y transparencia
+clase,B52-C004,B57-C005,Acuerdos entre agricultores
+clase,B52-C005,B57-C006,Comercialización conjunta
+clase,B52-C006,B57-C007,Compras colectivas de insumos
+clase,B52-C007,B57-C008,Maquinaria compartida y servicios
+clase,B52-C008,B57-C009,Centros de acopio cooperativos
+clase,B52-C009,B57-C010,Agregación de valor asociativa
+clase,B52-C010,B57-C011,Resolución de conflictos entre socios
+clase,B52-C011,B57-C012,Formalización de emprendimientos
+clase,B52-C022,B57-C013,Empresas de economía social y comercio justo
+clase,B52-C012,B57-C014,Modelos de negocio rurales
+clase,B52-C023,B57-C015,Emprendimiento de servicios agrícolas
+clase,B52-C013,B57-C016,Validación de clientes y mercados
+clase,B52-C014,B57-C017,Prototipos de productos alimentarios
+clase,B52-C024,B57-C018,Agroturismo y turismo rural
+clase,B52-C015,B57-C019,Plan operativo de una cooperativa
+clase,B52-C016,B57-C020,Gestión de recursos comunitarios
+clase,B52-C017,B57-C021,Financiamiento y alianzas locales
+clase,B52-C025,B57-C022,Educación cooperativa y formación de dirigentes
+clase,B52-C018,B57-C023,Inclusión de mujeres y jóvenes rurales
+clase,B52-C019,B57-C024,Indicadores de economía asociativa
+clase,B52-C020,B57-C025,Proyecto de emprendimiento de productores
+bloque,B53,B58,"Financiamiento agrícola, seguros y gestión del riesgo económico"
+clase,B53-C001,B58-C001,Riesgos productivos y comerciales
+clase,B53-C002,B58-C002,Riesgo de liquidez estacional
+clase,B53-C003,B58-C003,Evaluación crediticia de proyectos
+clase,B53-C004,B58-C004,Créditos de corto y largo plazo
+clase,B53-C021,B58-C005,Educación financiera para productores
+clase,B53-C005,B58-C006,Leasing y adquisición de maquinaria
+clase,B53-C006,B58-C007,Factoring y cobro de ventas
+clase,B53-C007,B58-C008,Garantías y condiciones financieras
+clase,B53-C008,B58-C009,Fondos públicos y concursables
+clase,B53-C009,B58-C010,Instrumentos de apoyo a pequeña agricultura
+clase,B53-C010,B58-C011,Microfinanzas rurales
+clase,B53-C022,B58-C012,Mercados de futuros y coberturas de precios
+clase,B53-C011,B58-C013,Seguros agrícolas tradicionales
+clase,B53-C012,B58-C014,Seguros climáticos y paramétricos
+clase,B53-C013,B58-C015,Condiciones y exclusiones contractuales
+clase,B53-C014,B58-C016,Gestión de siniestros y documentación
+clase,B53-C024,B58-C017,Reclamaciones e indemnizaciones por daños causados por terceros
+clase,B53-C023,B58-C018,"Morosidad, renegociación y salida de crisis financieras"
+clase,B53-C015,B58-C019,Análisis de sensibilidad de endeudamiento
+clase,B53-C016,B58-C020,Diversificación de clientes y cultivos
+clase,B53-C017,B58-C021,Reservas de capital y contingencias
+clase,B53-C018,B58-C022,Riesgo de tipos de cambio
+clase,B53-C019,B58-C023,Presupuesto de crisis productiva
+clase,B53-C020,B58-C024,Simulación de estrés financiero agrícola
+bloque,B71,B59,Marco jurídico del sistema agroalimentario por etapas
+clase,B71-C001,B59-C001,Cómo leer una norma chilena: jerarquía y texto consolidado
+clase,B71-C002,B59-C002,"Constitución, leyes, reglamentos, resoluciones y ordenanzas en el agro"
+clase,B71-C003,B59-C003,Organismos fiscalizadores a lo largo de la cadena alimentaria
+clase,B71-C004,B59-C004,Ruta legal para empezar a producir y vender
+clase,B71-C005,B59-C005,"Fertilizantes, enmiendas y bioinsumos: régimen legal"
+clase,B71-C006,B59-C006,Obligaciones ambientales cotidianas del predio
+clase,B71-C007,B59-C007,Autorizaciones sanitarias según escala: de la cocina a la planta
+clase,B71-C008,B59-C008,Transporte de alimentos y productos agrícolas: requisitos aplicables
+clase,B71-C009,B59-C009,Protección de los derechos del consumidor en alimentos
+clase,B71-C010,B59-C010,Libre competencia y prácticas abusivas en cadenas alimentarias
+clase,B71-C011,B59-C011,Plazos de pago a proveedores y relaciones comerciales justas
+clase,B71-C012,B59-C012,"Residuos, envases y responsabilidad extendida del productor"
+clase,B71-C013,B59-C013,"Propiedad intelectual en el agro: variedades, marcas y denominaciones"
+clase,B71-C014,B59-C014,"Derecho de emergencia: declaraciones, alertas sanitarias y facultades extraordinarias"
+clase,B71-C015,B59-C015,Delitos ambientales y sanciones por contaminación
+clase,B71-C016,B59-C016,Denuncias ambientales y sanitarias: cómo y ante quién
+clase,B71-C017,B59-C017,Acceso a información pública y transparencia
+clase,B71-C018,B59-C018,Participación ciudadana en decisiones ambientales y territoriales
+clase,B71-C019,B59-C019,"Procedimientos administrativos, plazos y recursos ante la autoridad"
+clase,B71-C020,B59-C020,Tribunales ambientales y acciones judiciales colectivas
+clase,B71-C021,B59-C021,Caso río Mapocho 2026: análisis jurídico por etapas
+clase,B71-C022,B59-C022,Proyecto: mapa legal de una cadena agroalimentaria local
+bloque,B54,B60,"Derecho agrario, aguas, ordenamiento territorial y ambiente"
+clase,B54-C001,B60-C001,Fuentes del derecho agrario chileno
+clase,B54-C002,B60-C002,Propiedad rural y títulos
+clase,B54-C024,B60-C003,Sucesiones y herencia de predios
+clase,B54-C003,B60-C004,Arrendamiento de predios
+clase,B54-C004,B60-C005,Contratos de explotación agrícola
+clase,B54-C025,B60-C006,Medierías y aparcerías
+clase,B54-C005,B60-C007,Servidumbres agrícolas y de paso
+clase,B54-C006,B60-C008,Subdivisión de predios rústicos y restricciones
+clase,B54-C007,B60-C009,Uso de suelo y permisos pertinentes
+clase,B54-C008,B60-C010,Código de Aguas y reformas vigentes
+clase,B54-C009,B60-C011,Derechos de aprovechamiento y registros
+clase,B54-C010,B60-C012,Marco jurídico y responsabilidades de organizaciones de aguas
+clase,B54-C011,B60-C013,Fiscalización hídrica y procedimientos
+clase,B54-C030,B60-C014,Facultades de la DGA en emergencias y suspensión de entregas de agua
+clase,B54-C012,B60-C015,Autorizaciones de obras hídricas
+clase,B54-C013,B60-C016,Normas de calidad de agua según uso
+clase,B54-C014,B60-C017,Evaluación ambiental de proyectos agrícolas
+clase,B54-C015,B60-C018,Responsabilidad por daño ambiental
+clase,B54-C031,B60-C019,Responsabilidad de empresas por contaminación de aguas de riego
+clase,B54-C016,B60-C020,Protección de humedales y ecosistemas
+clase,B54-C017,B60-C021,Regulación de residuos y descargas
+clase,B54-C026,B60-C022,Normativa forestal y bosque nativo
+clase,B54-C018,B60-C023,Patrimonio natural y especies protegidas
+clase,B54-C027,B60-C024,Regulación de quemas y uso del fuego
+clase,B54-C019,B60-C025,Derechos y participación de comunidades indígenas
+clase,B54-C028,B60-C026,"Ley indígena, tierras y aguas indígenas"
+clase,B54-C020,B60-C027,Mecanismos de solución de conflictos agrarios
+clase,B54-C029,B60-C028,Acceso a la justicia y defensa de pequeños agricultores
+clase,B54-C021,B60-C029,Documentación para asesoría jurídica
+clase,B54-C022,B60-C030,Interpretación de jurisprudencia y dictámenes
+clase,B54-C023,B60-C031,Auditoría normativa de un predio
+bloque,B55,B61,"Legislación laboral, tributaria, sanitaria y seguridad agrícola"
+clase,B55-C001,B61-C001,Contratación de trabajadores agrícolas
+clase,B55-C002,B61-C002,Trabajo de temporada y jornadas
+clase,B55-C003,B61-C003,Registro de asistencia y remuneraciones
+clase,B55-C004,B61-C004,Prevención de riesgos laborales
+clase,B55-C005,B61-C005,Ergonomía y exposición al calor
+clase,B55-C006,B61-C006,Protección ante maquinaria y electricidad
+clase,B55-C022,B61-C007,Bienestar e higiene en campamentos y faenas
+clase,B55-C007,B61-C008,Manejo seguro de sustancias autorizadas
+clase,B55-C008,B61-C009,Capacitación y obligaciones del empleador
+clase,B55-C009,B61-C010,Derechos y protección de trabajadores migrantes
+clase,B55-C010,B61-C011,Prohibición de trabajo infantil y actividades escolares seguras
+clase,B55-C011,B61-C012,"Acoso, discriminación y convivencia laboral"
+clase,B55-C012,B61-C013,Seguridad social y accidentes del trabajo
+clase,B55-C013,B61-C014,Formalización y obligaciones tributarias
+clase,B55-C014,B61-C015,Documentos tributarios y facturación
+clase,B55-C023,B61-C016,Regímenes tributarios aplicables a la agricultura
+clase,B55-C015,B61-C017,Patentes y permisos municipales
+clase,B55-C016,B61-C018,Reglamento sanitario de alimentos y autorizaciones
+clase,B55-C024,B61-C019,Resolución sanitaria de salas de proceso
+clase,B55-C017,B61-C020,Registro y uso legal de plaguicidas
+clase,B55-C018,B61-C021,Fiscalización y atribuciones del SAG
+clase,B55-C025,B61-C022,Normativa de bienestar animal
+clase,B55-C019,B61-C023,Normas de etiquetado de alimentos
+clase,B55-C020,B61-C024,Permisos para ferias y comercio
+clase,B55-C021,B61-C025,Matriz de cumplimiento y actualización legal
+bloque,B56,B62,Comercio internacional y exportación agroalimentaria
+clase,B56-C001,B62-C001,Mercados internacionales de alimentos
+clase,B56-C002,B62-C002,Exportaciones agrícolas chilenas
+clase,B56-C022,B62-C003,Importaciones agroalimentarias y dependencia
+clase,B56-C003,B62-C004,Requisitos de acceso por país y producto
+clase,B56-C004,B62-C005,Acuerdos comerciales y preferencias
+clase,B56-C005,B62-C006,Clasificación arancelaria
+clase,B56-C006,B62-C007,Documentación de exportación
+clase,B56-C007,B62-C008,Certificados fitosanitarios
+clase,B56-C008,B62-C009,Protocolos y tratamientos oficiales
+clase,B56-C009,B62-C010,Requisitos de origen
+clase,B56-C010,B62-C011,Incoterms y distribución de riesgos
+clase,B56-C011,B62-C012,Gestión aduanera y agentes
+clase,B56-C023,B62-C013,Promoción de exportaciones e instituciones de apoyo
+clase,B56-C012,B62-C014,Envases y calidad de exportación
+clase,B56-C013,B62-C015,Cadena marítima y aérea de frío
+clase,B56-C014,B62-C016,Contratos internacionales
+clase,B56-C015,B62-C017,Medios de pago y riesgo comercial
+clase,B56-C016,B62-C018,Seguros de transporte y carga
+clase,B56-C017,B62-C019,Monitoreo de residuos según destino
+clase,B56-C018,B62-C020,Rechazos y alertas del mercado importador
+clase,B56-C019,B62-C021,Diversificación de mercados
+clase,B56-C024,B62-C022,Inteligencia de mercados internacionales
+clase,B56-C020,B62-C023,Comercio justo y sostenibilidad
+clase,B56-C021,B62-C024,Simulación de una operación exportadora
+bloque,B57,B63,"Emergencias agroalimentarias, continuidad operativa y resiliencia"
+clase,B57-C001,B63-C001,Análisis de amenazas agrícolas
+clase,B57-C002,B63-C002,Mapa de vulnerabilidad predial
+clase,B57-C003,B63-C003,Sequía y restricciones de agua
+clase,B57-C004,B63-C004,Contaminación accidental de fuentes de riego
+clase,B57-C029,B63-C005,Caso río Mapocho 2026: respuesta institucional y continuidad productiva
+clase,B57-C005,B63-C006,Inundaciones y anegamiento
+clase,B57-C006,B63-C007,Heladas y granizos extremos
+clase,B57-C007,B63-C008,Incendios rurales y recuperación
+clase,B57-C023,B63-C009,Prevención de incendios en la interfaz rural urbana
+clase,B57-C008,B63-C010,Plagas emergentes y coordinación oficial
+clase,B57-C024,B63-C011,Emergencias zoosanitarias y bioseguridad
+clase,B57-C009,B63-C012,Interrupción de energía y bombeo
+clase,B57-C010,B63-C013,Fallas de cadena de frío
+clase,B57-C011,B63-C014,Bloqueos de transporte y rutas alternativas
+clase,B57-C025,B63-C015,"Terremotos, tsunamis y aluviones en zonas agrícolas"
+clase,B57-C012,B63-C016,Escasez de insumos y repuestos
+clase,B57-C013,B63-C017,Crisis de precios agrícolas
+clase,B57-C026,B63-C018,Pandemias y continuidad del abastecimiento
+clase,B57-C014,B63-C019,Fichas oficiales de afectación
+clase,B57-C015,B63-C020,Evaluación económica de daños
+clase,B57-C016,B63-C021,Priorización de abastecimiento alimentario
+clase,B57-C017,B63-C022,Planes de continuidad de operaciones
+clase,B57-C027,B63-C023,Planes familiares y comunitarios de emergencia rural
+clase,B57-C018,B63-C024,Comunicación de crisis y confianza pública
+clase,B57-C019,B63-C025,Coordinación interinstitucional
+clase,B57-C030,B63-C026,Marco legal de la gestión de emergencias y desastres en Chile
+clase,B57-C028,B63-C027,Ayuda humanitaria y reactivación de agricultores afectados
+clase,B57-C020,B63-C028,Simulación de crisis hídrica territorial
+clase,B57-C021,B63-C029,Recuperación productiva por etapas
+clase,B57-C022,B63-C030,Lecciones aprendidas y auditoría poscrisis
+bloque,B58,B64,"Gestión ambiental, economía circular y recursos naturales"
+clase,B58-C001,B64-C001,Inventario de impactos ambientales agrícolas
+clase,B58-C002,B64-C002,Eficiencia de recursos y materiales
+clase,B58-C003,B64-C003,Manejo de residuos vegetales
+clase,B58-C004,B64-C004,Gestión de residuos peligrosos con operadores autorizados
+clase,B58-C005,B64-C005,Recuperación de envases agrícolas
+clase,B58-C022,B64-C006,Plásticos agrícolas y su recuperación
+clase,B58-C006,B64-C007,Reducción de desperdicio alimentario
+clase,B58-C007,B64-C008,Donación y redistribución segura
+clase,B58-C008,B64-C009,Compostaje industrial y digestión anaerobia
+clase,B58-C009,B64-C010,Aprovechamiento de subproductos
+clase,B58-C010,B64-C011,Uso de aguas tratadas bajo autorización
+clase,B58-C011,B64-C012,Gestión de emisiones de gases
+clase,B58-C023,B64-C013,"Calidad del aire, quemas y material particulado"
+clase,B58-C012,B64-C014,Inventarios de huella de carbono
+clase,B58-C013,B64-C015,Huella hídrica de cadenas
+clase,B58-C014,B64-C016,Manejo de nutrientes y eutrofización
+clase,B58-C015,B64-C017,Protección de cuerpos de agua
+clase,B58-C016,B64-C018,Conservación de bosques y suelos
+clase,B58-C024,B64-C019,"Ruido, olores y convivencia con vecinos"
+clase,B58-C017,B64-C020,Restauración ecológica productiva
+clase,B58-C018,B64-C021,Certificaciones de sostenibilidad
+clase,B58-C019,B64-C022,Economía circular para agroindustrias
+clase,B58-C020,B64-C023,Indicadores ambientales verificables
+clase,B58-C025,B64-C024,Reportes de sostenibilidad y verificación
+clase,B58-C021,B64-C025,Plan de gestión ambiental de un predio
+bloque,B59,B65,"Desarrollo rural, inclusión y seguridad alimentaria"
+clase,B59-C001,B65-C001,Sociología rural y comunidades
+clase,B59-C002,B65-C002,Desigualdades territoriales y acceso a servicios
+clase,B59-C003,B65-C003,Agricultura familiar y medios de vida
+clase,B59-C004,B65-C004,Recambio generacional rural
+clase,B59-C005,B65-C005,Mujeres en sistemas agroalimentarios
+clase,B59-C006,B65-C006,Pueblos originarios y saberes agrícolas
+clase,B59-C007,B65-C007,Respeto y documentación de conocimientos locales
+clase,B59-C008,B65-C008,Culturas alimentarias regionales
+clase,B59-C009,B65-C009,Acceso físico y económico a alimentos
+clase,B59-C010,B65-C010,Medición de inseguridad alimentaria
+clase,B59-C011,B65-C011,Desiertos alimentarios urbanos y rurales
+clase,B59-C012,B65-C012,Agricultura como actividad comunitaria
+clase,B59-C021,B65-C013,Migración y agricultura
+clase,B59-C013,B65-C014,Redes de abastecimiento para familias vulnerables
+clase,B59-C024,B65-C015,Derecho humano al agua y comunidades rurales afectadas
+clase,B59-C014,B65-C016,Huertos para autonomía alimentaria
+clase,B59-C022,B65-C017,Bienestar y salud de comunidades rurales
+clase,B59-C015,B65-C018,Compras públicas locales y alimentación institucional
+clase,B59-C016,B65-C019,Educación alimentaria sin prescripciones clínicas
+clase,B59-C017,B65-C020,Participación social en proyectos rurales
+clase,B59-C023,B65-C021,Liderazgo y organización comunitaria
+clase,B59-C018,B65-C022,Planificación de iniciativas inclusivas
+clase,B59-C019,B65-C023,Evaluación social de proyectos
+clase,B59-C020,B65-C024,Diseño de una estrategia comunal de acceso alimentario
+bloque,B60,B67,"Institucionalidad, políticas públicas y servicios del agro chileno"
+clase,B60-C001,B67-C001,Ministerio de Agricultura y estructura sectorial
+clase,B60-C002,B67-C002,ODEPA y análisis de mercados
+clase,B60-C003,B67-C003,SAG y protección fitozoosanitaria
+clase,B60-C004,B67-C004,INDAP y agricultura familiar campesina
+clase,B60-C005,B67-C005,INIA e investigación agronómica
+clase,B60-C006,B67-C006,FIA e innovación aplicada
+clase,B60-C007,B67-C007,Comisión Nacional de Riego y programas
+clase,B60-C008,B67-C008,DGA y gobernanza del agua
+clase,B60-C009,B67-C009,CIREN y recursos naturales
+clase,B60-C010,B67-C010,CONAF y gestión forestal
+clase,B60-C011,B67-C011,Agroseguros y coordinación de riesgos
+clase,B60-C023,B67-C012,INFOR e investigación forestal
+clase,B60-C012,B67-C013,Autoridades sanitarias y seguridad alimentaria
+clase,B60-C027,B67-C014,Superintendencia del Medio Ambiente y fiscalización ambiental
+clase,B60-C013,B67-C015,Gobiernos regionales y municipios
+clase,B60-C024,B67-C016,Sistema de incentivos para la sustentabilidad agroambiental de suelos
+clase,B60-C014,B67-C017,PRODESAL y extensión territorial
+clase,B60-C015,B67-C018,Instituciones de educación e investigación
+clase,B60-C016,B67-C019,Datos abiertos y registros públicos
+clase,B60-C025,B67-C020,Censo agropecuario y estadísticas oficiales
+clase,B60-C017,B67-C021,Tramitación y seguimiento de instrumentos
+clase,B60-C018,B67-C022,Políticas de adaptación climática
+clase,B60-C019,B67-C023,Estrategias nacionales de seguridad alimentaria
+clase,B60-C020,B67-C024,Comparación internacional de políticas agrícolas
+clase,B60-C026,B67-C025,"Organismos internacionales: FAO, IICA y cooperación"
+clase,B60-C021,B67-C026,Evaluación de políticas e indicadores
+clase,B60-C022,B67-C027,Diseño de diagnóstico institucional territorial
+bloque,B61,B68,"Investigación agronómica, metodología y experimentación"
+clase,B61-C001,B68-C001,Formulación de preguntas de investigación
+clase,B61-C002,B68-C002,Revisión bibliográfica científica
+clase,B61-C021,B68-C003,Búsqueda en bases de datos científicas
+clase,B61-C003,B68-C004,Hipótesis y variables
+clase,B61-C004,B68-C005,Protocolo experimental reproducible
+clase,B61-C005,B68-C006,Diseño de ensayos de laboratorio
+clase,B61-C006,B68-C007,Diseño de ensayos de campo
+clase,B61-C007,B68-C008,Ensayos multilocales y multitemporada
+clase,B61-C008,B68-C009,Muestreo de suelo y plantas para investigación
+clase,B61-C009,B68-C010,Calidad de datos y control de sesgos
+clase,B61-C010,B68-C011,Análisis estadístico reproducible en Python o R
+clase,B61-C022,B68-C012,Análisis de datos espaciales en investigación
+clase,B61-C011,B68-C013,Inferencia causal y limitaciones
+clase,B61-C012,B68-C014,Evaluación de adopción de tecnologías
+clase,B61-C013,B68-C015,Investigación participativa con agricultores
+clase,B61-C014,B68-C016,Ética de investigación y consentimiento
+clase,B61-C015,B68-C017,Gestión de datasets y licencias
+clase,B61-C016,B68-C018,Comunicación científica y reportes técnicos
+clase,B61-C023,B68-C019,Publicación científica y revisión por pares
+clase,B61-C017,B68-C020,Interpretación crítica de resultados
+clase,B61-C018,B68-C021,Metaanálisis y síntesis de evidencia
+clase,B61-C024,B68-C022,Ciencia abierta y datos FAIR
+clase,B61-C019,B68-C023,Ensayos de validación y transferencia
+clase,B61-C020,B68-C024,Proyecto de investigación agronómica
+bloque,B62,B69,"Profesiones agrarias, ingeniería agronómica y extensión técnica"
+clase,B62-C001,B69-C001,Competencias del ingeniero agrónomo
+clase,B62-C002,B69-C002,Alcance del técnico agrícola
+clase,B62-C003,B69-C003,Perfiles de ingeniería agrícola y mecanización
+clase,B62-C004,B69-C004,Especialistas en suelo y riego
+clase,B62-C005,B69-C005,Especialistas en fitopatología y entomología
+clase,B62-C006,B69-C006,Profesionales de genética y mejoramiento
+clase,B62-C007,B69-C007,Operadores de maquinaria y supervisores
+clase,B62-C008,B69-C008,Especialistas en inocuidad y alimentos
+clase,B62-C009,B69-C009,Perfiles de logística y comercialización
+clase,B62-C010,B69-C010,Científicos de datos y AgTech
+clase,B62-C011,B69-C011,Especialistas en robótica agrícola
+clase,B62-C012,B69-C012,Asesores de gestión predial
+clase,B62-C013,B69-C013,Extensionistas y facilitadores rurales
+clase,B62-C022,B69-C014,Comunicación técnica con productores
+clase,B62-C014,B69-C015,Relatores de agricultura escolar
+clase,B62-C015,B69-C016,Emprendedores de huertos y viveros
+clase,B62-C016,B69-C017,Auditores y certificadores según habilitación
+clase,B62-C017,B69-C018,Coordinadores de programas públicos
+clase,B62-C023,B69-C019,Docencia agrícola en liceos técnico-profesionales
+clase,B62-C018,B69-C020,Metodología de asesoría en terreno
+clase,B62-C019,B69-C021,Elaboración de informes agronómicos
+clase,B62-C020,B69-C022,Gestión de límites profesionales y derivaciones
+clase,B62-C026,B69-C023,Responsabilidad profesional y ejercicio legal de la agronomía
+clase,B62-C024,B69-C024,Ética profesional y conflictos de interés
+clase,B62-C021,B69-C025,Portafolio profesional y rutas de especialización
+clase,B62-C025,B69-C026,Formación continua y certificación de competencias laborales
+bloque,B63,B70,"Innovación, transferencia tecnológica y transformación digital rural"
+clase,B63-C001,B70-C001,Diagnóstico de madurez tecnológica
+clase,B63-C002,B70-C002,Identificación de problemas productivos
+clase,B63-C003,B70-C003,Diseño centrado en agricultores
+clase,B63-C004,B70-C004,Prototipado de bajo costo
+clase,B63-C005,B70-C005,Validación en parcelas demostrativas
+clase,B63-C006,B70-C006,Pruebas piloto y escalamiento gradual
+clase,B63-C007,B70-C007,Tecnologías apropiadas para baja conectividad
+clase,B63-C020,B70-C008,Conectividad y alfabetización digital rural
+clase,B63-C008,B70-C009,Selección de proveedores AgTech
+clase,B63-C009,B70-C010,Interoperabilidad y evitar dependencia tecnológica
+clase,B63-C010,B70-C011,Adopción y cambio organizacional
+clase,B63-C011,B70-C012,Capacitación y soporte a usuarios
+clase,B63-C012,B70-C013,Propiedad intelectual y licencias de innovación
+clase,B63-C013,B70-C014,Transferencia de resultados científicos
+clase,B63-C014,B70-C015,Modelos de emprendimiento AgTech
+clase,B63-C021,B70-C016,Financiamiento de la innovación y capital de riesgo
+clase,B63-C015,B70-C017,Alianzas universidad empresa y territorio
+clase,B63-C016,B70-C018,Evaluación del impacto de innovación
+clase,B63-C022,B70-C019,Vigilancia tecnológica
+clase,B63-C017,B70-C020,Diseño de servicios digitales para productores
+clase,B63-C018,B70-C021,Plan de transformación de una cooperativa
+clase,B63-C019,B70-C022,Estrategia de innovación regional
+clase,B63-C023,B70-C023,Laboratorios vivos y redes de innovación
+bloque,B64,B71,"Laboratorios, proyectos integradores y portafolios finales"
+clase,B64-C001,B71-C001,Huerto didáctico para educación básica
+clase,B64-C002,B71-C002,Huerto de autoconsumo anual para familia
+clase,B64-C003,B71-C003,Huerto urbano accesible
+clase,B64-C024,B71-C004,Huerto comunitario con gobernanza y presupuesto
+clase,B64-C004,B71-C005,Diagnóstico integral de suelo y cultivo
+clase,B64-C005,B71-C006,Plan de riego tecnificado con presupuesto
+clase,B64-C006,B71-C007,Sistema de alerta de calidad de agua
+clase,B64-C007,B71-C008,Proyecto de cultivo extensivo con rotaciones
+clase,B64-C008,B71-C009,Plan de manejo de huerto frutal
+clase,B64-C025,B71-C010,Plan de manejo de un viñedo
+clase,B64-C009,B71-C011,Proyecto de producción hortícola comercial
+clase,B64-C010,B71-C012,Plan de sanidad vegetal integrada
+clase,B64-C011,B71-C013,Sistema de mantenimiento de maquinaria
+clase,B64-C026,B71-C014,Plan ganadero integrado con bienestar animal
+clase,B64-C012,B71-C015,Estación agrícola IoT con datos trazables
+clase,B64-C013,B71-C016,Mapa de rendimiento y prescripciones
+clase,B64-C014,B71-C017,Robot agrícola simulado
+clase,B64-C015,B71-C018,Asistente de IA con fuentes verificadas
+clase,B64-C016,B71-C019,Plataforma de trazabilidad de alimentos
+clase,B64-C017,B71-C020,Red de abastecimiento para una comuna
+clase,B64-C027,B71-C021,Emprendimiento agroindustrial rural
+clase,B64-C018,B71-C022,Modelo comercial de feria campesina
+clase,B64-C019,B71-C023,Plan de continuidad por crisis hídrica
+clase,B64-C028,B71-C024,Plan de acción ante incendio rural
+clase,B64-C020,B71-C025,Evaluación ambiental y económica de un predio
+clase,B64-C021,B71-C026,Investigación aplicada con ensayo reproducible
+clase,B64-C022,B71-C027,Estrategia agroalimentaria regional
+clase,B64-C023,B71-C028,Defensa de portafolio por ruta de especialización

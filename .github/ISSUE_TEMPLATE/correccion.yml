@@ -6,7 +6,7 @@ body:
     id: ubicacion
     attributes:
       label: Ubicación
-      description: Archivo e ID estable si aplica (p. ej. curriculo/bloques/B17.md, B17-C004).
+      description: Archivo e ID estable si aplica (p. ej. curriculo/bloques/B19.md, B19-C004).
     validations:
       required: true
   - type: textarea

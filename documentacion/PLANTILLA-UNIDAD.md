@@ -1,6 +1,6 @@
 # Plantilla de clase o introducción (no es contenido redactado)
 
-Metadatos obligatorios: ID estable, orden local, bloque, título, tipo de unidad, estado, fecha de revisión, autores o revisores reales, público, nivel, duración estimada, competencias y dependencias verificadas.
+Metadatos obligatorios: ID (`Bxx-Cnnn`, consecutivo), bloque, título, tipo de unidad, estado, fecha de revisión, autores o revisores reales, público, nivel, duración estimada, competencias y dependencias verificadas.
 
 ## Objetivos
 Definir resultados observables.
@@ -31,4 +31,4 @@ Riesgos, normativa, nivel de competencia y casos en que debe intervenir un profe
 Referencias verificadas, fecha, jurisdicción y licencias.
 
 ## Navegación
-Enlaces locales y referencias permanentes a unidades existentes.
+Enlaces locales y referencias a unidades existentes por su ID vigente.

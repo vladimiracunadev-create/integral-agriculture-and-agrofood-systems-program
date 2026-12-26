@@ -1,6 +1,6 @@
 # Prompt maestro integral — Programa de Agricultura, Ingeniería Agronómica y Sistemas Agroalimentarios
 
-> **Nota de alcance (25-12-2026):** por decisión del titular, las 1.500 clases y 64 bloques de la edición inicial son una referencia de partida, no un techo. Las ampliaciones [A01, A02 y A03](curriculo/ampliaciones/README.md) llevaron la malla a 71 bloques y 2.044 clases (incluidos B70, nutrición humana, y B71, marco jurídico por etapas) sin alterar ningún ID previo. La versión se mantiene en 0.1.0 hasta que el titular apruebe los contenidos; las cifras de este encargo se leen según el catálogo vigente.
+> **Nota de alcance (25-12-2026):** por decisión del titular, las 1.500 clases y 64 bloques de la edición inicial son una referencia de partida, no un techo. Las ampliaciones [A01, A02 y A03](curriculo/ampliaciones/README.md) llevaron la malla a 71 bloques y 2.044 clases (incluidos B55, nutrición humana, y B59, marco jurídico por etapas) sin alterar ningún ID previo. La versión se mantiene en 0.1.0 hasta que el titular apruebe los contenidos; las cifras de este encargo se leen según el catálogo vigente.
 
 ## Rol y objetivo
 
@@ -52,7 +52,7 @@ Cada bloque tendrá navegación local, competencias, introducción, mapa concept
 
 ## Estructura mínima por clase
 
-1. Identidad, público, nivel, competencias, resultados observables, prerrequisitos por IDs estables.
+1. Identidad, público, nivel, competencias, resultados observables, prerrequisitos por ID vigente.
 2. Introducción y problema real con pertinencia territorial.
 3. Definiciones sencillas y formales, fundamentos, relaciones entre conceptos.
 4. Desarrollo escalonado: inicial, intermedio y avanzado cuando proceda; evitar material avanzado innecesario para la ruta infantil.
@@ -62,7 +62,7 @@ Cada bloque tendrá navegación local, competencias, introducción, mapa concept
 8. Fórmulas (cuando corresponda) con definición de símbolos, unidades, supuestos, interpretación, ejemplo simple y complejo. Código comentado y probado en proyectos digitales.
 9. Evaluación diagnóstica y formativa, preguntas graduales, soluciones explicadas y rúbrica. Para niños: aprendizaje por observación, experimentos y juego.
 10. Errores frecuentes, seguridad, limitaciones, cumplimiento, ética y cuándo consultar profesional competente.
-11. Glosario de términos, referencias cruzadas estables, bibliografía primaria y científica verificada y navegación.
+11. Glosario de términos, referencias cruzadas actualizadas, bibliografía primaria y científica verificada y navegación.
 12. En proyectos: entregables, criterios de aceptación, costo estimado documentado, riesgos, mantenibilidad y evaluación de impacto. No inventar resultados ni precios.
 
 ## Rutas y roles

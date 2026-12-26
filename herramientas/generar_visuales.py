@@ -55,11 +55,11 @@ FAMILIAS = [
 ]
 # Recorrido del alimento: etapa → bloques del catálogo (los bloques nuevos se ubican en su etapa).
 CADENA = [
-    ('Aprender', 'y acceder', [1, 2, 3, 67, 68]), ('Comprender', 'la ciencia', list(range(4, 12))),
-    ('Cuidar suelo,', 'agua y clima', list(range(12, 21))), ('Producir', 'y manejar', list(range(21, 35)) + [65, 69]),
-    ('Tecnificar', 'e innovar', list(range(35, 46))), ('Transformar', 'y nutrir', [46, 47, 48, 70]),
-    ('Distribuir', 'y vender', [49, 50]), ('Gestionar', 'y regular', list(range(51, 57)) + [71]),
-    ('Proteger', 'y proyectar', list(range(57, 65)) + [66]),
+    ('Aprender', 'y acceder', list(range(1, 6))), ('Comprender', 'la ciencia', list(range(6, 14))),
+    ('Cuidar suelo,', 'agua y clima', list(range(14, 23))), ('Producir', 'y manejar', list(range(23, 39))),
+    ('Tecnificar', 'e innovar', list(range(39, 50))), ('Transformar', 'y asegurar', [50, 51, 52]),
+    ('Distribuir,', 'vender y nutrir', [53, 54, 55]), ('Gestionar', 'y regular', list(range(56, 63))),
+    ('Proteger', 'y proyectar', list(range(63, 72))),
 ]
 
 
@@ -298,7 +298,7 @@ def arquitectura(d):
     # Flujo vertical en cuatro pasos: cada caja tiene el ancho completo para su texto.
     w = 960
     pasos = [('1. Fuente', 'temario-base.txt + ampliaciones Axx', 'Malla inicial y cambios justificados', '#78716c'),
-             ('2. Verdad', 'curriculo/catalogo.json', 'IDs Bxx-Cnnn permanentes', '#15803d'),
+             ('2. Verdad', 'curriculo/catalogo.json', 'Numeración consecutiva Bxx-Cnnn', '#15803d'),
              ('3. Derivados', 'Malla, índices, CSV, README y SVG', 'construir_derivados.py y generar_visuales.py', '#0f766e'),
              ('4. Control', 'Validación en CI', 'Falla si algo no coincide con el catálogo', '#c2410c')]
     caja, sep = 74, 30

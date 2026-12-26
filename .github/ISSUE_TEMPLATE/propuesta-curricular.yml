@@ -27,7 +27,7 @@ body:
     attributes:
       label: Compromisos
       options:
-        - label: No cambia IDs ya publicados (la clase nueva usa el siguiente ID libre del bloque).
+        - label: Indico dónde va la clase o el bloque; la renumeración consecutiva la hace la herramienta.
           required: true
         - label: No es relleno para alcanzar una cifra.
           required: true

@@ -2,10 +2,13 @@
 """Aplica una ampliación curricular registrada (curriculo/ampliaciones/Axx-*.json) al catálogo.
 
 Reglas que hace cumplir (AGENTS.md, reglas 2, 5 y 6):
-  - Ningún ID existente cambia ni se elimina.
-  - Cada clase nueva recibe el siguiente ID libre de su bloque (Bxx-Cnnn).
-  - Solo se recalcula el orden local; los bloques nuevos toman el siguiente número libre.
+  - Cada clase nueva se inserta tras su ancla; cada bloque nuevo, tras el bloque indicado en
+    "despues_de" (o al final de su área si no se indica).
+  - Luego se renumera todo de forma consecutiva (B01.., Bxx-C001..) y la equivalencia
+    anterior → nueva se guarda en curriculo/migraciones/Mnn-<ampliación>.csv.
+  - Ninguna clase se elimina ni cambia de título; los títulos repetidos se rechazan.
   - Una ampliación se aplica una sola vez (queda anotada en catalogo['ampliaciones']).
+  - Los IDs del archivo de ampliación se escriben en la numeración vigente al aplicarlo.
 
 Uso:
     python herramientas/aplicar_ampliacion.py curriculo/ampliaciones/A01-auditoria-2026-12-25.json
@@ -14,6 +17,9 @@ Uso:
 import json
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from renumeracion import renumerar, escribir_migracion, siguiente_migracion  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOGO = ROOT / 'curriculo' / 'catalogo.json'
@@ -39,6 +45,7 @@ def aplicar(cat, amp):
             c.setdefault('origen', 'base')
     por_id = {b['id']: b for b in cat['bloques']}
     titulos = {c['titulo'].casefold() for b in cat['bloques'] for c in b['clases']}
+    provisionales = set()  # IDs de clases nuevas: no existían antes, no van a la migración
 
     for bid, cambio in amp.get('bloques', {}).items():
         b = por_id[bid]
@@ -57,6 +64,7 @@ def aplicar(cat, amp):
                 raise SystemExit(f'Título repetido: {titulo}')
             titulos.add(titulo.casefold())
             c = nueva_clase(bid, siguiente, titulo, aid)
+            provisionales.add(c['id'])
             siguiente += 1
             ref = ultimo_por_ancla.get(ancla)
             if ref is not None:
@@ -73,10 +81,7 @@ def aplicar(cat, amp):
         b['clases'] = lista
 
     for nb in amp.get('bloques_nuevos', []):
-        bid = nb['id']
-        esperado = f"B{len(cat['bloques']) + 1:02}"
-        if bid in por_id or bid != esperado:
-            raise SystemExit(f'Bloque nuevo {bid} inválido; el siguiente libre es {esperado}.')
+        bid = f"NUEVO-{aid}-{len(cat['bloques']) + 1}"  # provisional: se renumera al final
         clases = []
         for n, titulo in enumerate(nb['clases'], 1):
             if titulo.casefold() in titulos:
@@ -85,13 +90,20 @@ def aplicar(cat, amp):
             c = nueva_clase(bid, n, titulo, aid)
             c['orden'] = n
             clases.append(c)
-        b = dict(id=bid, orden=len(cat['bloques']) + 1, titulo=nb['titulo'], area=nb['area'],
-                 introduccion=f'contenido/{bid}/INTRODUCCION.md', estado_introduccion='planificada',
+        b = dict(id=bid, orden=0, titulo=nb['titulo'], area=nb['area'],
+                 introduccion='', estado_introduccion='planificada',
                  minimo_palabras_introduccion=5000, origen=aid, clases=clases)
-        cat['bloques'].append(b)
+        # Posición: tras "despues_de" o tras el último bloque de su área.
+        if nb.get('despues_de'):
+            pos = cat['bloques'].index(por_id[nb['despues_de']]) + 1
+        else:
+            misma = [i for i, x in enumerate(cat['bloques']) if x['area'] == nb['area']]
+            pos = (misma[-1] + 1) if misma else len(cat['bloques'])
+        cat['bloques'].insert(pos, b)
         por_id[bid] = b
     cat['ampliaciones'].append(aid)
-    return cat
+    cambios = [x for x in renumerar(cat) if x[1] not in provisionales]
+    return cat, cambios
 
 
 def main():
@@ -100,7 +112,13 @@ def main():
     amp = json.loads(Path(sys.argv[1]).read_text(encoding='utf-8'))
     cat = json.loads(CATALOGO.read_text(encoding='utf-8'))
     antes = (len(cat['bloques']), sum(len(b['clases']) for b in cat['bloques']))
-    cat = aplicar(cat, amp)
+    cat, cambios = aplicar(cat, amp)
+    viejos = [x for x in cambios if not x[1].startswith('NUEVO-')]
+    f = escribir_migracion(f"{siguiente_migracion()}-{amp['id']}", viejos,
+                           f"Renumeración consecutiva tras aplicar {amp['id']}.")
+    if f:
+        cat.setdefault('migraciones', []).append(f.stem.split('-')[0])
+        print(f'Renumeración registrada en {f.relative_to(ROOT)}: actualiza rutas y documentos con esa tabla.')
     despues = (len(cat['bloques']), sum(len(b['clases']) for b in cat['bloques']))
     CATALOGO.write_text(json.dumps(cat, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(f"Ampliación {amp['id']} aplicada: {antes[0]} → {despues[0]} bloques, {antes[1]} → {despues[1]} clases.")

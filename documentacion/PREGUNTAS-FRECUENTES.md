@@ -3,7 +3,7 @@
 [🏠 Inicio](../README.md) · [👋 Empieza aquí](EMPIEZA-AQUI.md) · [🧭 Rutas](RUTAS-FORMATIVAS.md)
 
 **¿Las clases ya están escritas?**
-No. En la versión 0.1.0 (en revisión) están diseñados 71 bloques y 2.044 títulos con su ID. Las clases se publicarán por bloques completos, empezando por B01, B02, B03, B18 y B57. El estado real se ve en el [README](../README.md#-estado-honesto).
+No. En la versión 0.1.0 (en revisión) están diseñados 71 bloques y 2.044 títulos con su ID. Las clases se publicarán por bloques completos, empezando por B01–B03/B20 y B63. El estado real se ve en el [README](../README.md#-estado-honesto).
 
 **¿Tengo que cursar todo?**
 No. Las [31 rutas](RUTAS-FORMATIVAS.md) seleccionan solo los bloques necesarios para tu edad u objetivo.
@@ -15,16 +15,16 @@ No. Es aprendizaje y evidencia de competencias; no certifica ni reemplaza títul
 Las 1.500 fueron la referencia inicial. Una auditoría de brechas (ampliación A01) añadió 469 clases y cinco bloques —producción animal, agricultura patrimonial, cocina del huerto, jardinería y bosque nativo— sin cambiar ningún ID. Cada adición está justificada en [ampliaciones](../curriculo/ampliaciones/README.md). La malla puede seguir creciendo con la misma regla.
 
 **¿Incluye nutrición y salud?**
-Sí, en [B70](../curriculo/bloques/B70.md): nutrientes, alimentos de alto valor nutritivo, cocción y enfermedades asociadas a la alimentación, con guías oficiales y evidencia. No prescribe dietas, suplementos ni tratamientos; para eso acude a profesionales de nutrición y salud. La nutrición del ganado está en [B29](../curriculo/bloques/B29.md) y [B65](../curriculo/bloques/B65.md).
+Sí, en [B55](../curriculo/bloques/B55.md): nutrientes, alimentos de alto valor nutritivo, cocción y enfermedades asociadas a la alimentación, con guías oficiales y evidencia. No prescribe dietas, suplementos ni tratamientos; para eso acude a profesionales de nutrición y salud. La nutrición del ganado está en [B32](../curriculo/bloques/B32.md) y [B33](../curriculo/bloques/B33.md).
 
 **¿Dónde están las leyes que aplican a lo que hago?**
-Cada etapa tiene sus clases legales en el bloque que corresponde (por ejemplo, normas del hogar en B02, seguros de huertos escolares en B03, comercio electrónico en B50) y [B71](../curriculo/bloques/B71.md) reúne lo transversal: cómo leer una norma, fiscalizadores, consumidor, libre competencia, emergencias, denuncias, transparencia, recursos y tribunales. No reemplaza la asesoría jurídica.
+Cada etapa tiene sus clases legales en el bloque que corresponde (por ejemplo, normas del hogar en B02, seguros de huertos escolares en B03, comercio electrónico en B54) y [B59](../curriculo/bloques/B59.md) reúne lo transversal: cómo leer una norma, fiscalizadores, consumidor, libre competencia, emergencias, denuncias, transparencia, recursos y tribunales. No reemplaza la asesoría jurídica.
 
 **¿Por qué los bloques tienen distinta cantidad de clases?**
 Porque cada tema necesita la profundidad que necesita (de 22 a 41 clases). Igualar bloques artificialmente generaría relleno o cortes.
 
-**¿Por qué cada clase tiene un ID como `B17-C004`?**
-Para que rutas, glosarios y evaluaciones no se rompan si se inserta una clase. El orden visible puede cambiar; el ID nunca.
+**¿Qué significa un ID como `B19-C004`?**
+Bloque 19, clase 4. La numeración es consecutiva y sigue el orden de estudio: si se inserta un bloque o una clase en medio, se renumera lo que viene después y la equivalencia queda registrada en [curriculo/migraciones](../curriculo/migraciones/).
 
 **¿Por qué cada clase exige 5.000 palabras?**
 Para asegurar profundidad real: definiciones, niveles, casos chilenos, práctica, evaluación y seguridad. Las clases infantiles separan un material breve para el niño de la guía docente; ningún niño debe leer 5.000 palabras.

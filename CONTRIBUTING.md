@@ -13,7 +13,7 @@ Gracias por querer mejorar este programa. Antes de proponer cambios lee [AGENTS.
 
 ## Reglas clave
 
-1. **No cambies IDs publicados.** Una clase nueva recibe el siguiente ID libre de su bloque; solo se ajusta `orden`.
+1. **Numeración consecutiva.** Bloques y clases se numeran en orden de estudio; si insertas algo en medio, `aplicar_ampliacion.py` renumera lo que sigue y registra la equivalencia en `curriculo/migraciones/`. No renumeres a mano.
 2. **Las clases nuevas entran por una ampliación registrada** (`curriculo/ampliaciones/Axx-*.json`, con justificación por bloque) que se aplica con `python herramientas/aplicar_ampliacion.py`. Luego `python herramientas/construir_derivados.py` y `python herramientas/generar_visuales.py` actualizan CSV, malla, índices, README y figuras; revisa a mano rutas y documentos.
 3. **Nada inventado:** fuentes primarias con fecha de consulta; datos sintéticos rotulados como tales.
 4. **Seguridad:** sin dosis, tratamientos ni instrucciones peligrosas improvisadas; infancia siempre con supervisión y sin tareas riesgosas.

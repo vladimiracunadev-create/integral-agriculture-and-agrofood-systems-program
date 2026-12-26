@@ -10,8 +10,8 @@ Para docentes, monitores de huertos, extensionistas, relatores de capacitación 
 ## 1. Elegir la secuencia
 
 1. Define el **público** (edad, experiencia, espacio disponible, conectividad) y el **producto final** que esperas (diario, huerto, plan, cálculo, proyecto).
-2. Toma la [ruta formativa](RUTAS-FORMATIVAS.md) más cercana y selecciona las clases por **ID estable** (`B02-C010`), no por número de orden: así tu planificación no se rompe si se inserta una clase.
-3. Respeta los prerrequisitos que declare cada unidad; si faltan, usa una clase de nivelación del mismo bloque o de B09 (matemática) y B10 (química).
+2. Toma la [ruta formativa](RUTAS-FORMATIVAS.md) más cercana y selecciona las clases por su ID (`B02-C015`). Si una ampliación inserta clases o bloques, la tabla de [equivalencias](../curriculo/migraciones/) indica el número nuevo de cada clase.
+3. Respeta los prerrequisitos que declare cada unidad; si faltan, usa una clase de nivelación del mismo bloque o de B11 (matemática) y B12 (química).
 
 ## 2. Formatos sugeridos
 
@@ -27,7 +27,7 @@ Para docentes, monitores de huertos, extensionistas, relatores de capacitación 
 
 - **Infancia (B01, rutas 5–7 y 8–11):** actividades breves, visuales y lúdicas; el material de 5.000 palabras es para el adulto. Supervisión permanente; nunca maquinaria, plaguicidas, herramientas cortantes de adulto ni agua de origen dudoso.
 - **Adolescentes:** experimentos guiados con hipótesis, datos y presentación; sin trabajo productivo riesgoso.
-- **Adultos principiantes (B02, B03, B67, B68):** partir del espacio, el presupuesto y el tiempo reales; resultados visibles en pocas semanas.
+- **Adultos principiantes (B02–B05):** partir del espacio, el presupuesto y el tiempo reales; resultados visibles en pocas semanas.
 - **Productores y técnicos:** partir del problema del predio, con cálculos, registros y costos; distinguir siempre obligación legal de recomendación.
 - **Comunidades indígenas y campesinas (B66):** trabajar con consentimiento, reconocer la autoría colectiva de los saberes y no publicar conocimiento tradicional sin acuerdo.
 
@@ -35,7 +35,7 @@ Para docentes, monitores de huertos, extensionistas, relatores de capacitación 
 
 - Revisa el apartado *Seguridad y límites* de cada unidad antes de la sesión.
 - Insumos, agua, electricidad, maquinaria, drones, animales y alimentos: enseña principios y requisitos; las operaciones reales las hace personal habilitado.
-- Conservación doméstica de alimentos (B67): sigue solo procedimientos de fuentes sanitarias oficiales; ante duda, no se consume.
+- Conservación doméstica de alimentos (B04): sigue solo procedimientos de fuentes sanitarias oficiales; ante duda, no se consume.
 - Ante una emergencia o contaminación, usa exclusivamente la información de la autoridad competente.
 
 ## 5. Evaluación
@@ -51,7 +51,7 @@ La evaluación infantil se basa en observación y juego, no en productividad. Ni
 
 ## 6. Adaptación y accesibilidad
 
-Ofrece alternativas sin terreno (macetas, simulación, estudio de caso), sin conectividad (material impreso, registros en papel) y para distintas capacidades (bancales elevados, herramientas adaptadas, materiales táctiles o en lectura fácil). Ver B03 y B68 para huertos y jardines accesibles.
+Ofrece alternativas sin terreno (macetas, simulación, estudio de caso), sin conectividad (material impreso, registros en papel) y para distintas capacidades (bancales elevados, herramientas adaptadas, materiales táctiles o en lectura fácil). Ver B03 y B05 para huertos y jardines accesibles.
 
 ## 7. Retroalimentación al programa
 
