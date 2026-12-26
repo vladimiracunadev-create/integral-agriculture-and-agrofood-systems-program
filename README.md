@@ -71,7 +71,7 @@ No se reduce a la ingeniería agronómica ni a la programación: sigue el **reco
 | ⚖️ Obligación ≠ recomendación | Leyes, sanidad, inocuidad e insumos se citan con jurisdicción, versión y fecha |
 | ✅ Extensión ≠ verificación | Una unidad larga no está verificada hasta superar revisión técnica, pedagógica y de fuentes |
 
-Las reglas completas están en [AGENTS.md](AGENTS.md) y el encargo integral en [PROMPT-MAESTRO.md](PROMPT-MAESTRO.md).
+Las reglas completas están en [AGENTS.md](AGENTS.md) y el [estándar pedagógico](documentacion/ESTANDAR-PEDAGOGICO.md).
 
 ## 🗺️ Las ocho áreas
 
@@ -250,7 +250,7 @@ La integración continua ([validacion.yml](.github/workflows/validacion.yml)) ej
 
 ```text
 .
-├── README.md · AGENTS.md · PROMPT-MAESTRO.md
+├── README.md · AGENTS.md
 ├── curriculo/
 │   ├── catalogo.json          # fuente de verdad: bloques, clases, IDs, estados
 │   ├── catalogo.csv           # misma información en tabla

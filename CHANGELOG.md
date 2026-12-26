@@ -23,6 +23,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). V
 - Total tras A01–A04: 71 bloques, 2.071 clases, 2.142 unidades; meta de más de 10.710.000 palabras educativas netas.
 - **Ampliación A05** (`curriculo/ampliaciones/A05-contraste-malla-agronomia-2026-12-25.json`), a pedido del titular: contraste con el plan vigente de Ingeniería Agronómica de la Universidad de Chile, el major de Agronomía UC y el catálogo FAO eLearning. Se añaden 13 clases: física para la agricultura (6) al inicio de B12, bioquímica metabólica (B12), fundamentos de ecología (3) al inicio de B22, modelación de sistemas agropecuarios (B11), cerveza artesanal autorizada (B51) y lectura científica en inglés (B68). Mallas UACh, UOH y el detalle UC no pudieron leerse y quedan pendientes de contraste. Renumeración en `curriculo/migraciones/M03-A05.csv`.
 - Total tras A01–A05: 71 bloques, 2.084 clases, 2.155 unidades; meta de más de 10.775.000 palabras educativas netas.
+- Retirado `PROMPT-MAESTRO.md` por decisión del titular: era el encargo con que se generó el programa, no material del programa. Sus requisitos vigentes están en `AGENTS.md` y `documentacion/ESTANDAR-PEDAGOGICO.md`; el texto queda en el historial de git.
 - Los IDs citados en esta sección siguen la numeración vigente.
 
 ### Cambiado

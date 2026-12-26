@@ -1,6 +1,6 @@
 # Reglas de colaboración para agentes y personas
 
-1. Antes de modificar, leer README, catálogo, reglas, estándar, rutas, fuentes y prompt; inspeccionar cambios locales. No borrar, sobrescribir ni degradar trabajo existente.
+1. Antes de modificar, leer README, catálogo, reglas, estándar, rutas y fuentes; inspeccionar cambios locales. No borrar, sobrescribir ni degradar trabajo existente.
 2. Respetar la edición vigente del catálogo (hoy 71 bloques y 2.084 clases previstas, tamaños variables; las 1.500 iniciales fueron una referencia). No añadir relleno para alcanzar una cifra: cada ampliación se registra en `curriculo/ampliaciones/` con justificación curricular por bloque y revisión de dependencias, y se aplica con `herramientas/aplicar_ampliacion.py`. El catálogo es fuente de verdad; `temario-base.txt` conserva la fotografía de partida (64 bloques, 1.500 clases), que el validador exige intacta. No renumerar a mano: usar las herramientas y registrar la migración. La versión permanece en 0.1.0 hasta que el titular apruebe los contenidos.
 3. Cada bloque contiene una introducción original de 5.000 palabras netas y cada clase, 5.000 palabras netas. No contar encabezados repetidos, metadatos, bibliografía, código, tablas de relleno, navegación o texto duplicado para cumplir cuota.
 4. Trabajar una unidad o lote pequeño a la vez; registrar avance real, evidencias, revisión, pendientes y bloqueos. No marcar como verificada una unidad solo por extensión.

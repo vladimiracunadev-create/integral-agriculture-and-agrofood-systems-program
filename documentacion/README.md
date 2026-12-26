@@ -17,7 +17,6 @@
 | [Control de publicación](CONTROL-PUBLICACION.json) | Mantenedores | Registro histórico: la publicación total fallaba con 1.564 unidades pendientes |
 | [Fuentes](../fuentes/FUENTES.md) | Autores y revisores | Fuentes iniciales y ficha de fuente por clase |
 | [Reglas de colaboración](../AGENTS.md) | Personas y agentes | 12 reglas de trabajo |
-| [Prompt maestro](../PROMPT-MAESTRO.md) | Personas y agentes | Encargo integral del programa |
 
 ## Figuras
 
