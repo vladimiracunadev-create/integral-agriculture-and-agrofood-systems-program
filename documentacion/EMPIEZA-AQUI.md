@@ -2,10 +2,10 @@
 
 [🏠 Inicio](../README.md) · [🗺️ Malla](../curriculo/MALLA-CURRICULAR.md) · [🧭 Rutas](RUTAS-FORMATIVAS.md) · [❓ FAQ](PREGUNTAS-FRECUENTES.md)
 
-Este programa es un **universo de aprendizaje**, no una carrera de 2.001 clases obligatorias. Elige según tu edad, tu espacio y tu objetivo.
+Este programa es un **universo de aprendizaje**, no una carrera de 2.044 clases obligatorias. Elige según tu edad, tu espacio y tu objetivo.
 
 > [!NOTE]
-> En la versión 0.1.0 (en revisión) están definidos los 70 bloques y los títulos de las 2.001 clases previstas; el contenido de cada clase se irá publicando por bloques completos. Ya puedes usar la malla para planificar tu recorrido.
+> En la versión 0.1.0 (en revisión) están definidos los 71 bloques y los títulos de las 2.044 clases previstas; el contenido de cada clase se irá publicando por bloques completos. Ya puedes usar la malla para planificar tu recorrido.
 
 ## 1. ¿Quién eres?
 
@@ -28,7 +28,7 @@ Este programa es un **universo de aprendizaje**, no una carrera de 2.001 clases 
 | Trabajo en logística, ventas o cooperativas | Logística / Ventas / Empresario | [B49](../curriculo/bloques/B49.md), [B52](../curriculo/bloques/B52.md) |
 | Trabajo en el sector público | Gestión pública y crisis | [B57 Emergencias](../curriculo/bloques/B57.md), [B60](../curriculo/bloques/B60.md) |
 
-Las 30 rutas completas, con secuencia y evidencia de logro, están en [RUTAS-FORMATIVAS.md](RUTAS-FORMATIVAS.md).
+Las 31 rutas completas, con secuencia y evidencia de logro, están en [RUTAS-FORMATIVAS.md](RUTAS-FORMATIVAS.md).
 
 ## 2. ¿Con qué cuentas?
 

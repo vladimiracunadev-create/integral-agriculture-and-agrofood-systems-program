@@ -144,8 +144,18 @@
           "origen": "base"
         },
         {
-          "id": "B01-C010",
+          "id": "B01-C034",
           "orden": 14,
+          "titulo": "Mis derechos y las reglas para cuidar la naturaleza",
+          "slug": "mis-derechos-y-las-reglas-para-cuidar-la-naturaleza",
+          "archivo": "contenido/B01/B01-C034.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B01-C010",
+          "orden": 15,
           "titulo": "Tierra, arena y compost en frascos",
           "slug": "tierra-arena-y-compost-en-frascos",
           "archivo": "contenido/B01/B01-C010.md",
@@ -155,7 +165,7 @@
         },
         {
           "id": "B01-C027",
-          "orden": 15,
+          "orden": 16,
           "titulo": "Hongos y mohos que se observan sin tocar",
           "slug": "hongos-y-mohos-que-se-observan-sin-tocar",
           "archivo": "contenido/B01/B01-C027.md",
@@ -165,7 +175,7 @@
         },
         {
           "id": "B01-C011",
-          "orden": 16,
+          "orden": 17,
           "titulo": "El ciclo del agua en una maceta",
           "slug": "el-ciclo-del-agua-en-una-maceta",
           "archivo": "contenido/B01/B01-C011.md",
@@ -175,7 +185,7 @@
         },
         {
           "id": "B01-C012",
-          "orden": 17,
+          "orden": 18,
           "titulo": "Estaciones del año en el huerto",
           "slug": "estaciones-del-ano-en-el-huerto",
           "archivo": "contenido/B01/B01-C012.md",
@@ -185,7 +195,7 @@
         },
         {
           "id": "B01-C028",
-          "orden": 18,
+          "orden": 19,
           "titulo": "El tiempo del día registrado con pictogramas",
           "slug": "el-tiempo-del-dia-registrado-con-pictogramas",
           "archivo": "contenido/B01/B01-C028.md",
@@ -195,7 +205,7 @@
         },
         {
           "id": "B01-C013",
-          "orden": 19,
+          "orden": 20,
           "titulo": "Insectos amigos y respeto a la fauna",
           "slug": "insectos-amigos-y-respeto-a-la-fauna",
           "archivo": "contenido/B01/B01-C013.md",
@@ -205,7 +215,7 @@
         },
         {
           "id": "B01-C029",
-          "orden": 20,
+          "orden": 21,
           "titulo": "Aves y pequeños animales del patio escolar",
           "slug": "aves-y-pequenos-animales-del-patio-escolar",
           "archivo": "contenido/B01/B01-C029.md",
@@ -215,7 +225,7 @@
         },
         {
           "id": "B01-C014",
-          "orden": 21,
+          "orden": 22,
           "titulo": "Jardín de hierbas aromáticas",
           "slug": "jardin-de-hierbas-aromaticas",
           "archivo": "contenido/B01/B01-C014.md",
@@ -225,7 +235,7 @@
         },
         {
           "id": "B01-C030",
-          "orden": 22,
+          "orden": 23,
           "titulo": "Huerto sensorial de olores y texturas",
           "slug": "huerto-sensorial-de-olores-y-texturas",
           "archivo": "contenido/B01/B01-C030.md",
@@ -235,7 +245,7 @@
         },
         {
           "id": "B01-C015",
-          "orden": 23,
+          "orden": 24,
           "titulo": "Siembra guiada de rabanitos",
           "slug": "siembra-guiada-de-rabanitos",
           "archivo": "contenido/B01/B01-C015.md",
@@ -245,7 +255,7 @@
         },
         {
           "id": "B01-C016",
-          "orden": 24,
+          "orden": 25,
           "titulo": "Huerto de aula y turnos de cuidado",
           "slug": "huerto-de-aula-y-turnos-de-cuidado",
           "archivo": "contenido/B01/B01-C016.md",
@@ -255,7 +265,7 @@
         },
         {
           "id": "B01-C031",
-          "orden": 25,
+          "orden": 26,
           "titulo": "Reutilizar envases para sembrar",
           "slug": "reutilizar-envases-para-sembrar",
           "archivo": "contenido/B01/B01-C031.md",
@@ -265,7 +275,7 @@
         },
         {
           "id": "B01-C017",
-          "orden": 26,
+          "orden": 27,
           "titulo": "Medición del crecimiento con regla",
           "slug": "medicion-del-crecimiento-con-regla",
           "archivo": "contenido/B01/B01-C017.md",
@@ -275,7 +285,7 @@
         },
         {
           "id": "B01-C018",
-          "orden": 27,
+          "orden": 28,
           "titulo": "Clasificación de frutas y verduras",
           "slug": "clasificacion-de-frutas-y-verduras",
           "archivo": "contenido/B01/B01-C018.md",
@@ -285,7 +295,7 @@
         },
         {
           "id": "B01-C019",
-          "orden": 28,
+          "orden": 29,
           "titulo": "Del campo a la mesa familiar",
           "slug": "del-campo-a-la-mesa-familiar",
           "archivo": "contenido/B01/B01-C019.md",
@@ -295,7 +305,7 @@
         },
         {
           "id": "B01-C032",
-          "orden": 29,
+          "orden": 30,
           "titulo": "Probar colores y sabores de la huerta con un adulto",
           "slug": "probar-colores-y-sabores-de-la-huerta-con-un-adulto",
           "archivo": "contenido/B01/B01-C032.md",
@@ -305,7 +315,7 @@
         },
         {
           "id": "B01-C020",
-          "orden": 30,
+          "orden": 31,
           "titulo": "Cosecha y lavado supervisados",
           "slug": "cosecha-y-lavado-supervisados",
           "archivo": "contenido/B01/B01-C020.md",
@@ -315,7 +325,7 @@
         },
         {
           "id": "B01-C022",
-          "orden": 31,
+          "orden": 32,
           "titulo": "Feria escolar de cultivo y aprendizaje",
           "slug": "feria-escolar-de-cultivo-y-aprendizaje",
           "archivo": "contenido/B01/B01-C022.md",
@@ -325,7 +335,7 @@
         },
         {
           "id": "B01-C033",
-          "orden": 32,
+          "orden": 33,
           "titulo": "Cuentos y saberes de la tierra de mi región",
           "slug": "cuentos-y-saberes-de-la-tierra-de-mi-region",
           "archivo": "contenido/B01/B01-C033.md",
@@ -335,7 +345,7 @@
         },
         {
           "id": "B01-C023",
-          "orden": 33,
+          "orden": 34,
           "titulo": "Cuaderno de experimentos comparativos con semillas",
           "slug": "cuaderno-de-experimentos-comparativos-con-semillas",
           "archivo": "contenido/B01/B01-C023.md",
@@ -376,8 +386,18 @@
           "origen": "A01"
         },
         {
-          "id": "B02-C002",
+          "id": "B02-C042",
           "orden": 3,
+          "titulo": "Normas del hogar: copropiedad, arriendo y ordenanzas para cultivar",
+          "slug": "normas-del-hogar-copropiedad-arriendo-y-ordenanzas-para-cultivar",
+          "archivo": "contenido/B02/B02-C042.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B02-C002",
+          "orden": 4,
           "titulo": "Elección de vegetales según presupuesto",
           "slug": "eleccion-de-vegetales-segun-presupuesto",
           "archivo": "contenido/B02/B02-C002.md",
@@ -387,7 +407,7 @@
         },
         {
           "id": "B02-C003",
-          "orden": 4,
+          "orden": 5,
           "titulo": "Plan mensual y estacional de siembra",
           "slug": "plan-mensual-y-estacional-de-siembra",
           "archivo": "contenido/B02/B02-C003.md",
@@ -397,7 +417,7 @@
         },
         {
           "id": "B02-C028",
-          "orden": 5,
+          "orden": 6,
           "titulo": "Asociación, rotación y sucesión de cultivos en espacios pequeños",
           "slug": "asociacion-rotacion-y-sucesion-de-cultivos-en-espacios-pequenos",
           "archivo": "contenido/B02/B02-C028.md",
@@ -407,7 +427,7 @@
         },
         {
           "id": "B02-C004",
-          "orden": 6,
+          "orden": 7,
           "titulo": "Mapeo de luz y sombras del hogar",
           "slug": "mapeo-de-luz-y-sombras-del-hogar",
           "archivo": "contenido/B02/B02-C004.md",
@@ -417,7 +437,7 @@
         },
         {
           "id": "B02-C030",
-          "orden": 7,
+          "orden": 8,
           "titulo": "Clima local, zona y heladas para principiantes",
           "slug": "clima-local-zona-y-heladas-para-principiantes",
           "archivo": "contenido/B02/B02-C030.md",
@@ -427,7 +447,7 @@
         },
         {
           "id": "B02-C005",
-          "orden": 8,
+          "orden": 9,
           "titulo": "Macetas y recipientes seguros",
           "slug": "macetas-y-recipientes-seguros",
           "archivo": "contenido/B02/B02-C005.md",
@@ -437,7 +457,7 @@
         },
         {
           "id": "B02-C006",
-          "orden": 9,
+          "orden": 10,
           "titulo": "Selección de sustratos comerciales",
           "slug": "seleccion-de-sustratos-comerciales",
           "archivo": "contenido/B02/B02-C006.md",
@@ -447,7 +467,7 @@
         },
         {
           "id": "B02-C007",
-          "orden": 10,
+          "orden": 11,
           "titulo": "Preparación de bancales pequeños",
           "slug": "preparacion-de-bancales-pequenos",
           "archivo": "contenido/B02/B02-C007.md",
@@ -457,7 +477,7 @@
         },
         {
           "id": "B02-C008",
-          "orden": 11,
+          "orden": 12,
           "titulo": "Semilleros caseros y repique",
           "slug": "semilleros-caseros-y-repique",
           "archivo": "contenido/B02/B02-C008.md",
@@ -467,7 +487,7 @@
         },
         {
           "id": "B02-C031",
-          "orden": 12,
+          "orden": 13,
           "titulo": "Lectura de sobres de semillas y elección de variedades",
           "slug": "lectura-de-sobres-de-semillas-y-eleccion-de-variedades",
           "archivo": "contenido/B02/B02-C031.md",
@@ -477,7 +497,7 @@
         },
         {
           "id": "B02-C009",
-          "orden": 13,
+          "orden": 14,
           "titulo": "Trasplante y aclimatación",
           "slug": "trasplante-y-aclimatacion",
           "archivo": "contenido/B02/B02-C009.md",
@@ -487,7 +507,7 @@
         },
         {
           "id": "B02-C010",
-          "orden": 14,
+          "orden": 15,
           "titulo": "Riego manual según humedad real",
           "slug": "riego-manual-segun-humedad-real",
           "archivo": "contenido/B02/B02-C010.md",
@@ -497,7 +517,7 @@
         },
         {
           "id": "B02-C032",
-          "orden": 15,
+          "orden": 16,
           "titulo": "Riego por goteo casero de bajo costo",
           "slug": "riego-por-goteo-casero-de-bajo-costo",
           "archivo": "contenido/B02/B02-C032.md",
@@ -507,7 +527,7 @@
         },
         {
           "id": "B02-C011",
-          "orden": 16,
+          "orden": 17,
           "titulo": "Acolchado doméstico",
           "slug": "acolchado-domestico",
           "archivo": "contenido/B02/B02-C011.md",
@@ -517,7 +537,7 @@
         },
         {
           "id": "B02-C012",
-          "orden": 17,
+          "orden": 18,
           "titulo": "Fertilización responsable a pequeña escala",
           "slug": "fertilizacion-responsable-a-pequena-escala",
           "archivo": "contenido/B02/B02-C012.md",
@@ -527,7 +547,7 @@
         },
         {
           "id": "B02-C013",
-          "orden": 18,
+          "orden": 19,
           "titulo": "Cultivo de lechugas y acelgas",
           "slug": "cultivo-de-lechugas-y-acelgas",
           "archivo": "contenido/B02/B02-C013.md",
@@ -537,7 +557,7 @@
         },
         {
           "id": "B02-C014",
-          "orden": 19,
+          "orden": 20,
           "titulo": "Cultivo doméstico de tomates",
           "slug": "cultivo-domestico-de-tomates",
           "archivo": "contenido/B02/B02-C014.md",
@@ -547,7 +567,7 @@
         },
         {
           "id": "B02-C015",
-          "orden": 20,
+          "orden": 21,
           "titulo": "Cultivo de ajíes y pimientos",
           "slug": "cultivo-de-ajies-y-pimientos",
           "archivo": "contenido/B02/B02-C015.md",
@@ -557,7 +577,7 @@
         },
         {
           "id": "B02-C033",
-          "orden": 21,
+          "orden": 22,
           "titulo": "Cultivo de porotos y arvejas",
           "slug": "cultivo-de-porotos-y-arvejas",
           "archivo": "contenido/B02/B02-C033.md",
@@ -567,7 +587,7 @@
         },
         {
           "id": "B02-C034",
-          "orden": 22,
+          "orden": 23,
           "titulo": "Cultivo de zapallos y zapallitos en espacio limitado",
           "slug": "cultivo-de-zapallos-y-zapallitos-en-espacio-limitado",
           "archivo": "contenido/B02/B02-C034.md",
@@ -577,7 +597,7 @@
         },
         {
           "id": "B02-C016",
-          "orden": 23,
+          "orden": 24,
           "titulo": "Cultivo de zanahorias y betarragas",
           "slug": "cultivo-de-zanahorias-y-betarragas",
           "archivo": "contenido/B02/B02-C016.md",
@@ -587,7 +607,7 @@
         },
         {
           "id": "B02-C035",
-          "orden": 24,
+          "orden": 25,
           "titulo": "Cultivo de ajos y cebollas",
           "slug": "cultivo-de-ajos-y-cebollas",
           "archivo": "contenido/B02/B02-C035.md",
@@ -597,7 +617,7 @@
         },
         {
           "id": "B02-C017",
-          "orden": 25,
+          "orden": 26,
           "titulo": "Cultivo de papas en recipientes",
           "slug": "cultivo-de-papas-en-recipientes",
           "archivo": "contenido/B02/B02-C017.md",
@@ -607,7 +627,7 @@
         },
         {
           "id": "B02-C018",
-          "orden": 26,
+          "orden": 27,
           "titulo": "Cultivo de frutillas",
           "slug": "cultivo-de-frutillas",
           "archivo": "contenido/B02/B02-C018.md",
@@ -617,7 +637,7 @@
         },
         {
           "id": "B02-C019",
-          "orden": 27,
+          "orden": 28,
           "titulo": "Arándanos y otros frutos en macetas",
           "slug": "arandanos-y-otros-frutos-en-macetas",
           "archivo": "contenido/B02/B02-C019.md",
@@ -627,7 +647,7 @@
         },
         {
           "id": "B02-C020",
-          "orden": 28,
+          "orden": 29,
           "titulo": "Hierbas culinarias perennes",
           "slug": "hierbas-culinarias-perennes",
           "archivo": "contenido/B02/B02-C020.md",
@@ -637,7 +657,7 @@
         },
         {
           "id": "B02-C036",
-          "orden": 29,
+          "orden": 30,
           "titulo": "Flores comestibles y plantas atractivas para polinizadores",
           "slug": "flores-comestibles-y-plantas-atractivas-para-polinizadores",
           "archivo": "contenido/B02/B02-C036.md",
@@ -647,7 +667,7 @@
         },
         {
           "id": "B02-C021",
-          "orden": 30,
+          "orden": 31,
           "titulo": "Árboles frutales compactos",
           "slug": "arboles-frutales-compactos",
           "archivo": "contenido/B02/B02-C021.md",
@@ -657,7 +677,7 @@
         },
         {
           "id": "B02-C022",
-          "orden": 31,
+          "orden": 32,
           "titulo": "Prevención de plagas sin productos peligrosos",
           "slug": "prevencion-de-plagas-sin-productos-peligrosos",
           "archivo": "contenido/B02/B02-C022.md",
@@ -667,7 +687,7 @@
         },
         {
           "id": "B02-C037",
-          "orden": 32,
+          "orden": 33,
           "titulo": "Diagnóstico de problemas comunes del huerto",
           "slug": "diagnostico-de-problemas-comunes-del-huerto",
           "archivo": "contenido/B02/B02-C037.md",
@@ -677,7 +697,7 @@
         },
         {
           "id": "B02-C023",
-          "orden": 33,
+          "orden": 34,
           "titulo": "Compostaje de restos vegetales",
           "slug": "compostaje-de-restos-vegetales",
           "archivo": "contenido/B02/B02-C023.md",
@@ -687,7 +707,7 @@
         },
         {
           "id": "B02-C038",
-          "orden": 34,
+          "orden": 35,
           "titulo": "Lombricultura doméstica",
           "slug": "lombricultura-domestica",
           "archivo": "contenido/B02/B02-C038.md",
@@ -697,7 +717,7 @@
         },
         {
           "id": "B02-C024",
-          "orden": 35,
+          "orden": 36,
           "titulo": "Cosecha escalonada para consumo familiar",
           "slug": "cosecha-escalonada-para-consumo-familiar",
           "archivo": "contenido/B02/B02-C024.md",
@@ -707,7 +727,7 @@
         },
         {
           "id": "B02-C039",
-          "orden": 36,
+          "orden": 37,
           "titulo": "Guardar semillas propias",
           "slug": "guardar-semillas-propias",
           "archivo": "contenido/B02/B02-C039.md",
@@ -717,7 +737,7 @@
         },
         {
           "id": "B02-C040",
-          "orden": 37,
+          "orden": 38,
           "titulo": "Almacenamiento fresco de la cosecha en casa",
           "slug": "almacenamiento-fresco-de-la-cosecha-en-casa",
           "archivo": "contenido/B02/B02-C040.md",
@@ -727,7 +747,7 @@
         },
         {
           "id": "B02-C025",
-          "orden": 38,
+          "orden": 39,
           "titulo": "Presupuesto y ahorro potencial del huerto",
           "slug": "presupuesto-y-ahorro-potencial-del-huerto",
           "archivo": "contenido/B02/B02-C025.md",
@@ -736,8 +756,18 @@
           "origen": "base"
         },
         {
+          "id": "B02-C043",
+          "orden": 40,
+          "titulo": "Venta de excedentes del huerto: qué permite la ley",
+          "slug": "venta-de-excedentes-del-huerto-que-permite-la-ley",
+          "archivo": "contenido/B02/B02-C043.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
           "id": "B02-C026",
-          "orden": 39,
+          "orden": 41,
           "titulo": "Registro de rendimientos y errores",
           "slug": "registro-de-rendimientos-y-errores",
           "archivo": "contenido/B02/B02-C026.md",
@@ -747,7 +777,7 @@
         },
         {
           "id": "B02-C041",
-          "orden": 40,
+          "orden": 42,
           "titulo": "Huerto en vacaciones y ausencias",
           "slug": "huerto-en-vacaciones-y-ausencias",
           "archivo": "contenido/B02/B02-C041.md",
@@ -757,7 +787,7 @@
         },
         {
           "id": "B02-C027",
-          "orden": 41,
+          "orden": 43,
           "titulo": "Plan anual de autocultivo familiar",
           "slug": "plan-anual-de-autocultivo-familiar",
           "archivo": "contenido/B02/B02-C027.md",
@@ -988,8 +1018,18 @@
           "origen": "base"
         },
         {
-          "id": "B03-C028",
+          "id": "B03-C033",
           "orden": 22,
+          "titulo": "Responsabilidad legal y seguros en huertos escolares y comunitarios",
+          "slug": "responsabilidad-legal-y-seguros-en-huertos-escolares-y-comunitarios",
+          "archivo": "contenido/B03/B03-C033.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B03-C028",
+          "orden": 23,
           "titulo": "Acceso a terrenos urbanos: comodatos y convenios municipales",
           "slug": "acceso-a-terrenos-urbanos-comodatos-y-convenios-municipales",
           "archivo": "contenido/B03/B03-C028.md",
@@ -999,7 +1039,7 @@
         },
         {
           "id": "B03-C016",
-          "orden": 23,
+          "orden": 24,
           "titulo": "Captación doméstica de agua autorizada",
           "slug": "captacion-domestica-de-agua-autorizada",
           "archivo": "contenido/B03/B03-C016.md",
@@ -1009,7 +1049,7 @@
         },
         {
           "id": "B03-C029",
-          "orden": 24,
+          "orden": 25,
           "titulo": "Riego eficiente en huertos urbanos",
           "slug": "riego-eficiente-en-huertos-urbanos",
           "archivo": "contenido/B03/B03-C029.md",
@@ -1019,7 +1059,7 @@
         },
         {
           "id": "B03-C017",
-          "orden": 25,
+          "orden": 26,
           "titulo": "Presupuesto de proyectos barriales",
           "slug": "presupuesto-de-proyectos-barriales",
           "archivo": "contenido/B03/B03-C017.md",
@@ -1029,7 +1069,7 @@
         },
         {
           "id": "B03-C018",
-          "orden": 26,
+          "orden": 27,
           "titulo": "Gestión de residuos del huerto",
           "slug": "gestion-de-residuos-del-huerto",
           "archivo": "contenido/B03/B03-C018.md",
@@ -1039,7 +1079,7 @@
         },
         {
           "id": "B03-C019",
-          "orden": 27,
+          "orden": 28,
           "titulo": "Ferias vecinales e intercambio de semillas",
           "slug": "ferias-vecinales-e-intercambio-de-semillas",
           "archivo": "contenido/B03/B03-C019.md",
@@ -1049,7 +1089,7 @@
         },
         {
           "id": "B03-C030",
-          "orden": 28,
+          "orden": 29,
           "titulo": "Bancos comunitarios de herramientas",
           "slug": "bancos-comunitarios-de-herramientas",
           "archivo": "contenido/B03/B03-C030.md",
@@ -1059,7 +1099,7 @@
         },
         {
           "id": "B03-C020",
-          "orden": 29,
+          "orden": 30,
           "titulo": "Evaluación educativa del huerto",
           "slug": "evaluacion-educativa-del-huerto",
           "archivo": "contenido/B03/B03-C020.md",
@@ -1069,7 +1109,7 @@
         },
         {
           "id": "B03-C031",
-          "orden": 30,
+          "orden": 31,
           "titulo": "Voluntariado y gestión de personas en huertos",
           "slug": "voluntariado-y-gestion-de-personas-en-huertos",
           "archivo": "contenido/B03/B03-C031.md",
@@ -1079,7 +1119,7 @@
         },
         {
           "id": "B03-C021",
-          "orden": 31,
+          "orden": 32,
           "titulo": "Escalamiento de iniciativas municipales",
           "slug": "escalamiento-de-iniciativas-municipales",
           "archivo": "contenido/B03/B03-C021.md",
@@ -1089,7 +1129,7 @@
         },
         {
           "id": "B03-C032",
-          "orden": 32,
+          "orden": 33,
           "titulo": "Huertos en barrios vulnerables y viviendas sociales",
           "slug": "huertos-en-barrios-vulnerables-y-viviendas-sociales",
           "archivo": "contenido/B03/B03-C032.md",
@@ -5024,8 +5064,18 @@
           "origen": "base"
         },
         {
-          "id": "B16-C009",
+          "id": "B16-C031",
           "orden": 9,
+          "titulo": "Minería en cabeceras de cuenca y riesgo para el agua de riego",
+          "slug": "mineria-en-cabeceras-de-cuenca-y-riesgo-para-el-agua-de-riego",
+          "archivo": "contenido/B16/B16-C031.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B16-C009",
+          "orden": 10,
           "titulo": "Glaciares nieve y aportes estacionales",
           "slug": "glaciares-nieve-y-aportes-estacionales",
           "archivo": "contenido/B16/B16-C009.md",
@@ -5035,7 +5085,7 @@
         },
         {
           "id": "B16-C010",
-          "orden": 10,
+          "orden": 11,
           "titulo": "Sequía meteorológica hidrológica y agrícola",
           "slug": "sequia-meteorologica-hidrologica-y-agricola",
           "archivo": "contenido/B16/B16-C010.md",
@@ -5045,7 +5095,7 @@
         },
         {
           "id": "B16-C025",
-          "orden": 11,
+          "orden": 12,
           "titulo": "Megasequía en Chile central: evidencia y lecciones",
           "slug": "megasequia-en-chile-central-evidencia-y-lecciones",
           "archivo": "contenido/B16/B16-C025.md",
@@ -5055,7 +5105,7 @@
         },
         {
           "id": "B16-C011",
-          "orden": 12,
+          "orden": 13,
           "titulo": "Demandas competidoras de agua",
           "slug": "demandas-competidoras-de-agua",
           "archivo": "contenido/B16/B16-C011.md",
@@ -5065,7 +5115,7 @@
         },
         {
           "id": "B16-C012",
-          "orden": 13,
+          "orden": 14,
           "titulo": "Reservorios y almacenamiento predial",
           "slug": "reservorios-y-almacenamiento-predial",
           "archivo": "contenido/B16/B16-C012.md",
@@ -5075,7 +5125,7 @@
         },
         {
           "id": "B16-C013",
-          "orden": 14,
+          "orden": 15,
           "titulo": "Canales y redes de conducción",
           "slug": "canales-y-redes-de-conduccion",
           "archivo": "contenido/B16/B16-C013.md",
@@ -5085,7 +5135,7 @@
         },
         {
           "id": "B16-C014",
-          "orden": 15,
+          "orden": 16,
           "titulo": "Pérdidas en transporte",
           "slug": "perdidas-en-transporte",
           "archivo": "contenido/B16/B16-C014.md",
@@ -5095,7 +5145,7 @@
         },
         {
           "id": "B16-C015",
-          "orden": 16,
+          "orden": 17,
           "titulo": "Organizaciones de usuarios de aguas",
           "slug": "organizaciones-de-usuarios-de-aguas",
           "archivo": "contenido/B16/B16-C015.md",
@@ -5105,7 +5155,7 @@
         },
         {
           "id": "B16-C016",
-          "orden": 17,
+          "orden": 18,
           "titulo": "Gestión integrada de recursos hídricos",
           "slug": "gestion-integrada-de-recursos-hidricos",
           "archivo": "contenido/B16/B16-C016.md",
@@ -5115,7 +5165,7 @@
         },
         {
           "id": "B16-C026",
-          "orden": 18,
+          "orden": 19,
           "titulo": "Gestión de acuíferos y comunidades de aguas subterráneas",
           "slug": "gestion-de-acuiferos-y-comunidades-de-aguas-subterraneas",
           "archivo": "contenido/B16/B16-C026.md",
@@ -5125,7 +5175,7 @@
         },
         {
           "id": "B16-C017",
-          "orden": 19,
+          "orden": 20,
           "titulo": "Monitoreo y datos públicos de caudales",
           "slug": "monitoreo-y-datos-publicos-de-caudales",
           "archivo": "contenido/B16/B16-C017.md",
@@ -5135,7 +5185,7 @@
         },
         {
           "id": "B16-C027",
-          "orden": 20,
+          "orden": 21,
           "titulo": "Modelación hidrológica básica",
           "slug": "modelacion-hidrologica-basica",
           "archivo": "contenido/B16/B16-C027.md",
@@ -5145,7 +5195,7 @@
         },
         {
           "id": "B16-C018",
-          "orden": 21,
+          "orden": 22,
           "titulo": "Balances de cuenca bajo incertidumbre",
           "slug": "balances-de-cuenca-bajo-incertidumbre",
           "archivo": "contenido/B16/B16-C018.md",
@@ -5155,7 +5205,7 @@
         },
         {
           "id": "B16-C019",
-          "orden": 22,
+          "orden": 23,
           "titulo": "Reúso de agua con controles sanitarios",
           "slug": "reuso-de-agua-con-controles-sanitarios",
           "archivo": "contenido/B16/B16-C019.md",
@@ -5165,7 +5215,7 @@
         },
         {
           "id": "B16-C028",
-          "orden": 23,
+          "orden": 24,
           "titulo": "Recarga artificial de acuíferos",
           "slug": "recarga-artificial-de-acuiferos",
           "archivo": "contenido/B16/B16-C028.md",
@@ -5175,7 +5225,7 @@
         },
         {
           "id": "B16-C020",
-          "orden": 24,
+          "orden": 25,
           "titulo": "Desalinización y viabilidad agrícola",
           "slug": "desalinizacion-y-viabilidad-agricola",
           "archivo": "contenido/B16/B16-C020.md",
@@ -5185,7 +5235,7 @@
         },
         {
           "id": "B16-C021",
-          "orden": 25,
+          "orden": 26,
           "titulo": "Cosecha de aguas lluvia",
           "slug": "cosecha-de-aguas-lluvia",
           "archivo": "contenido/B16/B16-C021.md",
@@ -5195,7 +5245,7 @@
         },
         {
           "id": "B16-C022",
-          "orden": 26,
+          "orden": 27,
           "titulo": "Soluciones basadas en la naturaleza",
           "slug": "soluciones-basadas-en-la-naturaleza",
           "archivo": "contenido/B16/B16-C022.md",
@@ -5205,7 +5255,7 @@
         },
         {
           "id": "B16-C029",
-          "orden": 27,
+          "orden": 28,
           "titulo": "Bosques, humedales y regulación hídrica",
           "slug": "bosques-humedales-y-regulacion-hidrica",
           "archivo": "contenido/B16/B16-C029.md",
@@ -5215,7 +5265,7 @@
         },
         {
           "id": "B16-C023",
-          "orden": 28,
+          "orden": 29,
           "titulo": "Equidad y acceso hídrico rural",
           "slug": "equidad-y-acceso-hidrico-rural",
           "archivo": "contenido/B16/B16-C023.md",
@@ -5225,7 +5275,7 @@
         },
         {
           "id": "B16-C030",
-          "orden": 29,
+          "orden": 30,
           "titulo": "Conflictos por el agua y mecanismos de diálogo",
           "slug": "conflictos-por-el-agua-y-mecanismos-de-dialogo",
           "archivo": "contenido/B16/B16-C030.md",
@@ -5235,7 +5285,7 @@
         },
         {
           "id": "B16-C024",
-          "orden": 30,
+          "orden": 31,
           "titulo": "Plan hídrico territorial",
           "slug": "plan-hidrico-territorial",
           "archivo": "contenido/B16/B16-C024.md",
@@ -5838,8 +5888,18 @@
           "origen": "base"
         },
         {
-          "id": "B18-C017",
+          "id": "B18-C033",
           "orden": 22,
+          "titulo": "Marco legal de alertas sanitarias y suspensión de captaciones de riego",
+          "slug": "marco-legal-de-alertas-sanitarias-y-suspension-de-captaciones-de-riego",
+          "archivo": "contenido/B18/B18-C033.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B18-C017",
+          "orden": 23,
           "titulo": "Alternativas autorizadas de abastecimiento",
           "slug": "alternativas-autorizadas-de-abastecimiento",
           "archivo": "contenido/B18/B18-C017.md",
@@ -5849,7 +5909,7 @@
         },
         {
           "id": "B18-C032",
-          "orden": 23,
+          "orden": 24,
           "titulo": "Tratamiento de agua para riego: filtración y desinfección autorizadas",
           "slug": "tratamiento-de-agua-para-riego-filtracion-y-desinfeccion-autorizadas",
           "archivo": "contenido/B18/B18-C032.md",
@@ -5859,7 +5919,7 @@
         },
         {
           "id": "B18-C018",
-          "orden": 24,
+          "orden": 25,
           "titulo": "Aislamiento y trazabilidad de lotes",
           "slug": "aislamiento-y-trazabilidad-de-lotes",
           "archivo": "contenido/B18/B18-C018.md",
@@ -5869,7 +5929,7 @@
         },
         {
           "id": "B18-C019",
-          "orden": 25,
+          "orden": 26,
           "titulo": "Respuesta coordinada ante derrames",
           "slug": "respuesta-coordinada-ante-derrames",
           "archivo": "contenido/B18/B18-C019.md",
@@ -5879,7 +5939,7 @@
         },
         {
           "id": "B18-C020",
-          "orden": 26,
+          "orden": 27,
           "titulo": "Priorización de predios vulnerables",
           "slug": "priorizacion-de-predios-vulnerables",
           "archivo": "contenido/B18/B18-C020.md",
@@ -5889,7 +5949,7 @@
         },
         {
           "id": "B18-C021",
-          "orden": 27,
+          "orden": 28,
           "titulo": "Fichas de afectación productiva",
           "slug": "fichas-de-afectacion-productiva",
           "archivo": "contenido/B18/B18-C021.md",
@@ -5899,7 +5959,7 @@
         },
         {
           "id": "B18-C022",
-          "orden": 28,
+          "orden": 29,
           "titulo": "Evaluación de daños y costos",
           "slug": "evaluacion-de-danos-y-costos",
           "archivo": "contenido/B18/B18-C022.md",
@@ -5909,7 +5969,7 @@
         },
         {
           "id": "B18-C023",
-          "orden": 29,
+          "orden": 30,
           "titulo": "Remediación bajo supervisión especializada",
           "slug": "remediacion-bajo-supervision-especializada",
           "archivo": "contenido/B18/B18-C023.md",
@@ -5919,7 +5979,7 @@
         },
         {
           "id": "B18-C024",
-          "orden": 30,
+          "orden": 31,
           "titulo": "Criterios oficiales de reapertura y seguimiento",
           "slug": "criterios-oficiales-de-reapertura-y-seguimiento",
           "archivo": "contenido/B18/B18-C024.md",
@@ -5929,7 +5989,7 @@
         },
         {
           "id": "B18-C025",
-          "orden": 31,
+          "orden": 32,
           "titulo": "Caso chileno de emergencia agrícola de diciembre de 2026",
           "slug": "caso-chileno-de-emergencia-agricola-de-diciembre-de-2026",
           "archivo": "contenido/B18/B18-C025.md",
@@ -5938,8 +5998,18 @@
           "origen": "base"
         },
         {
+          "id": "B18-C034",
+          "orden": 33,
+          "titulo": "Caso río Mapocho 2026: cronología verificada y lecciones técnicas",
+          "slug": "caso-rio-mapocho-2026-cronologia-verificada-y-lecciones-tecnicas",
+          "archivo": "contenido/B18/B18-C034.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
           "id": "B18-C026",
-          "orden": 32,
+          "orden": 34,
           "titulo": "Diseño de un sistema digital de alertas hídricas",
           "slug": "diseno-de-un-sistema-digital-de-alertas-hidricas",
           "archivo": "contenido/B18/B18-C026.md",
@@ -13388,8 +13458,18 @@
           "origen": "base"
         },
         {
-          "id": "B43-C016",
+          "id": "B43-C030",
           "orden": 19,
+          "titulo": "Ley de protección de datos personales aplicada al agro",
+          "slug": "ley-de-proteccion-de-datos-personales-aplicada-al-agro",
+          "archivo": "contenido/B43/B43-C030.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B43-C016",
+          "orden": 20,
           "titulo": "Control de acceso y autenticación",
           "slug": "control-de-acceso-y-autenticacion",
           "archivo": "contenido/B43/B43-C016.md",
@@ -13399,7 +13479,7 @@
         },
         {
           "id": "B43-C017",
-          "orden": 20,
+          "orden": 21,
           "titulo": "Seguridad de dispositivos IoT",
           "slug": "seguridad-de-dispositivos-iot",
           "archivo": "contenido/B43/B43-C017.md",
@@ -13409,7 +13489,7 @@
         },
         {
           "id": "B43-C018",
-          "orden": 21,
+          "orden": 22,
           "titulo": "Protección de sistemas industriales",
           "slug": "proteccion-de-sistemas-industriales",
           "archivo": "contenido/B43/B43-C018.md",
@@ -13419,7 +13499,7 @@
         },
         {
           "id": "B43-C019",
-          "orden": 22,
+          "orden": 23,
           "titulo": "Respaldo y recuperación de datos",
           "slug": "respaldo-y-recuperacion-de-datos",
           "archivo": "contenido/B43/B43-C019.md",
@@ -13429,7 +13509,7 @@
         },
         {
           "id": "B43-C020",
-          "orden": 23,
+          "orden": 24,
           "titulo": "Gestión de incidentes cibernéticos",
           "slug": "gestion-de-incidentes-ciberneticos",
           "archivo": "contenido/B43/B43-C020.md",
@@ -13439,7 +13519,7 @@
         },
         {
           "id": "B43-C021",
-          "orden": 24,
+          "orden": 25,
           "titulo": "Arquitecturas de bajo costo para cooperativas",
           "slug": "arquitecturas-de-bajo-costo-para-cooperativas",
           "archivo": "contenido/B43/B43-C021.md",
@@ -13449,7 +13529,7 @@
         },
         {
           "id": "B43-C022",
-          "orden": 25,
+          "orden": 26,
           "titulo": "Visualización e indicadores de gestión",
           "slug": "visualizacion-e-indicadores-de-gestion",
           "archivo": "contenido/B43/B43-C022.md",
@@ -13459,7 +13539,7 @@
         },
         {
           "id": "B43-C023",
-          "orden": 26,
+          "orden": 27,
           "titulo": "Pruebas automatizadas y accesibilidad",
           "slug": "pruebas-automatizadas-y-accesibilidad",
           "archivo": "contenido/B43/B43-C023.md",
@@ -13469,7 +13549,7 @@
         },
         {
           "id": "B43-C024",
-          "orden": 27,
+          "orden": 28,
           "titulo": "Despliegue y observabilidad",
           "slug": "despliegue-y-observabilidad",
           "archivo": "contenido/B43/B43-C024.md",
@@ -13479,7 +13559,7 @@
         },
         {
           "id": "B43-C029",
-          "orden": 28,
+          "orden": 29,
           "titulo": "Software libre para el agro",
           "slug": "software-libre-para-el-agro",
           "archivo": "contenido/B43/B43-C029.md",
@@ -13489,7 +13569,7 @@
         },
         {
           "id": "B43-C025",
-          "orden": 29,
+          "orden": 30,
           "titulo": "Proyecto full-stack para gestión de un predio",
           "slug": "proyecto-full-stack-para-gestion-de-un-predio",
           "archivo": "contenido/B43/B43-C025.md",
@@ -14778,8 +14858,18 @@
           "origen": "base"
         },
         {
-          "id": "B48-C013",
+          "id": "B48-C030",
           "orden": 14,
+          "titulo": "Destrucción preventiva de cultivos y alimentos ante contaminación del riego",
+          "slug": "destruccion-preventiva-de-cultivos-y-alimentos-ante-contaminacion-del-riego",
+          "archivo": "contenido/B48/B48-C030.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B48-C013",
+          "orden": 15,
           "titulo": "Gestión de no conformidades",
           "slug": "gestion-de-no-conformidades",
           "archivo": "contenido/B48/B48-C013.md",
@@ -14789,7 +14879,7 @@
         },
         {
           "id": "B48-C027",
-          "orden": 15,
+          "orden": 16,
           "titulo": "Contaminantes químicos: micotoxinas y metales",
           "slug": "contaminantes-quimicos-micotoxinas-y-metales",
           "archivo": "contenido/B48/B48-C027.md",
@@ -14799,7 +14889,7 @@
         },
         {
           "id": "B48-C014",
-          "orden": 16,
+          "orden": 17,
           "titulo": "Residuos de plaguicidas y límites vigentes",
           "slug": "residuos-de-plaguicidas-y-limites-vigentes",
           "archivo": "contenido/B48/B48-C014.md",
@@ -14809,7 +14899,7 @@
         },
         {
           "id": "B48-C015",
-          "orden": 17,
+          "orden": 18,
           "titulo": "Inspección y muestreo oficial",
           "slug": "inspeccion-y-muestreo-oficial",
           "archivo": "contenido/B48/B48-C015.md",
@@ -14819,7 +14909,7 @@
         },
         {
           "id": "B48-C016",
-          "orden": 18,
+          "orden": 19,
           "titulo": "Auditorías internas y externas",
           "slug": "auditorias-internas-y-externas",
           "archivo": "contenido/B48/B48-C016.md",
@@ -14829,7 +14919,7 @@
         },
         {
           "id": "B48-C017",
-          "orden": 19,
+          "orden": 20,
           "titulo": "Normas de sistemas de gestión alimentaria",
           "slug": "normas-de-sistemas-de-gestion-alimentaria",
           "archivo": "contenido/B48/B48-C017.md",
@@ -14839,7 +14929,7 @@
         },
         {
           "id": "B48-C018",
-          "orden": 20,
+          "orden": 21,
           "titulo": "Certificaciones privadas de buenas prácticas",
           "slug": "certificaciones-privadas-de-buenas-practicas",
           "archivo": "contenido/B48/B48-C018.md",
@@ -14849,7 +14939,7 @@
         },
         {
           "id": "B48-C019",
-          "orden": 21,
+          "orden": 22,
           "titulo": "Certificación orgánica y cadena de custodia",
           "slug": "certificacion-organica-y-cadena-de-custodia",
           "archivo": "contenido/B48/B48-C019.md",
@@ -14859,7 +14949,7 @@
         },
         {
           "id": "B48-C028",
-          "orden": 22,
+          "orden": 23,
           "titulo": "Inocuidad en ferias libres y venta directa",
           "slug": "inocuidad-en-ferias-libres-y-venta-directa",
           "archivo": "contenido/B48/B48-C028.md",
@@ -14869,7 +14959,7 @@
         },
         {
           "id": "B48-C020",
-          "orden": 23,
+          "orden": 24,
           "titulo": "Gestión de proveedores y homologación",
           "slug": "gestion-de-proveedores-y-homologacion",
           "archivo": "contenido/B48/B48-C020.md",
@@ -14879,7 +14969,7 @@
         },
         {
           "id": "B48-C021",
-          "orden": 24,
+          "orden": 25,
           "titulo": "Fraude alimentario y autenticidad",
           "slug": "fraude-alimentario-y-autenticidad",
           "archivo": "contenido/B48/B48-C021.md",
@@ -14889,7 +14979,7 @@
         },
         {
           "id": "B48-C022",
-          "orden": 25,
+          "orden": 26,
           "titulo": "Defensa alimentaria y prevención",
           "slug": "defensa-alimentaria-y-prevencion",
           "archivo": "contenido/B48/B48-C022.md",
@@ -14899,7 +14989,7 @@
         },
         {
           "id": "B48-C023",
-          "orden": 26,
+          "orden": 27,
           "titulo": "Comunicación de riesgos al consumidor",
           "slug": "comunicacion-de-riesgos-al-consumidor",
           "archivo": "contenido/B48/B48-C023.md",
@@ -14909,7 +14999,7 @@
         },
         {
           "id": "B48-C024",
-          "orden": 27,
+          "orden": 28,
           "titulo": "Simulación de retiro de lote",
           "slug": "simulacion-de-retiro-de-lote",
           "archivo": "contenido/B48/B48-C024.md",
@@ -14919,7 +15009,7 @@
         },
         {
           "id": "B48-C025",
-          "orden": 28,
+          "orden": 29,
           "titulo": "Diseño de sistema de trazabilidad verificable",
           "slug": "diseno-de-sistema-de-trazabilidad-verificable",
           "archivo": "contenido/B48/B48-C025.md",
@@ -14929,7 +15019,7 @@
         },
         {
           "id": "B48-C029",
-          "orden": 29,
+          "orden": 30,
           "titulo": "Cultura de inocuidad en organizaciones",
           "slug": "cultura-de-inocuidad-en-organizaciones",
           "archivo": "contenido/B48/B48-C029.md",
@@ -15472,8 +15562,18 @@
           "origen": "base"
         },
         {
-          "id": "B50-C020",
+          "id": "B50-C033",
           "orden": 22,
+          "titulo": "Obligaciones legales del comercio electrónico de alimentos",
+          "slug": "obligaciones-legales-del-comercio-electronico-de-alimentos",
+          "archivo": "contenido/B50/B50-C033.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B50-C020",
+          "orden": 23,
           "titulo": "Marketing territorial y marca de origen",
           "slug": "marketing-territorial-y-marca-de-origen",
           "archivo": "contenido/B50/B50-C020.md",
@@ -15483,7 +15583,7 @@
         },
         {
           "id": "B50-C030",
-          "orden": 23,
+          "orden": 24,
           "titulo": "Sellos de origen, indicaciones geográficas y denominaciones",
           "slug": "sellos-de-origen-indicaciones-geograficas-y-denominaciones",
           "archivo": "contenido/B50/B50-C030.md",
@@ -15493,7 +15593,7 @@
         },
         {
           "id": "B50-C021",
-          "orden": 24,
+          "orden": 25,
           "titulo": "Empaque comercial y comunicación",
           "slug": "empaque-comercial-y-comunicacion",
           "archivo": "contenido/B50/B50-C021.md",
@@ -15503,7 +15603,7 @@
         },
         {
           "id": "B50-C031",
-          "orden": 25,
+          "orden": 26,
           "titulo": "Redes sociales para pequeños productores",
           "slug": "redes-sociales-para-pequenos-productores",
           "archivo": "contenido/B50/B50-C031.md",
@@ -15513,7 +15613,7 @@
         },
         {
           "id": "B50-C022",
-          "orden": 26,
+          "orden": 27,
           "titulo": "Servicio al cliente y posventa",
           "slug": "servicio-al-cliente-y-posventa",
           "archivo": "contenido/B50/B50-C022.md",
@@ -15523,7 +15623,7 @@
         },
         {
           "id": "B50-C032",
-          "orden": 27,
+          "orden": 28,
           "titulo": "Fijación de precios en venta directa",
           "slug": "fijacion-de-precios-en-venta-directa",
           "archivo": "contenido/B50/B50-C032.md",
@@ -15533,7 +15633,7 @@
         },
         {
           "id": "B50-C023",
-          "orden": 28,
+          "orden": 29,
           "titulo": "Prevención de pérdidas y manejo de sobrantes",
           "slug": "prevencion-de-perdidas-y-manejo-de-sobrantes",
           "archivo": "contenido/B50/B50-C023.md",
@@ -15543,7 +15643,7 @@
         },
         {
           "id": "B50-C024",
-          "orden": 29,
+          "orden": 30,
           "titulo": "Comparación de márgenes por canal",
           "slug": "comparacion-de-margenes-por-canal",
           "archivo": "contenido/B50/B50-C024.md",
@@ -15553,7 +15653,7 @@
         },
         {
           "id": "B50-C025",
-          "orden": 30,
+          "orden": 31,
           "titulo": "Análisis de demanda con datos abiertos",
           "slug": "analisis-de-demanda-con-datos-abiertos",
           "archivo": "contenido/B50/B50-C025.md",
@@ -15563,7 +15663,7 @@
         },
         {
           "id": "B50-C026",
-          "orden": 31,
+          "orden": 32,
           "titulo": "Modelo de negocio para comercialización directa",
           "slug": "modelo-de-negocio-para-comercializacion-directa",
           "archivo": "contenido/B50/B50-C026.md",
@@ -15573,7 +15673,7 @@
         },
         {
           "id": "B50-C027",
-          "orden": 32,
+          "orden": 33,
           "titulo": "Estudio de canales de abastecimiento en mercados mayoristas de Santiago",
           "slug": "estudio-de-canales-de-abastecimiento-en-mercados-mayoristas-de-santiago",
           "archivo": "contenido/B50/B50-C027.md",
@@ -16318,8 +16418,18 @@
           "origen": "base"
         },
         {
-          "id": "B53-C023",
+          "id": "B53-C024",
           "orden": 17,
+          "titulo": "Reclamaciones e indemnizaciones por daños causados por terceros",
+          "slug": "reclamaciones-e-indemnizaciones-por-danos-causados-por-terceros",
+          "archivo": "contenido/B53/B53-C024.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B53-C023",
+          "orden": 18,
           "titulo": "Morosidad, renegociación y salida de crisis financieras",
           "slug": "morosidad-renegociacion-y-salida-de-crisis-financieras",
           "archivo": "contenido/B53/B53-C023.md",
@@ -16329,7 +16439,7 @@
         },
         {
           "id": "B53-C015",
-          "orden": 18,
+          "orden": 19,
           "titulo": "Análisis de sensibilidad de endeudamiento",
           "slug": "analisis-de-sensibilidad-de-endeudamiento",
           "archivo": "contenido/B53/B53-C015.md",
@@ -16339,7 +16449,7 @@
         },
         {
           "id": "B53-C016",
-          "orden": 19,
+          "orden": 20,
           "titulo": "Diversificación de clientes y cultivos",
           "slug": "diversificacion-de-clientes-y-cultivos",
           "archivo": "contenido/B53/B53-C016.md",
@@ -16349,7 +16459,7 @@
         },
         {
           "id": "B53-C017",
-          "orden": 20,
+          "orden": 21,
           "titulo": "Reservas de capital y contingencias",
           "slug": "reservas-de-capital-y-contingencias",
           "archivo": "contenido/B53/B53-C017.md",
@@ -16359,7 +16469,7 @@
         },
         {
           "id": "B53-C018",
-          "orden": 21,
+          "orden": 22,
           "titulo": "Riesgo de tipos de cambio",
           "slug": "riesgo-de-tipos-de-cambio",
           "archivo": "contenido/B53/B53-C018.md",
@@ -16369,7 +16479,7 @@
         },
         {
           "id": "B53-C019",
-          "orden": 22,
+          "orden": 23,
           "titulo": "Presupuesto de crisis productiva",
           "slug": "presupuesto-de-crisis-productiva",
           "archivo": "contenido/B53/B53-C019.md",
@@ -16379,7 +16489,7 @@
         },
         {
           "id": "B53-C020",
-          "orden": 23,
+          "orden": 24,
           "titulo": "Simulación de estrés financiero agrícola",
           "slug": "simulacion-de-estres-financiero-agricola",
           "archivo": "contenido/B53/B53-C020.md",
@@ -16530,8 +16640,18 @@
           "origen": "base"
         },
         {
-          "id": "B54-C012",
+          "id": "B54-C030",
           "orden": 14,
+          "titulo": "Facultades de la DGA en emergencias y suspensión de entregas de agua",
+          "slug": "facultades-de-la-dga-en-emergencias-y-suspension-de-entregas-de-agua",
+          "archivo": "contenido/B54/B54-C030.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B54-C012",
+          "orden": 15,
           "titulo": "Autorizaciones de obras hídricas",
           "slug": "autorizaciones-de-obras-hidricas",
           "archivo": "contenido/B54/B54-C012.md",
@@ -16541,7 +16661,7 @@
         },
         {
           "id": "B54-C013",
-          "orden": 15,
+          "orden": 16,
           "titulo": "Normas de calidad de agua según uso",
           "slug": "normas-de-calidad-de-agua-segun-uso",
           "archivo": "contenido/B54/B54-C013.md",
@@ -16551,7 +16671,7 @@
         },
         {
           "id": "B54-C014",
-          "orden": 16,
+          "orden": 17,
           "titulo": "Evaluación ambiental de proyectos agrícolas",
           "slug": "evaluacion-ambiental-de-proyectos-agricolas",
           "archivo": "contenido/B54/B54-C014.md",
@@ -16561,7 +16681,7 @@
         },
         {
           "id": "B54-C015",
-          "orden": 17,
+          "orden": 18,
           "titulo": "Responsabilidad por daño ambiental",
           "slug": "responsabilidad-por-dano-ambiental",
           "archivo": "contenido/B54/B54-C015.md",
@@ -16570,8 +16690,18 @@
           "origen": "base"
         },
         {
+          "id": "B54-C031",
+          "orden": 19,
+          "titulo": "Responsabilidad de empresas por contaminación de aguas de riego",
+          "slug": "responsabilidad-de-empresas-por-contaminacion-de-aguas-de-riego",
+          "archivo": "contenido/B54/B54-C031.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
           "id": "B54-C016",
-          "orden": 18,
+          "orden": 20,
           "titulo": "Protección de humedales y ecosistemas",
           "slug": "proteccion-de-humedales-y-ecosistemas",
           "archivo": "contenido/B54/B54-C016.md",
@@ -16581,7 +16711,7 @@
         },
         {
           "id": "B54-C017",
-          "orden": 19,
+          "orden": 21,
           "titulo": "Regulación de residuos y descargas",
           "slug": "regulacion-de-residuos-y-descargas",
           "archivo": "contenido/B54/B54-C017.md",
@@ -16591,7 +16721,7 @@
         },
         {
           "id": "B54-C026",
-          "orden": 20,
+          "orden": 22,
           "titulo": "Normativa forestal y bosque nativo",
           "slug": "normativa-forestal-y-bosque-nativo",
           "archivo": "contenido/B54/B54-C026.md",
@@ -16601,7 +16731,7 @@
         },
         {
           "id": "B54-C018",
-          "orden": 21,
+          "orden": 23,
           "titulo": "Patrimonio natural y especies protegidas",
           "slug": "patrimonio-natural-y-especies-protegidas",
           "archivo": "contenido/B54/B54-C018.md",
@@ -16611,7 +16741,7 @@
         },
         {
           "id": "B54-C027",
-          "orden": 22,
+          "orden": 24,
           "titulo": "Regulación de quemas y uso del fuego",
           "slug": "regulacion-de-quemas-y-uso-del-fuego",
           "archivo": "contenido/B54/B54-C027.md",
@@ -16621,7 +16751,7 @@
         },
         {
           "id": "B54-C019",
-          "orden": 23,
+          "orden": 25,
           "titulo": "Derechos y participación de comunidades indígenas",
           "slug": "derechos-y-participacion-de-comunidades-indigenas",
           "archivo": "contenido/B54/B54-C019.md",
@@ -16631,7 +16761,7 @@
         },
         {
           "id": "B54-C028",
-          "orden": 24,
+          "orden": 26,
           "titulo": "Ley indígena, tierras y aguas indígenas",
           "slug": "ley-indigena-tierras-y-aguas-indigenas",
           "archivo": "contenido/B54/B54-C028.md",
@@ -16641,7 +16771,7 @@
         },
         {
           "id": "B54-C020",
-          "orden": 25,
+          "orden": 27,
           "titulo": "Mecanismos de solución de conflictos agrarios",
           "slug": "mecanismos-de-solucion-de-conflictos-agrarios",
           "archivo": "contenido/B54/B54-C020.md",
@@ -16651,7 +16781,7 @@
         },
         {
           "id": "B54-C029",
-          "orden": 26,
+          "orden": 28,
           "titulo": "Acceso a la justicia y defensa de pequeños agricultores",
           "slug": "acceso-a-la-justicia-y-defensa-de-pequenos-agricultores",
           "archivo": "contenido/B54/B54-C029.md",
@@ -16661,7 +16791,7 @@
         },
         {
           "id": "B54-C021",
-          "orden": 27,
+          "orden": 29,
           "titulo": "Documentación para asesoría jurídica",
           "slug": "documentacion-para-asesoria-juridica",
           "archivo": "contenido/B54/B54-C021.md",
@@ -16671,7 +16801,7 @@
         },
         {
           "id": "B54-C022",
-          "orden": 28,
+          "orden": 30,
           "titulo": "Interpretación de jurisprudencia y dictámenes",
           "slug": "interpretacion-de-jurisprudencia-y-dictamenes",
           "archivo": "contenido/B54/B54-C022.md",
@@ -16681,7 +16811,7 @@
         },
         {
           "id": "B54-C023",
-          "orden": 29,
+          "orden": 31,
           "titulo": "Auditoría normativa de un predio",
           "slug": "auditoria-normativa-de-un-predio",
           "archivo": "contenido/B54/B54-C023.md",
@@ -17256,8 +17386,18 @@
           "origen": "base"
         },
         {
-          "id": "B57-C005",
+          "id": "B57-C029",
           "orden": 5,
+          "titulo": "Caso río Mapocho 2026: respuesta institucional y continuidad productiva",
+          "slug": "caso-rio-mapocho-2026-respuesta-institucional-y-continuidad-productiva",
+          "archivo": "contenido/B57/B57-C029.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B57-C005",
+          "orden": 6,
           "titulo": "Inundaciones y anegamiento",
           "slug": "inundaciones-y-anegamiento",
           "archivo": "contenido/B57/B57-C005.md",
@@ -17267,7 +17407,7 @@
         },
         {
           "id": "B57-C006",
-          "orden": 6,
+          "orden": 7,
           "titulo": "Heladas y granizos extremos",
           "slug": "heladas-y-granizos-extremos",
           "archivo": "contenido/B57/B57-C006.md",
@@ -17277,7 +17417,7 @@
         },
         {
           "id": "B57-C007",
-          "orden": 7,
+          "orden": 8,
           "titulo": "Incendios rurales y recuperación",
           "slug": "incendios-rurales-y-recuperacion",
           "archivo": "contenido/B57/B57-C007.md",
@@ -17287,7 +17427,7 @@
         },
         {
           "id": "B57-C023",
-          "orden": 8,
+          "orden": 9,
           "titulo": "Prevención de incendios en la interfaz rural urbana",
           "slug": "prevencion-de-incendios-en-la-interfaz-rural-urbana",
           "archivo": "contenido/B57/B57-C023.md",
@@ -17297,7 +17437,7 @@
         },
         {
           "id": "B57-C008",
-          "orden": 9,
+          "orden": 10,
           "titulo": "Plagas emergentes y coordinación oficial",
           "slug": "plagas-emergentes-y-coordinacion-oficial",
           "archivo": "contenido/B57/B57-C008.md",
@@ -17307,7 +17447,7 @@
         },
         {
           "id": "B57-C024",
-          "orden": 10,
+          "orden": 11,
           "titulo": "Emergencias zoosanitarias y bioseguridad",
           "slug": "emergencias-zoosanitarias-y-bioseguridad",
           "archivo": "contenido/B57/B57-C024.md",
@@ -17317,7 +17457,7 @@
         },
         {
           "id": "B57-C009",
-          "orden": 11,
+          "orden": 12,
           "titulo": "Interrupción de energía y bombeo",
           "slug": "interrupcion-de-energia-y-bombeo",
           "archivo": "contenido/B57/B57-C009.md",
@@ -17327,7 +17467,7 @@
         },
         {
           "id": "B57-C010",
-          "orden": 12,
+          "orden": 13,
           "titulo": "Fallas de cadena de frío",
           "slug": "fallas-de-cadena-de-frio",
           "archivo": "contenido/B57/B57-C010.md",
@@ -17337,7 +17477,7 @@
         },
         {
           "id": "B57-C011",
-          "orden": 13,
+          "orden": 14,
           "titulo": "Bloqueos de transporte y rutas alternativas",
           "slug": "bloqueos-de-transporte-y-rutas-alternativas",
           "archivo": "contenido/B57/B57-C011.md",
@@ -17347,7 +17487,7 @@
         },
         {
           "id": "B57-C025",
-          "orden": 14,
+          "orden": 15,
           "titulo": "Terremotos, tsunamis y aluviones en zonas agrícolas",
           "slug": "terremotos-tsunamis-y-aluviones-en-zonas-agricolas",
           "archivo": "contenido/B57/B57-C025.md",
@@ -17357,7 +17497,7 @@
         },
         {
           "id": "B57-C012",
-          "orden": 15,
+          "orden": 16,
           "titulo": "Escasez de insumos y repuestos",
           "slug": "escasez-de-insumos-y-repuestos",
           "archivo": "contenido/B57/B57-C012.md",
@@ -17367,7 +17507,7 @@
         },
         {
           "id": "B57-C013",
-          "orden": 16,
+          "orden": 17,
           "titulo": "Crisis de precios agrícolas",
           "slug": "crisis-de-precios-agricolas",
           "archivo": "contenido/B57/B57-C013.md",
@@ -17377,7 +17517,7 @@
         },
         {
           "id": "B57-C026",
-          "orden": 17,
+          "orden": 18,
           "titulo": "Pandemias y continuidad del abastecimiento",
           "slug": "pandemias-y-continuidad-del-abastecimiento",
           "archivo": "contenido/B57/B57-C026.md",
@@ -17387,7 +17527,7 @@
         },
         {
           "id": "B57-C014",
-          "orden": 18,
+          "orden": 19,
           "titulo": "Fichas oficiales de afectación",
           "slug": "fichas-oficiales-de-afectacion",
           "archivo": "contenido/B57/B57-C014.md",
@@ -17397,7 +17537,7 @@
         },
         {
           "id": "B57-C015",
-          "orden": 19,
+          "orden": 20,
           "titulo": "Evaluación económica de daños",
           "slug": "evaluacion-economica-de-danos",
           "archivo": "contenido/B57/B57-C015.md",
@@ -17407,7 +17547,7 @@
         },
         {
           "id": "B57-C016",
-          "orden": 20,
+          "orden": 21,
           "titulo": "Priorización de abastecimiento alimentario",
           "slug": "priorizacion-de-abastecimiento-alimentario",
           "archivo": "contenido/B57/B57-C016.md",
@@ -17417,7 +17557,7 @@
         },
         {
           "id": "B57-C017",
-          "orden": 21,
+          "orden": 22,
           "titulo": "Planes de continuidad de operaciones",
           "slug": "planes-de-continuidad-de-operaciones",
           "archivo": "contenido/B57/B57-C017.md",
@@ -17427,7 +17567,7 @@
         },
         {
           "id": "B57-C027",
-          "orden": 22,
+          "orden": 23,
           "titulo": "Planes familiares y comunitarios de emergencia rural",
           "slug": "planes-familiares-y-comunitarios-de-emergencia-rural",
           "archivo": "contenido/B57/B57-C027.md",
@@ -17437,7 +17577,7 @@
         },
         {
           "id": "B57-C018",
-          "orden": 23,
+          "orden": 24,
           "titulo": "Comunicación de crisis y confianza pública",
           "slug": "comunicacion-de-crisis-y-confianza-publica",
           "archivo": "contenido/B57/B57-C018.md",
@@ -17447,7 +17587,7 @@
         },
         {
           "id": "B57-C019",
-          "orden": 24,
+          "orden": 25,
           "titulo": "Coordinación interinstitucional",
           "slug": "coordinacion-interinstitucional",
           "archivo": "contenido/B57/B57-C019.md",
@@ -17456,8 +17596,18 @@
           "origen": "base"
         },
         {
+          "id": "B57-C030",
+          "orden": 26,
+          "titulo": "Marco legal de la gestión de emergencias y desastres en Chile",
+          "slug": "marco-legal-de-la-gestion-de-emergencias-y-desastres-en-chile",
+          "archivo": "contenido/B57/B57-C030.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
           "id": "B57-C028",
-          "orden": 25,
+          "orden": 27,
           "titulo": "Ayuda humanitaria y reactivación de agricultores afectados",
           "slug": "ayuda-humanitaria-y-reactivacion-de-agricultores-afectados",
           "archivo": "contenido/B57/B57-C028.md",
@@ -17467,7 +17617,7 @@
         },
         {
           "id": "B57-C020",
-          "orden": 26,
+          "orden": 28,
           "titulo": "Simulación de crisis hídrica territorial",
           "slug": "simulacion-de-crisis-hidrica-territorial",
           "archivo": "contenido/B57/B57-C020.md",
@@ -17477,7 +17627,7 @@
         },
         {
           "id": "B57-C021",
-          "orden": 27,
+          "orden": 29,
           "titulo": "Recuperación productiva por etapas",
           "slug": "recuperacion-productiva-por-etapas",
           "archivo": "contenido/B57/B57-C021.md",
@@ -17487,7 +17637,7 @@
         },
         {
           "id": "B57-C022",
-          "orden": 28,
+          "orden": 30,
           "titulo": "Lecciones aprendidas y auditoría poscrisis",
           "slug": "lecciones-aprendidas-y-auditoria-poscrisis",
           "archivo": "contenido/B57/B57-C022.md",
@@ -17910,8 +18060,18 @@
           "origen": "base"
         },
         {
-          "id": "B59-C014",
+          "id": "B59-C024",
           "orden": 15,
+          "titulo": "Derecho humano al agua y comunidades rurales afectadas",
+          "slug": "derecho-humano-al-agua-y-comunidades-rurales-afectadas",
+          "archivo": "contenido/B59/B59-C024.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B59-C014",
+          "orden": 16,
           "titulo": "Huertos para autonomía alimentaria",
           "slug": "huertos-para-autonomia-alimentaria",
           "archivo": "contenido/B59/B59-C014.md",
@@ -17921,7 +18081,7 @@
         },
         {
           "id": "B59-C022",
-          "orden": 16,
+          "orden": 17,
           "titulo": "Bienestar y salud de comunidades rurales",
           "slug": "bienestar-y-salud-de-comunidades-rurales",
           "archivo": "contenido/B59/B59-C022.md",
@@ -17931,7 +18091,7 @@
         },
         {
           "id": "B59-C015",
-          "orden": 17,
+          "orden": 18,
           "titulo": "Compras públicas locales y alimentación institucional",
           "slug": "compras-publicas-locales-y-alimentacion-institucional",
           "archivo": "contenido/B59/B59-C015.md",
@@ -17941,7 +18101,7 @@
         },
         {
           "id": "B59-C016",
-          "orden": 18,
+          "orden": 19,
           "titulo": "Educación alimentaria sin prescripciones clínicas",
           "slug": "educacion-alimentaria-sin-prescripciones-clinicas",
           "archivo": "contenido/B59/B59-C016.md",
@@ -17951,7 +18111,7 @@
         },
         {
           "id": "B59-C017",
-          "orden": 19,
+          "orden": 20,
           "titulo": "Participación social en proyectos rurales",
           "slug": "participacion-social-en-proyectos-rurales",
           "archivo": "contenido/B59/B59-C017.md",
@@ -17961,7 +18121,7 @@
         },
         {
           "id": "B59-C023",
-          "orden": 20,
+          "orden": 21,
           "titulo": "Liderazgo y organización comunitaria",
           "slug": "liderazgo-y-organizacion-comunitaria",
           "archivo": "contenido/B59/B59-C023.md",
@@ -17971,7 +18131,7 @@
         },
         {
           "id": "B59-C018",
-          "orden": 21,
+          "orden": 22,
           "titulo": "Planificación de iniciativas inclusivas",
           "slug": "planificacion-de-iniciativas-inclusivas",
           "archivo": "contenido/B59/B59-C018.md",
@@ -17981,7 +18141,7 @@
         },
         {
           "id": "B59-C019",
-          "orden": 22,
+          "orden": 23,
           "titulo": "Evaluación social de proyectos",
           "slug": "evaluacion-social-de-proyectos",
           "archivo": "contenido/B59/B59-C019.md",
@@ -17991,7 +18151,7 @@
         },
         {
           "id": "B59-C020",
-          "orden": 23,
+          "orden": 24,
           "titulo": "Diseño de una estrategia comunal de acceso alimentario",
           "slug": "diseno-de-una-estrategia-comunal-de-acceso-alimentario",
           "archivo": "contenido/B59/B59-C020.md",
@@ -18142,8 +18302,18 @@
           "origen": "base"
         },
         {
-          "id": "B60-C013",
+          "id": "B60-C027",
           "orden": 14,
+          "titulo": "Superintendencia del Medio Ambiente y fiscalización ambiental",
+          "slug": "superintendencia-del-medio-ambiente-y-fiscalizacion-ambiental",
+          "archivo": "contenido/B60/B60-C027.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B60-C013",
+          "orden": 15,
           "titulo": "Gobiernos regionales y municipios",
           "slug": "gobiernos-regionales-y-municipios",
           "archivo": "contenido/B60/B60-C013.md",
@@ -18153,7 +18323,7 @@
         },
         {
           "id": "B60-C024",
-          "orden": 15,
+          "orden": 16,
           "titulo": "Sistema de incentivos para la sustentabilidad agroambiental de suelos",
           "slug": "sistema-de-incentivos-para-la-sustentabilidad-agroambiental-de-suelos",
           "archivo": "contenido/B60/B60-C024.md",
@@ -18163,7 +18333,7 @@
         },
         {
           "id": "B60-C014",
-          "orden": 16,
+          "orden": 17,
           "titulo": "PRODESAL y extensión territorial",
           "slug": "prodesal-y-extension-territorial",
           "archivo": "contenido/B60/B60-C014.md",
@@ -18173,7 +18343,7 @@
         },
         {
           "id": "B60-C015",
-          "orden": 17,
+          "orden": 18,
           "titulo": "Instituciones de educación e investigación",
           "slug": "instituciones-de-educacion-e-investigacion",
           "archivo": "contenido/B60/B60-C015.md",
@@ -18183,7 +18353,7 @@
         },
         {
           "id": "B60-C016",
-          "orden": 18,
+          "orden": 19,
           "titulo": "Datos abiertos y registros públicos",
           "slug": "datos-abiertos-y-registros-publicos",
           "archivo": "contenido/B60/B60-C016.md",
@@ -18193,7 +18363,7 @@
         },
         {
           "id": "B60-C025",
-          "orden": 19,
+          "orden": 20,
           "titulo": "Censo agropecuario y estadísticas oficiales",
           "slug": "censo-agropecuario-y-estadisticas-oficiales",
           "archivo": "contenido/B60/B60-C025.md",
@@ -18203,7 +18373,7 @@
         },
         {
           "id": "B60-C017",
-          "orden": 20,
+          "orden": 21,
           "titulo": "Tramitación y seguimiento de instrumentos",
           "slug": "tramitacion-y-seguimiento-de-instrumentos",
           "archivo": "contenido/B60/B60-C017.md",
@@ -18213,7 +18383,7 @@
         },
         {
           "id": "B60-C018",
-          "orden": 21,
+          "orden": 22,
           "titulo": "Políticas de adaptación climática",
           "slug": "politicas-de-adaptacion-climatica",
           "archivo": "contenido/B60/B60-C018.md",
@@ -18223,7 +18393,7 @@
         },
         {
           "id": "B60-C019",
-          "orden": 22,
+          "orden": 23,
           "titulo": "Estrategias nacionales de seguridad alimentaria",
           "slug": "estrategias-nacionales-de-seguridad-alimentaria",
           "archivo": "contenido/B60/B60-C019.md",
@@ -18233,7 +18403,7 @@
         },
         {
           "id": "B60-C020",
-          "orden": 23,
+          "orden": 24,
           "titulo": "Comparación internacional de políticas agrícolas",
           "slug": "comparacion-internacional-de-politicas-agricolas",
           "archivo": "contenido/B60/B60-C020.md",
@@ -18243,7 +18413,7 @@
         },
         {
           "id": "B60-C026",
-          "orden": 24,
+          "orden": 25,
           "titulo": "Organismos internacionales: FAO, IICA y cooperación",
           "slug": "organismos-internacionales-fao-iica-y-cooperacion",
           "archivo": "contenido/B60/B60-C026.md",
@@ -18253,7 +18423,7 @@
         },
         {
           "id": "B60-C021",
-          "orden": 25,
+          "orden": 26,
           "titulo": "Evaluación de políticas e indicadores",
           "slug": "evaluacion-de-politicas-e-indicadores",
           "archivo": "contenido/B60/B60-C021.md",
@@ -18263,7 +18433,7 @@
         },
         {
           "id": "B60-C022",
-          "orden": 26,
+          "orden": 27,
           "titulo": "Diseño de diagnóstico institucional territorial",
           "slug": "diseno-de-diagnostico-institucional-territorial",
           "archivo": "contenido/B60/B60-C022.md",
@@ -18756,8 +18926,18 @@
           "origen": "base"
         },
         {
-          "id": "B62-C024",
+          "id": "B62-C026",
           "orden": 23,
+          "titulo": "Responsabilidad profesional y ejercicio legal de la agronomía",
+          "slug": "responsabilidad-profesional-y-ejercicio-legal-de-la-agronomia",
+          "archivo": "contenido/B62/B62-C026.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B62-C024",
+          "orden": 24,
           "titulo": "Ética profesional y conflictos de interés",
           "slug": "etica-profesional-y-conflictos-de-interes",
           "archivo": "contenido/B62/B62-C024.md",
@@ -18767,7 +18947,7 @@
         },
         {
           "id": "B62-C021",
-          "orden": 24,
+          "orden": 25,
           "titulo": "Portafolio profesional y rutas de especialización",
           "slug": "portafolio-profesional-y-rutas-de-especializacion",
           "archivo": "contenido/B62/B62-C021.md",
@@ -18777,7 +18957,7 @@
         },
         {
           "id": "B62-C025",
-          "orden": 25,
+          "orden": 26,
           "titulo": "Formación continua y certificación de competencias laborales",
           "slug": "formacion-continua-y-certificacion-de-competencias-laborales",
           "archivo": "contenido/B62/B62-C025.md",
@@ -19503,8 +19683,18 @@
           "origen": "A01"
         },
         {
-          "id": "B65-C018",
+          "id": "B65-C027",
           "orden": 18,
+          "titulo": "Notificación y peritaje ante muerte de animales por posible contaminación",
+          "slug": "notificacion-y-peritaje-ante-muerte-de-animales-por-posible-contaminacion",
+          "archivo": "contenido/B65/B65-C027.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B65-C018",
+          "orden": 19,
           "titulo": "Uso responsable de medicamentos veterinarios y resistencia antimicrobiana",
           "slug": "uso-responsable-de-medicamentos-veterinarios-y-resistencia-antimicrobiana",
           "archivo": "contenido/B65/B65-C018.md",
@@ -19514,7 +19704,7 @@
         },
         {
           "id": "B65-C019",
-          "orden": 19,
+          "orden": 20,
           "titulo": "Mejoramiento genético animal",
           "slug": "mejoramiento-genetico-animal",
           "archivo": "contenido/B65/B65-C019.md",
@@ -19524,7 +19714,7 @@
         },
         {
           "id": "B65-C020",
-          "orden": 20,
+          "orden": 21,
           "titulo": "Identificación individual y registros sanitarios",
           "slug": "identificacion-individual-y-registros-sanitarios",
           "archivo": "contenido/B65/B65-C020.md",
@@ -19534,7 +19724,7 @@
         },
         {
           "id": "B65-C021",
-          "orden": 21,
+          "orden": 22,
           "titulo": "Transporte de animales y bienestar",
           "slug": "transporte-de-animales-y-bienestar",
           "archivo": "contenido/B65/B65-C021.md",
@@ -19544,7 +19734,7 @@
         },
         {
           "id": "B65-C022",
-          "orden": 22,
+          "orden": 23,
           "titulo": "Faena y normativa de mataderos",
           "slug": "faena-y-normativa-de-mataderos",
           "archivo": "contenido/B65/B65-C022.md",
@@ -19554,7 +19744,7 @@
         },
         {
           "id": "B65-C023",
-          "orden": 23,
+          "orden": 24,
           "titulo": "Ganadería en zonas áridas y trashumancia",
           "slug": "ganaderia-en-zonas-aridas-y-trashumancia",
           "archivo": "contenido/B65/B65-C023.md",
@@ -19564,7 +19754,7 @@
         },
         {
           "id": "B65-C024",
-          "orden": 24,
+          "orden": 25,
           "titulo": "Ganadería y adaptación al cambio climático",
           "slug": "ganaderia-y-adaptacion-al-cambio-climatico",
           "archivo": "contenido/B65/B65-C024.md",
@@ -19574,7 +19764,7 @@
         },
         {
           "id": "B65-C025",
-          "orden": 25,
+          "orden": 26,
           "titulo": "Bioseguridad en avicultura y porcinocultura intensivas",
           "slug": "bioseguridad-en-avicultura-y-porcinocultura-intensivas",
           "archivo": "contenido/B65/B65-C025.md",
@@ -19584,7 +19774,7 @@
         },
         {
           "id": "B65-C026",
-          "orden": 26,
+          "orden": 27,
           "titulo": "Plan de manejo de una unidad ganadera familiar",
           "slug": "plan-de-manejo-de-una-unidad-ganadera-familiar",
           "archivo": "contenido/B65/B65-C026.md",
@@ -20239,8 +20429,18 @@
           "origen": "A01"
         },
         {
-          "id": "B68-C018",
+          "id": "B68-C023",
           "orden": 18,
+          "titulo": "Ordenanzas municipales de arbolado y áreas verdes",
+          "slug": "ordenanzas-municipales-de-arbolado-y-areas-verdes",
+          "archivo": "contenido/B68/B68-C023.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B68-C018",
+          "orden": 19,
           "titulo": "Jardines accesibles e inclusivos",
           "slug": "jardines-accesibles-e-inclusivos",
           "archivo": "contenido/B68/B68-C018.md",
@@ -20250,7 +20450,7 @@
         },
         {
           "id": "B68-C019",
-          "orden": 19,
+          "orden": 20,
           "titulo": "Mantenimiento estacional del jardín",
           "slug": "mantenimiento-estacional-del-jardin",
           "archivo": "contenido/B68/B68-C019.md",
@@ -20260,7 +20460,7 @@
         },
         {
           "id": "B68-C020",
-          "orden": 20,
+          "orden": 21,
           "titulo": "Herramientas de jardinería y seguridad",
           "slug": "herramientas-de-jardineria-y-seguridad",
           "archivo": "contenido/B68/B68-C020.md",
@@ -20270,7 +20470,7 @@
         },
         {
           "id": "B68-C021",
-          "orden": 21,
+          "orden": 22,
           "titulo": "Presupuesto y emprendimiento de jardinería",
           "slug": "presupuesto-y-emprendimiento-de-jardineria",
           "archivo": "contenido/B68/B68-C021.md",
@@ -20280,7 +20480,7 @@
         },
         {
           "id": "B68-C022",
-          "orden": 22,
+          "orden": 23,
           "titulo": "Proyecto de jardín sostenible",
           "slug": "proyecto-de-jardin-sostenible",
           "archivo": "contenido/B68/B68-C022.md",
@@ -20813,8 +21013,18 @@
           "origen": "A02"
         },
         {
-          "id": "B70-C029",
+          "id": "B70-C033",
           "orden": 29,
+          "titulo": "Publicidad de alimentos y regulación de advertencias nutricionales",
+          "slug": "publicidad-de-alimentos-y-regulacion-de-advertencias-nutricionales",
+          "archivo": "contenido/B70/B70-C033.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B70-C029",
+          "orden": 30,
           "titulo": "Ambientes alimentarios y políticas públicas de nutrición",
           "slug": "ambientes-alimentarios-y-politicas-publicas-de-nutricion",
           "archivo": "contenido/B70/B70-C029.md",
@@ -20824,7 +21034,7 @@
         },
         {
           "id": "B70-C030",
-          "orden": 30,
+          "orden": 31,
           "titulo": "Dietas sostenibles: salud humana y planeta",
           "slug": "dietas-sostenibles-salud-humana-y-planeta",
           "archivo": "contenido/B70/B70-C030.md",
@@ -20834,7 +21044,7 @@
         },
         {
           "id": "B70-C031",
-          "orden": 31,
+          "orden": 32,
           "titulo": "Cuándo consultar a profesionales de nutrición y salud",
           "slug": "cuando-consultar-a-profesionales-de-nutricion-y-salud",
           "archivo": "contenido/B70/B70-C031.md",
@@ -20844,7 +21054,7 @@
         },
         {
           "id": "B70-C032",
-          "orden": 32,
+          "orden": 33,
           "titulo": "Proyecto de diagnóstico alimentario familiar sin prescripción",
           "slug": "proyecto-de-diagnostico-alimentario-familiar-sin-prescripcion",
           "archivo": "contenido/B70/B70-C032.md",
@@ -20853,10 +21063,243 @@
           "origen": "A02"
         }
       ]
+    },
+    {
+      "id": "B71",
+      "orden": 71,
+      "titulo": "Marco jurídico del sistema agroalimentario por etapas",
+      "area": "Economía, asociatividad, leyes y comercio",
+      "introduccion": "contenido/B71/INTRODUCCION.md",
+      "estado_introduccion": "planificada",
+      "minimo_palabras_introduccion": 5000,
+      "origen": "A03",
+      "clases": [
+        {
+          "id": "B71-C001",
+          "orden": 1,
+          "titulo": "Cómo leer una norma chilena: jerarquía y texto consolidado",
+          "slug": "como-leer-una-norma-chilena-jerarquia-y-texto-consolidado",
+          "archivo": "contenido/B71/B71-C001.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C002",
+          "orden": 2,
+          "titulo": "Constitución, leyes, reglamentos, resoluciones y ordenanzas en el agro",
+          "slug": "constitucion-leyes-reglamentos-resoluciones-y-ordenanzas-en-el-agro",
+          "archivo": "contenido/B71/B71-C002.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C003",
+          "orden": 3,
+          "titulo": "Organismos fiscalizadores a lo largo de la cadena alimentaria",
+          "slug": "organismos-fiscalizadores-a-lo-largo-de-la-cadena-alimentaria",
+          "archivo": "contenido/B71/B71-C003.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C004",
+          "orden": 4,
+          "titulo": "Ruta legal para empezar a producir y vender",
+          "slug": "ruta-legal-para-empezar-a-producir-y-vender",
+          "archivo": "contenido/B71/B71-C004.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C005",
+          "orden": 5,
+          "titulo": "Fertilizantes, enmiendas y bioinsumos: régimen legal",
+          "slug": "fertilizantes-enmiendas-y-bioinsumos-regimen-legal",
+          "archivo": "contenido/B71/B71-C005.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C006",
+          "orden": 6,
+          "titulo": "Obligaciones ambientales cotidianas del predio",
+          "slug": "obligaciones-ambientales-cotidianas-del-predio",
+          "archivo": "contenido/B71/B71-C006.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C007",
+          "orden": 7,
+          "titulo": "Autorizaciones sanitarias según escala: de la cocina a la planta",
+          "slug": "autorizaciones-sanitarias-segun-escala-de-la-cocina-a-la-planta",
+          "archivo": "contenido/B71/B71-C007.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C008",
+          "orden": 8,
+          "titulo": "Transporte de alimentos y productos agrícolas: requisitos aplicables",
+          "slug": "transporte-de-alimentos-y-productos-agricolas-requisitos-aplicables",
+          "archivo": "contenido/B71/B71-C008.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C009",
+          "orden": 9,
+          "titulo": "Protección de los derechos del consumidor en alimentos",
+          "slug": "proteccion-de-los-derechos-del-consumidor-en-alimentos",
+          "archivo": "contenido/B71/B71-C009.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C010",
+          "orden": 10,
+          "titulo": "Libre competencia y prácticas abusivas en cadenas alimentarias",
+          "slug": "libre-competencia-y-practicas-abusivas-en-cadenas-alimentarias",
+          "archivo": "contenido/B71/B71-C010.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C011",
+          "orden": 11,
+          "titulo": "Plazos de pago a proveedores y relaciones comerciales justas",
+          "slug": "plazos-de-pago-a-proveedores-y-relaciones-comerciales-justas",
+          "archivo": "contenido/B71/B71-C011.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C012",
+          "orden": 12,
+          "titulo": "Residuos, envases y responsabilidad extendida del productor",
+          "slug": "residuos-envases-y-responsabilidad-extendida-del-productor",
+          "archivo": "contenido/B71/B71-C012.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C013",
+          "orden": 13,
+          "titulo": "Propiedad intelectual en el agro: variedades, marcas y denominaciones",
+          "slug": "propiedad-intelectual-en-el-agro-variedades-marcas-y-denominaciones",
+          "archivo": "contenido/B71/B71-C013.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C014",
+          "orden": 14,
+          "titulo": "Derecho de emergencia: declaraciones, alertas sanitarias y facultades extraordinarias",
+          "slug": "derecho-de-emergencia-declaraciones-alertas-sanitarias-y-facultades-extraordinarias",
+          "archivo": "contenido/B71/B71-C014.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C015",
+          "orden": 15,
+          "titulo": "Delitos ambientales y sanciones por contaminación",
+          "slug": "delitos-ambientales-y-sanciones-por-contaminacion",
+          "archivo": "contenido/B71/B71-C015.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C016",
+          "orden": 16,
+          "titulo": "Denuncias ambientales y sanitarias: cómo y ante quién",
+          "slug": "denuncias-ambientales-y-sanitarias-como-y-ante-quien",
+          "archivo": "contenido/B71/B71-C016.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C017",
+          "orden": 17,
+          "titulo": "Acceso a información pública y transparencia",
+          "slug": "acceso-a-informacion-publica-y-transparencia",
+          "archivo": "contenido/B71/B71-C017.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C018",
+          "orden": 18,
+          "titulo": "Participación ciudadana en decisiones ambientales y territoriales",
+          "slug": "participacion-ciudadana-en-decisiones-ambientales-y-territoriales",
+          "archivo": "contenido/B71/B71-C018.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C019",
+          "orden": 19,
+          "titulo": "Procedimientos administrativos, plazos y recursos ante la autoridad",
+          "slug": "procedimientos-administrativos-plazos-y-recursos-ante-la-autoridad",
+          "archivo": "contenido/B71/B71-C019.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C020",
+          "orden": 20,
+          "titulo": "Tribunales ambientales y acciones judiciales colectivas",
+          "slug": "tribunales-ambientales-y-acciones-judiciales-colectivas",
+          "archivo": "contenido/B71/B71-C020.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C021",
+          "orden": 21,
+          "titulo": "Caso río Mapocho 2026: análisis jurídico por etapas",
+          "slug": "caso-rio-mapocho-2026-analisis-juridico-por-etapas",
+          "archivo": "contenido/B71/B71-C021.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        },
+        {
+          "id": "B71-C022",
+          "orden": 22,
+          "titulo": "Proyecto: mapa legal de una cadena agroalimentaria local",
+          "slug": "proyecto-mapa-legal-de-una-cadena-agroalimentaria-local",
+          "archivo": "contenido/B71/B71-C022.md",
+          "estado": "planificada",
+          "minimo_palabras": 5000,
+          "origen": "A03"
+        }
+      ]
     }
   ],
   "ampliaciones": [
     "A01",
-    "A02"
+    "A02",
+    "A03"
   ]
 }

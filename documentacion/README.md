@@ -5,7 +5,7 @@
 | Documento | Público | Contenido |
 |---|---|---|
 | [Empieza aquí](EMPIEZA-AQUI.md) | Todas las personas | Cómo elegir por dónde empezar |
-| [Rutas formativas](RUTAS-FORMATIVAS.md) | Estudiantes, docentes, familias | 30 itinerarios por bloques y evidencias de logro |
+| [Rutas formativas](RUTAS-FORMATIVAS.md) | Estudiantes, docentes, familias | 31 itinerarios por bloques y evidencias de logro |
 | [Guía del formador](GUIA-DEL-FORMADOR.md) | Docentes, monitores, extensionistas | Sesiones, secuencias, seguridad y evaluación |
 | [Ampliaciones](../curriculo/ampliaciones/README.md) | Mantenedores y revisores | Clases añadidas, posición y justificación |
 | [Seguridad y límites](SEGURIDAD-Y-LIMITES.md) | Todas las personas | Riesgos, infancia, normativa, cuándo acudir a profesionales |

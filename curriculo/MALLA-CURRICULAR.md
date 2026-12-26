@@ -1,20 +1,20 @@
-# Malla curricular completa — 70 bloques y 2.001 clases
+# Malla curricular completa — 71 bloques y 2.044 clases
 
 > Diseño curricular: títulos y orden pedagógico, no lecciones redactadas. La numeración visible es local a cada bloque y los identificadores `Bxx-Cnnn` permanecen estables.
 
-> Versión 0.1.0 en revisión. Ampliaciones aplicadas: A01, A02 (+501 clases sobre las 1.500 de la fotografía inicial). Detalle en [ampliaciones](ampliaciones/README.md).
+> Versión 0.1.0 en revisión. Ampliaciones aplicadas: A01, A02, A03 (+544 clases sobre las 1.500 de la fotografía inicial). Detalle en [ampliaciones](ampliaciones/README.md).
 
 ## Acceso universal, infancia y autocultivo
 
-5 bloques · 150 clases
+5 bloques · 155 clases
 
 | Bloque | Tema | Clases | Nuevas |
 |---|---|---:|---:|
-| B01 | [Agricultura y naturaleza para niños](bloques/B01.md) | 33 | 10 |
-| B02 | [Huertos familiares y autocultivo para principiantes](bloques/B02.md) | 41 | 13 |
-| B03 | [Huertos urbanos, comunitarios, escolares e inclusivos](bloques/B03.md) | 32 | 11 |
+| B01 | [Agricultura y naturaleza para niños](bloques/B01.md) | 34 | 11 |
+| B02 | [Huertos familiares y autocultivo para principiantes](bloques/B02.md) | 43 | 15 |
+| B03 | [Huertos urbanos, comunitarios, escolares e inclusivos](bloques/B03.md) | 33 | 12 |
 | B67 | [Del huerto a la cocina: alimentación, conservación doméstica y cultura alimentaria](bloques/B67.md) | 22 | 22 |
-| B68 | [Jardinería, paisajismo y arboricultura urbana](bloques/B68.md) | 22 | 22 |
+| B68 | [Jardinería, paisajismo y arboricultura urbana](bloques/B68.md) | 23 | 23 |
 
 ## Fundamentos científicos y territoriales
 
@@ -33,7 +33,7 @@
 
 ## Suelo, agua, clima y agroecología
 
-9 bloques · 274 clases
+9 bloques · 277 clases
 
 | Bloque | Tema | Clases | Nuevas |
 |---|---|---:|---:|
@@ -41,15 +41,15 @@
 | B13 | [Física y conservación hídrica del suelo](bloques/B13.md) | 26 | 5 |
 | B14 | [Química de suelos, fertilidad y fertilizantes](bloques/B14.md) | 34 | 6 |
 | B15 | [Biología del suelo, manejo orgánico y restauración](bloques/B15.md) | 30 | 6 |
-| B16 | [Hidrología, recursos hídricos y administración de cuencas](bloques/B16.md) | 30 | 6 |
+| B16 | [Hidrología, recursos hídricos y administración de cuencas](bloques/B16.md) | 31 | 7 |
 | B17 | [Ingeniería de riego y drenaje agrícola](bloques/B17.md) | 36 | 7 |
-| B18 | [Calidad del agua, contaminación y emergencia sanitaria](bloques/B18.md) | 32 | 6 |
+| B18 | [Calidad del agua, contaminación y emergencia sanitaria](bloques/B18.md) | 34 | 8 |
 | B19 | [Meteorología agrícola y cambio climático](bloques/B19.md) | 29 | 5 |
 | B20 | [Agroecología, biodiversidad y agricultura sustentable](bloques/B20.md) | 30 | 7 |
 
 ## Sistemas productivos y gestión agronómica
 
-16 bloques · 452 clases
+16 bloques · 453 clases
 
 | Bloque | Tema | Clases | Nuevas |
 |---|---|---:|---:|
@@ -67,12 +67,12 @@
 | B32 | [Malezas, vegetación espontánea y manejo integrado](bloques/B32.md) | 25 | 5 |
 | B33 | [Diseño predial, operaciones y gestión agronómica](bloques/B33.md) | 29 | 5 |
 | B34 | [Cosecha, madurez y manejo de operaciones agrícolas](bloques/B34.md) | 25 | 3 |
-| B65 | [Producción animal: anatomía, nutrición, reproducción y sanidad](bloques/B65.md) | 26 | 26 |
+| B65 | [Producción animal: anatomía, nutrición, reproducción y sanidad](bloques/B65.md) | 27 | 27 |
 | B69 | [Bosque nativo, silvicultura y plantaciones](bloques/B69.md) | 22 | 22 |
 
 ## Ingeniería, AgTech y biotecnología
 
-11 bloques · 314 clases
+11 bloques · 315 clases
 
 | Bloque | Tema | Clases | Nuevas |
 |---|---|---:|---:|
@@ -84,50 +84,51 @@
 | B40 | [Drones, observación remota y fotogrametría](bloques/B40.md) | 25 | 4 |
 | B41 | [Robótica agrícola, automatización y sistemas autónomos](bloques/B41.md) | 29 | 4 |
 | B42 | [Inteligencia artificial, modelos predictivos y agentes en agricultura](bloques/B42.md) | 33 | 4 |
-| B43 | [Ingeniería de software, datos y ciberseguridad agroalimentaria](bloques/B43.md) | 29 | 4 |
+| B43 | [Ingeniería de software, datos y ciberseguridad agroalimentaria](bloques/B43.md) | 30 | 5 |
 | B44 | [Invernaderos, hidroponía, agricultura vertical y acuaponía](bloques/B44.md) | 28 | 5 |
 | B45 | [Biotecnología vegetal, bioeconomía e innovación biológica](bloques/B45.md) | 24 | 3 |
 
 ## Alimentos, abastecimiento y comercialización
 
-6 bloques · 180 clases
+6 bloques · 183 clases
 
 | Bloque | Tema | Clases | Nuevas |
 |---|---|---:|---:|
 | B46 | [Poscosecha, conservación y cadena de frío](bloques/B46.md) | 27 | 4 |
 | B47 | [Tecnología de alimentos, agroindustria y transformaciones](bloques/B47.md) | 30 | 4 |
-| B48 | [Inocuidad, certificaciones y trazabilidad de alimentos](bloques/B48.md) | 29 | 4 |
+| B48 | [Inocuidad, certificaciones y trazabilidad de alimentos](bloques/B48.md) | 30 | 5 |
 | B49 | [Red de distribución, abastecimiento y logística alimentaria](bloques/B49.md) | 30 | 4 |
-| B50 | [Mercados agrícolas, ventas, ferias y comercialización digital](bloques/B50.md) | 32 | 5 |
-| B70 | [Nutrición humana, alimentos y salud](bloques/B70.md) | 32 | 32 |
+| B50 | [Mercados agrícolas, ventas, ferias y comercialización digital](bloques/B50.md) | 33 | 6 |
+| B70 | [Nutrición humana, alimentos y salud](bloques/B70.md) | 33 | 33 |
 
 ## Economía, asociatividad, leyes y comercio
 
-6 bloques · 155 clases
+7 bloques · 180 clases
 
 | Bloque | Tema | Clases | Nuevas |
 |---|---|---:|---:|
 | B51 | [Economía agrícola, contabilidad y dirección empresarial](bloques/B51.md) | 29 | 5 |
 | B52 | [Cooperativismo, asociatividad y emprendimiento rural](bloques/B52.md) | 25 | 5 |
-| B53 | [Financiamiento agrícola, seguros y gestión del riesgo económico](bloques/B53.md) | 23 | 3 |
-| B54 | [Derecho agrario, aguas, ordenamiento territorial y ambiente](bloques/B54.md) | 29 | 6 |
+| B53 | [Financiamiento agrícola, seguros y gestión del riesgo económico](bloques/B53.md) | 24 | 4 |
+| B54 | [Derecho agrario, aguas, ordenamiento territorial y ambiente](bloques/B54.md) | 31 | 8 |
 | B55 | [Legislación laboral, tributaria, sanitaria y seguridad agrícola](bloques/B55.md) | 25 | 4 |
 | B56 | [Comercio internacional y exportación agroalimentaria](bloques/B56.md) | 24 | 3 |
+| B71 | [Marco jurídico del sistema agroalimentario por etapas](bloques/B71.md) | 22 | 22 |
 
 ## Resiliencia, sociedad, investigación y ejercicio profesional
 
-9 bloques · 224 clases
+9 bloques · 229 clases
 
 | Bloque | Tema | Clases | Nuevas |
 |---|---|---:|---:|
-| B57 | [Emergencias agroalimentarias, continuidad operativa y resiliencia](bloques/B57.md) | 28 | 6 |
+| B57 | [Emergencias agroalimentarias, continuidad operativa y resiliencia](bloques/B57.md) | 30 | 8 |
 | B58 | [Gestión ambiental, economía circular y recursos naturales](bloques/B58.md) | 25 | 4 |
-| B59 | [Desarrollo rural, inclusión y seguridad alimentaria](bloques/B59.md) | 23 | 3 |
-| B60 | [Institucionalidad, políticas públicas y servicios del agro chileno](bloques/B60.md) | 26 | 4 |
+| B59 | [Desarrollo rural, inclusión y seguridad alimentaria](bloques/B59.md) | 24 | 4 |
+| B60 | [Institucionalidad, políticas públicas y servicios del agro chileno](bloques/B60.md) | 27 | 5 |
 | B61 | [Investigación agronómica, metodología y experimentación](bloques/B61.md) | 24 | 4 |
-| B62 | [Profesiones agrarias, ingeniería agronómica y extensión técnica](bloques/B62.md) | 25 | 4 |
+| B62 | [Profesiones agrarias, ingeniería agronómica y extensión técnica](bloques/B62.md) | 26 | 5 |
 | B63 | [Innovación, transferencia tecnológica y transformación digital rural](bloques/B63.md) | 23 | 4 |
 | B64 | [Laboratorios, proyectos integradores y portafolios finales](bloques/B64.md) | 28 | 5 |
 | B66 | [Agricultura patrimonial, indígena y campesina](bloques/B66.md) | 22 | 22 |
 
-**Total: 70 bloques · 2.001 clases planificadas.**
+**Total: 71 bloques · 2.044 clases planificadas.**

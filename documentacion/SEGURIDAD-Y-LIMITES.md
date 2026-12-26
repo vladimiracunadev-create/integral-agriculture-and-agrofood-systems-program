@@ -27,7 +27,7 @@
 | Inocuidad alimentaria | Normas sanitarias vigentes y autoridad competente; principios, no improvisaciones |
 | Maquinaria, electricidad, drones | Principios, riesgos, supervisión y requisitos de habilitación; nada de instrucciones peligrosas |
 | Leyes y trámites | Texto consolidado, jurisdicción, organismo y fecha de consulta; obligación distinguida de recomendación |
-| Emergencias | Solo hechos confirmados por fuentes oficiales; sin atribuir causas no verificadas |
+| Emergencias | Solo hechos confirmados por fuentes oficiales; sin atribuir causas no verificadas. Caso de estudio: crisis del río Mapocho 2026 (B18, B57, B71), tratada con avisos oficiales; no regar ni consumir con agua o alimentos bajo restricción |
 | IA y predicciones | Herramientas de apoyo, nunca diagnósticos concluyentes |
 
 ## Cuándo acudir a un profesional u organismo

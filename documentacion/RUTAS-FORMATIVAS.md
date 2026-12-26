@@ -26,13 +26,14 @@ La malla es un universo de aprendizaje, no un requisito rígido de cursar todas 
 | Agroindustria e inocuidad | B10/B23–B29/B34/B46–B48/B55/B56/B58 | Flujo productivo con peligros, trazabilidad y control |
 | Logística alimentaria | B34/B46/B48/B49/B50/B51/B57 | Red de distribución con capacidad, merma y continuidad |
 | Ventas y ferias libres | B04/B34/B48–B53/B55 | Modelo de venta con márgenes comprobables y cumplimiento |
-| Empresario y cooperativa | B04/B33/B49–B56/B60/B63 | Plan de negocios, riesgos y estrategia asociativa |
-| Gestión pública y crisis | B11/B16/B18/B19/B49/B54–B60/B66/B64 | Plan territorial de seguridad alimentaria y recuperación |
+| Empresario y cooperativa | B04/B33/B49–B56/B71/B60/B63 | Plan de negocios, riesgos y estrategia asociativa |
+| Gestión pública y crisis | B11/B16/B18/B19/B49/B54–B60/B71/B66/B64 | Plan territorial de seguridad alimentaria y recuperación |
 | Investigador y extensionista | B09/B20/B59–B63 y especialidad productiva | Ensayo reproducible y transferencia a agricultores |
 | Jardinería y paisajismo | B02/B05 → B13/B17/B20 → B68 → B52 | Diseño de jardín de bajo consumo hídrico con plan de mantención y presupuesto |
 | Cocina y alimentación del huerto | B02 → B67 → B48 seleccionado | Recetario familiar y plan de conservación doméstica segura |
 | Alimentación y salud | B67 → B70 → B48/B59 seleccionados | Diagnóstico alimentario familiar con guías oficiales, sin prescripción clínica |
 | Bosque nativo y silvicultura | B05/B12/B15/B16/B20 → B28/B69 → B54/B57 | Plan de manejo forestal predial preparado para revisión profesional |
+| Cumplimiento legal agroalimentario | B71 → B54/B55 → B48/B56 según la etapa | Mapa legal de una cadena con obligaciones, organismo competente y norma vigente fechada |
 | Saberes patrimoniales y campesinos | B04/B11/B20 → B66 → B59/B54 | Registro participativo de una práctica local con consentimiento comunitario |
 
 ## Adaptación por edad y autonomía

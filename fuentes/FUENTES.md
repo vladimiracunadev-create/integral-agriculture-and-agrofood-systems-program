@@ -15,6 +15,21 @@ Consultas web iniciales: 25 de diciembre de 2026. Los enlaces siguientes son pun
 | [BCN — Ley 21.435, reforma del Código de Aguas](https://www.bcn.cl/leychile/Navegar?idNorma=1174443) | B54, revisar Código de Aguas consolidado y cambios posteriores |
 | [BCN — Ley 18.450, fomento de obras de riego y drenaje](https://www.bcn.cl/leychile/Navegar?idNorma=29855) | B17, B53, B54: verificar texto vigente, requisitos y reglamentos |
 
+## Caso río Mapocho 2026: fuentes secundarias a contrastar (consulta 25-12-2026)
+
+Reportes de prensa usados solo para delimitar el caso; **ninguna cifra se publicará en una clase sin contrastarla con resoluciones oficiales** (MINAGRI, MINSAL y SEREMI de Salud RM, DGA, SMA, SAG). Las estimaciones de superficie y pérdidas difieren entre fuentes.
+
+| Fuente | Qué reporta (pendiente de verificación oficial) | Clases |
+|---|---|---|
+| [Cooperativa, 19-12-2026: emergencia agrícola en la RM](https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-decreto-emergencia-agricola-en-la-region-metropolitana-por/2026-12-19/233842.html) | Emergencia agrícola y alerta sanitaria en todas las comunas de la RM, de carácter preventivo por restricciones al agua de riego | B18, B57, B71 |
+| [Cooperativa, 19-12-2026: alerta sanitaria y paralización](https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/alerta-sanitaria-y-paralizacion-de-los-bronces-por-10-dias-tras-nuevo/2026-12-19/125036.html) | Alerta sanitaria por 10 días y paralización temporal de la faena minera tras nuevo vertimiento | B18, B54, B71 |
+| [Duplos, 23-12-2026: sumarios sanitarios y bocatomas](https://duplos.cl/actualidad/crisis-mapocho-tres-sumarios-sanitarios-minsal-bocatomas-riego/297082/2026/12/23/) | Cierre de bocatomas de 19 canales el 19-12; sumarios sanitarios; criterio de no reapertura inmediata | B18, B54, B57 |
+| [Radio Agricultura, 24-12-2026: restricción de lechugas](https://www.radioagricultura.cl/noticias/nacional/minsal-restringe-venta-de-lechugas-regadas-con-agua-del-mapocho-tras-detectar-niveles-de-cobre-sobre-lo-esperado_20261224/) | Restricción de venta de lechugas regadas con agua del Mapocho y destrucción preventiva | B48, B70 |
+| [BioBioChile, 21-12-2026: impacto económico](https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/21/contaminacion-del-rio-mapocho-golpea-a-agricultores-podrian-perder-hasta-us350-millones.shtml) | Estimaciones privadas de superficie afectada y pérdidas (rango amplio) | B53, B57 |
+| [T13, 23-12-2026: qué es verdad y qué no](https://www.t13.cl/noticia/nacional/derrame-rio-mapocho-verdad-no-emergencia-ambiental-afecta-santiago-23-12-2026) | Desmentidos y aclaraciones; muertes de animales en investigación | B18, B65, B70 |
+
+Fechas de referencia según prensa: inicio de descargas el 25-11-2026 (manganeso en el río San Francisco, afluente del Mapocho); cierre de bocatomas y declaraciones el 19-12-2026. El enlace oficial de MINAGRI registrado arriba se fecha el 21-12-2026: conciliar fechas con el decreto o resolución publicada antes de redactar.
+
 ## Ampliación obligatoria por unidad (no se considera consultada todavía)
 
 Recabar fuentes de INIA, FIA, CNR, DGA, CIREN, INE, SAG, ODEPA, INDAP, MINAGRI, MINSAL, ACHIPIA, FAO, IICA, universidades y revistas agronómicas; consultar DGAC para operaciones de drones, Dirección del Trabajo y normativa de seguridad laboral, autoridades tributarias y municipales, Servicio Nacional de Aduanas, autoridades sanitarias y organismos de certificación según tema. Buscar normativa consolidada en Biblioteca del Congreso Nacional, Diario Oficial y actos de organismos competentes. Verificar normas sanitarias, reglamentos y permisos del lugar y fecha de aplicación.

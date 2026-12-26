@@ -1,6 +1,6 @@
 # Hoja de ruta
 
-El avance se mide en **unidades verificadas** sobre el total del catálogo vigente (hoy 2.071: 2.001 clases + 70 introducciones) y en palabras educativas netas revisadas, nunca en archivos creados.
+El avance se mide en **unidades verificadas** sobre el total del catálogo vigente (hoy 2.115: 2.044 clases + 71 introducciones) y en palabras educativas netas revisadas, nunca en archivos creados.
 
 | Fase | Alcance | Criterio de salida | Estado |
 |---|---|---|---|
@@ -19,7 +19,7 @@ El avance se mide en **unidades verificadas** sobre el total del catálogo vigen
 
 - Nuevas auditorías (A02…) solo con brechas justificadas y revisión de dependencias.
 
-- Microitinerarios por ID de clase para cada una de las 30 rutas.
+- Microitinerarios por ID de clase para cada una de las 31 rutas.
 - Glosario por bloque y glosario global deduplicado.
 - Revisión humana especializada (agronómica, jurídica, sanitaria, didáctica) registrada sin inventar revisores.
 - Actualización anual de fuentes e inmediata ante cambios normativos, sanitarios o emergencias verificadas.

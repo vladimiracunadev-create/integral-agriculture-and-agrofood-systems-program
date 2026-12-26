@@ -6,7 +6,7 @@ La malla inicial (64 bloques, 1.500 clases, `temario-base.txt`) es una referenci
 
 ## A01 · 2026-12-25
 
-**Estado:** en revisión: pendiente de aprobación del contenido por el titular.
+**Estado:** malla aprobada por el titular el 2026-12-25; contenido de clases pendiente de redacción y revisión.
 
 Auditoría de brechas de la malla inicial. Las 1.500 clases eran una referencia de partida: se añaden clases por brechas temáticas reales, se crean cinco bloques para dominios ausentes o comprimidos y se reordenan clases de seguridad para que precedan a la práctica. Ningún ID existente cambia; las clases nuevas reciben el siguiente ID libre de su bloque y solo se ajusta el orden local.
 
@@ -93,7 +93,7 @@ Resultado: **+469 clases**, de ellas 114 en 5 bloques nuevos. Archivo fuente: [A
 
 ## A02 · 2026-12-25
 
-**Estado:** en revisión: pendiente de aprobación del contenido por el titular.
+**Estado:** malla aprobada por el titular el 2026-12-25; contenido de clases pendiente de redacción y revisión.
 
 Solicitud del titular: el programa recorría la cadena hasta la mesa, pero no explicaba qué aporta cada alimento a la salud humana. Se crea un bloque de nutrición humana con base en evidencia y guías alimentarias oficiales: nutrientes, alimentos de alto valor nutritivo (y el mito de los «superalimentos»), formas de cocinar y su efecto, y enfermedades asociadas a la alimentación como factores de riesgo poblacionales. El bloque educa; no prescribe dietas, dosis ni tratamientos, y cada unidad indica cuándo acudir a profesionales de nutrición y salud. La nutrición de los animales de granja se trata en B29 y B65.
 
@@ -109,3 +109,39 @@ Resultado: **+32 clases**, de ellas 32 en 1 bloques nuevos. Archivo fuente: [A02
 
 | Bloque | Nuevas | Reordenadas | Justificación |
 |---|:-:|---|---|
+
+## A03 · 2026-12-25
+
+**Estado:** en revisión: pendiente de aprobación del contenido por el titular.
+
+Solicitud del titular: reforzar el marco legal y estatal en cada etapa, del hogar a la exportación, e incorporar la crisis del río Mapocho de noviembre y diciembre de 2026. La auditoría mostró que el derecho estaba concentrado en B54–B56 y B60, con vacíos en el nivel doméstico y escolar, protección del consumidor, libre competencia, plazos de pago, procedimientos y recursos administrativos, transparencia, participación ciudadana, delitos ambientales, tribunales ambientales y derecho de emergencia. Las clases legales de una etapa concreta se insertan en el bloque de esa etapa; lo transversal forma el bloque B71, ubicado en el área de economía, asociatividad, leyes y comercio. Toda norma se citará en su texto consolidado vigente, con organismo competente y fecha de consulta; el programa no sustituye la asesoría jurídica.
+
+Resultado: **+43 clases**, de ellas 22 en 1 bloques nuevos. Archivo fuente: [A03-marco-legal-y-caso-mapocho-2026-12-25.json](A03-marco-legal-y-caso-mapocho-2026-12-25.json).
+
+### Bloques nuevos
+
+| Bloque | Área | Clases | Justificación |
+|---|---|:-:|---|
+| [B71 Marco jurídico del sistema agroalimentario por etapas](../bloques/B71.md) | Economía, asociatividad, leyes y comercio | 22 | Las normas que regulan el alimento estaban repartidas por tema. Este bloque enseña a leer y aplicar el derecho a lo largo de toda la cadena —desde empezar a producir hasta la venta, los residuos y las emergencias— e incluye los derechos de la ciudadanía ante la autoridad (información, denuncia, participación, recursos y tribunales), con el caso Mapocho 2026 como análisis integrador. |
+
+### Bloques existentes
+
+| Bloque | Nuevas | Reordenadas | Justificación |
+|---|:-:|---|---|
+| [B01](../bloques/B01.md) Agricultura y naturaleza para niños | 1 | — | Introducir, a escala infantil, que existen derechos de la niñez y reglas para cuidar el agua, el suelo y los seres vivos, sin contenido jurídico técnico. |
+| [B02](../bloques/B02.md) Huertos familiares y autocultivo para principiantes | 2 | — | Quien cultiva en casa no tenía orientación sobre reglamentos de copropiedad, arriendo y ordenanzas municipales, ni sobre qué exige la ley para vender excedentes. |
+| [B03](../bloques/B03.md) Huertos urbanos, comunitarios, escolares e inclusivos | 1 | — | Los huertos escolares y comunitarios necesitan claridad sobre responsabilidad civil, seguros y deberes de cuidado de participantes, especialmente menores. |
+| [B16](../bloques/B16.md) Hidrología, recursos hídricos y administración de cuencas | 1 | — | El caso Mapocho muestra el riesgo que la actividad minera en cabeceras de cuenca representa para el agua de riego aguas abajo. |
+| [B18](../bloques/B18.md) Calidad del agua, contaminación y emergencia sanitaria | 2 | — | Faltaba el marco legal de las alertas sanitarias y la suspensión de captaciones, y un análisis técnico verificado del caso Mapocho 2026 complementario al caso de emergencia agrícola ya previsto. |
+| [B43](../bloques/B43.md) Ingeniería de software, datos y ciberseguridad agroalimentaria | 1 | — | La gobernanza de datos agrícolas carecía de una clase sobre la ley chilena de protección de datos personales aplicada a productores, trabajadores y clientes. |
+| [B48](../bloques/B48.md) Inocuidad, certificaciones y trazabilidad de alimentos | 1 | — | Ante contaminación del riego, la autoridad puede ordenar restringir la venta o destruir cultivos de forma preventiva; faltaba esa etapa entre el retiro de productos y las no conformidades. |
+| [B50](../bloques/B50.md) Mercados agrícolas, ventas, ferias y comercialización digital | 1 | — | Los canales digitales no tenían su clase de obligaciones legales: información al consumidor, despacho, retracto y requisitos sanitarios. |
+| [B53](../bloques/B53.md) Financiamiento agrícola, seguros y gestión del riesgo económico | 1 | — | Los seguros cubren riesgos propios, pero los daños causados por terceros (como una contaminación) requieren reclamaciones, indemnizaciones y prueba del perjuicio. |
+| [B54](../bloques/B54.md) Derecho agrario, aguas, ordenamiento territorial y ambiente | 2 | — | Faltaban las facultades de la DGA en emergencias y la responsabilidad de empresas por contaminar aguas de riego, ambos centrales en el caso Mapocho. |
+| [B57](../bloques/B57.md) Emergencias agroalimentarias, continuidad operativa y resiliencia | 2 | — | Faltaba el marco legal de la gestión de desastres en Chile y un caso nacional reciente de contaminación con respuesta institucional y continuidad productiva. |
+| [B59](../bloques/B59.md) Desarrollo rural, inclusión y seguridad alimentaria | 1 | — | El acceso al agua como derecho humano y la situación de comunidades rurales afectadas por restricciones no estaban tratados. |
+| [B60](../bloques/B60.md) Institucionalidad, políticas públicas y servicios del agro chileno | 1 | — | La institucionalidad no incluía a la Superintendencia del Medio Ambiente, que fiscaliza y sanciona incumplimientos ambientales que afectan al agro. |
+| [B62](../bloques/B62.md) Profesiones agrarias, ingeniería agronómica y extensión técnica | 1 | — | Faltaba la responsabilidad profesional y los requisitos legales del ejercicio de la agronomía y de la firma de informes técnicos. |
+| [B65](../bloques/B65.md) Producción animal: anatomía, nutrición, reproducción y sanidad | 1 | — | Ante muertes de animales por posible contaminación, se requiere notificar a la autoridad y documentar con peritaje, sin conclusiones apresuradas. |
+| [B68](../bloques/B68.md) Jardinería, paisajismo y arboricultura urbana | 1 | — | El arbolado urbano y las áreas verdes se rigen por ordenanzas municipales que el bloque no abordaba. |
+| [B70](../bloques/B70.md) Nutrición humana, alimentos y salud | 1 | — | La regulación de la publicidad de alimentos y de las advertencias nutricionales en Chile es parte del entorno alimentario y no estaba tratada. |

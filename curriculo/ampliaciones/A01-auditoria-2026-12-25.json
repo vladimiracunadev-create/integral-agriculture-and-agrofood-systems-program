@@ -2,7 +2,7 @@
   "id": "A01",
   "fecha": "2026-12-25",
   "version_catalogo": "0.1.0",
-  "estado": "en revisión: pendiente de aprobación del contenido por el titular",
+  "estado": "malla aprobada por el titular el 2026-12-25; contenido de clases pendiente de redacción y revisión",
   "motivo": "Auditoría de brechas de la malla inicial. Las 1.500 clases eran una referencia de partida: se añaden clases por brechas temáticas reales, se crean cinco bloques para dominios ausentes o comprimidos y se reordenan clases de seguridad para que precedan a la práctica. Ningún ID existente cambia; las clases nuevas reciben el siguiente ID libre de su bloque y solo se ajusta el orden local.",
   "reglas": [
     "No se modifica ni elimina ninguna clase de la fotografía inicial (temario-base.txt).",

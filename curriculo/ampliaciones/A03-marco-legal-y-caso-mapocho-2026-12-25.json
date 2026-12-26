@@ -1,0 +1,53 @@
+{
+  "id": "A03",
+  "fecha": "2026-12-25",
+  "version_catalogo": "0.1.0",
+  "estado": "en revisión: pendiente de aprobación del contenido por el titular",
+  "motivo": "Solicitud del titular: reforzar el marco legal y estatal en cada etapa, del hogar a la exportación, e incorporar la crisis del río Mapocho de noviembre y diciembre de 2026. La auditoría mostró que el derecho estaba concentrado en B54–B56 y B60, con vacíos en el nivel doméstico y escolar, protección del consumidor, libre competencia, plazos de pago, procedimientos y recursos administrativos, transparencia, participación ciudadana, delitos ambientales, tribunales ambientales y derecho de emergencia. Las clases legales de una etapa concreta se insertan en el bloque de esa etapa; lo transversal forma el bloque B71, ubicado en el área de economía, asociatividad, leyes y comercio. Toda norma se citará en su texto consolidado vigente, con organismo competente y fecha de consulta; el programa no sustituye la asesoría jurídica.",
+  "reglas": [
+    "Distinguir obligación legal de recomendación y citar el texto consolidado vigente (BCN), organismo competente y fecha.",
+    "El caso Mapocho 2026 se trata solo con hechos confirmados por fuentes oficiales (MINAGRI, MINSAL y SEREMI de Salud RM, DGA, SMA, SAG); las cifras de prensa se rotulan como estimaciones hasta verificarse; no se atribuyen responsabilidades no establecidas por la autoridad o los tribunales.",
+    "No se recomienda regar ni consumir con agua o alimentos bajo restricción; se siguen los avisos oficiales."
+  ],
+  "bloques": {
+    "B01": {"justificacion": "Introducir, a escala infantil, que existen derechos de la niñez y reglas para cuidar el agua, el suelo y los seres vivos, sin contenido jurídico técnico.",
+      "agregar": [["B01-C021", "Mis derechos y las reglas para cuidar la naturaleza"]]},
+    "B02": {"justificacion": "Quien cultiva en casa no tenía orientación sobre reglamentos de copropiedad, arriendo y ordenanzas municipales, ni sobre qué exige la ley para vender excedentes.",
+      "agregar": [["B02-C029", "Normas del hogar: copropiedad, arriendo y ordenanzas para cultivar"], ["B02-C025", "Venta de excedentes del huerto: qué permite la ley"]]},
+    "B03": {"justificacion": "Los huertos escolares y comunitarios necesitan claridad sobre responsabilidad civil, seguros y deberes de cuidado de participantes, especialmente menores.",
+      "agregar": [["B03-C015", "Responsabilidad legal y seguros en huertos escolares y comunitarios"]]},
+    "B16": {"justificacion": "El caso Mapocho muestra el riesgo que la actividad minera en cabeceras de cuenca representa para el agua de riego aguas abajo.",
+      "agregar": [["B16-C008", "Minería en cabeceras de cuenca y riesgo para el agua de riego"]]},
+    "B18": {"justificacion": "Faltaba el marco legal de las alertas sanitarias y la suspensión de captaciones, y un análisis técnico verificado del caso Mapocho 2026 complementario al caso de emergencia agrícola ya previsto.",
+      "agregar": [["B18-C016", "Marco legal de alertas sanitarias y suspensión de captaciones de riego"], ["B18-C025", "Caso río Mapocho 2026: cronología verificada y lecciones técnicas"]]},
+    "B43": {"justificacion": "La gobernanza de datos agrícolas carecía de una clase sobre la ley chilena de protección de datos personales aplicada a productores, trabajadores y clientes.",
+      "agregar": [["B43-C015", "Ley de protección de datos personales aplicada al agro"]]},
+    "B48": {"justificacion": "Ante contaminación del riego, la autoridad puede ordenar restringir la venta o destruir cultivos de forma preventiva; faltaba esa etapa entre el retiro de productos y las no conformidades.",
+      "agregar": [["B48-C012", "Destrucción preventiva de cultivos y alimentos ante contaminación del riego"]]},
+    "B50": {"justificacion": "Los canales digitales no tenían su clase de obligaciones legales: información al consumidor, despacho, retracto y requisitos sanitarios.",
+      "agregar": [["B50-C019", "Obligaciones legales del comercio electrónico de alimentos"]]},
+    "B53": {"justificacion": "Los seguros cubren riesgos propios, pero los daños causados por terceros (como una contaminación) requieren reclamaciones, indemnizaciones y prueba del perjuicio.",
+      "agregar": [["B53-C014", "Reclamaciones e indemnizaciones por daños causados por terceros"]]},
+    "B54": {"justificacion": "Faltaban las facultades de la DGA en emergencias y la responsabilidad de empresas por contaminar aguas de riego, ambos centrales en el caso Mapocho.",
+      "agregar": [["B54-C011", "Facultades de la DGA en emergencias y suspensión de entregas de agua"], ["B54-C015", "Responsabilidad de empresas por contaminación de aguas de riego"]]},
+    "B57": {"justificacion": "Faltaba el marco legal de la gestión de desastres en Chile y un caso nacional reciente de contaminación con respuesta institucional y continuidad productiva.",
+      "agregar": [["B57-C004", "Caso río Mapocho 2026: respuesta institucional y continuidad productiva"], ["B57-C019", "Marco legal de la gestión de emergencias y desastres en Chile"]]},
+    "B59": {"justificacion": "El acceso al agua como derecho humano y la situación de comunidades rurales afectadas por restricciones no estaban tratados.",
+      "agregar": [["B59-C013", "Derecho humano al agua y comunidades rurales afectadas"]]},
+    "B60": {"justificacion": "La institucionalidad no incluía a la Superintendencia del Medio Ambiente, que fiscaliza y sanciona incumplimientos ambientales que afectan al agro.",
+      "agregar": [["B60-C012", "Superintendencia del Medio Ambiente y fiscalización ambiental"]]},
+    "B62": {"justificacion": "Faltaba la responsabilidad profesional y los requisitos legales del ejercicio de la agronomía y de la firma de informes técnicos.",
+      "agregar": [["B62-C020", "Responsabilidad profesional y ejercicio legal de la agronomía"]]},
+    "B65": {"justificacion": "Ante muertes de animales por posible contaminación, se requiere notificar a la autoridad y documentar con peritaje, sin conclusiones apresuradas.",
+      "agregar": [["B65-C017", "Notificación y peritaje ante muerte de animales por posible contaminación"]]},
+    "B68": {"justificacion": "El arbolado urbano y las áreas verdes se rigen por ordenanzas municipales que el bloque no abordaba.",
+      "agregar": [["B68-C017", "Ordenanzas municipales de arbolado y áreas verdes"]]},
+    "B70": {"justificacion": "La regulación de la publicidad de alimentos y de las advertencias nutricionales en Chile es parte del entorno alimentario y no estaba tratada.",
+      "agregar": [["B70-C028", "Publicidad de alimentos y regulación de advertencias nutricionales"]]}
+  },
+  "bloques_nuevos": [
+    {"id": "B71", "titulo": "Marco jurídico del sistema agroalimentario por etapas", "area": "Economía, asociatividad, leyes y comercio",
+      "justificacion": "Las normas que regulan el alimento estaban repartidas por tema. Este bloque enseña a leer y aplicar el derecho a lo largo de toda la cadena —desde empezar a producir hasta la venta, los residuos y las emergencias— e incluye los derechos de la ciudadanía ante la autoridad (información, denuncia, participación, recursos y tribunales), con el caso Mapocho 2026 como análisis integrador.",
+      "clases": ["Cómo leer una norma chilena: jerarquía y texto consolidado", "Constitución, leyes, reglamentos, resoluciones y ordenanzas en el agro", "Organismos fiscalizadores a lo largo de la cadena alimentaria", "Ruta legal para empezar a producir y vender", "Fertilizantes, enmiendas y bioinsumos: régimen legal", "Obligaciones ambientales cotidianas del predio", "Autorizaciones sanitarias según escala: de la cocina a la planta", "Transporte de alimentos y productos agrícolas: requisitos aplicables", "Protección de los derechos del consumidor en alimentos", "Libre competencia y prácticas abusivas en cadenas alimentarias", "Plazos de pago a proveedores y relaciones comerciales justas", "Residuos, envases y responsabilidad extendida del productor", "Propiedad intelectual en el agro: variedades, marcas y denominaciones", "Derecho de emergencia: declaraciones, alertas sanitarias y facultades extraordinarias", "Delitos ambientales y sanciones por contaminación", "Denuncias ambientales y sanitarias: cómo y ante quién", "Acceso a información pública y transparencia", "Participación ciudadana en decisiones ambientales y territoriales", "Procedimientos administrativos, plazos y recursos ante la autoridad", "Tribunales ambientales y acciones judiciales colectivas", "Caso río Mapocho 2026: análisis jurídico por etapas", "Proyecto: mapa legal de una cadena agroalimentaria local"]}
+  ]
+}

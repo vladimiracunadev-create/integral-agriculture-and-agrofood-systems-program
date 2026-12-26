@@ -3,10 +3,10 @@
 [🏠 Inicio](../README.md) · [👋 Empieza aquí](EMPIEZA-AQUI.md) · [🧭 Rutas](RUTAS-FORMATIVAS.md)
 
 **¿Las clases ya están escritas?**
-No. En la versión 0.1.0 (en revisión) están diseñados 70 bloques y 2.001 títulos con su ID. Las clases se publicarán por bloques completos, empezando por B01, B02, B03, B18 y B57. El estado real se ve en el [README](../README.md#-estado-honesto).
+No. En la versión 0.1.0 (en revisión) están diseñados 71 bloques y 2.044 títulos con su ID. Las clases se publicarán por bloques completos, empezando por B01, B02, B03, B18 y B57. El estado real se ve en el [README](../README.md#-estado-honesto).
 
 **¿Tengo que cursar todo?**
-No. Las [30 rutas](RUTAS-FORMATIVAS.md) seleccionan solo los bloques necesarios para tu edad u objetivo.
+No. Las [31 rutas](RUTAS-FORMATIVAS.md) seleccionan solo los bloques necesarios para tu edad u objetivo.
 
 **¿Me sirve para obtener un título o licencia?**
 No. Es aprendizaje y evidencia de competencias; no certifica ni reemplaza títulos, licencias ni habilitaciones. Ver [seguridad y límites](SEGURIDAD-Y-LIMITES.md).
@@ -16,6 +16,9 @@ Las 1.500 fueron la referencia inicial. Una auditoría de brechas (ampliación A
 
 **¿Incluye nutrición y salud?**
 Sí, en [B70](../curriculo/bloques/B70.md): nutrientes, alimentos de alto valor nutritivo, cocción y enfermedades asociadas a la alimentación, con guías oficiales y evidencia. No prescribe dietas, suplementos ni tratamientos; para eso acude a profesionales de nutrición y salud. La nutrición del ganado está en [B29](../curriculo/bloques/B29.md) y [B65](../curriculo/bloques/B65.md).
+
+**¿Dónde están las leyes que aplican a lo que hago?**
+Cada etapa tiene sus clases legales en el bloque que corresponde (por ejemplo, normas del hogar en B02, seguros de huertos escolares en B03, comercio electrónico en B50) y [B71](../curriculo/bloques/B71.md) reúne lo transversal: cómo leer una norma, fiscalizadores, consumidor, libre competencia, emergencias, denuncias, transparencia, recursos y tribunales. No reemplaza la asesoría jurídica.
 
 **¿Por qué los bloques tienen distinta cantidad de clases?**
 Porque cada tema necesita la profundidad que necesita (de 22 a 41 clases). Igualar bloques artificialmente generaría relleno o cortes.

@@ -51,14 +51,14 @@ FAMILIAS = [
     ('Producción y oficio', '#92400e', ['Micro productor independiente', 'Agricultor familiar campesino', 'Técnico agrícola', 'Ingeniería agronómica (autoestudio complementario)']),
     ('Especialidades agronómicas', '#0f766e', ['Especialista suelo y nutrición', 'Especialista agua y riego', 'Especialista hortícola', 'Especialista frutícola', 'Fitosanidad', 'Ganadería y sistemas mixtos', 'Bosque nativo y silvicultura']),
     ('Tecnología e industria', '#1d4ed8', ['Mecanización y mantenimiento', 'AgTech, datos e IA', 'Agroindustria e inocuidad', 'Logística alimentaria']),
-    ('Mercado, gestión y sociedad', '#6d28d9', ['Ventas y ferias libres', 'Empresario y cooperativa', 'Gestión pública y crisis', 'Investigador y extensionista', 'Saberes patrimoniales y campesinos']),
+    ('Mercado, gestión y sociedad', '#6d28d9', ['Ventas y ferias libres', 'Empresario y cooperativa', 'Gestión pública y crisis', 'Investigador y extensionista', 'Saberes patrimoniales y campesinos', 'Cumplimiento legal agroalimentario']),
 ]
 # Recorrido del alimento: etapa → bloques del catálogo (los bloques nuevos se ubican en su etapa).
 CADENA = [
     ('Aprender', 'y acceder', [1, 2, 3, 67, 68]), ('Comprender', 'la ciencia', list(range(4, 12))),
     ('Cuidar suelo,', 'agua y clima', list(range(12, 21))), ('Producir', 'y manejar', list(range(21, 35)) + [65, 69]),
     ('Tecnificar', 'e innovar', list(range(35, 46))), ('Transformar', 'y nutrir', [46, 47, 48, 70]),
-    ('Distribuir', 'y vender', [49, 50]), ('Gestionar', 'y regular', list(range(51, 57))),
+    ('Distribuir', 'y vender', [49, 50]), ('Gestionar', 'y regular', list(range(51, 57)) + [71]),
     ('Proteger', 'y proyectar', list(range(57, 65)) + [66]),
 ]
 
