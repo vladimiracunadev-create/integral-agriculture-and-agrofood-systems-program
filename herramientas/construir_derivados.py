@@ -102,14 +102,15 @@ def readme(texto, bloques, por_area, rutas):
     total = sum(len(b['clases']) for b in bloques)
     cifras = (f"<!-- cifras:inicio -->\n## **{len(bloques)} bloques · {miles(total)} clases previstas · "
               f"{len([a for a in AREAS if por_area[a]])} áreas · {len(rutas)} rutas**\n<!-- cifras:fin -->")
-    out = ['<!-- bloques:inicio -->']
-    for i, a in enumerate(AREAS):
+    # Una sola tabla visible (sin <details>): todos los bloques, agrupados por área.
+    out = ['<!-- bloques:inicio -->', '| Área | Bloque | Tema | Clases |', '|---|---|---|:-:|']
+    for a in AREAS:
         bs = por_area[a]
         n = sum(len(b['clases']) for b in bs)
-        out.append(f"<details{' open' if i == 0 else ''}>\n<summary><b>{a}</b> · {len(bs)} bloques · {miles(n)} clases</summary>\n")
-        out.append('| Bloque | Tema | Clases |\n|---|---|:-:|')
-        out += [f"| {b['id']} | [{b['titulo']}](curriculo/bloques/{b['id']}.md) | {len(b['clases'])} |" for b in bs]
-        out.append('\n</details>\n')
+        for k, b in enumerate(bs):
+            celda = f"**{a}**<br>{len(bs)} bloques · {miles(n)} clases" if k == 0 else ''
+            out.append(f"| {celda} | {b['id']} | [{b['titulo']}](curriculo/bloques/{b['id']}.md) | {len(b['clases'])} |")
+    out.append(f"| **Total** | **{len(bloques)}** | | **{miles(total)}** |")
     out.append('<!-- bloques:fin -->')
     texto = re.sub(r'(?s)<!-- cifras:inicio -->.*?<!-- cifras:fin -->', lambda _: cifras, texto)
     texto = re.sub(r'(?s)<!-- bloques:inicio -->.*?<!-- bloques:fin -->', lambda _: '\n'.join(out), texto)
